@@ -8,17 +8,21 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (16.6) | 47.6% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (6.7) | 19.2% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.8) | 13.8% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (2.1) | 6.1% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (2.1) | 6.0% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.5) | 4.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 2.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (18.2) | 49.8% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (6.3) | 17.2% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.9) | 13.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.2) | 6.0% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.0) | 5.5% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (2.0) | 5.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 2.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.0) | 0.0% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 18 — Pebble's Harmonic Tail Rings** *(sculpt_avatar · Music & Acoustics, Engineering & 3D Design)* — trying on Blender 'Pebble's Harmonic Tail Rings' (53% fit: feels bulky/oversized, sitting too far back, )
+- **Day 18 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
+- **Day 18 — Pebble's Zero-Attention Holo-Visor** *(sculpt_avatar · Engineering & 3D Design)* — refined 'Pebble's Zero-Attention Holo-Visor' fit to 85% (feels snug, balanced, and tailored to my body)
+- **Day 18 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 18 — World Scales** *(pc_desktop · Music & Acoustics)*
 - **Day 18 — Pebble's Toothed Mechanical Gear** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 2 3D model: Pebble's Toothed Mechanical Gear (668 tris)
 - **Day 18 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
@@ -27,7 +31,3 @@
 - **Day 18 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 18 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
 - **Day 18 — Open Puzzles** *(pc_desktop · Mathematics & Puzzles)* — Open-Ended Puzzles & Mysteries (No Spoilers)
-- **Day 18 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
-- **Day 18 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 18 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
-- **Day 18 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)

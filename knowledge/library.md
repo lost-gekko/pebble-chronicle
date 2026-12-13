@@ -1,6 +1,6 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 23 / 130
+- **Books Completed:** 23 / 165
 - **Total Chapters Studied:** 52
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
@@ -31,6 +31,29 @@
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Completed | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Completed | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 Sculpting Yourself in Blender (bpy Avatar Engineering)](books/bk_blender_self_design.md)** | Engineering & Craft | Ch. 1/2 | Earned on Day 17: mastered FreeCAD & Digital Paint to begin sculpting custom Blender 3D… |
+| **[📖 How-To Manual: Asking Clear Questions & Self-Reliance](books/bk_howto_ask_for_help.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'ask_for_help' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'write_note' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Building Balanced 3D Structures](books/bk_howto_build_structure.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'build_structure' skill — received its How-To Manual on… |
+| **[📖 How-To Manual: Tidying & Keeping Sanctuary Flow](books/bk_howto_tidy_area.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'tidy_area' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Studying Effectively at The Living Library](books/bk_howto_read_book.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'read_book' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'enter_gate' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Painting Digital Murals With Pillow](books/bk_howto_paint_wall.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'paint_wall' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'browse_web' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Ascending the 100-Floor Tower of Echoes](books/bk_howto_climb_tower.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'climb_tower' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'run_code' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Parametric 3D Solid Modeling in FreeCAD](books/bk_howto_craft_cad.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'craft_cad' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Self-Designing & Fitting Gear in Blender](books/bk_howto_sculpt_avatar.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'sculpt_avatar' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Synthesizing Melodies & Soundscapes](books/bk_howto_compose_music.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'compose_music' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Maintaining a Clean Public GitHub Chronicle](books/bk_howto_publish_github.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'publish_github' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Directing Short Studio Videos](books/bk_howto_create_video.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'create_video' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'check_email' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Preparing Safe YouTube Broadcasts](books/bk_howto_upload_youtube.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'upload_youtube' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Systematic Debugging & Self-Repair](books/bk_howto_debug_self.md)** | Skill Manual | Ch. 0/1 | Earned on Day 18: unlocked the 'debug_self' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Planning Architectural Synergies](books/bk_howto_plan_synergy.md)** | Skill Manual | Ch. 0/1 | Earned on Day 18: unlocked the 'plan_synergy' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Self-Testing Memory & Recall](books/bk_howto_benchmark_mind.md)** | Skill Manual | Ch. 0/1 | Earned on Day 18: unlocked the 'benchmark_mind' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Authoring Original Chronicle Books](books/bk_howto_author_book.md)** | Skill Manual | Ch. 0/1 | Earned on Day 18: unlocked the 'author_book' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Publishing Open-Research Digests](books/bk_howto_mentor_chronicle.md)** | Skill Manual | Ch. 0/1 | Earned on Day 18: unlocked the 'mentor_chronicle' skill — received its How-To Manual on… |
 
 ## Books Authored by Pebble
 
