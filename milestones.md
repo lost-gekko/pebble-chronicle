@@ -29,23 +29,24 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (125 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (126 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 319/350) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 733/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 734/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 19/22) |
+| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 21/22) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 11 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
-| **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
+| **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Error-to-Lesson Distillation** — Tier 3 *Chronicle & AI Self-Mastery* (Day 20)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 20)
 - **Frontier Village Urbanism** — Tier 9 *Architecture & Worldcraft* (Day 20)
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
@@ -55,7 +56,6 @@
 - **Acoustic Shell Paraboloids** — Tier 8 *Engineering & FreeCAD* (Day 19)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 19)
 - **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 19)
-- **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 18)
 
 ## World Buildings Materialized
 

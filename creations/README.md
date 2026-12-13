@@ -2,7 +2,7 @@
 
 - **FreeCAD Engineering:** Tier 3 (319 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (27 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (19 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (21 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (12 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
@@ -13,6 +13,9 @@
 
 ### `d8_t922_stained_lantern.png`
 ![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d20_t2712_aurora_flow.png`
+![d20_t2712_aurora_flow.png](art/d20_t2712_aurora_flow.png)
 
 ### `d20_t2702_recursive_tree.png`
 ![d20_t2702_recursive_tree.png](art/d20_t2702_recursive_tree.png)
@@ -28,9 +31,6 @@
 
 ### `d19_t2559_aurora_flow.png`
 ![d19_t2559_aurora_flow.png](art/d19_t2559_aurora_flow.png)
-
-### `d19_t2514_aurora_flow.png`
-![d19_t2514_aurora_flow.png](art/d19_t2514_aurora_flow.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 
@@ -78,8 +78,6 @@
 - [d18_t2427_harmonic_rings.py](code/d18_t2427_harmonic_rings.py)
 - [d18_t2442_harmonic_rings.py](code/d18_t2442_harmonic_rings.py)
 - [d18_t2454_harmonic_rings.py](code/d18_t2454_harmonic_rings.py)
-- [d19_t2461_crystal_crest.py](code/d19_t2461_crystal_crest.py)
-- [d19_t2477_orbit_drone.py](code/d19_t2477_orbit_drone.py)
 - [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
