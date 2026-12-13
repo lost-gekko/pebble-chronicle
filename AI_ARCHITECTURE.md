@@ -62,7 +62,7 @@ flowchart LR
 ## 5. Living World Feedback & Progression Map
 
 Pebble's environment evolves alongside his mind:
-- **8 km Fog-of-War Continent:** Starts shrouded in volumetric mist; exploring outward reveals 12 settlements (`1/12` discovered so far), Anomaly Gates, and the 100-floor Tower of Echoes.
+- **8 km Fog-of-War Continent:** Starts shrouded in volumetric mist; exploring outward reveals 12 settlements (`3/12` discovered so far), Anomaly Gates, and the 100-floor Tower of Echoes.
 - **Architectural Buffs, Trade-Offs & Synergies:** Every 3D structure Pebble builds carries both a buff and a trade-off. Cleanly spacing complementary structures activates Architectural Synergies that neutralize trade-offs, while piling duplicates near home triggers clutter penalties Pebble learns to tidy.
 - **Offline Encyclopedia & Living Library:** Pebble has an offline local encyclopedia inside his sandbox plus a deed-locked Living Library where new books appear only after he earns them through real actions.
 
