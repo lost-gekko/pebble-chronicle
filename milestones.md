@@ -10,7 +10,7 @@
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 5/4 sparks from: inspect offering at crystal shrine; visitor offering mentioned 'stone'; investigated glowing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 1) after earning 3/2 sparks from: walk to mentioned 'clear' |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 3/3 sparks from: visitor offering mentioned 'book'; walk to at studio hut |
-| **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 5/3 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to at open… |
+| **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Learned through experience and sleep |
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
 | **Peek at the Web** (`browse_web`) | Novice | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |

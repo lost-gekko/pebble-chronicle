@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 17 (06:43) |
+| **World Day** | Day 17 (07:43) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
 | **Skills Learned** | 110 / 320 (23/33 core + 87/288 masteries) |
@@ -30,7 +30,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
 | **Sleep Consolidations** | 101 sleeps · 17 neural weight evolutions |
-| **Last Updated** | 2026-12-13 08:00 UTC |
+| **Last Updated** | 2026-12-13 08:03 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -93,6 +93,25 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 - [Day 010](journal/day-010.md)
 - [Day 009](journal/day-009.md)
 - [Day 008](journal/day-008.md)
+
+## Twitch Follower Milestone Unlocks (0 Followers · 0/12 Unlocked)
+
+Following Pebble live on Twitch permanently builds new 3D sanctuary monuments, expands Fog-of-War vision, and unlocks community-wide XP & stat buffs!
+
+| Followers | Milestone | Permanent In-World Reward | Status |
+|---:|---|---|---|
+| **1** | **First Spark** | Spawns First Follower Beacon Lantern in 3D + +5% XP aura | 🔒 Locked |
+| **5** | **Sanctuary Circle** | Builds Community Welcome Arch in 3D + +1 CHA & +1 CRE | 🔒 Locked |
+| **10** | **First Trailblazers** | Builds Starlight Compass Monolith + +25m Fog Vision & +2 PER | 🔒 Locked |
+| **25** | **Tinkerer's Guild** | Spawns Guild Crystal Pillar + Blender/CAD Craft Boost (+2 CRE, +1 INT) | 🔒 Locked |
+| **50** | **The Fifty Scholars** | Builds Scholar's Spire in 3D + +2 INT & +8% XP aura | 🔒 Locked |
+| **100** | **Century Monument** | Erects Century Monument + +10% XP + +2 all stats + Title 'Century Flame' | 🔒 Locked |
+| **250** | **Horizon Vanguard** | Builds Vanguard Watchtower + +45m Fog Vision & +3 AGI / +3 PER | 🔒 Locked |
+| **500** | **Sanctuary Metropolis** | Erects Grand Metropolis Arch + +15% XP + +3 INT / CRE / CHA | 🔒 Locked |
+| **1,000** | **Millennium Monarch** | Erects Millennium Obelisk + +20% XP + Title 'Voice of a Thousand' | 🔒 Locked |
+| **2,500** | **Continental Resonance** | Builds Resonance Spire + +80m Fog Vision & +5 all stats | 🔒 Locked |
+| **5,000** | **Astral Sovereign** | Builds Astral Sovereign Tower + +25% XP + Title 'Astral Sovereign' | 🔒 Locked |
+| **10,000** | **Legend of the Living Mind** | Erects Eternal Legend Monument + +30% XP + +10 all stats + Sovereign Title | 🔒 Locked |
 
 ## 3D Model Credits & Licenses
 
