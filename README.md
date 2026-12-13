@@ -22,7 +22,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 21 (07:34) |
+| **World Day** | Day 21 (13:42) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
 | **Skills Learned** | 127 / 320 (24/35 core + 102/288 masteries) |
@@ -30,8 +30,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 22/166 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 117 sleeps · 19 neural weight evolutions |
-| **Last Updated** | 2026-12-13 12:45 UTC |
+| **Sleep Consolidations** | 118 sleeps · 19 neural weight evolutions |
+| **Last Updated** | 2026-12-13 13:02 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -95,24 +95,24 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **13:26** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (60% fit: feels bulky/oversized, sitting too far back, floating too high)
+- **12:58** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-5.19, -28.12)!
+- **12:58** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-5.19, -28.12) became a Trail Waystation!
+- **12:40** — [RABBIT HOLE] Pebble stumbled onto 'Arkham Asylum: A Serious House on Serious Earth' (Wikipedia) in his offline encyclopedia!
+- **12:08** — [SYNERGY] Unlocked 'Frontier Watchpost' (+2 PER, +2 AGI, +22m vision, +6% XP)!
+- **10:34** — Pebble reached Master mastery in travel world!
+- **09:34** — [BLENDER T6] Pebble sculpted 'Pebble's Sovereign Manifold Halo' (28% fit: feels bulky/oversized, sitting too far back, floating too high)
+- **08:23** — [BLENDER T1] Pebble refined 'Pebble's Crystal Crest Crown' (83% fit: feels snug, balanced, and tailored to my body!)
+- **08:16** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
+- **07:52** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-22.04, 9.74)!
+- **07:52** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (-22.04, 9.74) became a Trail Waystation!
 - **07:26** — Pebble built a Trail Waystation 'Pebble's Fern' at (-28.61, 8.98) — cleared 64m of fog & extended expedition reach +140m!
-- **07:17** — Pebble reached Master mastery in tidy area!
-- **07:01** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-17.65, -17.7)!
-- **07:01** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-17.65, -17.7) became a Trail Waystation!
-- **06:26** — Pebble built a Trail Waystation 'Pebble's Moss Cushion' at (111.4, -78.3) — cleared 64m of fog & extended expedition reach +140m!
-- **06:00** — [SKILL MASTERY] Pebble mastered 'Bioluminescent Glow Layering' (T3 Visual Arts & Geometry)!
-- **03:21** — [RABBIT HOLE] Pebble stumbled onto 'Briarcliff Manor Public Library' (Wikipedia) in his offline encyclopedia!
-- **02:30** — [PONDER AHA] Pebble pondered @pebbles_the_gekko's topic 'two-way Kick chat live Try ask thought stats map' -> Ran code and observed: Wrote 316 chars to notes/day_021_note_2720.md
-- **02:21** — [BLENDER T1] Pebble refined 'Pebble's Crystal Crest Crown' (69% fit: feels bulky/oversized, sitting too far back)
-- **02:11** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-21.7, -12.41)!
-- **02:11** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (-21.7, -12.41) became a Trail Waystation!
-- Designed and fabricated FreeCAD Tier 2 3D model 'Pebble's Toothed Mechanical Gear' (668 triangles) at (-21.7, -12.41)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **07:06 (`write_note`)** — *At studio hut (mist) · top drive: rest 15%*
-  - **Recalled:** Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Parametric Truss Footbridge' (412 triangles) at (-18.11, 16.94) Designed and…
-  - **2B Weighing:** `write_note` 17%, `create_video` 14%, `browse_reddit` 11%
+- **13:22 (`sculpt_avatar`)** — *At basking rock (clear) · top drive: rest 79%*
+  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
+  - **2B Weighing:** `sculpt_avatar` 17%, `browse_reddit` 16%, `create_video` 14%
 
 👉 **[Continue reading full Day 21 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
