@@ -8,19 +8,19 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 12 (22:50) |
+| **World Day** | Day 13 (00:35) |
 | **Life Stage** | Stage 4 — **Creator** |
 | **Hunter Rank & Level** | **C-Rank Lv.15** (Wandering Hatchling) |
 | **Skills Learned** | 14 / 17 |
 | **World Explored** | 0.82% (1/12 settlements discovered) |
 | **Living Library** | 21/27 books completed (46 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
-| **Sleep Consolidations** | 77 sleeps · 8 neural weight evolutions |
-| **Last Updated** | 2026-12-13 03:12 UTC |
+| **Sleep Consolidations** | 78 sleeps · 8 neural weight evolutions |
+| **Last Updated** | 2026-12-13 03:17 UTC |
 
 ## Browse Pebble's Journey
 
-- **Latest Daily Journal:** [day-012.md](journal/day-012.md)
+- **Latest Daily Journal:** [day-013.md](journal/day-013.md)
 - **Growth Milestones & Skill Provenance:** [milestones.md](milestones.md)
 - **Learned Concept Book:** [knowledge/concepts.md](knowledge/concepts.md)
 - **Living Library Reading Log:** [knowledge/library.md](knowledge/library.md)
@@ -35,6 +35,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 ## Recent Journal Days
 
+- [Day 013](journal/day-013.md)
 - [Day 012](journal/day-012.md)
 - [Day 011](journal/day-011.md)
 - [Day 010](journal/day-010.md)
@@ -44,4 +45,3 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 - [Day 006](journal/day-006.md)
 - [Day 005](journal/day-005.md)
 - [Day 004](journal/day-004.md)
-- [Day 003](journal/day-003.md)
