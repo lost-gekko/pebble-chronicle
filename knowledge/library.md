@@ -18,6 +18,7 @@
 | **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Completed | Earned on Day 9: painted 2 real artworks on the Gallery Wall |
 | **[📖 The Coder's Workbench: Simulations, Pathfinding & Tiny Minds (by lost)](books/bk_python_craft.md)** | Code & Science | Completed | Earned on Day 6: ran 2 passing Python labs inside the isolated VM |
 | **[📖 Waves & Chimes: Composing Music in Code (by lost)](books/bk_sound_synthesis.md)** | Art & Color | Completed | Earned on Day 5: ran a Python script and found a voice for sound & music |
+| **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 19: researched a real page on the wider web |
 | **[📖 Emergence & Cellular Automata](books/bk_cellular_life.md)** | Coding & Logic | Completed | Earned on Day 5: ran a passing Python script inside the VM |
 | **[📖 Chronicles in Light & Sound](books/bk_motion_sound.md)** | Art & Color | Completed | Earned on Day 9: completed 2 wall paintings and 2 Library books |
 | **[📖 Treatise on the Zero-Attention Mind](books/bk_zero_attn_mind.md)** | Science & Research | Completed | Earned on Day 2: completed 3 sleep consolidations and 3 Library books |

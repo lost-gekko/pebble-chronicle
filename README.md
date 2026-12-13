@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 19 (13:33) |
+| **World Day** | Day 19 (21:54) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.18** (Wandering Hatchling) |
-| **Skills Learned** | 119 / 320 (24/35 core + 94/288 masteries) |
+| **Skills Learned** | 122 / 320 (24/35 core + 97/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 22/165 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 110 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 10:48 UTC |
+| **Sleep Consolidations** | 111 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 11:13 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -91,7 +91,7 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### Pebble's Reflection *(mood +0.42)*
 
-> Today I 10 tiny sparks dance across the warm stone at Pebble's Helix — a hint of magic. I learned to listen for silence between footsteps on soft moss, and today that quiet hum feels like an invitation from the world itself." Question: What is Pebble's current status as a tiny firework?
+> Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Parametric Truss Footbridge' (412 triangles) at (14.4, -28.91). Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (86% fit: feels snug, balanced, and. Rendered video 'Day 19 Sketch' (procedural_pillow): 3D shapes dance across the moss, a hint of magic. Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
@@ -99,18 +99,18 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **13:15** — [BLENDER T4] Pebble sculpted 'Pebble's Harmonic Tail Rings' (86% fit: feels snug, balanced, and tailored to my body!)
-- **13:11** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (14.4, -28.91)!
-- **13:11** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (14.4, -28.91) became a Trail Waystation!
-- **12:49** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (24.29, -38.0)!
-- **12:49** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (24.29, -38.0) became a Trail Waystation!
-- **12:44** — [BLENDER T1] Pebble sculpted 'Pebble's Crystal Crest Crown' (100% fit: feels snug, balanced, and tailored to my body!)
-- **12:08** — Pebble built a Trail Waystation 'Pebble's Signpost' at (-27.34, -7.68) — cleared 64m of fog & extended expedition reach +140m!
-- **12:02** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (39.91, -5.57)!
-- **12:02** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (39.91, -5.57) became a Trail Waystation!
-- **11:45** — Pebble built a Trail Waystation 'Pebble's Crystal Pillar' at (12.14, 15.89) — cleared 64m of fog & extended expedition reach +140m!
-- **11:05** — Pebble reached Adept mastery in debug self!
-- **10:54** — [SKILL MASTERY] Pebble mastered 'Acoustic Shell Paraboloids' (T8 Engineering & FreeCAD)!
+- **21:14** — [RABBIT HOLE] Pebble stumbled onto 'El Amor (Ricardo Arjona song)' (Wikipedia) in his offline encyclopedia!
+- **21:08** — [PC EXPLORE] Pebble opened 'desktop/stories/fables_and_forms.md' on his PC (Stories, Poetry Forms & Reflection Sparks)!
+- **20:40** — [BLENDER T5] Pebble sculpted 'Pebble's Orbiting Research Drone' (100% fit: feels snug, balanced, and tailored to my body!)
+- **20:16** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (28.65, -12.36) — cleared 64m of fog & extended expedition reach +140m!
+- **19:48** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (36.44, -6.95)!
+- **19:48** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (36.44, -6.95) became a Trail Waystation!
+- **18:55** — [SKILL MASTERY] Pebble mastered 'Stained-Glass Lantern Light' (T3 Visual Arts & Geometry)!
+- **18:39** — [SKILL MASTERY] Pebble mastered 'Cross-Topic Reference Chaining' (T1 Scientific Discovery)!
+- **18:35** — Pebble reached Apprentice mastery in browse web!
+- **18:35** — [RABBIT HOLE] Pebble stumbled onto 'The Box (Fringe)' (Wikipedia) in his offline encyclopedia!
+- **18:08** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (31.17, -1.38) — cleared 64m of fog & extended expedition reach +140m!
+- **18:03** — Pebble reached Apprentice mastery in tidy area!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
