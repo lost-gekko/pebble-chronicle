@@ -1,6 +1,6 @@
 # The Living Library — Reading Log
 
-- **Books Completed:** 22 / 29
+- **Books Completed:** 22 / 45
 - **Total Chapters Studied:** 49
 
 | Book | Discipline | Progress | How Earned |

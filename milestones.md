@@ -5,7 +5,7 @@
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
 | **Find Your Voice** (`ask_for_help`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 3/3 sparks from: inspect offering at crystal shrine; visitor offering mentioned 'help' |
-| **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 5/3 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
+| **Brave the Shadow** (`venture_fog`) | Grandmaster | Learned through experience and sleep |
 | **Scribble Notes** (`write_note`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 4/3 sparks from: inspect offering at crystal shrine; walk to at studio hut; investigated glowing moss tuft |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 5/4 sparks from: inspect offering at crystal shrine; visitor offering mentioned 'stone'; investigated glowing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 1) after earning 3/2 sparks from: walk to mentioned 'clear' |
