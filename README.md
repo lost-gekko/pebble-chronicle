@@ -21,16 +21,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 15 (23:26) |
+| **World Day** | Day 16 (03:35) |
 | **Life Stage** | Stage 5 — **Master Architect** |
-| **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
-| **Skills Learned** | 107 / 320 (21/32 core + 86/288 masteries) |
-| **World Explored** | 0.85% (3/12 settlements discovered) |
+| **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
+| **Skills Learned** | 108 / 320 (21/32 core + 87/288 masteries) |
+| **World Explored** | 0.88% (3/12 settlements discovered) |
 | **Living Library** | 23/129 books completed (51 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 95 sleeps · 15 neural weight evolutions |
-| **Last Updated** | 2026-12-13 06:32 UTC |
+| **Sleep Consolidations** | 96 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 06:43 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -42,7 +42,7 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 
 - **AI Architecture, How Pebble Works & Visuals:** [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md)
 - **100-Book Patron Store Catalog:** [STORE_CATALOG.md](STORE_CATALOG.md)
-- **Latest Daily Journal:** [day-015.md](journal/day-015.md)
+- **Latest Daily Journal:** [day-016.md](journal/day-016.md)
 - **Growth Milestones & Skill Provenance:** [milestones.md](milestones.md)
 - **Learned Concept Book:** [knowledge/concepts.md](knowledge/concepts.md)
 - **Living Library Reading Log:** [knowledge/library.md](knowledge/library.md)
@@ -83,6 +83,7 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Recent Journal Days
 
+- [Day 016](journal/day-016.md)
 - [Day 015](journal/day-015.md)
 - [Day 014](journal/day-014.md)
 - [Day 013](journal/day-013.md)
@@ -92,7 +93,6 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 - [Day 009](journal/day-009.md)
 - [Day 008](journal/day-008.md)
 - [Day 007](journal/day-007.md)
-- [Day 006](journal/day-006.md)
 
 ## 3D Model Credits & Licenses
 
