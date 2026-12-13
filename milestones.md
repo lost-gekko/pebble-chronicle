@@ -26,14 +26,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (106 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (107 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 224/230) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 230/265) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 566/625) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 578/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
@@ -43,6 +43,7 @@
 
 ### Recently Mastered Specializations
 
+- **Clockwork Escapement Craft** — Tier 8 *Engineering & FreeCAD* (Day 15)
 - **Prime Sieve Number Theory** — Tier 3 *Software & Algorithms* (Day 15)
 - **Keplerian Orbital Dynamics** — Tier 3 *Scientific Discovery* (Day 15)
 - **Recursion & Memoization** — Tier 2 *Software & Algorithms* (Day 14)
@@ -52,7 +53,6 @@
 - **Self-Recall Calibration** — Tier 3 *Chronicle & AI Self-Mastery* (Day 13)
 - **Zero-Forgetting Consolidation** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
 - **Retention Stability Discipline** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
-- **First Continual Sleep Evolution** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
 
 ## World Buildings Materialized
 
