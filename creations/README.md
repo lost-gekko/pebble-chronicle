@@ -1,6 +1,6 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (192 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (195 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Digital Paint Studio:** Tier 3 (3 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (6 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
@@ -33,5 +33,6 @@
 
 ## Python Coding Labs
 
+- [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
