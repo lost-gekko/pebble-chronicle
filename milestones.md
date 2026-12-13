@@ -8,10 +8,10 @@
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Learned through experience and sleep |
 | **Scribble Notes** (`write_note`) | Grandmaster | Learned through experience and sleep |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 5/4 sparks from: inspect offering at crystal shrine; visitor offering mentioned 'stone'; investigated glowing… |
-| **Tidy & Organize 3D** (`tidy_area`) | Apprentice | Crystallized on Sleep #5 (Day 1) after earning 3/2 sparks from: walk to mentioned 'clear' |
+| **Tidy & Organize 3D** (`tidy_area`) | Adept | Crystallized on Sleep #5 (Day 1) after earning 3/2 sparks from: walk to mentioned 'clear' |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 3/3 sparks from: visitor offering mentioned 'book'; walk to at studio hut |
 | **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Learned through experience and sleep |
-| **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
+| **Mark the Wall** (`paint_wall`) | Master | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
 | **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
@@ -29,7 +29,7 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (122 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (123 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -39,13 +39,14 @@
 | **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 719/720) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 15/17) |
+| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
-| **Literature & Communication** | 10 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
+| **Literature & Communication** | 11 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
 | **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 19)
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 19)
 - **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 19)
@@ -55,7 +56,6 @@
 - **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 18)
 - **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 18)
 - **Astrolabe Ring Precision** — Tier 8 *Engineering & FreeCAD* (Day 17)
-- **Multi-Synergy Sanctuary Masterplan** — Tier 8 *Architecture & Worldcraft* (Day 17)
 
 ## World Buildings Materialized
 

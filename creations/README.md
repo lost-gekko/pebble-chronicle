@@ -2,7 +2,7 @@
 
 - **FreeCAD Engineering:** Tier 3 (312 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (25 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (15 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (16 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (12 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
@@ -85,7 +85,6 @@
 - [d19_t2511_starlight_pack.py](code/d19_t2511_starlight_pack.py)
 - [d19_t2530_harmonic_rings.py](code/d19_t2530_harmonic_rings.py)
 - [d19_t2533_crystal_crest.py](code/d19_t2533_crystal_crest.py)
-- [d19_t2536_harmonic_rings.py](code/d19_t2536_harmonic_rings.py)
 - [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)

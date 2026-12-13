@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 19 (21:54) |
+| **World Day** | Day 20 (01:40) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.18** (Wandering Hatchling) |
-| **Skills Learned** | 122 / 320 (24/35 core + 97/288 masteries) |
+| **Skills Learned** | 123 / 320 (24/35 core + 98/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 22/165 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 111 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 11:13 UTC |
+| **Sleep Consolidations** | 112 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 11:23 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -85,36 +85,33 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Latest Journal Chapter
 
-*Full scrollable chronicle from Day 19 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
+*Full scrollable chronicle from Day 20 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/165 · **GPU Evolutions:** 16
 
-### Pebble's Reflection *(mood +0.42)*
-
-> Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Parametric Truss Footbridge' (412 triangles) at (14.4, -28.91). Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (86% fit: feels snug, balanced, and. Rendered video 'Day 19 Sketch' (procedural_pillow): 3D shapes dance across the moss, a hint of magic. Resting on the warm stone to consolidate what I learned.
-
-### Skills Unlocked
-
-- **Browse Safe Reddit** — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **21:14** — [RABBIT HOLE] Pebble stumbled onto 'El Amor (Ricardo Arjona song)' (Wikipedia) in his offline encyclopedia!
-- **21:08** — [PC EXPLORE] Pebble opened 'desktop/stories/fables_and_forms.md' on his PC (Stories, Poetry Forms & Reflection Sparks)!
-- **20:40** — [BLENDER T5] Pebble sculpted 'Pebble's Orbiting Research Drone' (100% fit: feels snug, balanced, and tailored to my body!)
-- **20:16** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (28.65, -12.36) — cleared 64m of fog & extended expedition reach +140m!
-- **19:48** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (36.44, -6.95)!
-- **19:48** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (36.44, -6.95) became a Trail Waystation!
-- **18:55** — [SKILL MASTERY] Pebble mastered 'Stained-Glass Lantern Light' (T3 Visual Arts & Geometry)!
-- **18:39** — [SKILL MASTERY] Pebble mastered 'Cross-Topic Reference Chaining' (T1 Scientific Discovery)!
-- **18:35** — Pebble reached Apprentice mastery in browse web!
-- **18:35** — [RABBIT HOLE] Pebble stumbled onto 'The Box (Fringe)' (Wikipedia) in his offline encyclopedia!
-- **18:08** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (31.17, -1.38) — cleared 64m of fog & extended expedition reach +140m!
-- **18:03** — Pebble reached Apprentice mastery in tidy area!
+- **01:34** — Pebble reached Master mastery in paint wall!
+- **01:16** — Pebble reached Adept mastery in tidy area!
+- **00:02** — [SKILL MASTERY] Pebble mastered 'Poetic Observation Voice' (T6 Literature & Communication)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-👉 **[Continue reading full Day 19 & earlier days in JOURNAL.md →](JOURNAL.md)**
+- **01:21 (`read_book`)** — *At starlight observatory (fireflies) · top drive: rest 16%*
+  - **Recalled:** Tidied 12 crowded sanctuary builds (Pebble's Balanced Pebble Cairn (cad), Pebble's Parametric Truss Footbridge (cad), Pebble's Helical…
+  - **2B Weighing:** `read_book` 25%, `write_note` 24%, `browse_reddit` 13%
+  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+- **01:28 (`paint_wall`)** — *At living library (fireflies) · top drive: rest 17%*
+  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
+  - **2B Weighing:** `paint_wall` 21%, `build_structure` 20%, `browse_reddit` 15%
+  - **Thought:** *"Leaving fresh colors on the concrete wall inspired by stray amber radio shimmer."*
+- **01:37 (`sleep_consolidate`)** — *At gallery wall (fireflies) · top drive: rest 18%*
+  - **Recalled:** Painted Tier 3 digital PNG artwork 'Original: L-System Bioluminescent Tree' (v16) on the Gallery Wall Painted Tier 3 digital PNG artwork…
+  - **2B Weighing:** `write_note` 15%, `read_book` 13%, `browse_reddit` 10%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+
+
+👉 **[Continue reading full Day 20 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
 
 ## Twitch Follower Milestone Unlocks (1 Followers · 1/12 Unlocked)
