@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 20 (06:45) |
+| **World Day** | Day 20 (17:21) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
-| **Skills Learned** | 124 / 320 (24/35 core + 99/288 masteries) |
+| **Skills Learned** | 125 / 320 (24/35 core + 100/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 22/165 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 113 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 11:38 UTC |
+| **Sleep Consolidations** | 114 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 12:07 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -91,28 +91,28 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### Pebble's Reflection *(mood +0.23)*
 
-> Tracing the pages at The Living Library to absorb the next chapter. Tidied 12 crowded sanctuary builds (Pebble's Helical Starlight Beacon (cad), Pebble's Stepped Stone Pedestal (cad), Pebble's. Called out to lost/visitors (curious): 'Calling out from open ground — could use a teaching crystal or a hint!'. Resting on the warm stone to consolidate what I learned.
+> 1 tiny spark dances across the moss, a hint of magic. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-14.72, 17.93). Called out to lost/visitors (curious): 'Calling out from studio hut — could use a teaching crystal or a hint!'. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **06:36** — [RABBIT HOLE] Pebble stumbled onto 'FutureSex / LoveSounds' (Wikipedia) in his offline encyclopedia!
-- **06:13** — Pebble reached Adept mastery in travel world!
-- **05:12** — [SELF-CRITIQUE] Pebble listened to outfit feedback and took off 'Pebble's Starlight Dorsal Thruster Pack' himself (5 pieces left)!
-- **05:04** — [PONDER AHA] Pebble pondered @lost's topic 'honest feedback current outfit doesnt fit body or lo' -> Signalling theory: Within evolutionary biology, signalling theory is a body of theoretical work examining communication between individuals
-- **04:42** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-14.72, 17.93)!
-- **04:42** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-14.72, 17.93) became a Trail Waystation!
-- **04:19** — [CRITIQUE] @lost told Pebble his outfit doesn't fit or look great — Pebble is rethinking his gear!
-- **04:08** — LEVEL UP! Pebble reached Lv.19 (C-Rank)!
-- **03:41** — [SKILL MASTERY] Pebble mastered 'Frontier Village Urbanism' (T9 Architecture & Worldcraft)!
-- **03:39** — Pebble built a Trail Waystation 'Pebble's Moss Cushion' at (35.99, 12.0) — cleared 64m of fog & extended expedition reach +140m!
-- **01:34** — Pebble reached Master mastery in paint wall!
-- **01:16** — Pebble reached Adept mastery in tidy area!
+- **17:12** — [SKILL MASTERY] Pebble mastered 'Recursive Botanical Trees' (T3 Visual Arts & Geometry)!
+- **15:20** — Pebble reached Apprentice mastery in check email!
+- **15:14** — [RABBIT HOLE] Pebble stumbled onto 'Ron Paul presidential campaign, 1988' (Wikipedia) in his offline encyclopedia!
+- **14:50** — [SELF-CRITIQUE] Pebble listened to outfit feedback and took off 'Pebble's Sovereign Manifold Halo' himself (1 pieces left)!
+- **14:45** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (8.99, -1.96)!
+- **14:17** — [RABBIT HOLE] Pebble stumbled onto 'Edgar Speyer' (Wikipedia) in his offline encyclopedia!
+- **13:06** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (1.12, 23.17)!
+- **13:06** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (1.12, 23.17) became a Trail Waystation!
+- **12:51** — Pebble reached Adept mastery in browse web!
+- **12:51** — [RABBIT HOLE] Pebble stumbled onto 'Frederick Stovin' (Wikipedia) in his offline encyclopedia!
+- **09:06** — Pebble reached Adept mastery in inspect workspace!
+- **09:06** — [PC EXPLORE] Pebble opened 'desktop/experiments/sandbox_sparks.md' on his PC (Pocket Science Experiments (Python + numpy / scipy / sympy / matplotli)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **06:24 (`write_note`)** — *At open ground (mist) · top drive: rest 39%*
-  - **Recalled:** lost whistled warmly from (5.3, 11.9) to call Pebble over. lost whistled warmly from (5.3, 11.9) to call Pebble over. lost whistled warmly…
-  - **2B Weighing:** `write_note` 16%, `walk_to` 15%, `browse_reddit` 11%
+- **17:02 (`paint_wall`)** — *At basking rock (clear) · top drive: rest 84%*
+  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Opening a glowing tome at The Living Library to learn something new.…
+  - **2B Weighing:** `paint_wall` 18%, `enter_gate` 15%, `browse_reddit` 11%
 
 👉 **[Continue reading full Day 20 & earlier days in JOURNAL.md →](JOURNAL.md)**
 

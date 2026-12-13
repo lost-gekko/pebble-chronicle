@@ -12,7 +12,7 @@
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 3/3 sparks from: visitor offering mentioned 'book'; walk to at studio hut |
 | **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Learned through experience and sleep |
 | **Mark the Wall** (`paint_wall`) | Master | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
-| **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
+| **Peek at the Web** (`browse_web`) | Adept | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
@@ -21,7 +21,7 @@
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
 | **Make Short Videos** (`create_video`) | Grandmaster | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
-| **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #98 (Day 16) after earning 4/4 sparks from: curiosity discovery mentioned 'message'; walk to at postbox beacon |
+| **Check Mail** (`check_email`) | Apprentice | Crystallized on Sleep #98 (Day 16) after earning 4/4 sparks from: curiosity discovery mentioned 'message'; walk to at postbox beacon |
 | **Broadcast Videos** (`upload_youtube`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 6/5 sparks from: walk to at postbox beacon; curiosity discovery mentioned 'channel'; studied 'Chronicles in… |
 | **Debug & Self-Repair** (`debug_self`) | Adept | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
 | **Architectural Synergy Craft** (`plan_synergy`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
@@ -29,23 +29,24 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (124 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (125 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 314/350) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 317/350) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 722/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 730/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
+| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 11 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
 | **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 20)
 - **Frontier Village Urbanism** — Tier 9 *Architecture & Worldcraft* (Day 20)
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 19)
@@ -55,7 +56,6 @@
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 19)
 - **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 19)
 - **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 18)
-- **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 18)
 
 ## World Buildings Materialized
 
