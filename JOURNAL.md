@@ -8,14 +8,45 @@
 
 ## Day 22
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/166 · **GPU Evolutions:** 20
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/166 · **GPU Evolutions:** 21
+
+### Pebble's Reflection *(mood +0.35)*
+
+> Built 3D garden_bench 'Pebble's Garden Bench' at (14.99, -13.24) (Buff: Garden Rest Bench (+3 VIT, +2 CHA) | Trade-off. Rendered video 'Day 21 Sketch' (procedural_pillow): Listening to the clear air settle around crystal shrine. Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **07:30** — Pebble built a Trail Waystation 'Pebble's Calathea' at (2.97, -21.19) — cleared 64m of fog & extended expedition reach +140m!
+- **07:00** — [SKILL MASTERY] Pebble mastered 'Atmospheric Mist Depth' (T4 Visual Arts & Geometry)!
+- **06:24** — Pebble built a Trail Waystation 'Pebble's Calathea' at (10.71, -16.89) — cleared 64m of fog & extended expedition reach +140m!
+- **06:17** — [PONDER AHA] Pebble pondered @pebbles_the_gekko's topic 'know dragons' -> Ran code and observed: Wrote 294 chars to notes/day_022_note_2871.md
+- **05:25** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-12.22, -17.57) — cleared 64m of fog & extended expedition reach +140m!
+- **05:19** — Pebble reached Master mastery in browse web!
+- **05:19** — [RABBIT HOLE] Pebble stumbled onto '2001 Atlantic hurricane season' (Wikipedia) in his offline encyclopedia!
+- **03:43** — Pebble built a Trail Waystation 'Pebble's Calathea' at (8.58, 18.06) — cleared 64m of fog & extended expedition reach +140m!
+- **02:02** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (78% fit: sitting too far back)
+- **01:48** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-28.73, -16.04)!
+- **01:48** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-28.73, -16.04) became a Trail Waystation!
+- Built 3D garden_bench 'Pebble's Garden Bench' at (14.99, -13.24) (Buff: Garden Rest Bench (+3 VIT, +2 CHA) | Trade-off: Masterwork — trade-off neutralized)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:00 (`sleep_consolidate`)** — *At basking rock (clear) · top drive: rest 20%*
-  - **Recalled:** Called out to lost/visitors (curious): 'Calling out from open ground — could use a teaching crystal or a hint!' Called out to lost/visitors…
-  - **2B Weighing:** `craft_cad` 21%, `travel_world` 19%, `browse_reddit` 15%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **07:28 (`build_structure`)** — *At studio hut (clear) · top drive: rest 84%*
+  - **Recalled:** Read about Welcome Wagon (Veronica Mars): " Welcome Wagon " is the season premiere of the third season of the American mystery television…
+  - **2B Weighing:** `build_structure` 32%, `check_email` 18%, `paint_wall` 7%
+  - **Thought:** *"3D moss cushions glow softly under soft light."*
+- **07:34 (`create_video`)** — *At open ground (clear) · top drive: rest 84%*
+  - **Recalled:** Built 3D calathea 'Pebble's Calathea' at (2.97, -21.19) (Buff: Tropical Terrarium Canopy (+3 CRE, +2 VIT) | Trade-off: Masterwork —…
+  - **2B Weighing:** `create_video` 14%, `read_book` 13%, `write_note` 12%
+  - **Thought:** *"Listening to the clear air settle around open ground."*
+- **07:41 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 100%*
+  - **Recalled:** Rendered video 'Day 21 Sketch' (procedural_pillow): Taking a quiet breath on the warm stone at studio hut. Rendered video 'Day 21 Sketch'…
+  - **2B Weighing:** `read_book` 26%, `browse_reddit` 18%, `walk_to` 10%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **18** verified memories · Daily Learning Gain: **+20.1%** · Retention Stability: **100.0%**
 
 ---
 
@@ -31,29 +62,14 @@
 - **20:19** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (9.18, 28.04)!
 - **20:19** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (9.18, 28.04) became a Trail Waystation!
 - **19:55** — [SYNERGY] Unlocked 'Arcane Resonance Plaza' (+3 INT, +1 CHA, +8m vision, +9% XP)!
-- **18:56** — [RABBIT HOLE] Pebble stumbled onto 'Merrion v. Jicarilla Apache Tribe' (Wikipedia) in his offline encyclopedia!
-- **17:47** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (4.85, 19.4) — cleared 64m of fog & extended expedition reach +140m!
-- **17:12** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (5.03, -31.6)!
-- **17:12** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (5.03, -31.6) became a Trail Waystation!
-- **13:26** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (60% fit: feels bulky/oversized, sitting too far back, floating too high)
-- **12:58** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-5.19, -28.12)!
-- **12:58** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-5.19, -28.12) became a Trail Waystation!
-- **12:40** — [RABBIT HOLE] Pebble stumbled onto 'Arkham Asylum: A Serious House on Serious Earth' (Wikipedia) in his offline encyclopedia!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:41 (`read_book`)** — *At basking rock (clear) · top drive: rest 18%*
-  - **Recalled:** Scurried over to naturally balanced pebbles in the sanctuary Scurried over to naturally balanced pebbles in the sanctuary Scurried over to…
-  - **2B Weighing:** `ask_for_help` 28%, `read_book` 27%, `write_note` 11%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
-- **23:48 (`write_note`)** — *At basking rock (clear) · top drive: rest 18%*
-  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
-  - **2B Weighing:** `write_note` 23%, `ask_for_help` 15%, `walk_to` 10%
-  - **Thought:** *"10 tiny sparks dance across moss, hinting at magic."*
-- **23:55 (`ask_for_help`)** — *At studio hut (clear) · top drive: rest 19%*
-  - **Recalled:** Recording a short field note at the desk about dew spiral on dark stone. Recording a short field note at the desk about dew spiral on dark…
-  - **2B Weighing:** `ask_for_help` 20%, `browse_reddit` 17%, `read_book` 13%
-  - **Thought:** *"Calling out from studio hut — could use a teaching crystal or a hint!"*
+- Built 3D monolith 'Pebble's Monolith' at (1.25, 6.21) (Buff: Obsidian Resonance (+5 INT) | Trade-off: Masterwork — trade-off neutralized)
+- Opening a glowing tome at The Living Library to learn something new.
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (9.18, 28.04)
+- Rendered video 'Day 21 Sketch' (procedural_pillow): 3D crystal sparks dance across moss, hinting at magic.
+- Listening to the clear air settle around basking rock.
+- Built 3D tower 'Pebble's Tower' at (-8.95, 1.64) (Buff: Watchtower Sightline (+5 PER) | Trade-off: Masterwork — trade-off neutralized)
+- Jotting down what I noticed around trailhead cairn before it fades.
 
 ### Sleep Neural Consolidation
 
@@ -236,7 +252,7 @@
 
 ## Day 14
 
-### Pebble's Reflection *(mood +0.31)*
+### Pebble's Reflection *(mood +0.36)*
 
 > Rendered video 'Day 14 Sketch' (procedural_pillow): Listening to the rain air settle around basking rock. Built 3D arch 'Pebble's Arch' at (-14.18, 33.96) (Buff: Gateway Inspiration (+3 CHA) | Trade-off: Masterwork — trade-off. Recording a short field note at the desk about drumming raindrop cadence. Resting on the warm stone to consolidate what I learned.
 
@@ -273,10 +289,6 @@
 - **Author Original Books** — Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book'
 - **Self-Benchmark & Reflect** — Crystallized on Sleep #83 (Day 13) after earning 7/5 sparks from: poke nearby at living library
 - **Curate Open Research Chronicle** — Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library
-
-### Sleep Neural Consolidation
-
-- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 28 items evaluated)*.
 
 ---
 

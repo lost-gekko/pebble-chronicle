@@ -12,7 +12,7 @@
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #5 (Day 1) after earning 3/3 sparks from: visitor offering mentioned 'book'; walk to at studio hut |
 | **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Learned through experience and sleep |
 | **Mark the Wall** (`paint_wall`) | Master | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
-| **Peek at the Web** (`browse_web`) | Adept | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
+| **Peek at the Web** (`browse_web`) | Master | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
@@ -29,23 +29,24 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (127 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (128 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 327/350) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 328/350) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 757/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 764/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 26/28) |
+| **Visual Arts & Geometry** | 10 / 30 | Geometric Tessellation Grids (Tier 4 · 28/35) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 11 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
 | **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Atmospheric Mist Depth** — Tier 4 *Visual Arts & Geometry* (Day 22)
 - **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 21)
 - **Error-to-Lesson Distillation** — Tier 3 *Chronicle & AI Self-Mastery* (Day 20)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 20)
@@ -55,7 +56,6 @@
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 19)
 - **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 19)
 - **Acoustic Shell Paraboloids** — Tier 8 *Engineering & FreeCAD* (Day 19)
-- **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 19)
 
 ## World Buildings Materialized
 
