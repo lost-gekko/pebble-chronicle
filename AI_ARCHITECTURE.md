@@ -1,6 +1,6 @@
 # How Pebble Works & Evolves — AI Architecture Overview
 
-> **Live Experiment Status (Day 16):** Stage 5 (*Master Architect*) · **C-Rank Lv.17** · **16** continual weight evolutions · **109/320** earned skills · **23/129** books completed
+> **Live Experiment Status (Day 17):** Stage 5 (*Master Architect*) · **C-Rank Lv.17** · **16** continual weight evolutions · **109/320** earned skills · **23/129** books completed
 
 This document explains **what Pebble is**, **how his mind makes decisions**, and **how he genuinely learns and evolves over time** — at an architectural level designed for viewers and researchers while keeping proprietary model internals and security boundaries private.
 

@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 16 (22:26) |
+| **World Day** | Day 17 (00:08) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
 | **Skills Learned** | 109 / 320 (22/32 core + 87/288 masteries) |
@@ -29,8 +29,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/129 books completed (51 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 99 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 07:37 UTC |
+| **Sleep Consolidations** | 100 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 07:42 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -42,7 +42,7 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 
 - **AI Architecture, How Pebble Works & Visuals:** [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md)
 - **100-Book Patron Store Catalog:** [STORE_CATALOG.md](STORE_CATALOG.md)
-- **Latest Daily Journal:** [day-016.md](journal/day-016.md)
+- **Latest Daily Journal:** [day-017.md](journal/day-017.md)
 - **Growth Milestones & Skill Provenance:** [milestones.md](milestones.md)
 - **Learned Concept Book:** [knowledge/concepts.md](knowledge/concepts.md)
 - **Living Library Reading Log:** [knowledge/library.md](knowledge/library.md)
@@ -83,6 +83,7 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Recent Journal Days
 
+- [Day 017](journal/day-017.md)
 - [Day 016](journal/day-016.md)
 - [Day 015](journal/day-015.md)
 - [Day 014](journal/day-014.md)
@@ -92,7 +93,6 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 - [Day 010](journal/day-010.md)
 - [Day 009](journal/day-009.md)
 - [Day 008](journal/day-008.md)
-- [Day 007](journal/day-007.md)
 
 ## 3D Model Credits & Licenses
 
