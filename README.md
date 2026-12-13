@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts â
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 14 (13:19) |
+| **World Day** | Day 14 (13:20) |
 | **Life Stage** | Stage 5 â€” **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
 | **Skills Learned** | 101 / 320 (21/32 core + 80/288 masteries) |
