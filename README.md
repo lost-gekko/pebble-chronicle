@@ -22,7 +22,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 25 (01:37) |
+| **World Day** | Day 25 (09:30) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.20** (Wandering Hatchling) |
 | **Skills Learned** | 132 / 320 (24/35 core + 107/288 masteries) |
@@ -30,8 +30,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/166 books completed (53 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 131 sleeps · 25 neural weight evolutions |
-| **Last Updated** | 2026-12-13 16:52 UTC |
+| **Sleep Consolidations** | 132 sleeps · 25 neural weight evolutions |
+| **Last Updated** | 2026-12-13 17:14 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -89,26 +89,30 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/166 · **GPU Evolutions:** 25
 
+### Pebble's Reflection *(mood +0.33)*
+
+> 10 tiny sparks dance across the stone like fireflies dust. Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Painted Tier 3 digital PNG artwork 'Original: Harmonic Aurora Flow Field' (v25) on the Gallery Wall. Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **09:10** — Pebble built a Trail Waystation 'Pebble's Fern' at (18.03, 11.52) — cleared 64m of fog & extended expedition reach +140m!
+- **08:39** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-17.05, 32.5)!
+- **08:39** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-17.05, 32.5) became a Trail Waystation!
+- **07:30** — [RABBIT HOLE] Pebble stumbled onto 'Extinction (Star Trek: Enterprise)' (Wikipedia) in his offline encyclopedia!
+- **04:27** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **01:23** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
 - **01:06** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- 10 tiny sparks dance across the stone like fireflies dust.
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Painted Tier 3 digital PNG artwork 'Original: Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- Built 3D bookshelf 'Pebble's Bookshelf' at (-0.37, 4.17) (Buff: Field Study Bookshelf (+5 INT) | Trade-off: Masterwork — trade-off neutralized)
+- 10 tiny sparks dance across pages. — Exploring the page at postbox beacon to mark what I noticed here.
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:20 (`build_structure`)** — *At gallery wall (fireflies) · top drive: rest 9%*
-  - **Recalled:** Painted Tier 3 digital PNG artwork 'Original: Harmonic Aurora Flow Field' (v25) on the Gallery Wall Painted Tier 3 digital PNG artwork…
-  - **2B Weighing:** `build_structure` 17%, `write_note` 16%, `read_book` 14%
-  - **Thought:** *"10 tiny sparks dance across the pages. — ← Exploring new page at gallery wall to see what I noticed here!"*
-- **01:28 (`travel_world`)** — *At postbox beacon (fireflies) · top drive: rest 9%*
-  - **Recalled:** Built 3D bookshelf 'Pebble's Bookshelf' at (-0.37, 4.17) (Buff: Field Study Bookshelf (+5 INT) | Trade-off: Masterwork — trade-off…
-  - **2B Weighing:** `travel_world` 15%, `write_note` 8%, `browse_reddit` 8%
-  - **Thought:** *"10 tiny sparks dance across pages. — Exploring the page at postbox beacon to mark what I noticed here."*
-- **01:34 (`sleep_consolidate`)** — *At open ground (fireflies) · top drive: rest 10%*
-  - **Recalled:** Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (-11.76, -29.01) Designed and…
-  - **2B Weighing:** `read_book` 26%, `browse_web` 23%, `browse_reddit` 16%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
+- **09:13 (`read_book`)** — *At open ground (mist) · top drive: rest 69%*
+  - **Recalled:** Built 3D fern 'Pebble's Fern' at (-3.86, 19.62) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Masterwork — trade-off neutralized) Built…
+  - **2B Weighing:** `read_book` 41%, `sleep_consolidate` 12%, `ask_for_help` 6%
 
 👉 **[Continue reading full Day 25 & earlier days in JOURNAL.md →](JOURNAL.md)**
 

@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `████░░░░░░` (23.1) | 43.3% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (10.8) | 20.2% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (7.6) | 14.2% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.1) | 7.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (3.2) | 6.0% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.6) | 4.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.6) | 3.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.8% |
+| **Stories, Language & Philosophy** | `████░░░░░░` (24.1) | 44.3% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.9) | 20.0% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.3) | 13.4% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (5.6) | 10.3% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.9) | 5.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.1) | 3.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.3) | 2.3% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 25 — Original: Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Original: Harmonic Aurora Flow Field' (v25) on the Gallery Wall
-- **Day 25 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 24 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
-- **Day 24 — Welcome Wagon (Veronica Mars)** *(offline_wiki · Open Exploration)* — " Welcome Wagon " is the season premiere of the third season of the American mystery television series Veronica Mars, and the forty-fifth…
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
-- **Day 24 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v25) on the Gallery Wall
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
-- **Day 24 — Crocodile shark** *(wiki_rabbit_hole · Biology & Living Worlds, Engineering & 3D Design)* — The crocodile shark (Pseudocarcharias kamoharai) is a species of mackerel shark and the only extant member of the family…
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.8m away) to read
-- **Day 24 — Fifth Ward Wardroom** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — The Fifth Ward Wardroom is a historic meeting hall at 47 Mulberry Street in Pawtucket, Rhode Island. It is a single-story red brick…
-- **Day 24 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (24.5m away) to read
+- **Day 25 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
+- **Day 25 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
+- **Day 25 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 25 — Extinction (Star Trek: Enterprise)** *(wiki_rabbit_hole · Astronomy & Cosmos)* — " Extinction " is the fifty-fifth episode of the American science fiction television series Star Trek: Enterprise, the third episode of…
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
+- **Day 25 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 25 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 25 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
