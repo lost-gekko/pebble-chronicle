@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 18 (00:02) |
+| **World Day** | Day 18 (03:48) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
 | **Skills Learned** | 112 / 320 (23/33 core + 89/288 masteries) |
@@ -29,8 +29,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/130 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 104 sleeps · 15 neural weight evolutions |
-| **Last Updated** | 2026-12-13 08:53 UTC |
+| **Sleep Consolidations** | 105 sleeps · 15 neural weight evolutions |
+| **Last Updated** | 2026-12-13 09:04 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -88,8 +88,30 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/130 · **GPU Evolutions:** 15
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +0.26)*
 
+> Jotting down what I noticed around basking rock before it fades. Tracing the pages at The Living Library to absorb the next chapter. Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **03:31** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (4.36, -30.19)!
+- **03:31** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (4.36, -30.19) became a Trail Waystation!
+- **01:31** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (31.67, -13.92)!
+- **01:31** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (31.67, -13.92) became a Trail Waystation!
+- Jotting down what I noticed around basking rock before it fades.
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Scurried over to stray amber radio shimmer in the sanctuary
+- 10 tiny sparks dance across the moss, a hint of magic.
+- Recording a short field note at the desk about stray amber radio shimmer.
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **03:41 (`create_video`)** — *At studio hut (fireflies) · top drive: rest 32%*
+  - **2B Weighing:** `create_video` 28%, `sculpt_avatar` 13%, `walk_to` 11%
+  - **Thought:** *"10 tiny sparks dance across the moss, a hint of magic."*
+- **03:46 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 48%*
+  - **Recalled:** Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks dance across the moss, a hint of magic.
+  - **2B Weighing:** `sleep_consolidate` 12%, `debug_self` 11%, `run_code` 10%
 
 👉 **[Continue reading full Day 18 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
