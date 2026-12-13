@@ -29,14 +29,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (123 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (124 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 312/350) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 314/350) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 719/720) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 722/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
@@ -46,6 +46,7 @@
 
 ### Recently Mastered Specializations
 
+- **Frontier Village Urbanism** — Tier 9 *Architecture & Worldcraft* (Day 20)
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 19)
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 19)
@@ -55,7 +56,6 @@
 - **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 19)
 - **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 18)
 - **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 18)
-- **Astrolabe Ring Precision** — Tier 8 *Engineering & FreeCAD* (Day 17)
 
 ## World Buildings Materialized
 

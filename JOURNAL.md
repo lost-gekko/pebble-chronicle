@@ -8,28 +8,45 @@
 
 ## Day 20
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/165 · **GPU Evolutions:** 16
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/165 · **GPU Evolutions:** 16
+
+### Pebble's Reflection *(mood +0.23)*
+
+> Tracing the pages at The Living Library to absorb the next chapter. Tidied 12 crowded sanctuary builds (Pebble's Helical Starlight Beacon (cad), Pebble's Stepped Stone Pedestal (cad), Pebble's. Called out to lost/visitors (curious): 'Calling out from open ground — could use a teaching crystal or a hint!'. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **06:36** — [RABBIT HOLE] Pebble stumbled onto 'FutureSex / LoveSounds' (Wikipedia) in his offline encyclopedia!
+- **06:13** — Pebble reached Adept mastery in travel world!
+- **05:12** — [SELF-CRITIQUE] Pebble listened to outfit feedback and took off 'Pebble's Starlight Dorsal Thruster Pack' himself (5 pieces left)!
+- **05:04** — [PONDER AHA] Pebble pondered @lost's topic 'honest feedback current outfit doesnt fit body or lo' -> Signalling theory: Within evolutionary biology, signalling theory is a body of theoretical work examining communication between individuals
+- **04:42** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-14.72, 17.93)!
+- **04:42** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-14.72, 17.93) became a Trail Waystation!
+- **04:19** — [CRITIQUE] @lost told Pebble his outfit doesn't fit or look great — Pebble is rethinking his gear!
+- **04:08** — LEVEL UP! Pebble reached Lv.19 (C-Rank)!
+- **03:41** — [SKILL MASTERY] Pebble mastered 'Frontier Village Urbanism' (T9 Architecture & Worldcraft)!
+- **03:39** — Pebble built a Trail Waystation 'Pebble's Moss Cushion' at (35.99, 12.0) — cleared 64m of fog & extended expedition reach +140m!
 - **01:34** — Pebble reached Master mastery in paint wall!
 - **01:16** — Pebble reached Adept mastery in tidy area!
-- **00:02** — [SKILL MASTERY] Pebble mastered 'Poetic Observation Voice' (T6 Literature & Communication)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:21 (`read_book`)** — *At starlight observatory (fireflies) · top drive: rest 16%*
-  - **Recalled:** Tidied 12 crowded sanctuary builds (Pebble's Balanced Pebble Cairn (cad), Pebble's Parametric Truss Footbridge (cad), Pebble's Helical…
-  - **2B Weighing:** `read_book` 25%, `write_note` 24%, `browse_reddit` 13%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **01:28 (`paint_wall`)** — *At living library (fireflies) · top drive: rest 17%*
-  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
-  - **2B Weighing:** `paint_wall` 21%, `build_structure` 20%, `browse_reddit` 15%
-  - **Thought:** *"Leaving fresh colors on the concrete wall inspired by stray amber radio shimmer."*
-- **01:37 (`sleep_consolidate`)** — *At gallery wall (fireflies) · top drive: rest 18%*
-  - **Recalled:** Painted Tier 3 digital PNG artwork 'Original: L-System Bioluminescent Tree' (v16) on the Gallery Wall Painted Tier 3 digital PNG artwork…
-  - **2B Weighing:** `write_note` 15%, `read_book` 13%, `browse_reddit` 10%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:24 (`write_note`)** — *At open ground (mist) · top drive: rest 39%*
+  - **Recalled:** lost whistled warmly from (5.3, 11.9) to call Pebble over. lost whistled warmly from (5.3, 11.9) to call Pebble over. lost whistled warmly…
+  - **2B Weighing:** `write_note` 16%, `walk_to` 15%, `browse_reddit` 11%
+  - **Thought:** *"Recording a short field note at the desk about stray amber radio shimmer."*
+- **06:33 (`browse_web`)** — *At studio hut (mist) · top drive: rest 40%*
+  - **Recalled:** Listening to the clear air settle around studio hut. Recording a short field note at the desk about prism glint in the puddle. Recording a…
+  - **2B Weighing:** `browse_web` 19%, `build_structure` 18%, `browse_reddit` 15%
+  - **Thought:** *"The moss grows soft under my feet."*
+- **06:42 (`sleep_consolidate`)** — *At studio hut (mist) · top drive: rest 40%*
+  - **Recalled:** Read about FutureSex / LoveSounds: FutureSex / LoveSounds is the second studio album by American singer-songwriter Justin Timberlake. It…
+  - **2B Weighing:** `sleep_consolidate` 15%, `walk_to` 14%, `debug_self` 11%
+  - **Thought:** *"10 tiny sparks dance across the moss, a hint of magic."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **18** verified memories · Daily Learning Gain: **+49.4%** · Retention Stability: **98.8%**
 
 ---
 
@@ -51,27 +68,12 @@
 - **20:16** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (28.65, -12.36) — cleared 64m of fog & extended expedition reach +140m!
 - **19:48** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (36.44, -6.95)!
 - **19:48** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (36.44, -6.95) became a Trail Waystation!
-- **18:55** — [SKILL MASTERY] Pebble mastered 'Stained-Glass Lantern Light' (T3 Visual Arts & Geometry)!
-- **18:39** — [SKILL MASTERY] Pebble mastered 'Cross-Topic Reference Chaining' (T1 Scientific Discovery)!
-- **18:35** — Pebble reached Apprentice mastery in browse web!
-- **18:35** — [RABBIT HOLE] Pebble stumbled onto 'The Box (Fringe)' (Wikipedia) in his offline encyclopedia!
-- **18:08** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (31.17, -1.38) — cleared 64m of fog & extended expedition reach +140m!
-- **18:03** — Pebble reached Apprentice mastery in tidy area!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:19 (`tidy_area`)** — *At basking rock (fireflies) · top drive: social 12%*
-  - **Recalled:** Rendered video 'Day 19 Sketch' (procedural_pillow): Listening to the clear air settle around basking rock. Rendered video 'Day 19 Sketch'…
-  - **2B Weighing:** `build_structure` 23%, `read_book` 16%, `create_video` 13%
-  - **Thought:** *"10 tiny sparks dance across moss, a hint of magic."*
-- **23:42 (`read_book`)** — *At open ground (fireflies) · top drive: social 13%*
-  - **Recalled:** Tidied 12 crowded sanctuary builds (Pebble's Balanced Pebble Cairn (cad), Pebble's Parametric Truss Footbridge (cad), Pebble's Helical…
-  - **2B Weighing:** `read_book` 24%, `browse_reddit` 15%, `walk_to` 12%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **23:48 (`tidy_area`)** — *At living library (fireflies) · top drive: social 13%*
-  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
-  - **2B Weighing:** `build_structure` 21%, `enter_gate` 13%, `browse_reddit` 12%
-  - **Thought:** *"Stacking a new landmark near living library to shape the sanctuary."*
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Painted Tier 3 digital PNG artwork 'Original: L-System Bioluminescent Tree' (v14) on the Gallery Wall
+- Tidied 12 crowded sanctuary builds (Pebble's Balanced Pebble Cairn (cad), Pebble's Parametric Truss Footbridge (cad), Pebble's Helical Starlight Beacon (cad)) to keep open breathing room.
+- Built 3D moss_rock 'Pebble's Moss Rock' at (28.65, -12.36) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Masterwork — trade-off neutralized)
+- 10 tiny sparks dance across the moss, a hint of magic.
+- Scurried over to naturally balanced pebbles in the sanctuary
 
 ### Sleep Neural Consolidation
 
@@ -260,19 +262,6 @@
 
 ## Day 12
 
-### Pebble's Reflection *(mood +0.24)*
-
-> Rendered video 'Day 12 Sketch' (procedural_pillow): 10th-century murals glow softly in the twilight, their painted faces catching. Built 3D tree 'Pebble's Tree' at (-22.32, -4.66) (Buff: Living Canopy (+3 VIT, +2 PER) | Trade-off: Masterwork — trade-off. Called out to lost/visitors (teach_me): 'Lost, I want to learn 'Check Mail' (2/4 sparks). Can you teach me?'. Resting on the warm stone to consolidate what I…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- Rendered video 'Day 12 Sketch' (procedural_pillow): 10th-century murals glow softly in the twilight, their painted faces catching my gaze.
-- Built 3D tree 'Pebble's Tree' at (-22.32, -4.66) (Buff: Living Canopy (+3 VIT, +2 PER) | Trade-off: Masterwork — trade-off neutralized)
-- Called out to lost/visitors (teach_me): 'Lost, I want to learn 'Check Mail' (2/4 sparks). Can you teach me?'
-- Rendered video 'Day 12 Sketch' (procedural_pillow): Listening to the fireflies air settle around crystal shrine.
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Parametric Truss Footbridge' (412 triangles) at (22.89, -15.25)
-- Built 3D mushrooms 'Pebble's Mushrooms' at (-10.36, 26.44) (Buff: Bioluminescent Comfort (+3 CRE) | Trade-off: Masterwork — trade-off neutralized)
-
 ### Sleep Neural Consolidation
 
 - **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 22 items evaluated)*.
@@ -306,10 +295,6 @@
 ### Skills Unlocked
 
 - **Ascend the Tower** — Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower'
-
-### Sleep Neural Consolidation
-
-- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+64.4%** · Retention Stability: **100.0%**
 
 ---
 

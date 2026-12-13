@@ -60,3 +60,4 @@
 ## Books Authored by Pebble
 
 - **[✍️ Field Treatise Of Day 18](pebble_books/field_treatise_of_day_18.md)**
+- **[✍️ Field Treatise Of Day 20](pebble_books/field_treatise_of_day_20.md)**
