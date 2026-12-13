@@ -22,7 +22,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 23 (22:57) |
+| **World Day** | Day 24 (03:19) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
 | **Skills Learned** | 129 / 320 (24/35 core + 104/288 masteries) |
@@ -30,8 +30,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/166 books completed (53 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 126 sleeps · 23 neural weight evolutions |
-| **Last Updated** | 2026-12-13 15:40 UTC |
+| **Sleep Consolidations** | 127 sleeps · 23 neural weight evolutions |
+| **Last Updated** | 2026-12-13 15:51 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -85,36 +85,33 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Latest Journal Chapter
 
-*Full scrollable chronicle from Day 23 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
+*Full scrollable chronicle from Day 24 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/166 · **GPU Evolutions:** 23
 
-### Pebble's Reflection *(mood +0.39)*
-
-> Painted Tier 3 digital PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall. Built 3D fern 'Pebble's Fern' at (-3.86, 19.62) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Masterwork — trade-off. Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:25** — [RABBIT HOLE] Pebble stumbled onto 'Minnehaha Park (Minneapolis)' (Wikipedia) in his offline encyclopedia!
-- **22:18** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (35.23, -10.3)!
-- **22:18** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (35.23, -10.3) became a Trail Waystation!
-- **21:47** — Pebble reached Grandmaster mastery in travel world!
-- **21:11** — Pebble built a Trail Waystation 'Pebble's Fern' at (-1.58, 19.94) — cleared 64m of fog & extended expedition reach +140m!
-- **20:41** — [RABBIT HOLE] Pebble stumbled onto 'Interstate 69 in Michigan' (Wikipedia) in his offline encyclopedia!
-- **19:59** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:17** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-11.99, 32.78)!
-- **19:17** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-11.99, 32.78) became a Trail Waystation!
-- **16:34** — [BLENDER T2] Pebble sculpted 'Pebble's Zero-Attention Holo-Visor' (85% fit: feels snug, balanced, and tailored to my body!)
-- **16:15** — [RABBIT HOLE] Pebble stumbled onto 'Thirty-Eight Snub' (Wikipedia) in his offline encyclopedia!
-- **15:50** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (29.79, 14.43)!
+- **01:44** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-26.79, 25.08)!
+- **01:44** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-26.79, 25.08) became a Trail Waystation!
+- **01:31** — Pebble built a Trail Waystation 'Pebble's Calathea' at (15.71, 12.37) — cleared 64m of fog & extended expedition reach +140m!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **22:35 (`paint_wall`)** — *At basking rock (fireflies) · top drive: rest 74%*
-  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
-  - **2B Weighing:** `paint_wall` 23%, `write_note` 11%, `run_code` 10%
+- **02:40 (`rest_quiet`)** — *At open ground (mist) · top drive: rest 33%*
+  - **Recalled:** Opening a glowing tome at The Living Library to learn something new. Opening a glowing tome at The Living Library to learn something new.…
+  - **2B Weighing:** `rest_quiet` 23%, `read_book` 14%, `sleep_consolidate` 11%
+  - **Thought:** *"10 tiny sparks dance across moss stone—I noticed how fireflies stones shimmer here."*
+- **02:54 (`write_note`)** — *At open ground (mist) · top drive: rest 24%*
+  - **Recalled:** Taking a quiet breath on the warm stone at basking rock. Rendered video 'Day 23 Sketch' (procedural_pillow): Taking a quiet breath on the…
+  - **2B Weighing:** `write_note` 38%, `shop_upgrade` 9%, `paint_wall` 8%
+  - **Thought:** *"Recording a short field note at the desk about drifting firefly cluster."*
+- **03:08 (`sleep_consolidate`)** — *At open ground (mist) · top drive: rest 26%*
+  - **Recalled:** Rendered video 'Day 23 Sketch' (procedural_pillow): Listening to the mist air settle around studio hut. Jotting down what I noticed around…
+  - **2B Weighing:** `sleep_consolidate` 48%, `browse_web` 19%, `travel_world` 5%
+  - **Thought:** *"Eyes getting heavy. Curling up on the warm stone to sleep and grow."*
 
-👉 **[Continue reading full Day 23 & earlier days in JOURNAL.md →](JOURNAL.md)**
+
+👉 **[Continue reading full Day 24 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
 
 ## Twitch Follower Milestone Unlocks (2 Followers · 1/12 Unlocked)
