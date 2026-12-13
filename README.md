@@ -1,6 +1,6 @@
 # Pebble the Gecko — Public Evolution Chronicle
 
-[![Watch Live on Twitch](https://img.shields.io/badge/Twitch-Watch%20Pebble%20Live%2024%2F7-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/pebbles_the_gekko) [![AI Architecture](https://img.shields.io/badge/AI%20Architecture-ZeroAttnManifold--2B-10b981?style=for-the-badge)](AI_ARCHITECTURE.md)
+[![Watch Live on Twitch](https://img.shields.io/badge/Twitch-Watch%20Pebble%20Live%2024%2F7-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/pebbles_the_gekko) [![AI Architecture](https://img.shields.io/badge/AI%20Architecture-ZeroAttnManifold--2B-10b981?style=for-the-badge)](AI_ARCHITECTURE.md) [![Support Pebble](https://img.shields.io/badge/Support-Fund%20Pebble%20($1%3D100G)-ff6b6b?style=for-the-badge)](https://ko-fi.com/pebbles_the_gekko)
 
 ## About This Experiment
 
@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 14 (04:52) |
+| **World Day** | Day 14 (05:25) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
 | **Skills Learned** | 100 / 320 (21/32 core + 79/288 masteries) |
@@ -30,7 +30,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $50** · 0/24 upgrades |
 | **Sleep Consolidations** | 85 sleeps · 11 neural weight evolutions |
-| **Last Updated** | 2026-12-13 04:34 UTC |
+| **Last Updated** | 2026-12-13 04:35 UTC |
 
 ## How Pebble Works & Evolves
 
