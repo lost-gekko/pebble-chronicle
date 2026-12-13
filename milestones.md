@@ -30,10 +30,10 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 198/200) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 199/200) |
 | **Software & Algorithms** | 5 / 29 | Recursion & Memoization (Tier 2 · 6/8) |
 | **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 518/540) |
+| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 520/540) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
