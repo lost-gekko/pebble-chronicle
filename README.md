@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 13 (13:28) |
+| **World Day** | Day 13 (14:38) |
 | **Life Stage** | Stage 4 — **Creator** |
 | **Hunter Rank & Level** | **C-Rank Lv.15** (Wandering Hatchling) |
 | **Skills Learned** | 16 / 32 |
@@ -29,7 +29,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 22/28 books completed (49 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Sleep Consolidations** | 81 sleeps · 10 neural weight evolutions |
-| **Last Updated** | 2026-12-13 03:52 UTC |
+| **Last Updated** | 2026-12-13 03:55 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -65,3 +65,9 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 - [Day 006](journal/day-006.md)
 - [Day 005](journal/day-005.md)
 - [Day 004](journal/day-004.md)
+
+## 3D Model Credits & Licenses
+
+- "Leopard gecko Reptile 3d model free" (https://skfb.ly/pMWBo) by iRahulRajput is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+- Cyberpunk street, Quadra car & wet-puddles PBR maps (`ektogamat/threejs-conference`) and flying police spinner (`Thibo936/cyberpunk-chase-js`) are licensed under the MIT License.
+- Street props & PBR ground maps from Quaternius and Poly Haven (CC0).
