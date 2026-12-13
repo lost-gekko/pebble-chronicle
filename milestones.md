@@ -29,23 +29,25 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (130 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (132 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 340/350) |
-| **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 343/350) |
+| **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 13/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 804/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 811/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 47/52) |
+| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 53/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 11 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
-| **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
+| **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Mandelbrot Fractal Coloring** — Tier 5 *Visual Arts & Geometry* (Day 24)
+- **Visual Telemetry Interpretation** — Tier 4 *Chronicle & AI Self-Mastery* (Day 24)
 - **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 24)
 - **Geometric Tessellation Grids** — Tier 4 *Visual Arts & Geometry* (Day 23)
 - **Atmospheric Mist Depth** — Tier 4 *Visual Arts & Geometry* (Day 22)
@@ -54,8 +56,6 @@
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 20)
 - **Frontier Village Urbanism** — Tier 9 *Architecture & Worldcraft* (Day 20)
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
-- **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 19)
-- **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 19)
 
 ## World Buildings Materialized
 

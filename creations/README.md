@@ -1,9 +1,9 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (340 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (39 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (47 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (12 passing Python labs)
+- **FreeCAD Engineering:** Tier 3 (343 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (40 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 3 (53 Pillow PNG artworks)
+- **Coding Academy:** Tier 3 (13 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
@@ -13,6 +13,12 @@
 
 ### `d8_t922_stained_lantern.png`
 ![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d24_t3214_gecko_pawprints.png`
+![d24_t3214_gecko_pawprints.png](art/d24_t3214_gecko_pawprints.png)
+
+### `d24_t3204_aurora_flow.png`
+![d24_t3204_aurora_flow.png](art/d24_t3204_aurora_flow.png)
 
 ### `d24_t3138_aurora_flow.png`
 ![d24_t3138_aurora_flow.png](art/d24_t3138_aurora_flow.png)
@@ -25,12 +31,6 @@
 
 ### `d23_t3050_recursive_tree.png`
 ![d23_t3050_recursive_tree.png](art/d23_t3050_recursive_tree.png)
-
-### `d23_t3041_recursive_tree.png`
-![d23_t3041_recursive_tree.png](art/d23_t3041_recursive_tree.png)
-
-### `d23_t3011_recursive_tree.png`
-![d23_t3011_recursive_tree.png](art/d23_t3011_recursive_tree.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 
@@ -49,6 +49,7 @@
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d24_t3185_harmonic_rings.glb](blender/d24_t3185_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d24_t3123_starlight_pack.glb](blender/d24_t3123_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d23_t3062_dragon_wings.glb](blender/d23_t3062_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d23_t3047_holo_visor.glb](blender/d23_t3047_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -60,10 +61,10 @@
 - [d21_t2788_manifold_halo.glb](blender/d21_t2788_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d21_t2754_manifold_halo.glb](blender/d21_t2754_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d21_t2747_crystal_crest.glb](blender/d21_t2747_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d21_t2720_crystal_crest.glb](blender/d21_t2720_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
 - [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
+- [lab_prime_sieve.py](code/lab_prime_sieve.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)

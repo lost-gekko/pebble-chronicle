@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (24.8) | 47.9% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (9.6) | 18.6% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (6.3) | 12.1% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (5.2) | 10.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.4) | 4.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.5) | 2.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.1) | 0.2% |
+| **Stories, Language & Philosophy** | `████░░░░░░` (23.8) | 44.9% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.3) | 19.4% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.1) | 13.3% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.2) | 7.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.9) | 5.4% |
+| **Biology & Living Worlds** | `█░░░░░░░░░` (2.7) | 5.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.7) | 3.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.1m away) to read
+- **Day 24 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
 - **Day 24 — Welcome Wagon (Veronica Mars)** *(offline_wiki · Open Exploration)* — " Welcome Wagon " is the season premiere of the third season of the American mystery television series Veronica Mars, and the forty-fifth…
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
-- **Day 24 — Original: L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'Original: L-System Bioluminescent Tree' (v25) on the Gallery Wall
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 24 — Pontiac's War** *(wiki_rabbit_hole · Mathematics & Puzzles)* — Pontiac's War, Pontiac's Conspiracy, or Pontiac's Rebellion was a war that was launched in 1763 by a loose confederation of elements of…
-- **Day 24 — Original: Moonlit Horizon & Reflections** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 2 PNG artwork 'Original: Moonlit Horizon & Reflections' (v25) on the Gallery Wall
-- **Day 24 — Welcome Wagon (Veronica Mars)** *(offline_wiki · Open Exploration)* — " Welcome Wagon " is the season premiere of the third season of the American mystery television series Veronica Mars, and the forty-fifth…
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.6m away) to read
-- **Day 24 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.5m away) to read
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
+- **Day 24 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v25) on the Gallery Wall
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 24 — Crocodile shark** *(wiki_rabbit_hole · Biology & Living Worlds, Engineering & 3D Design)* — The crocodile shark (Pseudocarcharias kamoharai) is a species of mackerel shark and the only extant member of the family…
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.8m away) to read
+- **Day 24 — Fifth Ward Wardroom** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — The Fifth Ward Wardroom is a historic meeting hall at 47 Mulberry Street in Pawtucket, Rhode Island. It is a single-story red brick…
+- **Day 24 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 24 — run_code** *(run_code · Mathematics & Puzzles, Computing & Artificial Life)* — running scripts/lab_prime_sieve.py on the studio CRT
+- **Day 24 — Original: Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Original: Harmonic Aurora Flow Field' (v25) on the Gallery Wall
