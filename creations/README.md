@@ -1,8 +1,8 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (317 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (25 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (17 Pillow PNG artworks)
+- **FreeCAD Engineering:** Tier 3 (319 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (27 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 3 (19 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (12 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
@@ -13,6 +13,12 @@
 
 ### `d8_t922_stained_lantern.png`
 ![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d20_t2702_recursive_tree.png`
+![d20_t2702_recursive_tree.png](art/d20_t2702_recursive_tree.png)
+
+### `d20_t2699_recursive_tree.png`
+![d20_t2699_recursive_tree.png](art/d20_t2699_recursive_tree.png)
 
 ### `d19_t2586_aurora_flow.png`
 ![d19_t2586_aurora_flow.png](art/d19_t2586_aurora_flow.png)
@@ -25,12 +31,6 @@
 
 ### `d19_t2514_aurora_flow.png`
 ![d19_t2514_aurora_flow.png](art/d19_t2514_aurora_flow.png)
-
-### `d19_t2493_aurora_flow.png`
-![d19_t2493_aurora_flow.png](art/d19_t2493_aurora_flow.png)
-
-### `d19_t2490_aurora_flow.png`
-![d19_t2490_aurora_flow.png](art/d19_t2490_aurora_flow.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 
@@ -49,6 +49,8 @@
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d20_t2706_crystal_crest.glb](blender/d20_t2706_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d20_t2692_orbit_drone.glb](blender/d20_t2692_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2585_orbit_drone.glb](blender/d19_t2585_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2560_harmonic_rings.glb](blender/d19_t2560_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2542_harmonic_rings.glb](blender/d19_t2542_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -59,8 +61,6 @@
 - [d19_t2498_holo_visor.glb](blender/d19_t2498_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2496_manifold_halo.glb](blender/d19_t2496_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2477_orbit_drone.glb](blender/d19_t2477_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d19_t2461_crystal_crest.glb](blender/d19_t2461_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d18_t2454_harmonic_rings.glb](blender/d18_t2454_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
@@ -80,10 +80,6 @@
 - [d18_t2454_harmonic_rings.py](code/d18_t2454_harmonic_rings.py)
 - [d19_t2461_crystal_crest.py](code/d19_t2461_crystal_crest.py)
 - [d19_t2477_orbit_drone.py](code/d19_t2477_orbit_drone.py)
-- [d19_t2496_manifold_halo.py](code/d19_t2496_manifold_halo.py)
-- [d19_t2498_holo_visor.py](code/d19_t2498_holo_visor.py)
-- [d19_t2511_starlight_pack.py](code/d19_t2511_starlight_pack.py)
-- [d19_t2530_harmonic_rings.py](code/d19_t2530_harmonic_rings.py)
 - [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
