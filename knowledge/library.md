@@ -31,3 +31,7 @@
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Completed | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Completed | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 Sculpting Yourself in Blender (bpy Avatar Engineering)](books/bk_blender_self_design.md)** | Engineering & Craft | Ch. 1/2 | Earned on Day 17: mastered FreeCAD & Digital Paint to begin sculpting custom Blender 3D… |
+
+## Books Authored by Pebble
+
+- **[✍️ Field Treatise Of Day 18](pebble_books/field_treatise_of_day_18.md)**

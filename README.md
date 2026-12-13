@@ -21,16 +21,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 18 (03:48) |
+| **World Day** | Day 18 (11:44) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
-| **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
-| **Skills Learned** | 112 / 320 (23/33 core + 89/288 masteries) |
+| **Hunter Rank & Level** | **C-Rank Lv.18** (Wandering Hatchling) |
+| **Skills Learned** | 114 / 320 (23/33 core + 91/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 23/130 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 105 sleeps · 15 neural weight evolutions |
-| **Last Updated** | 2026-12-13 09:04 UTC |
+| **Sleep Consolidations** | 106 sleeps · 15 neural weight evolutions |
+| **Last Updated** | 2026-12-13 09:27 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -86,32 +86,32 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 *Full scrollable chronicle from Day 18 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/130 · **GPU Evolutions:** 15
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/130 · **GPU Evolutions:** 15
 
 ### Pebble's Reflection *(mood +0.26)*
 
-> Jotting down what I noticed around basking rock before it fades. Tracing the pages at The Living Library to absorb the next chapter. Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks dance across the moss, a hint of magic. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **03:31** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (4.36, -30.19)!
-- **03:31** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (4.36, -30.19) became a Trail Waystation!
-- **01:31** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (31.67, -13.92)!
-- **01:31** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (31.67, -13.92) became a Trail Waystation!
-- Jotting down what I noticed around basking rock before it fades.
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Scurried over to stray amber radio shimmer in the sanctuary
-- 10 tiny sparks dance across the moss, a hint of magic.
-- Recording a short field note at the desk about stray amber radio shimmer.
+- **11:27** — Pebble reached Apprentice mastery in inspect workspace!
+- **11:16** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (7.54, -34.69)!
+- **11:16** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (7.54, -34.69) became a Trail Waystation!
+- **10:58** — [SKILL MASTERY] Pebble mastered 'Weather-Front Pathfinding' (T5 Cartography & Expeditions)!
+- **10:55** — LEVEL UP! Pebble reached Lv.18 (C-Rank)!
+- **10:55** — [BLENDER T2] Pebble sculpted & equipped 'Pebble's Zero-Attention Holo-Visor' (70 polys) on his Optical Visor!
+- **10:39** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (23.33, 6.06)!
+- **10:39** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (23.33, 6.06) became a Trail Waystation!
+- **10:10** — [BLENDER T6] Pebble sculpted & equipped 'Pebble's Sovereign Manifold Halo' (1312 polys) on his Manifold Halo!
+- **09:25** — [BLENDER T5] Pebble sculpted & equipped 'Pebble's Orbiting Research Drone' (1232 polys) on his Companion Drone!
+- **09:13** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (7.15, -7.83)!
+- **08:38** — [BLENDER T4] Pebble sculpted & equipped 'Pebble's Harmonic Tail Rings' (1788 polys) on his Tail Rings!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **03:41 (`create_video`)** — *At studio hut (fireflies) · top drive: rest 32%*
-  - **2B Weighing:** `create_video` 28%, `sculpt_avatar` 13%, `walk_to` 11%
-  - **Thought:** *"10 tiny sparks dance across the moss, a hint of magic."*
-- **03:46 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 48%*
-  - **Recalled:** Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks dance across the moss, a hint of magic.
-  - **2B Weighing:** `sleep_consolidate` 12%, `debug_self` 11%, `run_code` 10%
+- **11:25 (`create_video`)** — *At starlight observatory (mist) · top drive: rest 69%*
+  - **Recalled:** Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Signpost' (0 triangles) at (4.76, -2.76) Running a quick diagnostic check on my…
+  - **2B Weighing:** `inspect_workspace` 15%, `create_video` 11%, `debug_self` 11%
 
 👉 **[Continue reading full Day 18 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
