@@ -1,6 +1,6 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (182 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (183 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Digital Paint Studio:** Tier 3 (3 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (6 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)

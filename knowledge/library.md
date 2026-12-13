@@ -1,6 +1,6 @@
 # The Living Library — Reading Log
 
-- **Books Completed:** 21 / 27
+- **Books Completed:** 21 / 28
 - **Total Chapters Studied:** 46
 
 | Book | Discipline | Progress | How Earned |
@@ -26,3 +26,4 @@
 | **Sacred Geometry, Symmetries & Fractals** | Art & Color | Completed | Earned on Day 9: painted 3 artworks or completed Digital Brushwork |
 | **First Principles, Hypotheses & Deductive Logic** | Foundations | Completed | Earned on Day 2: completed 3 books at The Living Library |
 | **Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)** | Architecture & Craft | Completed | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
+| **Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)** | Publishing & Version Control | Ch. 0/3 | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
