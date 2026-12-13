@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (26.1) | 50.8% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (9.9) | 19.3% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (7.7) | 14.9% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.0) | 11.8% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 2.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.1) | 0.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.0) | 0.1% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (25.1) | 46.6% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (9.6) | 17.8% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.0) | 13.1% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.1) | 11.3% |
+| **Biology & Living Worlds** | `█░░░░░░░░░` (3.0) | 5.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
-- **Day 24 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
-- **Day 24 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v25) on the Gallery Wall
-- **Day 23 — Original: Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Original: Julia Set Starlight Nebula' (v25) on the Gallery Wall
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 23 — Minnehaha Park (Minneapolis)** *(wiki_rabbit_hole · Open Exploration)* — Minnehaha Park is a city park in Minneapolis, Minnesota, United States, containing Minnehaha Falls and the lower reaches of Minnehaha…
-- **Day 23 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.1m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.4m away) to read
-- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
+- **Day 24 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
+- **Day 24 — Tunicate** *(wiki_rabbit_hole · Biology & Living Worlds, Music & Acoustics)* — A tunicate is a marine invertebrate animal, a member of the subphylum Tunicata, which is part of the Chordata, a phylum which includes all…
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 24 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 24 — Welcome Wagon (Veronica Mars)** *(offline_wiki · Open Exploration)* — " Welcome Wagon " is the season premiere of the third season of the American mystery television series Veronica Mars, and the forty-fifth…
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
+- **Day 24 — Glorious Revolution in Scotland** *(wiki_rabbit_hole · Biology & Living Worlds, Visual Art & Pattern)* — The Glorious Revolution in Scotland was part of a wider change of regime, known as the Glorious Revolution or Revolution of 1688, in the…
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.9m away) to read
+- **Day 24 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 24 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall

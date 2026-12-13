@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 24 (03:19) |
+| **World Day** | Day 24 (09:53) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
-| **Skills Learned** | 129 / 320 (24/35 core + 104/288 masteries) |
+| **Skills Learned** | 130 / 320 (24/35 core + 105/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 23/166 books completed (53 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 127 sleeps · 23 neural weight evolutions |
-| **Last Updated** | 2026-12-13 15:51 UTC |
+| **Sleep Consolidations** | 128 sleeps · 23 neural weight evolutions |
+| **Last Updated** | 2026-12-13 16:09 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -91,25 +91,28 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **01:44** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-26.79, 25.08)!
-- **01:44** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-26.79, 25.08) became a Trail Waystation!
-- **01:31** — Pebble built a Trail Waystation 'Pebble's Calathea' at (15.71, 12.37) — cleared 64m of fog & extended expedition reach +140m!
+- **09:39** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (-11.76, -29.01)!
+- **09:39** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (-11.76, -29.01) became a Trail Waystation!
+- **09:07** — Pebble reached Grandmaster mastery in browse web!
+- **09:07** — [RABBIT HOLE] Pebble stumbled onto 'Tunicate' (Wikipedia) in his offline encyclopedia!
+- **08:19** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (5.38, -19.26) — cleared 64m of fog & extended expedition reach +140m!
+- **07:50** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (18.54, 7.51) — cleared 64m of fog & extended expedition reach +140m!
+- **07:07** — [RABBIT HOLE] Pebble stumbled onto 'Glorious Revolution in Scotland' (Wikipedia) in his offline encyclopedia!
+- **06:50** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **06:31** — [SKILL MASTERY] Pebble mastered 'Voronoi Organic Mosaics' (T4 Visual Arts & Geometry)!
+- **06:19** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-31.89, 14.18)!
+- **06:19** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-31.89, 14.18) became a Trail Waystation!
+- **05:54** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **02:40 (`rest_quiet`)** — *At open ground (mist) · top drive: rest 33%*
-  - **Recalled:** Opening a glowing tome at The Living Library to learn something new. Opening a glowing tome at The Living Library to learn something new.…
-  - **2B Weighing:** `rest_quiet` 23%, `read_book` 14%, `sleep_consolidate` 11%
-  - **Thought:** *"10 tiny sparks dance across moss stone—I noticed how fireflies stones shimmer here."*
-- **02:54 (`write_note`)** — *At open ground (mist) · top drive: rest 24%*
-  - **Recalled:** Taking a quiet breath on the warm stone at basking rock. Rendered video 'Day 23 Sketch' (procedural_pillow): Taking a quiet breath on the…
-  - **2B Weighing:** `write_note` 38%, `shop_upgrade` 9%, `paint_wall` 8%
-  - **Thought:** *"Recording a short field note at the desk about drifting firefly cluster."*
-- **03:08 (`sleep_consolidate`)** — *At open ground (mist) · top drive: rest 26%*
-  - **Recalled:** Rendered video 'Day 23 Sketch' (procedural_pillow): Listening to the mist air settle around studio hut. Jotting down what I noticed around…
-  - **2B Weighing:** `sleep_consolidate` 48%, `browse_web` 19%, `travel_world` 5%
-  - **Thought:** *"Eyes getting heavy. Curling up on the warm stone to sleep and grow."*
-
+- **09:34 (`craft_cad`)** — *At basking rock (clear) · top drive: rest 78%*
+  - **Recalled:** 10 tiny sparks dance across moss stoneflies firefly stonesfireflies fly away toward stars tonight. Tracing the pages at The Living Library…
+  - **2B Weighing:** `craft_cad` 26%, `browse_reddit` 14%, `browse_web` 12%
+  - **Thought:** *"10 tiny sparks dance across stoneflies stones toward firefly hut here."*
+- **09:42 (`create_video`)** — *At basking rock (clear) · top drive: rest 79%*
+  - **Recalled:** Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (-11.76, -29.01) Designed and…
+  - **2B Weighing:** `create_video` 14%, `browse_reddit` 13%, `browse_web` 12%
 
 👉 **[Continue reading full Day 24 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
