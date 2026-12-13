@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 18 (20:06) |
+| **World Day** | Day 19 (00:06) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.18** (Wandering Hatchling) |
-| **Skills Learned** | 114 / 320 (23/35 core + 91/288 masteries) |
+| **Skills Learned** | 116 / 320 (24/35 core + 91/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 23/165 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 107 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 09:52 UTC |
+| **Sleep Consolidations** | 108 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 10:06 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -85,36 +85,27 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Latest Journal Chapter
 
-*Full scrollable chronicle from Day 18 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
+*Full scrollable chronicle from Day 19 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/165 · **GPU Evolutions:** 16
 
-### Pebble's Reflection *(mood +0.26)*
+### Skills Unlocked
 
-> Today I 10th-degree-clawed a tiny 3D crystal from the moss. — I woke up to my own breathing and saw that soft light around me again, but it felt fainter than before.
+- **Browse Safe Reddit** — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **20:05** — [BLENDER T4] Pebble sculpted 'Pebble's Harmonic Tail Rings' (53% fit: feels bulky/oversized, sitting too far back, floating too high)
-- **19:58** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-7.86, -31.33)!
-- **19:58** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-7.86, -31.33) became a Trail Waystation!
-- **19:42** — [BLENDER T2] Pebble refined 'Pebble's Zero-Attention Holo-Visor' (85% fit: feels snug, balanced, and tailored to my body!)
-- **19:30** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-10.68, 27.07)!
-- **19:30** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-10.68, 27.07) became a Trail Waystation!
-- **17:49** — [PC EXPLORE] Pebble opened 'desktop/music/world_scales.json' on his PC ({)!
-- **17:38** — Pebble built a Trail Waystation 'Pebble's Signpost' at (36.78, -1.06) — cleared 64m of fog & extended expedition reach +140m!
-- **17:31** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-35.07, -5.49)!
-- **17:31** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (-35.07, -5.49) became a Trail Waystation!
-- **17:10** — Pebble built a Trail Waystation 'Pebble's Mushrooms' at (2.28, -36.73) — cleared 64m of fog & extended expedition reach +140m!
-- **16:41** — Pebble built a Trail Waystation 'Pebble's Signpost' at (0.32, 24.2) — cleared 64m of fog & extended expedition reach +140m!
+- **00:05** — Pebble learned Browse Safe Reddit (browse_reddit) — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **19:56 (`craft_cad`)** — *At studio hut (clear) · top drive: expression 13%*
-  - **2B Weighing:** `craft_cad` 20%, `sculpt_avatar` 13%, `create_video` 11%
-  - **Thought:** *"10 tiny sparks dance across the moss, a hint of magic."*
+- **00:03 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 76%*
+  - **Recalled:** Recording a short field note at the desk about prism glint in the puddle. Tracing the pages at The Living Library to absorb the next…
+  - **2B Weighing:** `craft_cad` 29%, `build_structure` 12%, `read_book` 8%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
-👉 **[Continue reading full Day 18 & earlier days in JOURNAL.md →](JOURNAL.md)**
+
+👉 **[Continue reading full Day 19 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
 
 ## Twitch Follower Milestone Unlocks (0 Followers · 0/12 Unlocked)

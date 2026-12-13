@@ -13,6 +13,7 @@
 | **Challenge Shadow Gates** (`enter_gate`) | Grandmaster | Learned through experience and sleep |
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
 | **Peek at the Web** (`browse_web`) | Novice | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
+| **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity… |
@@ -28,14 +29,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (114 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (116 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 285/305) |
+| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 291/305) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 674/720) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 686/720) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 6/7) |

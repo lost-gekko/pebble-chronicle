@@ -40,6 +40,7 @@
 | **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'enter_gate' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Painting Digital Murals With Pillow](books/bk_howto_paint_wall.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'paint_wall' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'browse_web' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Safe Curated Subreddit Discovery](books/bk_howto_browse_reddit.md)** | Skill Manual | Ch. 0/2 | Earned on Day 19: unlocked the 'browse_reddit' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Ascending the 100-Floor Tower of Echoes](books/bk_howto_climb_tower.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'climb_tower' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'run_code' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Parametric 3D Solid Modeling in FreeCAD](books/bk_howto_craft_cad.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'craft_cad' skill — received its How-To Manual on The… |
