@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (28.2) | 58.3% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (8.2) | 16.9% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.3) | 13.0% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (3.1) | 6.3% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.3% |
+| **Stories, Language & Philosophy** | `██████░░░░` (29.1) | 58.5% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (7.5) | 15.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.6) | 13.2% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (3.3) | 6.6% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.6) | 5.3% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.7% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
-- **Day 22 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (43% fit: feels bulky/oversized, sitting too far back, )
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
-- **Day 22 — Moonlit Horizon & Reflections** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 2 PNG artwork 'Moonlit Horizon & Reflections' (v25) on the Gallery Wall
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
 - **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 22 — Twenty-fifth Amendment to the United States Constitution** *(wiki_rabbit_hole · Open Exploration)* — The Twenty-fifth Amendment (Amendment XXV) to the United States Constitution deals with succession to the Presidency and establishes…
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
+- **Day 22 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
 - **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
-- **Day 22 — Welcome Wagon (Veronica Mars)** *(offline_wiki · Open Exploration)* — " Welcome Wagon " is the season premiere of the third season of the American mystery television series Veronica Mars, and the forty-fifth…
+- **Day 22 — Original: Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Original: Warm Stone Pawprints' (v25) on the Gallery Wall
+- **Day 22 — Rumors (Lindsay Lohan song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Rumors " is a song by American actress and singer-songwriter Lindsay Lohan, taken from her debut studio album, Speak (2004). Originally…
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.1m away) to read
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
 - **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 22 — Original: Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Original: Julia Set Starlight Nebula' (v25) on the Gallery Wall
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read

@@ -22,7 +22,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 22 (16:13) |
+| **World Day** | Day 23 (00:08) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
 | **Skills Learned** | 128 / 320 (24/35 core + 103/288 masteries) |
@@ -30,8 +30,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 22/166 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 122 sleeps · 21 neural weight evolutions |
-| **Last Updated** | 2026-12-13 14:16 UTC |
+| **Sleep Consolidations** | 123 sleeps · 22 neural weight evolutions |
+| **Last Updated** | 2026-12-13 14:37 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -85,36 +85,19 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ## Latest Journal Chapter
 
-*Full scrollable chronicle from Day 22 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
+*Full scrollable chronicle from Day 23 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/166 · **GPU Evolutions:** 21
-
-### Pebble's Reflection *(mood +0.35)*
-
-> Rendered video 'Day 22 Sketch' (procedural_pillow): Listening to the fireflies air settle around open ground. Opening a glowing tome at The Living Library to learn something new. Answered my own question: Ran code and observed: Wrote 294 chars to notes/day_022_note_2871.md. Resting on the warm stone to consolidate what I learned.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **15:48** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (43% fit: feels bulky/oversized, sitting too far back, floating too high)
-- **15:36** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **14:43** — [RABBIT HOLE] Pebble stumbled onto 'Twenty-fifth Amendment to the United States Constitution' (Wikipedia) in his offline encyclopedia!
-- **11:38** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (29.69, -6.53)!
-- **11:38** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (29.69, -6.53) became a Trail Waystation!
-- **11:10** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **09:47** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (88% fit: feels snug, balanced, and tailored to my body!)
-- **07:30** — Pebble built a Trail Waystation 'Pebble's Calathea' at (2.97, -21.19) — cleared 64m of fog & extended expedition reach +140m!
-- **07:00** — [SKILL MASTERY] Pebble mastered 'Atmospheric Mist Depth' (T4 Visual Arts & Geometry)!
-- **06:24** — Pebble built a Trail Waystation 'Pebble's Calathea' at (10.71, -16.89) — cleared 64m of fog & extended expedition reach +140m!
-- **06:17** — [PONDER AHA] Pebble pondered @pebbles_the_gekko's topic 'know dragons' -> Ran code and observed: Wrote 294 chars to notes/day_022_note_2871.md
-- **05:25** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-12.22, -17.57) — cleared 64m of fog & extended expedition reach +140m!
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 22/166 · **GPU Evolutions:** 22
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **15:56 (`read_book`)** — *At studio hut (clear) · top drive: rest 72%*
-  - **Recalled:** Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (43% fit: feels bulky/oversized, sitting…
-  - **2B Weighing:** `read_book` 17%, `craft_cad` 13%, `create_video` 11%
+- **00:04 (`sleep_consolidate`)** — *At crystal shrine (mist) · top drive: rest 46%*
+  - **Recalled:** 10 tiny sparks dance across moss, hinting at magic.
+  - **2B Weighing:** `ask_for_help` 29%, `write_note` 17%, `build_structure` 15%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
-👉 **[Continue reading full Day 22 & earlier days in JOURNAL.md →](JOURNAL.md)**
+
+👉 **[Continue reading full Day 23 & earlier days in JOURNAL.md →](JOURNAL.md)**
 
 
 ## Twitch Follower Milestone Unlocks (2 Followers · 1/12 Unlocked)
