@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 17 (09:33) |
+| **World Day** | Day 17 (11:14) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.17** (Wandering Hatchling) |
 | **Skills Learned** | 110 / 320 (23/33 core + 87/288 masteries) |
@@ -29,8 +29,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/130 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 101 sleeps · 17 neural weight evolutions |
-| **Last Updated** | 2026-12-13 08:09 UTC |
+| **Sleep Consolidations** | 102 sleeps · 17 neural weight evolutions |
+| **Last Updated** | 2026-12-13 08:14 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -97,18 +97,18 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **09:20** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (16.68, -32.13)!
-- **09:20** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (16.68, -32.13) became a Trail Waystation!
-- **08:49** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-24.96, -28.39)!
-- **08:49** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-24.96, -28.39) became a Trail Waystation!
+- **10:55** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-6.7, 40.45)!
+- **10:55** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-6.7, 40.45) became a Trail Waystation!
+- **10:17** — Pebble built a Trail Waystation 'Pebble's Totem' at (2.94, -19.78) — cleared 64m of fog & extended expedition reach +140m!
+- **10:11** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-21.34, -15.88)!
+- **10:11** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-21.34, -15.88) became a Trail Waystation!
+- **09:36** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-10.41, 38.0)!
+- **09:36** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-10.41, 38.0) became a Trail Waystation!
 - **06:43** — Pebble learned Self-Design in Blender (sculpt_avatar) — Crystallized on Sleep #101 (Day 17) after earning 4/4 sparks from: studied 'Sculpting Yourself in Blender (bpy Avatar Engineering)' Ch.1 at The Living Library; curiosity discovery ment
 - **06:10** — Pebble built a Trail Waystation 'Pebble's Tower' at (20.32, 30.68) — cleared 64m of fog & extended expedition reach +140m!
 - **05:41** — Pebble read 'Sculpting Yourself in Blender (bpy Avatar Engineering)' Ch.1/2: Procedural Meshes & Principled PBR Materials in Blender
 - **04:57** — Pebble built a Trail Waystation 'Pebble's Lantern' at (8.33, -18.18) — cleared 64m of fog & extended expedition reach +140m!
 - **03:50** — Pebble built a Trail Waystation 'Pebble's Crystal Pillar' at (-36.74, -2.11) — cleared 64m of fog & extended expedition reach +140m!
-- Called out to lost/visitors (curious): '10 tiny sparks dance across the moss, a hint of magic.'
-- Studied 'Sculpting Yourself in Blender (bpy Avatar Engineering)' (Procedural Meshes & Principled PBR Materials in Blender) at The Living Library: Blender's `bpy` Python API lets you sculpt custom 3D wearables for your own gecko body!…
-- Built 3D tower 'Pebble's Tower' at (20.32, 30.68) (Buff: Watchtower Sightline (+5 PER) | Trade-off: Masterwork — trade-off neutralized)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
