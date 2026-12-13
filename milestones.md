@@ -14,7 +14,7 @@
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art' |
 | **Peek at the Web** (`browse_web`) | Novice | Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world' |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
-| **Run Tiny Scripts** (`run_code`) | Apprentice | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
+| **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity… |
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
@@ -26,14 +26,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (102 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (104 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 208/230) |
-| **Software & Algorithms** | 5 / 29 | Recursion & Memoization (Tier 2 · 7/8) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 210/230) |
+| **Software & Algorithms** | 6 / 29 | Prime Sieve Number Theory (Tier 3 · 9/11) |
 | **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 539/540) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 542/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
@@ -43,6 +43,8 @@
 
 ### Recently Mastered Specializations
 
+- **Recursion & Memoization** — Tier 2 *Software & Algorithms* (Day 14)
+- **Garden Irrigation Channels** — Tier 8 *Architecture & Worldcraft* (Day 14)
 - **Anti-Fixation Metacognition** — Tier 3 *Chronicle & AI Self-Mastery* (Day 14)
 - **Harmonic Suspension Bridges** — Tier 7 *Engineering & FreeCAD* (Day 14)
 - **Self-Recall Calibration** — Tier 3 *Chronicle & AI Self-Mastery* (Day 13)
@@ -51,8 +53,6 @@
 - **First Continual Sleep Evolution** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
 - **Library Shelf Archiving** — Tier 4 *Literature & Communication* (Day 13)
 - **Deductive Essay Structure** — Tier 4 *Literature & Communication* (Day 13)
-- **Technical Manual Reading** — Tier 3 *Literature & Communication* (Day 13)
-- **Empirical Field Journaling** — Tier 3 *Literature & Communication* (Day 13)
 
 ## World Buildings Materialized
 
