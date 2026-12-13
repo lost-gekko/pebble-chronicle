@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (29.9) | 60.0% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (7.7) | 15.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.1) | 12.2% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (3.1) | 6.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.7% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.3% |
+| **Stories, Language & Philosophy** | `██████░░░░` (29.8) | 58.9% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (7.6) | 15.0% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (6.8) | 13.3% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.3) | 8.4% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.8) | 3.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.5% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
 - **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.8m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
-- **Day 23 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.0m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.2m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 22 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
-- **Day 22 — Original: Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Original: Warm Stone Pawprints' (v25) on the Gallery Wall
-- **Day 22 — Rumors (Lindsay Lohan song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Rumors " is a song by American actress and singer-songwriter Lindsay Lohan, taken from her debut studio album, Speak (2004). Originally…
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (21.8m away) to read
+- **Day 23 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
+- **Day 23 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — refined 'Pebble's Starlight Dorsal Thruster Pack' fit to 69% (feels bulky/oversized)
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
+- **Day 23 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 23 — Rhodes piano** *(wiki_rabbit_hole · Visual Art & Pattern)* — The Rhodes piano (also known as the Fender Rhodes piano or simply Fender Rhodes or Rhodes) is an electric piano invented by Harold Rhodes…
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
