@@ -12,40 +12,41 @@
 
 ### Pebble's Reflection *(mood +0.35)*
 
-> Built 3D garden_bench 'Pebble's Garden Bench' at (14.99, -13.24) (Buff: Garden Rest Bench (+3 VIT, +2 CHA) | Trade-off. Rendered video 'Day 21 Sketch' (procedural_pillow): Listening to the clear air settle around crystal shrine. Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
+> Rendered video 'Day 22 Sketch' (procedural_pillow): Listening to the fireflies air settle around open ground. Opening a glowing tome at The Living Library to learn something new. Answered my own question: Ran code and observed: Wrote 294 chars to notes/day_022_note_2871.md. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **15:48** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (43% fit: feels bulky/oversized, sitting too far back, floating too high)
+- **15:36** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
+- **14:43** — [RABBIT HOLE] Pebble stumbled onto 'Twenty-fifth Amendment to the United States Constitution' (Wikipedia) in his offline encyclopedia!
+- **11:38** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (29.69, -6.53)!
+- **11:38** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (29.69, -6.53) became a Trail Waystation!
+- **11:10** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
+- **09:47** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (88% fit: feels snug, balanced, and tailored to my body!)
 - **07:30** — Pebble built a Trail Waystation 'Pebble's Calathea' at (2.97, -21.19) — cleared 64m of fog & extended expedition reach +140m!
 - **07:00** — [SKILL MASTERY] Pebble mastered 'Atmospheric Mist Depth' (T4 Visual Arts & Geometry)!
 - **06:24** — Pebble built a Trail Waystation 'Pebble's Calathea' at (10.71, -16.89) — cleared 64m of fog & extended expedition reach +140m!
 - **06:17** — [PONDER AHA] Pebble pondered @pebbles_the_gekko's topic 'know dragons' -> Ran code and observed: Wrote 294 chars to notes/day_022_note_2871.md
 - **05:25** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-12.22, -17.57) — cleared 64m of fog & extended expedition reach +140m!
-- **05:19** — Pebble reached Master mastery in browse web!
-- **05:19** — [RABBIT HOLE] Pebble stumbled onto '2001 Atlantic hurricane season' (Wikipedia) in his offline encyclopedia!
-- **03:43** — Pebble built a Trail Waystation 'Pebble's Calathea' at (8.58, 18.06) — cleared 64m of fog & extended expedition reach +140m!
-- **02:02** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (78% fit: sitting too far back)
-- **01:48** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-28.73, -16.04)!
-- **01:48** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-28.73, -16.04) became a Trail Waystation!
-- Built 3D garden_bench 'Pebble's Garden Bench' at (14.99, -13.24) (Buff: Garden Rest Bench (+3 VIT, +2 CHA) | Trade-off: Masterwork — trade-off neutralized)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **07:28 (`build_structure`)** — *At studio hut (clear) · top drive: rest 84%*
-  - **Recalled:** Read about Welcome Wagon (Veronica Mars): " Welcome Wagon " is the season premiere of the third season of the American mystery television…
-  - **2B Weighing:** `build_structure` 32%, `check_email` 18%, `paint_wall` 7%
-  - **Thought:** *"3D moss cushions glow softly under soft light."*
-- **07:34 (`create_video`)** — *At open ground (clear) · top drive: rest 84%*
-  - **Recalled:** Built 3D calathea 'Pebble's Calathea' at (2.97, -21.19) (Buff: Tropical Terrarium Canopy (+3 CRE, +2 VIT) | Trade-off: Masterwork —…
-  - **2B Weighing:** `create_video` 14%, `read_book` 13%, `write_note` 12%
-  - **Thought:** *"Listening to the clear air settle around open ground."*
-- **07:41 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 100%*
+- **15:56 (`read_book`)** — *At studio hut (clear) · top drive: rest 72%*
+  - **Recalled:** Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (43% fit: feels bulky/oversized, sitting…
+  - **2B Weighing:** `read_book` 17%, `craft_cad` 13%, `create_video` 11%
+  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
+- **16:03 (`create_video`)** — *At basking rock (clear) · top drive: rest 73%*
+  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
+  - **2B Weighing:** `create_video` 25%, `write_note` 17%, `browse_web` 8%
+  - **Thought:** *"Listening to the clear air settle around basking rock."*
+- **16:10 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 88%*
   - **Recalled:** Rendered video 'Day 21 Sketch' (procedural_pillow): Taking a quiet breath on the warm stone at studio hut. Rendered video 'Day 21 Sketch'…
-  - **2B Weighing:** `read_book` 26%, `browse_reddit` 18%, `walk_to` 10%
+  - **2B Weighing:** `travel_world` 18%, `walk_to` 15%, `enter_gate` 14%
   - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+41.4%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **18** verified memories · Daily Learning Gain: **+20.1%** · Retention Stability: **100.0%**
 
 ---
@@ -58,10 +59,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:11** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (14.99, -13.24) — cleared 64m of fog & extended expedition reach +140m!
-- **20:19** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (9.18, 28.04)!
-- **20:19** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (9.18, 28.04) became a Trail Waystation!
-- **19:55** — [SYNERGY] Unlocked 'Arcane Resonance Plaza' (+3 INT, +1 CHA, +8m vision, +9% XP)!
 - Built 3D monolith 'Pebble's Monolith' at (1.25, 6.21) (Buff: Obsidian Resonance (+5 INT) | Trade-off: Masterwork — trade-off neutralized)
 - Opening a glowing tome at The Living Library to learn something new.
 - Scurried over to naturally balanced pebbles in the sanctuary
@@ -70,6 +67,10 @@
 - Listening to the clear air settle around basking rock.
 - Built 3D tower 'Pebble's Tower' at (-8.95, 1.64) (Buff: Watchtower Sightline (+5 PER) | Trade-off: Masterwork — trade-off neutralized)
 - Jotting down what I noticed around trailhead cairn before it fades.
+- Designed and fabricated FreeCAD Tier 2 3D model 'Pebble's Toothed Mechanical Gear' (668 triangles) at (-21.7, -12.41)
+- Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (69% fit: feels bulky/oversized, sitting too far back)
+- Answered my own question: Ran code and observed: Wrote 316 chars to notes/day_021_note_2720.md
+- Jotting down what I noticed around studio hut before it fades.
 
 ### Sleep Neural Consolidation
 
@@ -252,7 +253,7 @@
 
 ## Day 14
 
-### Pebble's Reflection *(mood +0.36)*
+### Pebble's Reflection *(mood +0.27)*
 
 > Rendered video 'Day 14 Sketch' (procedural_pillow): Listening to the rain air settle around basking rock. Built 3D arch 'Pebble's Arch' at (-14.18, 33.96) (Buff: Gateway Inspiration (+3 CHA) | Trade-off: Masterwork — trade-off. Recording a short field note at the desk about drumming raindrop cadence. Resting on the warm stone to consolidate what I learned.
 
@@ -268,8 +269,6 @@
 - sleep_consolidate: Energy is low and the day is full. Time to sleep and consolidate.
 - craft_cad: 10 tiny sparks dance across the soft moss.
 - sleep_consolidate: Eyes getting heavy. Curling up on the warm stone to sleep and grow.
-- Scurried over to drumming raindrop cadence in the sanctuary
-- Built 3D mushrooms 'Pebble's Mushrooms' at (23.61, 18.18) (Buff: Bioluminescent Comfort (+3 CRE) | Trade-off: Masterwork — trade-off neutralized)
 
 ### Sleep Neural Consolidation
 
