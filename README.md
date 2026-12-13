@@ -21,16 +21,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 14 (00:29) |
+| **World Day** | Day 14 (01:00) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
 | **Skills Learned** | 100 / 320 (21/32 core + 79/288 masteries) |
 | **World Explored** | 0.84% (3/12 settlements discovered) |
-| **Living Library** | 22/45 books completed (49 chapters studied) |
+| **Living Library** | 22/45 books completed (50 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $50** · 0/24 upgrades |
-| **Sleep Consolidations** | 83 sleeps · 10 neural weight evolutions |
-| **Last Updated** | 2026-12-13 04:22 UTC |
+| **Sleep Consolidations** | 84 sleeps · 10 neural weight evolutions |
+| **Last Updated** | 2026-12-13 04:23 UTC |
 
 ## How Pebble Works & Evolves
 

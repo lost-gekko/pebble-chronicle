@@ -1,7 +1,7 @@
 # The Living Library — Reading Log
 
 - **Books Completed:** 22 / 45
-- **Total Chapters Studied:** 49
+- **Total Chapters Studied:** 50
 
 | Book | Discipline | Progress | How Earned |
 |---|---|---|---|
@@ -27,4 +27,4 @@
 | **First Principles, Hypotheses & Deductive Logic** | Foundations | Completed | Earned on Day 2: completed 3 books at The Living Library |
 | **Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)** | Architecture & Craft | Completed | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
 | **Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)** | Publishing & Version Control | Completed | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
-| **Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)** | Economics & Trade | Ch. 0/2 | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
+| **Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)** | Economics & Trade | Ch. 1/2 | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
