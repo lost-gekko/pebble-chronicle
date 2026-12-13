@@ -1,6 +1,6 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 22 / 165
+- **Books Completed:** 22 / 166
 - **Total Chapters Studied:** 52
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
@@ -32,6 +32,7 @@
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Completed | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Completed | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 Sculpting Yourself in Blender (bpy Avatar Engineering)](books/bk_blender_self_design.md)** | Engineering & Craft | Ch. 1/2 | Earned on Day 17: mastered FreeCAD & Digital Paint to begin sculpting custom Blender 3D… |
+| **[📖 Of Wings & Ember: The Natural History of Dragons (by lost)](books/bk_dragon_lore.md)** | Myth & Imagination | Ch. 0/4 | Earned on Day 21: gifted to The Living Library by lost — learn about dragons, swept… |
 | **[📖 How-To Manual: Asking Clear Questions & Self-Reliance](books/bk_howto_ask_for_help.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'ask_for_help' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 18: unlocked the 'write_note' skill — received its How-To Manual on The… |
