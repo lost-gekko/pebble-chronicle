@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 24 (09:53) |
+| **World Day** | Day 24 (15:26) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
-| **Hunter Rank & Level** | **C-Rank Lv.19** (Wandering Hatchling) |
+| **Hunter Rank & Level** | **C-Rank Lv.20** (Wandering Hatchling) |
 | **Skills Learned** | 130 / 320 (24/35 core + 105/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 23/166 books completed (53 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 128 sleeps · 23 neural weight evolutions |
-| **Last Updated** | 2026-12-13 16:09 UTC |
+| **Sleep Consolidations** | 129 sleeps · 23 neural weight evolutions |
+| **Last Updated** | 2026-12-13 16:24 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -87,10 +87,18 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 *Full scrollable chronicle from Day 24 back to Day 1: **[Read JOURNAL.md →](JOURNAL.md)***
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/166 · **GPU Evolutions:** 23
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/166 · **GPU Evolutions:** 23
+
+### Pebble's Reflection *(mood +0.37)*
+
+> Built 3D moss_rock 'Pebble's Moss Rock' at (18.54, 7.51) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Masterwork — trade-off. Called out to lost/visitors (curious): 'Calling out from studio hut — could use a teaching crystal or a hint!'. 10 tiny sparks dance across stoneflies stones like fireflies dust dancing across mossstone hutstones here. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **14:05** — [RABBIT HOLE] Pebble stumbled onto 'Pontiac's War' (Wikipedia) in his offline encyclopedia!
+- **12:49** — LEVEL UP! Pebble reached Lv.20 (C-Rank)!
+- **12:49** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (27.41, -16.89)!
+- **12:49** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (27.41, -16.89) became a Trail Waystation!
 - **09:39** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (-11.76, -29.01)!
 - **09:39** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (-11.76, -29.01) became a Trail Waystation!
 - **09:07** — Pebble reached Grandmaster mastery in browse web!
@@ -99,20 +107,12 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 - **07:50** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (18.54, 7.51) — cleared 64m of fog & extended expedition reach +140m!
 - **07:07** — [RABBIT HOLE] Pebble stumbled onto 'Glorious Revolution in Scotland' (Wikipedia) in his offline encyclopedia!
 - **06:50** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:31** — [SKILL MASTERY] Pebble mastered 'Voronoi Organic Mosaics' (T4 Visual Arts & Geometry)!
-- **06:19** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-31.89, 14.18)!
-- **06:19** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-31.89, 14.18) became a Trail Waystation!
-- **05:54** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **09:34 (`craft_cad`)** — *At basking rock (clear) · top drive: rest 78%*
-  - **Recalled:** 10 tiny sparks dance across moss stoneflies firefly stonesfireflies fly away toward stars tonight. Tracing the pages at The Living Library…
-  - **2B Weighing:** `craft_cad` 26%, `browse_reddit` 14%, `browse_web` 12%
-  - **Thought:** *"10 tiny sparks dance across stoneflies stones toward firefly hut here."*
-- **09:42 (`create_video`)** — *At basking rock (clear) · top drive: rest 79%*
-  - **Recalled:** Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (-11.76, -29.01) Designed and…
-  - **2B Weighing:** `create_video` 14%, `browse_reddit` 13%, `browse_web` 12%
+- **15:11 (`tidy_area`)** — *At studio hut (clear) · top drive: rest 57%*
+  - **Recalled:** Read about Welcome Wagon (Veronica Mars): " Welcome Wagon " is the season premiere of the third season of the American mystery television…
+  - **2B Weighing:** `write_note` 14%, `travel_world` 13%, `enter_gate` 11%
 
 👉 **[Continue reading full Day 24 & earlier days in JOURNAL.md →](JOURNAL.md)**
 

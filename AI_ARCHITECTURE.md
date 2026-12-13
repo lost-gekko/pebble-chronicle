@@ -1,6 +1,6 @@
 # How Pebble Works & Evolves — AI Architecture Overview
 
-> **Live Experiment Status (Day 24):** Stage 6 (*Polymath Scholar*) · **C-Rank Lv.19** · **23** continual weight evolutions · **130/320** earned skills · **23/166** books completed
+> **Live Experiment Status (Day 24):** Stage 6 (*Polymath Scholar*) · **C-Rank Lv.20** · **23** continual weight evolutions · **130/320** earned skills · **23/166** books completed
 
 This document explains **what Pebble is**, **how his mind makes decisions**, and **how he genuinely learns and evolves over time** — at an architectural level designed for viewers and researchers while keeping proprietary model internals and security boundaries private.
 
