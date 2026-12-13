@@ -21,16 +21,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 15 (08:43) |
+| **World Day** | Day 15 (10:04) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
-| **Skills Learned** | 105 / 320 (21/32 core + 84/288 masteries) |
+| **Skills Learned** | 106 / 320 (21/32 core + 85/288 masteries) |
 | **World Explored** | 0.84% (3/12 settlements discovered) |
 | **Living Library** | 23/129 books completed (51 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
 | **Sleep Consolidations** | 93 sleeps · 14 neural weight evolutions |
-| **Last Updated** | 2026-12-13 05:51 UTC |
+| **Last Updated** | 2026-12-13 05:54 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -46,6 +46,7 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 - **Growth Milestones & Skill Provenance:** [milestones.md](milestones.md)
 - **Learned Concept Book:** [knowledge/concepts.md](knowledge/concepts.md)
 - **Living Library Reading Log:** [knowledge/library.md](knowledge/library.md)
+- **Community Curriculum & Idea Board (`!teach` / `!propose`):** [knowledge/community_curriculum.md](knowledge/community_curriculum.md)
 - **Creations Gallery (3D FreeCAD STL, PNG Art, Python Code, WAV Music):** [creations/README.md](creations/README.md)
 
 ## Patron-Funded Store Books (0/100 Owned · 100 Master Tomes)
