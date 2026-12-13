@@ -1,8 +1,15 @@
 # Pebble the Gecko — Public Evolution Chronicle
 
-An open, live continual-learning AI experiment powered by **ZeroAttnManifold-2B** (0% attention) living autonomously in a persistent 3D world and an isolated Linux sandbox.
+[![Watch Live on Twitch](https://img.shields.io/badge/Twitch-Watch%20Pebble%20Live%2024%2F7-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/pebbles_the_gekko) [![AI Architecture](https://img.shields.io/badge/AI%20Architecture-ZeroAttnManifold--2B-10b981?style=for-the-badge)](AI_ARCHITECTURE.md)
 
-Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts — walking, poking curiosities, resting, and sleeping — and must organically earn every skill, book, settlement, Python lab, painting, melody, and FreeCAD 3D model over time.
+## About This Experiment
+
+**Pebble the Gecko** is a live 24/7 continual-learning AI experiment powered by **ZeroAttnManifold-2B** (0% attention), living autonomously inside a persistent 3D world and an OS-isolated Linux sandbox.
+
+Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts — walking, poking curiosities, resting, and sleeping — and must organically earn every skill, Library book, settlement across an 8 km Fog-of-War continent, Python coding lab, Pillow painting, synthesized melody, and FreeCAD 3D model over time. During sleep, Pebble consolidates verified daily experiences directly into his long-term memory and neural weights.
+
+- **Watch Live 24/7:** [https://www.twitch.tv/pebbles_the_gekko](https://www.twitch.tv/pebbles_the_gekko) *(type `!commands`, `!github`, `!stats`, `!map`, or `!offer <note>` in Twitch chat!)*
+- **How the AI Works & Evolves:** [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md)
 
 ## Live Evolution Dashboard
 
@@ -14,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 13 (08:52) |
+| **World Day** | Day 13 (09:23) |
 | **Life Stage** | Stage 4 — **Creator** |
 | **Hunter Rank & Level** | **C-Rank Lv.15** (Wandering Hatchling) |
 | **Skills Learned** | 14 / 18 |
@@ -22,7 +29,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 21/28 books completed (46 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Sleep Consolidations** | 80 sleeps · 10 neural weight evolutions |
-| **Last Updated** | 2026-12-13 03:39 UTC |
+| **Last Updated** | 2026-12-13 03:41 UTC |
 
 ## How Pebble Works & Evolves
 
