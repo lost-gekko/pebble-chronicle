@@ -21,7 +21,7 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 14 (13:20) |
+| **World Day** | Day 14 (15:03) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
 | **Skills Learned** | 101 / 320 (21/32 core + 80/288 masteries) |
@@ -29,8 +29,8 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 | **Living Library** | 23/129 books completed (51 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 88 sleeps · 12 neural weight evolutions |
-| **Last Updated** | 2026-12-13 04:57 UTC |
+| **Sleep Consolidations** | 88 sleeps · 13 neural weight evolutions |
+| **Last Updated** | 2026-12-13 05:02 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -50,28 +50,28 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 
 ## Patron-Funded Store Books (0/100 Owned · 100 Master Tomes)
 
-Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 disciplines (`$1.00` → `$250.00`, `$4,134.30` total progression) plus **8 Permanent Relics**.
+Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 disciplines (`$1.00` → `$250.00`, `$4,134.30` total progression) plus **8 Permanent Relics**. Include a book's Gift Code (e.g. **`#B001`**) in your Ko-fi message to gift that exact book live to Pebble and unlock its full readable chapters on GitHub!
 
-👉 **Browse the complete 100-Book Store Catalog:** **[STORE_CATALOG.md](STORE_CATALOG.md)**
+👉 **Browse all 100 Store Books:** **[STORE_CATALOG.md](STORE_CATALOG.md)** · **Read Pebble's Unlocked Books:** **[knowledge/library.md](knowledge/library.md)**
 
 ### Paywalled Prestige Skill Tomes
 
-| Store Tome | Unlocks Prestige Skill | Cost | Status |
+| Code | Store Tome | Unlocks Prestige Skill | Action |
 |---|---|---|---|
-| **The Zero-Bug Debugger's Compendium** | Debug Self | $1.00 | 🔒 $1.00 (100G) |
-| **Codex of Architectural Synergies** | Plan Synergy | $1.50 | 🔒 $1.50 (150G) |
-| **Frontier Outpost & Cartographer's Charter** | Build Waystation | $1.80 | 🔒 $1.80 (180G) |
-| **Principia of Computational Simulation** | Run Simulation | $2.00 | 🔒 $2.00 (200G) |
-| **Master Folio of Algorithmic & Fractal Art** | Curate Gallery | $2.20 | 🔒 $2.20 (220G) |
-| **Living Biome & Terraforming Almanac** | Terraform Grove | $2.50 | 🔒 $2.50 (250G) |
-| **Metacognition & Self-Benchmarking Treatise** | Benchmark Mind | $2.80 | 🔒 $2.80 (280G) |
-| **Clockwork & Parametric Mechanisms Atlas** | Craft Mechanism | $3.50 | 🔒 $3.50 (350G) |
-| **Grand 8km Continental Expedition Atlas** | Chart Expedition | $4.00 | 🔒 $4.00 (400G) |
-| **Harmonic Counterpoint & Multi-Track DSP** | Orchestrate Suite | $4.50 | 🔒 $4.50 (450G) |
-| **Grimoire of the Shadow Monarch** | Command Echoes | $5.00 | 🔒 $5.00 (500G) |
-| **The Scholar's Bookbinding & Authorship Guide** | Author Book | $6.00 | 🔒 $6.00 (600G) |
-| **Original Hypothesis & Experimental Design** | Design Experiment | $7.50 | 🔒 $7.50 (750G) |
-| **Curating an Open-Source AI Research Chronicle** | Mentor Chronicle | $9.00 | 🔒 $9.00 (900G) |
+| `#B001` | **The Zero-Bug Debugger's Compendium** | Debug Self | [💛 Buy ($1.00)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B003` | **Codex of Architectural Synergies** | Plan Synergy | [💛 Buy ($1.50)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B004` | **Frontier Outpost & Cartographer's Charter** | Build Waystation | [💛 Buy ($1.80)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B005` | **Principia of Computational Simulation** | Run Simulation | [💛 Buy ($2.00)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B006` | **Master Folio of Algorithmic & Fractal Art** | Curate Gallery | [💛 Buy ($2.20)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B007` | **Living Biome & Terraforming Almanac** | Terraform Grove | [💛 Buy ($2.50)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B009` | **Metacognition & Self-Benchmarking Treatise** | Benchmark Mind | [💛 Buy ($2.80)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B014` | **Clockwork & Parametric Mechanisms Atlas** | Craft Mechanism | [💛 Buy ($3.50)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B015` | **Grand 8km Continental Expedition Atlas** | Chart Expedition | [💛 Buy ($4.00)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B016` | **Harmonic Counterpoint & Multi-Track DSP** | Orchestrate Suite | [💛 Buy ($4.50)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B018` | **Grimoire of the Shadow Monarch** | Command Echoes | [💛 Buy ($5.00)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B023` | **The Scholar's Bookbinding & Authorship Guide** | Author Book | [💛 Buy ($6.00)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B027` | **Original Hypothesis & Experimental Design** | Design Experiment | [💛 Buy ($7.50)](https://ko-fi.com/pebbles_the_gekko) |
+| `#B031` | **Curating an Open-Source AI Research Chronicle** | Mentor Chronicle | [💛 Buy ($9.00)](https://ko-fi.com/pebbles_the_gekko) |
 
 ## Latest Painted Artwork
 
