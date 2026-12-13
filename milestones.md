@@ -22,16 +22,18 @@
 | **Broadcast Videos** (`upload_youtube`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 6/5 sparks from: walk to at postbox beacon; curiosity discovery mentioned 'channel'; studied 'Chronicles in… |
 | **Debug & Self-Repair** (`debug_self`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
 | **Architectural Synergy Craft** (`plan_synergy`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
+| **Self-Benchmark & Reflect** (`benchmark_mind`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 7/5 sparks from: poke nearby at living library |
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
+| **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (98 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (100 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 195/200) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 196/200) |
 | **Software & Algorithms** | 5 / 29 | Recursion & Memoization (Tier 2 · 6/8) |
 | **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 512/540) |
+| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 514/540) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
