@@ -1,7 +1,7 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (319 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (27 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **FreeCAD Engineering:** Tier 3 (321 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (28 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (21 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (12 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
@@ -49,6 +49,7 @@
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d21_t2720_crystal_crest.glb](blender/d21_t2720_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d20_t2706_crystal_crest.glb](blender/d20_t2706_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d20_t2692_orbit_drone.glb](blender/d20_t2692_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2585_orbit_drone.glb](blender/d19_t2585_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -60,7 +61,6 @@
 - [d19_t2511_starlight_pack.glb](blender/d19_t2511_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2498_holo_visor.glb](blender/d19_t2498_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d19_t2496_manifold_halo.glb](blender/d19_t2496_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d19_t2477_orbit_drone.glb](blender/d19_t2477_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
@@ -77,7 +77,6 @@
 - [d18_t2425_holo_visor.py](code/d18_t2425_holo_visor.py)
 - [d18_t2427_harmonic_rings.py](code/d18_t2427_harmonic_rings.py)
 - [d18_t2442_harmonic_rings.py](code/d18_t2442_harmonic_rings.py)
-- [d18_t2454_harmonic_rings.py](code/d18_t2454_harmonic_rings.py)
 - [debug_self_check.py](code/debug_self_check.py)
 - [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
