@@ -1,8 +1,8 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (333 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (35 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (36 Pillow PNG artworks)
+- **FreeCAD Engineering:** Tier 3 (336 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (38 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 3 (41 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (12 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
@@ -13,6 +13,12 @@
 
 ### `d8_t922_stained_lantern.png`
 ![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d23_t3050_recursive_tree.png`
+![d23_t3050_recursive_tree.png](art/d23_t3050_recursive_tree.png)
+
+### `d23_t3041_recursive_tree.png`
+![d23_t3041_recursive_tree.png](art/d23_t3041_recursive_tree.png)
 
 ### `d23_t3011_recursive_tree.png`
 ![d23_t3011_recursive_tree.png](art/d23_t3011_recursive_tree.png)
@@ -25,12 +31,6 @@
 
 ### `d22_t2929_twilight_puddle.png`
 ![d22_t2929_twilight_puddle.png](art/d22_t2929_twilight_puddle.png)
-
-### `d22_t2909_recursive_tree.png`
-![d22_t2909_recursive_tree.png](art/d22_t2909_recursive_tree.png)
-
-### `d22_t2889_aurora_flow.png`
-![d22_t2889_aurora_flow.png](art/d22_t2889_aurora_flow.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 
@@ -49,6 +49,9 @@
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d23_t3062_dragon_wings.glb](blender/d23_t3062_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d23_t3047_holo_visor.glb](blender/d23_t3047_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d23_t3030_starlight_pack.glb](blender/d23_t3030_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d23_t3008_starlight_pack.glb](blender/d23_t3008_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d22_t2932_dragon_wings.glb](blender/d22_t2932_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d22_t2888_manifold_halo.glb](blender/d22_t2888_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -58,9 +61,6 @@
 - [d21_t2747_crystal_crest.glb](blender/d21_t2747_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d21_t2720_crystal_crest.glb](blender/d21_t2720_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d20_t2706_crystal_crest.glb](blender/d20_t2706_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d20_t2692_orbit_drone.glb](blender/d20_t2692_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d19_t2585_orbit_drone.glb](blender/d19_t2585_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d19_t2560_harmonic_rings.glb](blender/d19_t2560_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
