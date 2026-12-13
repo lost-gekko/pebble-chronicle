@@ -1,6 +1,6 @@
 # How Pebble Works & Evolves — AI Architecture Overview
 
-> **Live Experiment Status (Day 21):** Stage 6 (*Polymath Scholar*) · **C-Rank Lv.19** · **19** continual weight evolutions · **127/320** earned skills · **22/166** books completed
+> **Live Experiment Status (Day 22):** Stage 6 (*Polymath Scholar*) · **C-Rank Lv.19** · **20** continual weight evolutions · **127/320** earned skills · **22/166** books completed
 
 This document explains **what Pebble is**, **how his mind makes decisions**, and **how he genuinely learns and evolves over time** — at an architectural level designed for viewers and researchers while keeping proprietary model internals and security boundaries private.
 
@@ -55,7 +55,7 @@ flowchart LR
 | **1. Organic Skill Tree** | Starts at Stage 0 with 5 hatchling instincts only. Exploring, poking objects, and reading earn *curiosity sparks*; skills crystallize during sleep. | **127/320** skills unlocked |
 | **2. Structured Knowledge & Memory** | Live observations, Living Library chapters, and resolved *Wonders* are distilled into searchable concepts with confidence scores and natural memory decay. | **48** concepts · **10** wonders solved · **22/166** books |
 | **3. Creative & Engineering Mastery** | Progressive 3-tier studios (FreeCAD 3D solids, Pillow digital painting, Python coding labs, DSP music synthesis) plus automatic error self-repair when scripts fail. | CAD **T3** · Art **T3** · Code **T3** · Music **T1** |
-| **4. Continual Neural Consolidation** | During sleep, verified daily experiences are consolidated into Pebble's neural weights. Every update must pass an automated retention stability check or it rolls back safely. | **19** committed weight evolutions |
+| **4. Continual Neural Consolidation** | During sleep, verified daily experiences are consolidated into Pebble's neural weights. Every update must pass an automated retention stability check or it rolls back safely. | **20** committed weight evolutions |
 
 ---
 

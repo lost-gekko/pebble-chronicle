@@ -36,7 +36,7 @@
 | **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 327/350) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 12/14) |
 | **Scientific Discovery** | 6 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 756/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 757/830) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 26/28) |
