@@ -30,10 +30,10 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 210/230) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 212/230) |
 | **Software & Algorithms** | 6 / 29 | Prime Sieve Number Theory (Tier 3 · 9/11) |
 | **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 542/625) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 545/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
