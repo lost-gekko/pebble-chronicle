@@ -1,0 +1,2 @@
+import math, random
+draw.rectangle((0, 0, 512, 320), fill=(14, 22, 34))

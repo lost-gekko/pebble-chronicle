@@ -1,0 +1,32 @@
+# Pebble's Creations Gallery
+
+- **FreeCAD Engineering:** Tier 3 (179 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Digital Paint Studio:** Tier 3 (3 Pillow PNG artworks)
+- **Coding Academy:** Tier 3 (6 passing Python labs)
+- **Music Synth Studio:** Tier 1 (0 WAV tracks)
+
+## Painted Murals (Pillow PNG)
+
+### `d9_t1146_glowing_grove.png`
+![d9_t1146_glowing_grove.png](art/d9_t1146_glowing_grove.png)
+
+### `d8_t922_stained_lantern.png`
+![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d12_t1560_recursive_tree.png`
+![d12_t1560_recursive_tree.png](art/d12_t1560_recursive_tree.png)
+
+## 3D FreeCAD Models (Interactive STL)
+
+- [d9_t1172_gear_monument.stl](cad/d9_t1172_gear_monument.stl) (3D STL)
+- [d9_t1163_geodesic_pavilion.stl](cad/d9_t1163_geodesic_pavilion.stl) (3D STL)
+- [d9_t1147_geodesic_pavilion.stl](cad/d9_t1147_geodesic_pavilion.stl) (3D STL)
+- [d9_t1139_truss_footbridge.stl](cad/d9_t1139_truss_footbridge.stl) (3D STL)
+- [d9_t1132_truss_footbridge.stl](cad/d9_t1132_truss_footbridge.stl) (3D STL)
+- [d9_t1123_geodesic_pavilion.stl](cad/d9_t1123_geodesic_pavilion.stl) (3D STL)
+- [d9_t1116_truss_footbridge.stl](cad/d9_t1116_truss_footbridge.stl) (3D STL)
+- [d9_t1109_twin_cairn.stl](cad/d9_t1109_twin_cairn.stl) (3D STL)
+- [d9_t1100_gear_monument.stl](cad/d9_t1100_gear_monument.stl) (3D STL)
+- [d9_t1095_geodesic_pavilion.stl](cad/d9_t1095_geodesic_pavilion.stl) (3D STL)
+- [d9_t1087_geodesic_pavilion.stl](cad/d9_t1087_geodesic_pavilion.stl) (3D STL)
+- [d9_t1077_observatory_orrery.stl](cad/d9_t1077_observatory_orrery.stl) (3D STL)
