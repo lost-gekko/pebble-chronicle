@@ -26,14 +26,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (104 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (105 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 212/230) |
-| **Software & Algorithms** | 6 / 29 | Prime Sieve Number Theory (Tier 3 · 9/11) |
-| **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 545/625) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 215/230) |
+| **Software & Algorithms** | 6 / 29 | Prime Sieve Number Theory (Tier 3 · 10/11) |
+| **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 551/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
@@ -43,6 +43,7 @@
 
 ### Recently Mastered Specializations
 
+- **Keplerian Orbital Dynamics** — Tier 3 *Scientific Discovery* (Day 15)
 - **Recursion & Memoization** — Tier 2 *Software & Algorithms* (Day 14)
 - **Garden Irrigation Channels** — Tier 8 *Architecture & Worldcraft* (Day 14)
 - **Anti-Fixation Metacognition** — Tier 3 *Chronicle & AI Self-Mastery* (Day 14)
@@ -52,7 +53,6 @@
 - **Retention Stability Discipline** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
 - **First Continual Sleep Evolution** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
 - **Library Shelf Archiving** — Tier 4 *Literature & Communication* (Day 13)
-- **Deductive Essay Structure** — Tier 4 *Literature & Communication* (Day 13)
 
 ## World Buildings Materialized
 
