@@ -30,3 +30,8 @@
 - [d9_t1095_geodesic_pavilion.stl](cad/d9_t1095_geodesic_pavilion.stl) (3D STL)
 - [d9_t1087_geodesic_pavilion.stl](cad/d9_t1087_geodesic_pavilion.stl) (3D STL)
 - [d9_t1077_observatory_orrery.stl](cad/d9_t1077_observatory_orrery.stl) (3D STL)
+
+## Python Coding Labs
+
+- [lab_fibonacci_ratio.py](code/lab_fibonacci_ratio.py)
+- [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
