@@ -19,6 +19,7 @@
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
 | **Make Short Videos** (`create_video`) | Grandmaster | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
+| **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #98 (Day 16) after earning 4/4 sparks from: curiosity discovery mentioned 'message'; walk to at postbox beacon |
 | **Broadcast Videos** (`upload_youtube`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 6/5 sparks from: walk to at postbox beacon; curiosity discovery mentioned 'channel'; studied 'Chronicles in… |
 | **Debug & Self-Repair** (`debug_self`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
 | **Architectural Synergy Craft** (`plan_synergy`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 4/4 sparks from: poke nearby at living library |
@@ -26,17 +27,17 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (108 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (109 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 240/265) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 246/265) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 595/625) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 608/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
+| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 10 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
 | **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |

@@ -1,7 +1,7 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (240 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Digital Paint Studio:** Tier 3 (3 Pillow PNG artworks)
+- **FreeCAD Engineering:** Tier 3 (246 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Digital Paint Studio:** Tier 3 (4 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (11 passing Python labs)
 - **Music Synth Studio:** Tier 1 (0 WAV tracks)
 
@@ -12,6 +12,9 @@
 
 ### `d8_t922_stained_lantern.png`
 ![d8_t922_stained_lantern.png](art/d8_t922_stained_lantern.png)
+
+### `d16_t2137_twilight_puddle.png`
+![d16_t2137_twilight_puddle.png](art/d16_t2137_twilight_puddle.png)
 
 ### `d12_t1560_recursive_tree.png`
 ![d12_t1560_recursive_tree.png](art/d12_t1560_recursive_tree.png)
