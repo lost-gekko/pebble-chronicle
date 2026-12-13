@@ -21,16 +21,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 14 (11:07) |
+| **World Day** | Day 14 (13:19) |
 | **Life Stage** | Stage 5 — **Master Architect** |
 | **Hunter Rank & Level** | **C-Rank Lv.16** (Wandering Hatchling) |
 | **Skills Learned** | 101 / 320 (21/32 core + 80/288 masteries) |
 | **World Explored** | 0.84% (3/12 settlements discovered) |
-| **Living Library** | 23/45 books completed (51 chapters studied) |
+| **Living Library** | 23/129 books completed (51 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
-| **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $50** · 0/24 upgrades |
-| **Sleep Consolidations** | 87 sleeps · 11 neural weight evolutions |
-| **Last Updated** | 2026-12-13 04:51 UTC |
+| **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
+| **Sleep Consolidations** | 88 sleeps · 12 neural weight evolutions |
+| **Last Updated** | 2026-12-13 04:57 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -41,15 +41,20 @@ Pebble runs 24/7 on **ZeroAttnManifold-2B** (0% attention), perceiving his 3D sa
 ## Browse Pebble's Journey
 
 - **AI Architecture, How Pebble Works & Visuals:** [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md)
+- **100-Book Patron Store Catalog:** [STORE_CATALOG.md](STORE_CATALOG.md)
 - **Latest Daily Journal:** [day-014.md](journal/day-014.md)
 - **Growth Milestones & Skill Provenance:** [milestones.md](milestones.md)
 - **Learned Concept Book:** [knowledge/concepts.md](knowledge/concepts.md)
 - **Living Library Reading Log:** [knowledge/library.md](knowledge/library.md)
 - **Creations Gallery (3D FreeCAD STL, PNG Art, Python Code, WAV Music):** [creations/README.md](creations/README.md)
 
-## Patron-Funded Store Books (0/16 Owned)
+## Patron-Funded Store Books (0/100 Owned · 100 Master Tomes)
 
-Real supporter contributions (`$1.00 = 100G`) fund rare Master Tomes in Pebble's Sanctuary Store. Once purchased, Pebble carries each book to The Living Library, studies it, and unlocks its prestige skill!
+Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 disciplines (`$1.00` → `$250.00`, `$4,134.30` total progression) plus **8 Permanent Relics**.
+
+👉 **Browse the complete 100-Book Store Catalog:** **[STORE_CATALOG.md](STORE_CATALOG.md)**
+
+### Paywalled Prestige Skill Tomes
 
 | Store Tome | Unlocks Prestige Skill | Cost | Status |
 |---|---|---|---|
@@ -60,7 +65,6 @@ Real supporter contributions (`$1.00 = 100G`) fund rare Master Tomes in Pebble's
 | **Master Folio of Algorithmic & Fractal Art** | Curate Gallery | $2.20 | 🔒 $2.20 (220G) |
 | **Living Biome & Terraforming Almanac** | Terraform Grove | $2.50 | 🔒 $2.50 (250G) |
 | **Metacognition & Self-Benchmarking Treatise** | Benchmark Mind | $2.80 | 🔒 $2.80 (280G) |
-| **Sacred Geometry, Tessellations & Starlight Optics** | Passive Mastery | $3.00 | 🔒 $3.00 (300G) |
 | **Clockwork & Parametric Mechanisms Atlas** | Craft Mechanism | $3.50 | 🔒 $3.50 (350G) |
 | **Grand 8km Continental Expedition Atlas** | Chart Expedition | $4.00 | 🔒 $4.00 (400G) |
 | **Harmonic Counterpoint & Multi-Track DSP** | Orchestrate Suite | $4.50 | 🔒 $4.50 (450G) |
@@ -68,7 +72,6 @@ Real supporter contributions (`$1.00 = 100G`) fund rare Master Tomes in Pebble's
 | **The Scholar's Bookbinding & Authorship Guide** | Author Book | $6.00 | 🔒 $6.00 (600G) |
 | **Original Hypothesis & Experimental Design** | Design Experiment | $7.50 | 🔒 $7.50 (750G) |
 | **Curating an Open-Source AI Research Chronicle** | Mentor Chronicle | $9.00 | 🔒 $9.00 (900G) |
-| **The Sovereign Polymath's Grand Synthesis** | Passive Mastery | $12.00 | 🔒 $12.00 (1200G) |
 
 ## Latest Painted Artwork
 
