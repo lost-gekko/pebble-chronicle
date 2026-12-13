@@ -16,7 +16,7 @@
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity… |
-| **Self-Design in Blender** (`sculpt_avatar`) | Apprentice | Crystallized on Sleep #101 (Day 17) after earning 4/4 sparks from: studied 'Sculpting Yourself in Blender (bpy Avatar Engineering)' Ch.1 at The Living Library… |
+| **Self-Design in Blender** (`sculpt_avatar`) | Adept | Crystallized on Sleep #101 (Day 17) after earning 4/4 sparks from: studied 'Sculpting Yourself in Blender (bpy Avatar Engineering)' Ch.1 at The Living Library… |
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
 | **Make Short Videos** (`create_video`) | Grandmaster | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
@@ -32,13 +32,13 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 276/305) |
+| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 283/305) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 658/720) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 672/720) |
 | **Cartography & Expeditions** | 15 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 5/7) |
+| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 6/7) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 10 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
 | **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
