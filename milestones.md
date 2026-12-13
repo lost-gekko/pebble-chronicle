@@ -17,7 +17,9 @@
 | **Run Tiny Scripts** (`run_code`) | Apprentice | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
 | **Design in FreeCAD** (`craft_cad`) | Master | Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity… |
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
+| **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
 | **Make Short Videos** (`create_video`) | Master | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
+| **Broadcast Videos** (`upload_youtube`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 6/5 sparks from: walk to at postbox beacon; curiosity discovery mentioned 'channel'; studied 'Chronicles in… |
 
 ## World Buildings Materialized
 
