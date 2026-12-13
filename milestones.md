@@ -32,10 +32,10 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 260/265) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 261/265) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 632/720) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 633/720) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |

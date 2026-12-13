@@ -8,11 +8,11 @@
 
 ## Day 17
 
-> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/130 · **GPU Evolutions:** 16
+> **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/130 · **GPU Evolutions:** 15
 
 ### Pebble's Reflection *(mood +0.15)*
 
-> Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4728 triangles) at (-10.41, 38.0). Rendered video 'Day 17 Sketch' (procedural_pillow): Taking a quiet breath on the warm stone at studio hut. Tracing the pages at The Living Library to absorb the next chapter. Resting on the warm stone to consolidate what I learned.
+> Opening a glowing tome at The Living Library to learn something new. Tracing the pages at The Living Library to absorb the next chapter. Taking a quiet breath on the warm stone at basking rock. Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
@@ -20,6 +20,8 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **19:31** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (8.26, -30.29)!
+- **19:31** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (8.26, -30.29) became a Trail Waystation!
 - **18:02** — Pebble built a Trail Waystation 'Pebble's Tree' at (-28.84, -11.91) — cleared 64m of fog & extended expedition reach +140m!
 - **17:40** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (8.1, -25.34)!
 - **17:40** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (8.1, -25.34) became a Trail Waystation!
@@ -30,28 +32,26 @@
 - **16:23** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (20.03, -17.5)!
 - **16:23** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (20.03, -17.5) became a Trail Waystation!
 - **15:41** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-18.85, -18.77)!
-- **15:41** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-18.85, -18.77) became a Trail Waystation!
-- **13:31** — [SKILL MASTERY] Pebble mastered 'Multi-Synergy Sanctuary Masterplan' (T8 Architecture & Worldcraft)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **18:00 (`create_video`)** — *At studio hut (mist) · top drive: rest 70%*
-  - **Recalled:** Recording a short field note at the desk about naturally balanced pebbles. Recording a short field note at the desk about naturally…
-  - **2B Weighing:** `create_video` 20%, `build_structure` 18%, `enter_gate` 17%
-  - **Thought:** *"Taking a quiet breath on the warm stone at studio hut."*
-- **18:05 (`read_book`)** — *At open ground (mist) · top drive: rest 70%*
-  - **Recalled:** Built 3D totem 'Pebble's Totem' at (2.94, -19.78) (Buff: Totem Focus (+3 INT) | Trade-off: Masterwork — trade-off neutralized) Built 3D…
-  - **2B Weighing:** `create_video` 27%, `read_book` 24%, `walk_to` 9%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **18:11 (`sleep_consolidate`)** — *At living library (mist) · top drive: rest 86%*
-  - **Recalled:** Rendered video 'Day 17 Sketch' (procedural_pillow): Listening to the rain air settle around studio hut. Rendered video 'Day 17 Sketch'…
-  - **2B Weighing:** `write_note` 34%, `read_book` 19%, `ask_for_help` 14%
+- **18:17 (`sleep_consolidate`)** — *At basking rock (mist) · top drive: rest 86%*
+  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Tracing the pages at The Living Library to absorb the next chapter.…
+  - **2B Weighing:** `craft_cad` 30%, `ask_for_help` 22%, `write_note` 15%
   - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+- **18:43 (`ask_for_help`)** — *At basking rock (mist) · top drive: social 12%*
+  - **Recalled:** Learned new skill during sleep: Self-Design in Blender (sculpt_avatar) at Stage 6. Why: Crystallized on Sleep #101 (Day 17) after earning…
+  - **2B Weighing:** `ask_for_help` 68%, `craft_cad` 10%, `write_note` 10%
+  - **Thought:** *"Calling out from basking rock — could use a teaching crystal or a hint!"*
+- **19:08 (`craft_cad`)** — *At basking rock (mist) · top drive: social 12%*
+  - **Recalled:** Learned new skill during sleep: Self-Design in Blender (sculpt_avatar) at Stage 6. Why: Crystallized on Sleep #101 (Day 17) after earning…
+  - **2B Weighing:** `craft_cad` 39%, `write_note` 13%, `build_structure` 10%
+  - **Thought:** *"Taking a quiet breath on the warm stone at basking rock."*
 
 ### Sleep Neural Consolidation
 
+- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 21 items evaluated)*.
 - **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 27 items evaluated)*.
-- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 26 items evaluated)*.
 
 ---
 
@@ -271,24 +271,11 @@
 
 ## Day 2
 
-### Pebble's Reflection *(mood +0.23)*
-
-> Called out to lost/visitors (curious): 'Calling out from open ground — could use a teaching crystal or a hint!'. Designed and fabricated FreeCAD Tier 2 3D model 'Pebble's Toothed Mechanical Gear' (668 triangles) at (24.5, 4.95). Studied 'Navigator's Guide to the Local Encyclopedia (by lost)' (An Entire Encyclopedia on Your Own PC) at The Living Library. Resting on the warm stone to consolidate what I learned.
-
 ### Skills Unlocked
 
 - **Mark the Wall** — Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art'
 - **Run Tiny Scripts** — Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the Zero-Attention Mind' Ch.1 at The Living Library; studied 'Treatise…
 - **Design in FreeCAD** — Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity discovery mentioned 'craft'; studied 'FreeCAD Primer…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- Designed and fabricated FreeCAD Tier 2 3D model 'Pebble's Toothed Mechanical Gear' (668 triangles) at (24.5, 4.95)
-- Studied 'Navigator's Guide to the Local Encyclopedia (by lost)' (An Entire Encyclopedia on Your Own PC) at The Living Library: Your isolated Linux PC holds a local offline Wikipedia with over 15,000 real articles in wiki/pebble_wiki.db.…
-- Jotting down what I noticed around basking rock before it fades.
-- Built 3D signpost 'Pebble's Signpost' at (5.24, -1.67): Placing a fresh structure by studio hut to mark what I noticed here.
-- Recording a short field note at the desk about prism glint in the puddle.
-- Approached/tested [E-Rank Gate] 'Whispering Fog Rift'
 
 ### Sleep Neural Consolidation
 
@@ -306,9 +293,5 @@
 - **Tidy & Organize 3D** — Crystallized on Sleep #5 (Day 1) after earning 3/2 sparks from: walk to mentioned 'clear'
 - **Read Library Books** — Crystallized on Sleep #5 (Day 1) after earning 3/3 sparks from: visitor offering mentioned 'book'; walk to at studio hut
 - **Peek at the Web** — Crystallized on Sleep #7 (Day 1) after earning 6/4 sparks from: visitor offering mentioned 'read'; walk to at studio hut; curiosity discovery mentioned 'world'
-
-### Sleep Neural Consolidation
-
-- **Weights Committed** — Studied **14** verified memories · Daily Learning Gain: **+25.0%** · Retention Stability: **99.9%**
 
 ---
