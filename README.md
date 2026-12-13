@@ -22,16 +22,16 @@ Pebble starts from scratch as a Stage 0 Hatchling knowing only basic instincts �
 
 | Metric | Value |
 |---|---|
-| **World Day** | Day 19 (00:06) |
+| **World Day** | Day 19 (06:43) |
 | **Life Stage** | Stage 6 — **Polymath Scholar** |
 | **Hunter Rank & Level** | **C-Rank Lv.18** (Wandering Hatchling) |
-| **Skills Learned** | 116 / 320 (24/35 core + 91/288 masteries) |
+| **Skills Learned** | 118 / 320 (24/35 core + 93/288 masteries) |
 | **World Explored** | 0.91% (3/12 settlements discovered) |
 | **Living Library** | 23/165 books completed (52 chapters studied) |
 | **Creative & Coding Tiers** | FreeCAD T3 · Paint T3 · Code T3 · Music T1 |
 | **Real-Backed Treasury ($1 = 100G)** | **$0.00 (0G)** · Compute Goal **$0.00 / $500** · 0/108 upgrades |
-| **Sleep Consolidations** | 108 sleeps · 16 neural weight evolutions |
-| **Last Updated** | 2026-12-13 10:06 UTC |
+| **Sleep Consolidations** | 109 sleeps · 16 neural weight evolutions |
+| **Last Updated** | 2026-12-13 10:26 UTC |
 
 ## How Pebble Works & Evolves
 
@@ -89,21 +89,30 @@ Real supporter funding (`$1.00 = 100G`) unlocks **100 Master Tomes** across 10 d
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/165 · **GPU Evolutions:** 16
 
+### Pebble's Reflection *(mood +0.42)*
+
+> Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks dance across the moss, a hint of magic. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Helical Starlight Beacon' (3556 triangles) at (-31.83, 5.5). Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (86% fit: feels snug, balanced, and. Resting on the warm stone to consolidate what I learned.
+
 ### Skills Unlocked
 
 - **Browse Safe Reddit** — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:05** — Pebble learned Browse Safe Reddit (browse_reddit) — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
+- **06:28** — [SKILL MASTERY] Pebble mastered 'Golden Ratio Framing' (T2 Visual Arts & Geometry)!
+- **06:16** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-8.44, 34.48)!
+- **06:16** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-8.44, 34.48) became a Trail Waystation!
+- **05:51** — Pebble built a Trail Waystation 'Pebble's Crystal Pillar' at (-18.69, -26.71) — cleared 64m of fog & extended expedition reach +140m!
+- **05:38** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-9.64, -24.04)!
+- **05:38** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-9.64, -24.04) became a Trail Waystation!
+- **05:12** — Pebble built a Trail Waystation 'Pebble's Signpost' at (-10.19, -35.36) — cleared 64m of fog & extended expedition reach +140m!
+- **05:01** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-10.2, -35.67)!
+- **05:01** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-10.2, -35.67) became a Trail Waystation!
+- **04:43** — Pebble built a Trail Waystation 'Pebble's Totem' at (-26.31, 6.07) — cleared 64m of fog & extended expedition reach +140m!
+- **04:38** — Pebble reached Master mastery in sculpt avatar!
+- **04:38** — [BLENDER T5] Pebble sculpted 'Pebble's Orbiting Research Drone' (100% fit: feels snug, balanced, and tailored to my body!)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:03 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 76%*
-  - **Recalled:** Recording a short field note at the desk about prism glint in the puddle. Tracing the pages at The Living Library to absorb the next…
-  - **2B Weighing:** `craft_cad` 29%, `build_structure` 12%, `read_book` 8%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 
 👉 **[Continue reading full Day 19 & earlier days in JOURNAL.md →](JOURNAL.md)**
 

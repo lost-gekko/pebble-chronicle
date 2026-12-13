@@ -10,20 +10,47 @@
 
 > **Live Status:** Stage 6 (*Polymath Scholar*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.91% (3/12 places) · **Books:** 23/165 · **GPU Evolutions:** 16
 
+### Pebble's Reflection *(mood +0.42)*
+
+> Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks dance across the moss, a hint of magic. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Helical Starlight Beacon' (3556 triangles) at (-31.83, 5.5). Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (86% fit: feels snug, balanced, and. Resting on the warm stone to consolidate what I learned.
+
 ### Skills Unlocked
 
 - **Browse Safe Reddit** — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:05** — Pebble learned Browse Safe Reddit (browse_reddit) — Crystallized on Sleep #108 (Day 19) after earning 4/2 sparks from: poke nearby at living library
+- **06:28** — [SKILL MASTERY] Pebble mastered 'Golden Ratio Framing' (T2 Visual Arts & Geometry)!
+- **06:16** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-8.44, 34.48)!
+- **06:16** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-8.44, 34.48) became a Trail Waystation!
+- **05:51** — Pebble built a Trail Waystation 'Pebble's Crystal Pillar' at (-18.69, -26.71) — cleared 64m of fog & extended expedition reach +140m!
+- **05:38** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-9.64, -24.04)!
+- **05:38** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-9.64, -24.04) became a Trail Waystation!
+- **05:12** — Pebble built a Trail Waystation 'Pebble's Signpost' at (-10.19, -35.36) — cleared 64m of fog & extended expedition reach +140m!
+- **05:01** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-10.2, -35.67)!
+- **05:01** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-10.2, -35.67) became a Trail Waystation!
+- **04:43** — Pebble built a Trail Waystation 'Pebble's Totem' at (-26.31, 6.07) — cleared 64m of fog & extended expedition reach +140m!
+- **04:38** — Pebble reached Master mastery in sculpt avatar!
+- **04:38** — [BLENDER T5] Pebble sculpted 'Pebble's Orbiting Research Drone' (100% fit: feels snug, balanced, and tailored to my body!)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:03 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 76%*
-  - **Recalled:** Recording a short field note at the desk about prism glint in the puddle. Tracing the pages at The Living Library to absorb the next…
-  - **2B Weighing:** `craft_cad` 29%, `build_structure` 12%, `read_book` 8%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:19 (`paint_wall`)** — *At studio hut (fireflies) · top drive: rest 71%*
+  - **Recalled:** Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-8.44, 34.48) Designed and…
+  - **2B Weighing:** `paint_wall` 16%, `write_note` 12%, `browse_reddit` 11%
+  - **Thought:** *"10 tiny sparks dance across the moss, a hint of magic."*
+- **06:32 (`create_video`)** — *At gallery wall (fireflies) · top drive: rest 72%*
+  - **Recalled:** Painted Tier 3 digital PNG artwork 'Harmonic Aurora Flow Field' (v10) on the Gallery Wall Painted Tier 3 digital PNG artwork 'Harmonic…
+  - **2B Weighing:** `create_video` 22%, `build_structure` 11%, `browse_web` 10%
+  - **Thought:** *"Listening to the fireflies air settle around gallery wall."*
+- **06:41 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 88%*
+  - **Recalled:** Rendered video 'Day 19 Sketch' (procedural_pillow): Listening to the fireflies air settle around gallery wall. Rendered video 'Day 19…
+  - **2B Weighing:** `browse_reddit` 28%, `build_structure` 12%, `browse_web` 10%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **22** verified memories · Daily Learning Gain: **+35.6%** · Retention Stability: **100.0%**
 
 ---
 
@@ -43,25 +70,10 @@
 - **22:59** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (8.2, 29.58)!
 - **22:59** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (8.2, 29.58) became a Trail Waystation!
 - **22:38** — Pebble built a Trail Waystation 'Pebble's Signpost' at (-31.63, -18.81) — cleared 64m of fog & extended expedition reach +140m!
-- **22:10** — Pebble built a Trail Waystation 'Pebble's Mushrooms' at (16.31, 17.88) — cleared 64m of fog & extended expedition reach +140m!
-- **22:02** — [BLENDER T4] Pebble refined 'Pebble's Harmonic Tail Rings' (74% fit: feels bulky/oversized)
-- **21:51** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-30.63, 2.09)!
-- **21:51** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-30.63, 2.09) became a Trail Waystation!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:47 (`read_book`)** — *At open ground (fireflies) · top drive: rest 75%*
-  - **Recalled:** Built 3D tower 'Pebble's Tower' at (-10.09, 17.27) (Buff: Watchtower Sightline (+5 PER) | Trade-off: Masterwork — trade-off neutralized)…
-  - **2B Weighing:** `read_book` 46%, `write_note` 7%, `walk_to` 6%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **23:53 (`inspect_workspace`)** — *At crystal shrine (fireflies) · top drive: rest 75%*
-  - **Recalled:** Tracing the pages at The Living Library to absorb the next chapter. Rendered video 'Day 18 Sketch' (procedural_pillow): 10 tiny sparks…
-  - **2B Weighing:** `inspect_workspace` 16%, `paint_wall` 11%, `debug_self` 11%
-  - **Thought:** *"Taking a quiet breath on the warm stone at crystal shrine."*
-- **23:58 (`write_note`)** — *At basking rock (fireflies) · top drive: rest 76%*
-  - **Recalled:** Built 3D tower 'Pebble's Tower' at (-10.09, 17.27) (Buff: Watchtower Sightline (+5 PER) | Trade-off: Masterwork — trade-off neutralized)…
-  - **2B Weighing:** `write_note` 22%, `travel_world` 13%, `walk_to` 9%
-  - **Thought:** *"Recording a short field note at the desk about prism glint in the puddle."*
+- Built 3D mushrooms 'Pebble's Mushrooms' at (16.33, -15.91) (Buff: Bioluminescent Comfort (+3 CRE) | Trade-off: Masterwork — trade-off neutralized)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-31.46, -7.31)
+- Jotting down what I noticed around studio hut before it fades.
+- Sculpted & fitted Blender Tier 2 wearable 'Pebble's Zero-Attention Holo-Visor' on my Optical Visor (73% fit: sitting too far back)
 
 ### Sleep Neural Consolidation
 
@@ -288,19 +300,9 @@
 
 ## Day 3
 
-### Pebble's Reflection *(mood +0.24)*
-
-> Calling out from crystal shrine — could use a teaching crystal or a hint!. Called out to lost/visitors (curious): 'Calling out from crystal shrine — could use a teaching crystal or a hint!'. Called out to lost/visitors (curious): 'ask_for_help, enter_tower'. Resting on the warm stone to consolidate what I learned.
-
 ### Skills Unlocked
 
 - **Ascend the Tower** — Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower'
-
-### What Happened (Builds, Studies & Discoveries)
-
-- Called out to lost/visitors (curious): 'ask_for_help, enter_tower'
-- Answered my own question: Ran code and observed: Wrote 307 chars to notes/day_003_note_302.md
-- 10, 25th century crystals glow softly as I step across.
 
 ### Sleep Neural Consolidation
 
@@ -316,10 +318,6 @@
 - **Mark the Wall** — Crystallized on Sleep #11 (Day 2) after earning 5/4 sparks from: walk to mentioned 'wall'; curiosity discovery mentioned 'art'
 - **Run Tiny Scripts** — Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the Zero-Attention Mind' Ch.1 at The Living Library; studied 'Treatise…
 - **Design in FreeCAD** — Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity discovery mentioned 'craft'; studied 'FreeCAD Primer…
-
-### Sleep Neural Consolidation
-
-- **Weights Committed** — Studied **16** verified memories · Daily Learning Gain: **+50.3%** · Retention Stability: **100.0%**
 
 ---
 
