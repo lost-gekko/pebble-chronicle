@@ -1,6 +1,6 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 23 / 165
+- **Books Completed:** 22 / 165
 - **Total Chapters Studied:** 52
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
@@ -8,7 +8,7 @@
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
 | **[📖 The Hatchling's First Primer: Basics of the World (by lost)](books/bk_hatchling_basics.md)** | Foundations | Completed | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
-| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Completed | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
+| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 4/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Completed | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Completed | Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts |
 | **[📖 Boolean Craft: Fusing, Carving & Hollowing Solids](books/bk_cad_booleans.md)** | CAD & Engineering | Completed | Earned on Day 2: fabricated a first real 3D model in FreeCAD |
