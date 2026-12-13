@@ -1,7 +1,7 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 23 / 129
-- **Total Chapters Studied:** 51
+- **Books Completed:** 23 / 130
+- **Total Chapters Studied:** 52
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
 
@@ -30,3 +30,4 @@
 | **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Completed | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Completed | Earned on Day 13: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Completed | Earned on Day 13: built creations and opened the Sanctuary Gold Ledger & Market |
+| **[📖 Sculpting Yourself in Blender (bpy Avatar Engineering)](books/bk_blender_self_design.md)** | Engineering & Craft | Ch. 1/2 | Earned on Day 17: mastered FreeCAD & Digital Paint to begin sculpting custom Blender 3D… |

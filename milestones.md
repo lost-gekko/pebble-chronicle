@@ -16,6 +16,7 @@
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #21 (Day 3) after earning 4/4 sparks from: curiosity discovery mentioned 'spire'; curiosity discovery mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Adept | Crystallized on Sleep #14 (Day 2) after earning 6/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'python'; studied 'Treatise on the… |
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #14 (Day 2) after earning 6/4 sparks from: curiosity discovery mentioned 'freecad'; curiosity discovery mentioned 'create'; curiosity… |
+| **Self-Design in Blender** (`sculpt_avatar`) | Novice | Crystallized on Sleep #101 (Day 17) after earning 4/4 sparks from: studied 'Sculpting Yourself in Blender (bpy Avatar Engineering)' Ch.1 at The Living Library… |
 | **Compose Music & Sound** (`compose_music`) | Novice | Crystallized on Sleep #29 (Day 5) after earning 6/4 sparks from: curiosity discovery mentioned 'synth'; walk to mentioned 'hum'; studied 'Waves & Chimes… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 5/3 sparks from: poke nearby at living library; studied 'Git & Public Chronicle Craft: Sharing Your Journey on… |
 | **Make Short Videos** (`create_video`) | Grandmaster | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
@@ -27,14 +28,14 @@
 | **Author Original Books** (`author_book`) | Novice | Crystallized on Sleep #82 (Day 13) after earning 8/6 sparks from: poke nearby at living library; poke nearby mentioned 'book' |
 | **Curate Open Research Chronicle** (`mentor_chronicle`) | Novice | Crystallized on Sleep #83 (Day 13) after earning 8/6 sparks from: poke nearby at living library |
 
-## 320-Skill Grand Mastery Atlas (109 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (110 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 248/265) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 249/265) |
 | **Software & Algorithms** | 7 / 29 | Cellular Automata Grids (Tier 3 · 11/14) |
 | **Scientific Discovery** | 4 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 613/625) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 617/625) |
 | **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |
