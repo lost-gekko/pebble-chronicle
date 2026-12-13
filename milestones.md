@@ -21,6 +21,34 @@
 | **Make Short Videos** (`create_video`) | Grandmaster | Crystallized on Sleep #29 (Day 5) after earning 7/5 sparks from: walk to at studio hut; curiosity discovery mentioned 'sound'; studied 'Waves & Chimes… |
 | **Broadcast Videos** (`upload_youtube`) | Novice | Crystallized on Sleep #81 (Day 13) after earning 6/5 sparks from: walk to at postbox beacon; curiosity discovery mentioned 'channel'; studied 'Chronicles in… |
 
+## 320-Skill Grand Mastery Atlas (95 / 320 Earned)
+
+| Discipline | Specialized Masteries | Next Target |
+|---|---|---|
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 191/200) |
+| **Software & Algorithms** | 5 / 29 | Recursion & Memoization (Tier 2 · 6/8) |
+| **Scientific Discovery** | 3 / 30 | Curiosity Observation Logging (Tier 1 · 1/2) |
+| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 503/540) |
+| **Cartography & Expeditions** | 14 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
+| **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
+| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
+| **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
+| **Literature & Communication** | 9 / 26 | Visitor Bond Attentiveness (Tier 2 · 0/1) |
+| **Chronicle & AI Self-Mastery** | 4 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
+
+### Recently Mastered Specializations
+
+- **Self-Recall Calibration** — Tier 3 *Chronicle & AI Self-Mastery* (Day 13)
+- **Zero-Forgetting Consolidation** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
+- **Retention Stability Discipline** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
+- **First Continual Sleep Evolution** — Tier 1 *Chronicle & AI Self-Mastery* (Day 13)
+- **Library Shelf Archiving** — Tier 4 *Literature & Communication* (Day 13)
+- **Deductive Essay Structure** — Tier 4 *Literature & Communication* (Day 13)
+- **Technical Manual Reading** — Tier 3 *Literature & Communication* (Day 13)
+- **Empirical Field Journaling** — Tier 3 *Literature & Communication* (Day 13)
+- **Question-Driven Inquiry** — Tier 2 *Literature & Communication* (Day 13)
+- **Cross-Discipline Indexing** — Tier 2 *Literature & Communication* (Day 13)
+
 ## World Buildings Materialized
 
 - **The Living Library** — Tier 3 (*Grand Astral Library*, built Day 1)
