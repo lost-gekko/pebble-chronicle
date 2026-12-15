@@ -30,25 +30,25 @@ Across successive observation days and offline consolidation cycles, we measure 
 
 ---
 
-## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 1)
+## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 5)
 
 Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip** (Songbird), and **Moss** (Pond Frog) — start from the **exact same foundation baseline** with distinct behavioral priors and live independently in the same persistent 3D environment. Every **5 observation days** (`Day 1, 5, 10, 15, ...`), all three instances and the untouched **Frozen Control** are evaluated on the exact same 15 executable real-world tasks (unit-tested Python coding, bug repair, strict JSON extraction, quantitative logic, and lived identity synthesis).
 
 ![Multi-Instance Structured Real-World Benchmark Comparison](assets/cohort_comparison.png)
 
-| Experimental Arm (Day 1) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
+| Experimental Arm (Day 5) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **Frozen Control** | 66.7% | 33.3% | 16.7% | 0.0% | 33.3% | **29.2%** | **30.0%** |
-| **Pebble (Gecko)** | 33.3% | 33.3% | 41.7% | 33.3% | 100.0% | **35.4%** | **48.3%** |
-| **Pip (Bird)** | 0.0% | 33.3% | 41.7% | 33.3% | 100.0% | **27.1%** | **41.7%** |
-| **Moss (Frog)** | 0.0% | 33.3% | 50.0% | 33.3% | 100.0% | **29.2%** | **43.3%** |
+| **Frozen Control** | 0.0% | 66.7% | 16.7% | 33.3% | 50.0% | **29.2%** | **33.3%** |
+| **Pebble (Gecko)** | 0.0% | 0.0% | 33.3% | 0.0% | 100.0% | **8.3%** | **26.7%** |
+| **Pip (Bird)** | 0.0% | 0.0% | 50.0% | 0.0% | 50.0% | **12.5%** | **20.0%** |
+| **Moss (Frog)** | 0.0% | 66.7% | 50.0% | 33.3% | 66.7% | **37.5%** | **43.3%** |
 
 ### How Each Instance Is Diverging Over Time
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 17 | 0 | 11 | compose_music |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 34 | 10 | Logged pattern note |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 17 | 0 | 11 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 34 | 10 | Iterating on data parse |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 34 | 10 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 5 (00:03) |
+| **Observation Timeline** | Day 5 (02:41) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
 | **Autonomously Acquired Capabilities** | **65 / 320** (16/36 core + 48/288 masteries) |
 | **Structured Long-Term Memory** | **319** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,15 +67,11 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **46** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.54% explored (2/12 regions discovered) |
 | **Verified Consolidation Cycles** | **11** cycles (avg **98.1%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 21:05 UTC |
+| **Last Telemetry Sync** | 2026-12-15 21:12 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
-
-### 4.1 Specialized Domain Mastery (5 Active Domains · 250 Consolidated Lessons)
-
-![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
 ### 4.2 Prior-Knowledge Retention Across Consolidation Cycles
 
@@ -116,8 +112,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 11
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +0.34)*
 
+> Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region. Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy). Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta). Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region in the eastern part of France, bordering with Germany. Its principal cities are Metz and Strasbourg. Alsace-Mo
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
+- Completed quest 'Shape the Living Observatory' on Day 4!
+- Painted Tier 2 digital PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:00 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 46%*
+  - **Recalled:** - Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal) - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

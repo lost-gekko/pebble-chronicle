@@ -31,7 +31,7 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | **Structured Long-Term Memory** | Seed baseline | **319 nodes · 48 concepts** |
 | **Autonomous Multi-Modal Artifacts** | 0 | **46** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **11** (avg **+48.6%** lift · **98.1%** retention) |
-| **Specialized Domain Mastery** | 0 active domains | **5 active domains · 250 consolidated lessons** |
+| **Specialized Domain Mastery** | 0 active domains | **0 active domains · 0 consolidated lessons** |
 
 ## Controlled Learning Benchmark — Day 1 Untrained Baseline vs. Day 1 Live
 
@@ -48,18 +48,6 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 ### Side-by-Side Unedited Q&A Proof (Same Questions)
 
 
-## Specialized Domain Mastery (Growing Live)
-
-![Pebble Modular Skill Growth](assets/skill_modules_growth.png)
-
-| Domain | Focus Area | Lessons Absorbed | Recall Lift | Latest Update |
-|---|---|---:|---:|---|
-| **Books & Lore** | Library books, encyclopedia & science | 46 | +86.5% | Day 4 |
-| **World Craft** | 3D structures, architecture & trails | 28 | +97.3% | Day 4 |
-| **Art & Media** | Paintings, sketching, video & music | 5 | +97.5% | Day 3 |
-| **Code & VM** | Python scripts, sandbox & publishing | 20 | +82.3% | Day 4 |
-| **Social & Wonders** | Reflections, questions & community | 151 | +95.5% | Day 4 |
-
 ## Longitudinal Growth Ledger (Recorded Day by Day)
 
 | Day | Stage & Rank | Skills | Memories | Creations | Learning Cycles | Retention | Highlight |
@@ -72,4 +60,4 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-15 21:05 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-15 21:12 UTC*

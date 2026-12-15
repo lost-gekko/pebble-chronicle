@@ -50,17 +50,6 @@ Progress is evaluated along four independent empirical axes:
 ### Consolidation Stability & Prior-Knowledge Retention
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### Domain Specialization Growth
-![Specialized Domain Mastery](assets/skill_modules_growth.png)
-
-| Domain | Scope | Consolidated Lessons | Measured Recall Lift | Latest Update |
-|---|---|---:|---:|---|
-| **Books & Lore** | Library books, encyclopedia & science | 46 | +86.5% | Day 4 |
-| **World Craft** | 3D structures, architecture & trails | 28 | +97.3% | Day 4 |
-| **Art & Media** | Paintings, sketching, video & music | 5 | +97.5% | Day 3 |
-| **Code & VM** | Python scripts, sandbox & publishing | 20 | +82.3% | Day 4 |
-| **Social & Wonders** | Reflections, questions & community | 151 | +95.5% | Day 4 |
-
 ---
 
 ## 5. Intellectual Property & Non-Disclosure Boundary
