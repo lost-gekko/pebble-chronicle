@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.4) | 32.8% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (15.9) | 31.8% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (5.0) | 10.1% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (3.9) | 7.8% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (3.9) | 7.8% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.4) | 4.9% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.2) | 4.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 32.8% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (14.7) | 26.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 11.0% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (4.9) | 9.0% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.8) | 8.8% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (4.3) | 7.9% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.5m away) to read
-- **Day 3 — r/science: Scientists have discovered a tiny marine microbe with on** *(reddit_curated · Open Exploration)* — Scientists have discovered a tiny marine microbe with one of the smallest genomes on record, which lacks almost all metabolic pathways and f
-- **Day 3 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 3 — Pebble's Original Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Hearth Brazier (0.24ms)
-- **Day 3 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.7m away) to read
-- **Day 3 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/pebble_exp_3_422.py on the studio CRT
-- **Day 3 — r/science: Scientists have discovered a tiny marine microbe with on** *(reddit_curated · Open Exploration)* — Scientists have discovered a tiny marine microbe with one of the smallest genomes on record, which lacks almost all metabolic pathways and f
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
-- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 3 — Pebble's Carved Sanctuary Archway** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 2 3D model: Pebble's Carved Sanctuary Archway (112 tris)
+- **Day 4 — proceduralgeneration** *(web · Mathematics & Puzzles)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.9m away) to read
+- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
+- **Day 4 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
+- **Day 4 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
+- **Day 4 — John Mousinho** *(wiki_rabbit_hole · Open Exploration)* — John Michael Lewis Mousinho (born 30 April 1986) is an English professional footballer who plays for Burton Albion as a midfielder.…
+- **Day 4 — Pebble's Original Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Hearth Brazier (1.05ms)
+- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
