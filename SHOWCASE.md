@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 6):** Phase *Creator* · **76** acquired capabilities · **364** structured memories · **74** autonomous artifacts · **12** verified consolidation cycles · **98.2%** prior-knowledge retention
+> **Active Run Summary (Observation Day 6):** Phase *Master Architect* · **78** acquired capabilities · **367** structured memories · **74** autonomous artifacts · **12** verified consolidation cycles · **98.2%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -26,9 +26,9 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 | Capability Dimension | Day 1 Baseline | Day 6 Live |
 |---|---|---|
-| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.9) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **76 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **364 nodes · 48 concepts** |
+| **Developmental Phase** | Stage 0 — Hatchling | **Master Architect** (Lv.9) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **78 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **367 nodes · 48 concepts** |
 | **Autonomous Multi-Modal Artifacts** | 0 | **74** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **12** (avg **+48.4%** lift · **98.2%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **5 active domains · 287 consolidated lessons** |
@@ -69,7 +69,7 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 3** | D-Rank Lv.6 (Creator) | 46 | 243 | 14 | 9 | 98.9% | Reached D-Rank Lv.6 (Creator) with 46 earned skills and 14 autonomous creations. |
 | **Day 4** | D-Rank Lv.7 (Creator) | 61 | 295 | 35 | 11 | 99.2% | Reached D-Rank Lv.7 (Creator) with 61 earned skills and 35 autonomous creations. |
 | **Day 5** | D-Rank Lv.8 (Creator) | 65 | 348 | 46 | 12 | 98.1% | Reached D-Rank Lv.8 (Creator) with 65 earned skills and 46 autonomous creations. |
-| **Day 6** | D-Rank Lv.9 (Creator) | 76 | 364 | 74 | 12 | 98.2% | Reached D-Rank Lv.9 (Creator) with 76 earned skills and 74 autonomous creations. |
+| **Day 6** | D-Rank Lv.9 (Master Architect) | 78 | 367 | 74 | 12 | 98.2% | Reached D-Rank Lv.9 (Master Architect) with 78 earned skills and 74 autonomous creations. |
 
 ---
 

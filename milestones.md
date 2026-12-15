@@ -19,9 +19,11 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
 | **Design in FreeCAD** (`craft_cad`) | Adept | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
 | **Compose Music & Sound** (`compose_music`) | Master | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
+| **Self-Design in Blender** (`sculpt_avatar`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
+| **Make Short Videos** (`create_video`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (76 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (78 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|

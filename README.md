@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 22 | 0 | 12 | venture_fog |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 22 | 0 | 12 | sleep_consolidate |
 | **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 54 | 11 | Iterating on code lab |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 1 | 54 | 11 | Verified simulation code: day006_simulation_code_0003.py |
 
@@ -59,10 +59,10 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 6 (20:12) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.9) |
-| **Autonomously Acquired Capabilities** | **76 / 320** (16/36 core + 59/288 masteries) |
-| **Structured Long-Term Memory** | **364** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 6 (20:13) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.9) |
+| **Autonomously Acquired Capabilities** | **78 / 320** (18/36 core + 59/288 masteries) |
+| **Structured Long-Term Memory** | **367** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (3 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **74** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.60% explored (2/12 regions discovered) |
@@ -115,24 +115,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t976_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d6_t943_gear_monument.stl) — Tier 2 (668 triangles)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.60% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.60% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
 
 ### Pebble's Reflection *(mood +0.18)*
 
 > Today I 3D bookshelf glow pops into view.5D book glow pop into the air. - Pushed into fog of war by exploring south-east.
 
+### Skills Unlocked
+
+- **Self-Design in Blender** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
+- **Make Short Videos** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming raindrop cadence; investigated Starlight Observatory (Horizon…
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:13** — Pebble reached Master mastery in sleep consolidate!
+- **20:13** — Pebble learned Make Short Videos (create_video) — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming raindrop cadence; investigated Star
+- **20:13** — Pebble learned Self-Design in Blender (sculpt_avatar) — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
 - **13:58** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-3.51, 22.13)!
 - **13:58** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-3.51, 22.13) became a Trail Waystation!
-- **13:52** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **13:42** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.05ms watertight .glb) at (8.86, 10.45)!
-- **12:45** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
-- **12:13** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **12:06** — [RABBIT HOLE] Pebble stumbled onto 'Washing Machine (album)' (Wikipedia) in his offline encyclopedia!
-- **11:39** — [SKILL MASTERY] Pebble mastered 'A-Star Heuristic Pathfinding' (T4 Software & Algorithms)!
-- **11:15** — Pebble reached Adept mastery in browse reddit!
-- **10:36** — [RABBIT HOLE] Pebble stumbled onto 'Al Aaraaf' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
