@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 22:16 UTC",
+  "updated_at": "2026-12-15 23:17 UTC",
   "current_day": 6,
   "baseline": {
     "day": 1,
@@ -29,38 +29,38 @@
     "day": 6,
     "stage_num": 4,
     "stage_name": "Creator",
-    "level": 8,
+    "level": 9,
     "rank": "D",
-    "skills_done": 70,
+    "skills_done": 76,
     "skills_total": 320,
     "books_done": 1,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 55,
+    "creations_total": 74,
     "towns_found": 2,
-    "fog_pct": 0.54,
+    "fog_pct": 0.6,
     "memory_nodes": 364,
     "learning_cycles": 12,
     "avg_learning_gain_pct": 48.4,
     "retention_stability_pct": 98.22,
     "module_experiences": 287,
-    "highlight": "Reached D-Rank Lv.8 (Creator) with 70 earned skills and 55 autonomous creations.",
+    "highlight": "Reached D-Rank Lv.9 (Creator) with 76 earned skills and 74 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-15 22:16 UTC"
+    "recorded_at": "2026-12-15 23:17 UTC"
   },
   "summary": {
     "world_day": 6,
     "stage_name": "Creator",
-    "level": 8,
+    "level": 9,
     "rank": "D",
-    "skills_done": 70,
+    "skills_done": 76,
     "skills_total": 320,
     "books_done": 1,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 55,
+    "creations_total": 74,
     "memory_nodes": 364,
     "learning_cycles": 12,
     "avg_learning_gain_pct": 48.4,
@@ -193,25 +193,25 @@
       "day": 6,
       "stage_num": 4,
       "stage_name": "Creator",
-      "level": 8,
+      "level": 9,
       "rank": "D",
-      "skills_done": 70,
+      "skills_done": 76,
       "skills_total": 320,
       "books_done": 1,
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 55,
+      "creations_total": 74,
       "towns_found": 2,
-      "fog_pct": 0.54,
+      "fog_pct": 0.6,
       "memory_nodes": 364,
       "learning_cycles": 12,
       "avg_learning_gain_pct": 48.4,
       "retention_stability_pct": 98.22,
       "module_experiences": 287,
-      "highlight": "Reached D-Rank Lv.8 (Creator) with 70 earned skills and 55 autonomous creations.",
+      "highlight": "Reached D-Rank Lv.9 (Creator) with 76 earned skills and 74 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-15 22:16 UTC"
+      "recorded_at": "2026-12-15 23:17 UTC"
     }
   ],
   "cycles": [
@@ -298,7 +298,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 1,
+        "activations": 0,
         "active": false
       },
       {
@@ -320,7 +320,7 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 2,
+        "activations": 0,
         "active": false
       },
       {
@@ -331,7 +331,7 @@
         "experiences": 23,
         "last_day": 5,
         "recall_gain_pct": 85.6,
-        "activations": 2,
+        "activations": 0,
         "active": false
       },
       {
@@ -342,15 +342,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 2,
+        "activations": 0,
         "active": false
       }
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 1332,
-    "engaged_routes": 156,
-    "base_mind_routes": 1176,
+    "total_routes": 0,
+    "engaged_routes": 0,
+    "base_mind_routes": 0,
     "committed_sleeps": 12
   }
 }

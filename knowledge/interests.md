@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `████░░░░░░` (19.1) | 37.7% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (12.9) | 25.5% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 11.9% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (4.3) | 8.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.4) | 6.6% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.2) | 6.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.6) | 1.2% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 32.5% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (16.0) | 29.5% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (6.6) | 12.1% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.3) | 9.8% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 7.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.2) | 4.1% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.1) | 3.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.4m away) to read
-- **Day 5 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 5 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 5 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 5 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (12.98ms)
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
-- **Day 5 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_rule110.py on the studio CRT
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.2m away) to read
-- **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 5 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 5 — Sanctuary Stained Glass** *(paint_wall · Visual Art & Pattern)* — painting Tier 2 PNG artwork 'Sanctuary Stained Glass' (v2) on the Gallery Wall
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
+- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 6 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
+- **Day 6 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 6 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (2.05ms)
+- **Day 6 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.0m away) to read
+- **Day 6 — r/leopardgeckos: One of my all time favorite babies i produced** *(reddit_curated · Biology & Living Worlds)* — One of my all time favorite babies i produced
+- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read

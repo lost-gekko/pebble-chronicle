@@ -30,26 +30,26 @@ Across successive observation days and offline consolidation cycles, we measure 
 
 ---
 
-## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 5)
+## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 6)
 
 Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip** (Songbird), and **Moss** (Pond Frog) — start from the **exact same foundation baseline** with distinct behavioral priors and live independently in the same persistent 3D environment. Every **5 observation days** (`Day 1, 5, 10, 15, ...`), all three instances and the untouched **Frozen Control** are evaluated on the exact same 15 executable real-world tasks (unit-tested Python coding, bug repair, strict JSON extraction, quantitative logic, and lived identity synthesis).
 
 ![Multi-Instance Structured Real-World Benchmark Comparison](assets/cohort_comparison.png)
 
-| Experimental Arm (Day 5) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
+| Experimental Arm (Day 6) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **Frozen Control** | 0.0% | 66.7% | 16.7% | 33.3% | 50.0% | **29.2%** | **33.3%** |
-| **Pebble (Gecko)** | 0.0% | 0.0% | 33.3% | 0.0% | 100.0% | **8.3%** | **26.7%** |
-| **Pip (Bird)** | 0.0% | 0.0% | 50.0% | 0.0% | 50.0% | **12.5%** | **20.0%** |
-| **Moss (Frog)** | 0.0% | 66.7% | 50.0% | 33.3% | 66.7% | **37.5%** | **43.3%** |
+| **Frozen Control** | 66.7% | 33.3% | 16.7% | 33.3% | 33.3% | **37.5%** | **36.7%** |
+| **Pebble (Gecko)** | 66.7% | 66.7% | 16.7% | 33.3% | 50.0% | **45.8%** | **46.7%** |
+| **Pip (Bird)** | 66.7% | 66.7% | 16.7% | 33.3% | 33.3% | **45.8%** | **43.3%** |
+| **Moss (Frog)** | 66.7% | 33.3% | 16.7% | 33.3% | 33.3% | **37.5%** | **36.7%** |
 
 ### How Each Instance Is Diverging Over Time
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 19 | 0 | 12 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 48 | 11 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 48 | 11 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 22 | 0 | 12 | venture_fog |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 54 | 11 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 1 | 54 | 11 | Verified simulation code: day006_simulation_code_0003.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 6 (00:02) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
-| **Autonomously Acquired Capabilities** | **70 / 320** (16/36 core + 53/288 masteries) |
+| **Observation Timeline** | Day 6 (20:12) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.9) |
+| **Autonomously Acquired Capabilities** | **76 / 320** (16/36 core + 59/288 masteries) |
 | **Structured Long-Term Memory** | **364** memory nodes · **48** concepts · **10** resolved inquiries |
-| **Reference Texts Studied** | 1/167 completed (2 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **55** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.54% explored (2/12 regions discovered) |
+| **Reference Texts Studied** | 1/167 completed (3 chapters studied) |
+| **Autonomous Multi-Modal Artifacts** | **74** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.60% explored (2/12 regions discovered) |
 | **Verified Consolidation Cycles** | **12** cycles (avg **98.2%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 22:16 UTC |
+| **Last Telemetry Sync** | 2026-12-15 23:17 UTC |
 
 ---
 
@@ -110,21 +110,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-![Latest Autonomous Artwork](creations/art/d5_t846_stained_lantern.png)
+![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d5_t860_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d5_t832_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Parametric Truss Footbridge](creations/cad/d4_t591_truss_footbridge.stl) — Tier 3 (412 triangles)
+- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t976_twin_cairn.stl) — Tier 1 (934 triangles)
+- **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d6_t943_gear_monument.stl) — Tier 2 (668 triangles)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
+> **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.60% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
 
-### Inside Pebble's Mind (Live Chain of Thought)
+### Pebble's Reflection *(mood +0.18)*
 
-- **00:00 (`sleep_consolidate`)** — *At studio hut (rain) · top drive: rest 37%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `inspect_workspace` 19%, `venture_fog` 17%, `write_note` 14%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+> Today I 3D bookshelf glow pops into view.5D book glow pop into the air. - Pushed into fog of war by exploring south-east.
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **13:58** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-3.51, 22.13)!
+- **13:58** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-3.51, 22.13) became a Trail Waystation!
+- **13:52** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **13:42** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.05ms watertight .glb) at (8.86, 10.45)!
+- **12:45** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
+- **12:13** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **12:06** — [RABBIT HOLE] Pebble stumbled onto 'Washing Machine (album)' (Wikipedia) in his offline encyclopedia!
+- **11:39** — [SKILL MASTERY] Pebble mastered 'A-Star Heuristic Pathfinding' (T4 Software & Algorithms)!
+- **11:15** — Pebble reached Adept mastery in browse reddit!
+- **10:36** — [RABBIT HOLE] Pebble stumbled onto 'Al Aaraaf' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

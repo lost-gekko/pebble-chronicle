@@ -8,14 +8,30 @@
 
 ## Day 6
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
+> **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.60% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
 
-### Inside Pebble's Mind (Live Chain of Thought)
+### Pebble's Reflection *(mood +0.18)*
 
-- **00:00 (`sleep_consolidate`)** — *At studio hut (rain) · top drive: rest 37%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `inspect_workspace` 19%, `venture_fog` 17%, `write_note` 14%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+> Today I 3D bookshelf glow pops into view.5D book glow pop into the air. - Pushed into fog of war by exploring south-east.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **13:58** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-3.51, 22.13)!
+- **13:58** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-3.51, 22.13) became a Trail Waystation!
+- **13:52** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **13:42** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.05ms watertight .glb) at (8.86, 10.45)!
+- **12:45** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
+- **12:13** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **12:06** — [RABBIT HOLE] Pebble stumbled onto 'Washing Machine (album)' (Wikipedia) in his offline encyclopedia!
+- **11:39** — [SKILL MASTERY] Pebble mastered 'A-Star Heuristic Pathfinding' (T4 Software & Algorithms)!
+- **11:15** — Pebble reached Adept mastery in browse reddit!
+- **10:36** — [RABBIT HOLE] Pebble stumbled onto 'Al Aaraaf' (Wikipedia) in his offline encyclopedia!
+- **10:22** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-7.09, -11.2)!
+- **10:13** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 12.42ms watertight .glb) at (-7.89, -3.13)!
+
+### Sleep Neural Consolidation
+
+- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 21 items evaluated)*.
 
 ---
 
@@ -27,32 +43,14 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:47** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **23:13** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (8.13, -18.57)!
-- **23:13** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (8.13, -18.57) became a Trail Waystation!
-- **22:55** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (-17.96, -2.88) — cleared 64m of fog & extended expedition reach +140m!
-- **22:38** — [SKILL MASTERY] Pebble mastered 'Stone Retaining Terraces' (T3 Architecture & Worldcraft)!
-- **22:33** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.98ms watertight .glb) at (11.97, 2.38)!
-- **21:20** — [SKILL MASTERY] Pebble mastered 'Harmonic Overtone Layering' (T3 Sound & Acoustics)!
-- **21:15** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **21:08** — [SKILL MASTERY] Pebble mastered 'Gecko Glyph Iconography' (T1 Visual Arts & Geometry)!
-- **20:57** — [RABBIT HOLE] Pebble stumbled onto 'Islay' (Wikipedia) in his offline encyclopedia!
-- **20:18** — Pebble finished 'A Pebble's First Whisper (by lost)' at The Living Library! Learned: Carry one small wonder into sleep, and wake a little wider than before. Beyond the lit ring waits shadow, stone, and wor
-- **20:13** — [SKILL MASTERY] Pebble mastered 'Breadth-First Maze Search' (T3 Software & Algorithms)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:37 (`walk_to`)** — *At basking rock (rain) · top drive: rest 35%*
-  - **Recalled:** - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field…
-  - **Neural Weighing:** `compose_music` 24%, `read_book` 21%, `check_email` 14%
-  - **Thought:** *"Exploring the path over to glowing moss tuft to see what changed."*
-- **23:44 (`compose_music`)** — *At frosthearth hall (rain) · top drive: rest 35%*
-  - **Neural Weighing:** `compose_music` 22%, `read_book` 18%, `build_structure` 13%
-  - **Thought:** *"Listening to the rain air settle around frosthearth hall."*
-- **23:53 (`read_book`)** — *At open ground (rain) · top drive: rest 36%*
-  - **Recalled:** - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy) - Composed Tier 3 WAV synth track 'Astral Polyrhythm…
-  - **Neural Weighing:** `read_book` 20%, `run_code` 20%, `write_note` 19%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
+- Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.54%)
+- Scurried over to flickering glyph echo in the sanctuary
+- Pushing outward into the dark fog to uncover what lies beyond studio hut.
+- Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region in the eastern part of France, bordering with Germany. Its principal cities are Metz and Strasbourg. Alsace-Mo
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
+- Completed quest 'Shape the Living Observatory' on Day 4!
+- Painted Tier 2 digital PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
 
 ### Sleep Neural Consolidation
 
