@@ -1,13 +1,13 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 0 / 167
-- **Total Chapters Studied:** 1
+- **Books Completed:** 1 / 167
+- **Total Chapters Studied:** 2
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
 
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
-| **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 1/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
+| **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Completed | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
 | **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 0/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
@@ -15,6 +15,7 @@
 | **[📖 Boolean Craft: Fusing, Carving & Hollowing Solids](books/bk_cad_booleans.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: fabricated a first real 3D model in FreeCAD |
 | **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
+| **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Ch. 0/2 | Earned on Day 5: painted 2 real artworks on the Gallery Wall |
 | **[📖 The Coder's Workbench: Simulations, Pathfinding & Tiny Minds (by lost)](books/bk_python_craft.md)** | Code & Science | Ch. 0/2 | Earned on Day 3: ran 2 passing Python labs inside the isolated VM |
 | **[📖 Waves & Chimes: Composing Music in Code (by lost)](books/bk_sound_synthesis.md)** | Art & Color | Ch. 0/2 | Earned on Day 3: ran a Python script and found a voice for sound & music |
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 2: investigated the Glass Studio Terminal twice |

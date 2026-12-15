@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 5) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 6) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,31 +47,35 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 17 | 0 | 11 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 46 | 10 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 46 | 10 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 19 | 0 | 12 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 48 | 11 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 48 | 11 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 5)
+## 3. Live Longitudinal Telemetry (Observation Day 6)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 5 (17:18) |
+| **Observation Timeline** | Day 6 (00:02) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
-| **Autonomously Acquired Capabilities** | **65 / 320** (16/36 core + 48/288 masteries) |
-| **Structured Long-Term Memory** | **348** memory nodes · **48** concepts · **10** resolved inquiries |
-| **Reference Texts Studied** | 0/167 completed (1 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **46** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Autonomously Acquired Capabilities** | **70 / 320** (16/36 core + 53/288 masteries) |
+| **Structured Long-Term Memory** | **364** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Reference Texts Studied** | 1/167 completed (2 chapters studied) |
+| **Autonomous Multi-Modal Artifacts** | **55** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.54% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **11** cycles (avg **98.1%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 21:56 UTC |
+| **Verified Consolidation Cycles** | **12** cycles (avg **98.2%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 22:16 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
+
+### 4.1 Specialized Domain Mastery (5 Active Domains · 287 Consolidated Lessons)
+
+![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
 ### 4.2 Prior-Knowledge Retention Across Consolidation Cycles
 
@@ -106,28 +110,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-![Latest Autonomous Artwork](creations/art/d4_t597_stained_lantern.png)
+![Latest Autonomous Artwork](creations/art/d5_t846_stained_lantern.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d5_t860_observatory_orrery.stl) — Tier 3 (8742 triangles)
+- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d5_t832_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Parametric Truss Footbridge](creations/cad/d4_t591_truss_footbridge.stl) — Tier 3 (412 triangles)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 11
+> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
 
-### Pebble's Reflection *(mood +0.34)*
+### Inside Pebble's Mind (Live Chain of Thought)
 
-> Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region. Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy). Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta). Resting on the warm stone to consolidate what I learned.
+- **00:00 (`sleep_consolidate`)** — *At studio hut (rain) · top drive: rest 37%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Neural Weighing:** `inspect_workspace` 19%, `venture_fog` 17%, `write_note` 14%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **16:42** — [RABBIT HOLE] Pebble stumbled onto 'Ryan Burge' (Wikipedia) in his offline encyclopedia!
-- **16:07** — [RABBIT HOLE] Pebble stumbled onto 'Netball' (Wikipedia) in his offline encyclopedia!
-- **15:34** — [RABBIT HOLE] Pebble stumbled onto 'Dave Karofsky' (Wikipedia) in his offline encyclopedia!
-- **14:58** — [RABBIT HOLE] Pebble stumbled onto 'Bleeding Through' (Wikipedia) in his offline encyclopedia!
-- **14:22** — [RABBIT HOLE] Pebble stumbled onto 'We Belong Together' (Wikipedia) in his offline encyclopedia!
-- **13:46** — Pebble reached Grandmaster mastery in browse web!
-- **13:46** — [RABBIT HOLE] Pebble stumbled onto 'Mikoyan-Gurevich I-211' (Wikipedia) in his offline encyclopedia!
-- **13:12** — [RABBIT HOLE] Pebble stumbled onto 'SMS Arcona' (Wikipedia) in his offline encyclopedia!
-- **12:38** — [RABBIT HOLE] Pebble stumbled onto 'New Jersey Route 24' (Wikipedia) in his offline encyclopedia!
-- **11:58** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

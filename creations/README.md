@@ -1,18 +1,23 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (17 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (20 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 2 (1 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (17 passing Python labs)
-- **Music Synth Studio:** Tier 3 (11 WAV tracks)
+- **Digital Paint Studio:** Tier 2 (2 Pillow PNG artworks)
+- **Coding Academy:** Tier 3 (19 passing Python labs)
+- **Music Synth Studio:** Tier 3 (14 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
+
+### `d5_t846_stained_lantern.png`
+![d5_t846_stained_lantern.png](art/d5_t846_stained_lantern.png)
 
 ### `d4_t597_stained_lantern.png`
 ![d4_t597_stained_lantern.png](art/d4_t597_stained_lantern.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 
+- [d5_t860_observatory_orrery.stl](cad/d5_t860_observatory_orrery.stl) (3D STL)
+- [d5_t832_twin_cairn.stl](cad/d5_t832_twin_cairn.stl) (3D STL)
 - [d4_t591_truss_footbridge.stl](cad/d4_t591_truss_footbridge.stl) (3D STL)
 - [d4_t565_stepped_pedestal.stl](cad/d4_t565_stepped_pedestal.stl) (3D STL)
 - [d4_t544_twin_cairn.stl](cad/d4_t544_twin_cairn.stl) (3D STL)
@@ -43,6 +48,7 @@
 - [pebble_exp_3_422.py](code/pebble_exp_3_422.py)
 - [pebble_exp_4_560.py](code/pebble_exp_4_560.py)
 - [pebble_exp_4_602.py](code/pebble_exp_4_602.py)
+- [pebble_exp_5_838.py](code/pebble_exp_5_838.py)
 - [pebble_exp_8_1064.py](code/pebble_exp_8_1064.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
 - [pebble_exp_9_1184.py](code/pebble_exp_9_1184.py)
@@ -50,6 +56,9 @@
 
 ## Synthesized Music Tracks (WAV)
 
+- [d5_t864_astral_polyrhythm.wav](music/d5_t864_astral_polyrhythm.wav)
+- [d5_t847_pentatonic_chimes.wav](music/d5_t847_pentatonic_chimes.wav)
+- [d5_t833_lofi_sanctuary_loop.wav](music/d5_t833_lofi_sanctuary_loop.wav)
 - [d4_t609_lofi_sanctuary_loop.wav](music/d4_t609_lofi_sanctuary_loop.wav)
 - [d4_t593_lofi_sanctuary_loop.wav](music/d4_t593_lofi_sanctuary_loop.wav)
 - [d4_t571_pentatonic_chimes.wav](music/d4_t571_pentatonic_chimes.wav)
@@ -57,6 +66,3 @@
 - [d4_t534_astral_polyrhythm.wav](music/d4_t534_astral_polyrhythm.wav)
 - [d4_t522_horizon_arpeggio.wav](music/d4_t522_horizon_arpeggio.wav)
 - [d4_t502_raindrop_kalimba.wav](music/d4_t502_raindrop_kalimba.wav)
-- [d4_t475_basking_pad.wav](music/d4_t475_basking_pad.wav)
-- [d4_t459_pentatonic_chimes.wav](music/d4_t459_pentatonic_chimes.wav)
-- [d4_t446_raindrop_kalimba.wav](music/d4_t446_raindrop_kalimba.wav)

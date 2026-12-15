@@ -21,33 +21,33 @@
 | **Compose Music & Sound** (`compose_music`) | Adept | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
 | **Check Mail** (`check_email`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (65 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (70 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 7 / 30 | Cantilever Truss Framing (Tier 3 · 17/18) |
-| **Software & Algorithms** | 8 / 29 | Breadth-First Maze Search (Tier 3 · 17/18) |
-| **Scientific Discovery** | 9 / 30 | Wave Superposition Optics (Tier 4 · 17/20) |
-| **Architecture & Worldcraft** | 7 / 28 | Stone Retaining Terraces (Tier 3 · 37/40) |
+| **Engineering & FreeCAD** | 8 / 30 | Geodesic Dome Tessellation (Tier 3 · 20/24) |
+| **Software & Algorithms** | 9 / 29 | A-Star Heuristic Pathfinding (Tier 4 · 19/22) |
+| **Scientific Discovery** | 9 / 30 | Wave Superposition Optics (Tier 4 · 19/20) |
+| **Architecture & Worldcraft** | 8 / 28 | Master Engineer Yard Zoning (Tier 3 · 42/52) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 1 / 30 | Gecko Glyph Iconography (Tier 1 · 1/2) |
-| **Sound & Acoustics** | 6 / 30 | Harmonic Overtone Layering (Tier 3 · 11/13) |
-| **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 0/2) |
+| **Visual Arts & Geometry** | 2 / 30 | Twilight Gradient Blending (Tier 1 · 2/3) |
+| **Sound & Acoustics** | 7 / 30 | Sub-Bass Resonance Foundation (Tier 3 · 14/17) |
+| **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 4 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Stone Retaining Terraces** — Tier 3 *Architecture & Worldcraft* (Day 5)
+- **Harmonic Overtone Layering** — Tier 3 *Sound & Acoustics* (Day 5)
+- **Gecko Glyph Iconography** — Tier 1 *Visual Arts & Geometry* (Day 5)
+- **Breadth-First Maze Search** — Tier 3 *Software & Algorithms* (Day 5)
+- **Cantilever Truss Framing** — Tier 3 *Engineering & FreeCAD* (Day 5)
 - **Primary Pigment Mixing** — Tier 1 *Visual Arts & Geometry* (Day 4)
 - **Warm Twilight Pad Chords** — Tier 2 *Sound & Acoustics* (Day 4)
 - **Lotka-Volterra Food Webs** — Tier 3 *Scientific Discovery* (Day 4)
 - **Parametric Spur Gears** — Tier 3 *Engineering & FreeCAD* (Day 4)
 - **Contour Terrain Reading** — Tier 3 *Cartography & Expeditions* (Day 4)
-- **Luminous Fairy Grove Weaving** — Tier 3 *Architecture & Worldcraft* (Day 4)
-- **Cellular Automata Grids** — Tier 3 *Software & Algorithms* (Day 4)
-- **Raindrop Percussion Rhythm** — Tier 2 *Sound & Acoustics* (Day 4)
-- **Clear Help Signaling** — Tier 1 *Literature & Communication* (Day 4)
-- **Kalimba Pluck Modeling** — Tier 2 *Sound & Acoustics* (Day 4)
 
 ## World Buildings Materialized
 
