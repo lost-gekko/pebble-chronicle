@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 0 | poke_nearby |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 1 | 0 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 1 | 0 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 1 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 2 | 0 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 2 | 0 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,25 +59,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (10:10) |
-| **Developmental Phase** | Phase 1 — **Curious Juvenile** (Lv.1) |
-| **Autonomously Acquired Capabilities** | **2 / 320** (1/36 core + 0/288 masteries) |
-| **Structured Long-Term Memory** | **7** memory nodes · **3** concepts · **0** resolved inquiries |
+| **Observation Timeline** | Day 1 (12:41) |
+| **Developmental Phase** | Phase 1 — **Curious Juvenile** (Lv.2) |
+| **Autonomously Acquired Capabilities** | **5 / 320** (3/36 core + 1/288 masteries) |
+| **Structured Long-Term Memory** | **17** memory nodes · **7** concepts · **0** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.03% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **0** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 16:51 UTC |
+| **Spatial Environment Mapped** | 0.05% explored (1/12 regions discovered) |
+| **Verified Consolidation Cycles** | **1** cycles (avg **95.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 16:58 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
+### 4.1 Specialized Domain Mastery (1 Active Domains · 12 Consolidated Lessons)
+
+![Specialized Domain Mastery](assets/skill_modules_growth.png)
+
 ### 4.2 Prior-Knowledge Retention Across Consolidation Cycles
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (7 Nodes)
+### 4.3 Structured 3D Knowledge Topology (17 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -106,24 +110,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.1 E-Rank** (Wandering Hatchling) · **Map:** 0.03% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.2 E-Rank** (Wandering Hatchling) · **Map:** 0.05% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 1
+
+### Pebble's Reflection *(mood +0.56)*
+
+> Scurried over to glowing moss tuft in the sanctuary. Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing. Completed quest 'Map the Sanctuary' on Day 1!. Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
 - **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
+- **Scribble Notes** — Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk to at crystal shrine; walk to at studio hut
+- **Stack & Build 3D** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby at crystal shrine; walk to at crystal shrine
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **10:10** — Pebble learned Brave the Shadow (venture_fog) — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; push
-- **10:03** — Pebble reached Apprentice mastery in poke nearby!
-- **08:01** — [FOLLOWERS] Unlocked 'First Spark' (1 Followers) — Spawns First Follower Beacon Lantern in 3D + +5% XP aura!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **09:46 (`rest_quiet`)** — *At studio hut (clear) · top drive: expression 31%*
-  - **Recalled:** - Followers placed a 3D lantern called 'First Follower Beacon' at (4.7, 10.5).
-  - **Scratchpad:** The shimmer is right in front of me, close.
-  - **Neural Weighing:** `walk_to` 90%, `rest_quiet` 7%, `sleep_consolidate` 3%
+- **12:41** — Pebble learned Stack & Build 3D (build_structure) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby at crystal shrine; walk to a
+- **12:41** — Pebble learned Scribble Notes (write_note) — Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk to at crystal shrine; walk to at stu
+- **12:32** — Pebble reached Apprentice mastery in venture fog!
+- **12:26** — Pebble reached Apprentice mastery in rest quiet!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

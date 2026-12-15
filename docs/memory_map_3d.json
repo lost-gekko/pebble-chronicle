@@ -8,14 +8,14 @@
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 1 \u00b7 7 Memories \u00b7 5 Cognitive Lobes",
+      "subtitle": "Day 1 \u00b7 17 Memories \u00b7 5 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
         0.0,
         0.0
       ],
-      "count": 7
+      "count": 17
     },
     {
       "id": "hub_dom_identity",
@@ -38,14 +38,14 @@
       "domain": "skills",
       "parent_hub": "hub_core",
       "label": "Skills & Mastery",
-      "subtitle": "1 memories",
+      "subtitle": "4 memories",
       "color": "#34d399",
       "coord_3d": [
-        0.5097,
-        0.2327,
-        0.1551
+        0.5132,
+        0.2343,
+        0.1562
       ],
-      "count": 1
+      "count": 4
     },
     {
       "id": "hub_dom_creations",
@@ -68,14 +68,14 @@
       "domain": "world",
       "parent_hub": "hub_core",
       "label": "World & Nature",
-      "subtitle": "2 memories",
+      "subtitle": "9 memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.3713,
-        0.142,
-        -0.426
+        0.3773,
+        0.1443,
+        -0.4328
       ],
-      "count": 2
+      "count": 9
     },
     {
       "id": "hub_dom_bonds",
@@ -93,7 +93,37 @@
       "count": 1
     },
     {
+      "id": "hub_top_skills_0",
+      "kind": "topic",
+      "domain": "skills",
+      "parent_hub": "hub_dom_skills",
+      "label": "Sleep-Crystallized Skills",
+      "subtitle": "3 connected memories",
+      "color": "#34d399",
+      "coord_3d": [
+        0.735,
+        0.3555,
+        0.1451
+      ],
+      "count": 3
+    },
+    {
       "id": "hub_top_world_0",
+      "kind": "topic",
+      "domain": "world",
+      "parent_hub": "hub_dom_world",
+      "label": "Daily Observations",
+      "subtitle": "7 connected memories",
+      "color": "#2dd4bf",
+      "coord_3d": [
+        0.3624,
+        0.2759,
+        -0.7302
+      ],
+      "count": 7
+    },
+    {
+      "id": "hub_top_world_1",
       "kind": "topic",
       "domain": "world",
       "parent_hub": "hub_dom_world",
@@ -101,9 +131,9 @@
       "subtitle": "2 connected memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.4633,
-        0.2271,
-        -0.6458
+        0.7236,
+        0.1393,
+        -0.5155
       ],
       "count": 2
     }
@@ -140,8 +170,20 @@
       "kind": "core_branch"
     },
     {
+      "src": "hub_dom_skills",
+      "dst": "hub_top_skills_0",
+      "domain": "skills",
+      "kind": "topic_branch"
+    },
+    {
       "src": "hub_dom_world",
       "dst": "hub_top_world_0",
+      "domain": "world",
+      "kind": "topic_branch"
+    },
+    {
+      "src": "hub_dom_world",
+      "dst": "hub_top_world_1",
       "domain": "world",
       "kind": "topic_branch"
     }
@@ -164,11 +206,11 @@
         "sunlit"
       ],
       "coord_3d": [
-        0.0294,
-        0.6138,
-        0.097
+        0.0592,
+        0.5124,
+        0.2693
       ],
-      "radius": 0.6221,
+      "radius": 0.5818,
       "degree": 1,
       "parent_hub": "hub_dom_identity"
     },
@@ -189,11 +231,11 @@
         "carry"
       ],
       "coord_3d": [
-        0.0652,
-        0.2423,
-        0.1178
+        0.0567,
+        0.4655,
+        -0.1019
       ],
-      "radius": 0.2772,
+      "radius": 0.4798,
       "degree": 1,
       "parent_hub": "hub_dom_identity"
     },
@@ -231,13 +273,13 @@
         "tuft"
       ],
       "coord_3d": [
-        0.5928,
-        0.3751,
-        -0.6096
+        0.9011,
+        0.2404,
+        -0.5177
       ],
-      "radius": 0.9294,
+      "radius": 0.99,
       "degree": 1,
-      "parent_hub": "hub_top_world_0"
+      "parent_hub": "hub_top_world_1"
     },
     {
       "id": 4,
@@ -256,12 +298,12 @@
         "stretch"
       ],
       "coord_3d": [
-        -0.2804,
-        0.1886,
-        -0.0287
+        -0.0867,
+        0.1985,
+        0.1246
       ],
-      "radius": 0.3391,
-      "degree": 2,
+      "radius": 0.2499,
+      "degree": 4,
       "parent_hub": "hub_dom_creations"
     },
     {
@@ -275,11 +317,11 @@
         "quest"
       ],
       "coord_3d": [
-        0.7466,
-        0.2696,
-        0.226
+        0.439,
+        0.207,
+        0.4426
       ],
-      "radius": 0.8253,
+      "radius": 0.6569,
       "degree": 1,
       "parent_hub": "hub_dom_skills"
     },
@@ -300,34 +342,369 @@
         "visitor"
       ],
       "coord_3d": [
-        0.2379,
-        0.2007,
-        -0.4468
+        0.5053,
+        0.109,
+        -0.2961
       ],
-      "radius": 0.5445,
-      "degree": 2,
+      "radius": 0.5958,
+      "degree": 4,
+      "parent_hub": "hub_top_world_1"
+    },
+    {
+      "id": 7,
+      "domain": "skills",
+      "topic": "Sleep-Crystallized Skills",
+      "tier": "atomic",
+      "text": "Learned new skill during sleep: Brave the Shadow (venture_fog) at Stage 1. Why: Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); w",
+      "terms": [
+        "brave",
+        "shadow",
+        "venture",
+        "walk",
+        "open",
+        "ground",
+        "pushed",
+        "against"
+      ],
+      "coord_3d": [
+        0.4622,
+        0.4983,
+        0.2024
+      ],
+      "radius": 0.7092,
+      "degree": 3,
+      "parent_hub": "hub_top_skills_0"
+    },
+    {
+      "id": 8,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "root",
+      "text": "Scurried over to crystal_shrine in the sanctuary",
+      "terms": [
+        "scurried",
+        "crystal",
+        "shrine"
+      ],
+      "coord_3d": [
+        0.5551,
+        0.4038,
+        -0.5215
+      ],
+      "radius": 0.8621,
+      "degree": 3,
       "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 9,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "root",
+      "text": "Scurried over to studio_hut in the sanctuary",
+      "terms": [
+        "scurried",
+        "studio"
+      ],
+      "coord_3d": [
+        0.1372,
+        0.4081,
+        -0.9111
+      ],
+      "radius": 0.99,
+      "degree": 1,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 10,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "atomic",
+      "text": "Pushed into the Fog of War toward uncharted south wilds (revealed 5 tiles, map 0.03%)",
+      "terms": [
+        "pushed",
+        "toward",
+        "uncharted",
+        "south",
+        "wilds",
+        "revealed",
+        "tiles"
+      ],
+      "coord_3d": [
+        0.5696,
+        0.0622,
+        -0.6747
+      ],
+      "radius": 0.8852,
+      "degree": 3,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 11,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "root",
+      "text": "Scurried over to waygate_plaza in the sanctuary",
+      "terms": [
+        "scurried",
+        "waygate",
+        "plaza"
+      ],
+      "coord_3d": [
+        0.1841,
+        0.4558,
+        -0.5418
+      ],
+      "radius": 0.7316,
+      "degree": 1,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 12,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "subtopic",
+      "text": "Scurried over to flickering glyph echo in the sanctuary",
+      "terms": [
+        "scurried",
+        "flickering",
+        "glyph",
+        "echo"
+      ],
+      "coord_3d": [
+        0.5097,
+        0.3579,
+        -0.8919
+      ],
+      "radius": 0.99,
+      "degree": 1,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 13,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "atomic",
+      "text": "Pushed into the Fog of War toward uncharted north wilds (revealed 9 tiles, map 0.04%)",
+      "terms": [
+        "pushed",
+        "toward",
+        "uncharted",
+        "north",
+        "wilds",
+        "revealed",
+        "tiles"
+      ],
+      "coord_3d": [
+        0.2299,
+        0.0839,
+        -0.5436
+      ],
+      "radius": 0.5962,
+      "degree": 3,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 14,
+      "domain": "world",
+      "topic": "Daily Observations",
+      "tier": "atomic",
+      "text": "Pushed into the Fog of War toward uncharted south-east wilds (revealed 7 tiles, map 0.05%)",
+      "terms": [
+        "pushed",
+        "toward",
+        "uncharted",
+        "south",
+        "east",
+        "wilds",
+        "revealed",
+        "tiles"
+      ],
+      "coord_3d": [
+        0.2847,
+        0.0577,
+        -0.9089
+      ],
+      "radius": 0.9542,
+      "degree": 3,
+      "parent_hub": "hub_top_world_0"
+    },
+    {
+      "id": 15,
+      "domain": "skills",
+      "topic": "Sleep-Crystallized Skills",
+      "tier": "atomic",
+      "text": "Learned new skill during sleep: Scribble Notes (write_note) at Stage 1. Why: Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mention",
+      "terms": [
+        "scribble",
+        "notes",
+        "write",
+        "poke",
+        "nearby",
+        "crystal",
+        "shrine",
+        "investigated"
+      ],
+      "coord_3d": [
+        0.6586,
+        0.4049,
+        -0.1273
+      ],
+      "radius": 0.7835,
+      "degree": 4,
+      "parent_hub": "hub_top_skills_0"
+    },
+    {
+      "id": 16,
+      "domain": "skills",
+      "topic": "Sleep-Crystallized Skills",
+      "tier": "atomic",
+      "text": "Learned new skill during sleep: Stack & Build 3D (build_structure) at Stage 1. Why: Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mention",
+      "terms": [
+        "stack",
+        "build",
+        "structure",
+        "investigated",
+        "open",
+        "ground",
+        "poke",
+        "nearby"
+      ],
+      "coord_3d": [
+        0.4707,
+        0.155,
+        0.0728
+      ],
+      "radius": 0.5008,
+      "degree": 4,
+      "parent_hub": "hub_top_skills_0"
     }
   ],
   "tree_edges": [],
   "hyperedges": [
     {
-      "src": 4,
-      "dst": 6,
-      "weight": 0.592,
+      "src": 10,
+      "dst": 14,
+      "weight": 1.0,
       "terms": [
-        "investigated",
-        "stone"
+        "south",
+        "revealed",
+        "tiles"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 4,
+      "dst": 16,
+      "weight": 1.0,
+      "terms": [
+        "ground",
+        "open",
+        "investigated"
       ],
       "cross_domain": true
+    },
+    {
+      "src": 6,
+      "dst": 15,
+      "weight": 1.0,
+      "terms": [
+        "crystal",
+        "shrine",
+        "investigated"
+      ],
+      "cross_domain": true
+    },
+    {
+      "src": 10,
+      "dst": 13,
+      "weight": 1.0,
+      "terms": [
+        "revealed",
+        "tiles",
+        "toward"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 13,
+      "dst": 14,
+      "weight": 1.0,
+      "terms": [
+        "revealed",
+        "tiles",
+        "toward"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 4,
+      "dst": 7,
+      "weight": 0.807,
+      "terms": [
+        "open",
+        "ground"
+      ],
+      "cross_domain": true
+    },
+    {
+      "src": 8,
+      "dst": 15,
+      "weight": 0.807,
+      "terms": [
+        "crystal",
+        "shrine"
+      ],
+      "cross_domain": true
+    },
+    {
+      "src": 15,
+      "dst": 16,
+      "weight": 0.796,
+      "terms": [
+        "crystal",
+        "nearby",
+        "nearby mentioned",
+        "poke"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 4,
+      "dst": 6,
+      "weight": 0.771,
+      "terms": [
+        "stone",
+        "investigated"
+      ],
+      "cross_domain": true
+    },
+    {
+      "src": 6,
+      "dst": 8,
+      "weight": 0.64,
+      "terms": [
+        "crystal",
+        "shrine"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 7,
+      "dst": 16,
+      "weight": 0.39,
+      "terms": [
+        "open",
+        "ground"
+      ],
+      "cross_domain": false
     }
   ],
   "domains": {
     "identity": 2,
     "bonds": 1,
-    "world": 2,
+    "world": 9,
     "creations": 1,
-    "skills": 1
+    "skills": 4
   },
   "domain_labels": {
     "identity": "Core & Foundations",
@@ -344,19 +721,31 @@
     "bonds": "#f472b6"
   },
   "summary": {
-    "num_nodes": 7,
-    "num_hubs": 7,
-    "num_tree_edges": 13,
-    "num_hyperedges": 1,
+    "num_nodes": 17,
+    "num_hubs": 9,
+    "num_tree_edges": 25,
+    "num_hyperedges": 11,
     "num_domains": 5
   },
   "skill_modules": {
-    "modules": [],
+    "modules": [
+      {
+        "id": "sanctuary_social",
+        "label": "Social & Wonders",
+        "description": "Reflections, questions & community",
+        "color_hex": "#f472b6",
+        "experiences": 12,
+        "last_day": 1,
+        "recall_gain_pct": 97.5,
+        "activations": 0,
+        "active": false
+      }
+    ],
     "active_label": "Base Mind",
-    "total_experiences": 0,
-    "total_routes": 0,
+    "total_experiences": 12,
+    "total_routes": 22,
     "engaged_routes": 0,
-    "base_mind_routes": 0,
-    "committed_sleeps": 0
+    "base_mind_routes": 22,
+    "committed_sleeps": 1
   }
 }
