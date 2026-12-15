@@ -9,37 +9,39 @@
 | **Stack & Build 3D** (`build_structure`) | Master | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
 | **Find Your Voice** (`ask_for_help`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
-| **Tidy & Organize 3D** (`tidy_area`) | Master | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
+| **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Adept | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Master | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push' |
-| **Sculpt in Sculta 3D** (`craft_sculta`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
-| **Design in FreeCAD** (`craft_cad`) | Adept | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
+| **Sculpt in Sculta 3D** (`craft_sculta`) | Master | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
+| **Design in FreeCAD** (`craft_cad`) | Master | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
 | **Compose Music & Sound** (`compose_music`) | Master | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
 | **Self-Design in Blender** (`sculpt_avatar`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
 | **Make Short Videos** (`create_video`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (78 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (80 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 9 / 30 | Spiral Stair Helices (Tier 4 · 29/30) |
-| **Software & Algorithms** | 10 / 29 | Binary Search Optimization (Tier 4 · 22/27) |
+| **Engineering & FreeCAD** | 10 / 30 | Hollow Shell Thin-Walling (Tier 4 · 32/38) |
+| **Software & Algorithms** | 10 / 29 | Binary Search Optimization (Tier 4 · 23/27) |
 | **Scientific Discovery** | 10 / 30 | Thermal Equilibrium Modeling (Tier 4 · 31/32) |
-| **Architecture & Worldcraft** | 9 / 28 | Waterfront Promenade Craft (Tier 4 · 60/66) |
+| **Architecture & Worldcraft** | 9 / 28 | Waterfront Promenade Craft (Tier 4 · 63/66) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 8 / 30 | Arpeggiated Motif Weaving (Tier 3 · 20/22) |
+| **Sound & Acoustics** | 9 / 30 | Stereo Field Spatialization (Tier 4 · 22/28) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 4 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Arpeggiated Motif Weaving** — Tier 3 *Sound & Acoustics* (Day 6)
+- **Spiral Stair Helices** — Tier 4 *Engineering & FreeCAD* (Day 6)
 - **A-Star Heuristic Pathfinding** — Tier 4 *Software & Algorithms* (Day 6)
 - **Master Engineer Yard Zoning** — Tier 3 *Architecture & Worldcraft* (Day 6)
 - **Wave Superposition Optics** — Tier 4 *Scientific Discovery* (Day 6)
@@ -48,8 +50,6 @@
 - **Twilight Gradient Blending** — Tier 1 *Visual Arts & Geometry* (Day 6)
 - **Stone Retaining Terraces** — Tier 3 *Architecture & Worldcraft* (Day 5)
 - **Harmonic Overtone Layering** — Tier 3 *Sound & Acoustics* (Day 5)
-- **Gecko Glyph Iconography** — Tier 1 *Visual Arts & Geometry* (Day 5)
-- **Breadth-First Maze Search** — Tier 3 *Software & Algorithms* (Day 5)
 
 ## World Buildings Materialized
 

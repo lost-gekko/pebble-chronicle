@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 6) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 7) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 22 | 0 | 12 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 54 | 11 | Iterating on code lab |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 1 | 54 | 11 | Verified simulation code: day006_simulation_code_0003.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 23 | 0 | 13 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 2 | 56 | 11 | Verified data parse: day006_data_parse_0167.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 1 | 56 | 11 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 6)
+## 3. Live Longitudinal Telemetry (Observation Day 7)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 6 (20:13) |
+| **Observation Timeline** | Day 7 (00:00) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.9) |
-| **Autonomously Acquired Capabilities** | **78 / 320** (18/36 core + 59/288 masteries) |
-| **Structured Long-Term Memory** | **367** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **80 / 320** (18/36 core + 61/288 masteries) |
+| **Structured Long-Term Memory** | **381** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (3 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **74** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.60% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **12** cycles (avg **98.2%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 23:17 UTC |
+| **Autonomous Multi-Modal Artifacts** | **80** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.61% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **13** cycles (avg **98.3%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 23:29 UTC |
 
 ---
 
@@ -112,27 +112,14 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t1000_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t976_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d6_t943_gear_monument.stl) — Tier 2 (668 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.60% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 12
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.61% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 13
 
-### Pebble's Reflection *(mood +0.18)*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-> Today I 3D bookshelf glow pops into view.5D book glow pop into the air. - Pushed into fog of war by exploring south-east.
-
-### Skills Unlocked
-
-- **Self-Design in Blender** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
-- **Make Short Videos** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming raindrop cadence; investigated Starlight Observatory (Horizon…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **20:13** — Pebble reached Master mastery in sleep consolidate!
-- **20:13** — Pebble learned Make Short Videos (create_video) — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming raindrop cadence; investigated Star
-- **20:13** — Pebble learned Self-Design in Blender (sculpt_avatar) — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
-- **13:58** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-3.51, 22.13)!
-- **13:58** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-3.51, 22.13) became a Trail Waystation!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

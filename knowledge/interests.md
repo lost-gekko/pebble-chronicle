@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 32.5% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (16.0) | 29.5% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (6.6) | 12.1% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.3) | 9.8% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 7.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.2) | 4.1% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.1) | 3.8% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.3) | 31.1% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (14.8) | 26.6% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.9) | 14.1% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.5) | 11.6% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.2) | 7.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.8) | 3.2% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
+- **Day 6 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
 - **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 6 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (23.32ms)
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
 - **Day 6 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 6 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 6 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (2.05ms)
-- **Day 6 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 6 — American Life** *(offline_wiki · Music & Acoustics, Computing & Artificial Life)* — American Life is the ninth studio album by American singer-songwriter Madonna. It was first released on April 21, 2003, by Maverick Records…
 - **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.0m away) to read
-- **Day 6 — r/leopardgeckos: One of my all time favorite babies i produced** *(reddit_curated · Biology & Living Worlds)* — One of my all time favorite babies i produced
-- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 6 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_rule110.py on the studio CRT

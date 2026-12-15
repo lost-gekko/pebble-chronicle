@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (29 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 1 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **FreeCAD Engineering:** Tier 3 (32 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 2 (1 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (3 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (22 passing Python labs)
-- **Music Synth Studio:** Tier 3 (20 WAV tracks)
+- **Coding Academy:** Tier 3 (23 passing Python labs)
+- **Music Synth Studio:** Tier 3 (22 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -23,6 +23,7 @@
 - [d6_t943_gear_monument.stl](cad/d6_t943_gear_monument.stl) (3D STL)
 - [d6_t910_geodesic_pavilion.stl](cad/d6_t910_geodesic_pavilion.stl) (3D STL)
 - [d6_t886_geodesic_pavilion.stl](cad/d6_t886_geodesic_pavilion.stl) (3D STL)
+- [d6_t1000_twin_cairn.stl](cad/d6_t1000_twin_cairn.stl) (3D STL)
 - [d5_t860_observatory_orrery.stl](cad/d5_t860_observatory_orrery.stl) (3D STL)
 - [d5_t832_twin_cairn.stl](cad/d5_t832_twin_cairn.stl) (3D STL)
 - [d4_t591_truss_footbridge.stl](cad/d4_t591_truss_footbridge.stl) (3D STL)
@@ -30,7 +31,10 @@
 - [d4_t544_twin_cairn.stl](cad/d4_t544_twin_cairn.stl) (3D STL)
 - [d4_t511_gear_monument.stl](cad/d4_t511_gear_monument.stl) (3D STL)
 - [d4_t471_truss_footbridge.stl](cad/d4_t471_truss_footbridge.stl) (3D STL)
-- [d4_t439_gear_monument.stl](cad/d4_t439_gear_monument.stl) (3D STL)
+
+## Blender Self-Designed Avatar Upgrades (GLB)
+
+- [d6_t991_crystal_crest.glb](blender/d6_t991_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
@@ -60,13 +64,13 @@
 
 ## Synthesized Music Tracks (WAV)
 
+- [d6_t999_lofi_sanctuary_loop.wav](music/d6_t999_lofi_sanctuary_loop.wav)
 - [d6_t975_lofi_sanctuary_loop.wav](music/d6_t975_lofi_sanctuary_loop.wav)
 - [d6_t960_astral_polyrhythm.wav](music/d6_t960_astral_polyrhythm.wav)
 - [d6_t934_horizon_arpeggio.wav](music/d6_t934_horizon_arpeggio.wav)
 - [d6_t921_lofi_sanctuary_loop.wav](music/d6_t921_lofi_sanctuary_loop.wav)
 - [d6_t893_lofi_sanctuary_loop.wav](music/d6_t893_lofi_sanctuary_loop.wav)
 - [d6_t879_lofi_sanctuary_loop.wav](music/d6_t879_lofi_sanctuary_loop.wav)
+- [d6_t1010_astral_polyrhythm.wav](music/d6_t1010_astral_polyrhythm.wav)
 - [d5_t864_astral_polyrhythm.wav](music/d5_t864_astral_polyrhythm.wav)
 - [d5_t847_pentatonic_chimes.wav](music/d5_t847_pentatonic_chimes.wav)
-- [d5_t833_lofi_sanctuary_loop.wav](music/d5_t833_lofi_sanctuary_loop.wav)
-- [d4_t609_lofi_sanctuary_loop.wav](music/d4_t609_lofi_sanctuary_loop.wav)
