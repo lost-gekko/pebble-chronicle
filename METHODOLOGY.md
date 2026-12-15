@@ -1,6 +1,6 @@
 # Experimental Methodology & Evaluation Protocol
 
-> **Active Run Telemetry (Day 2):** Phase 2 (*Tinkerer*) · **2** verified consolidation cycles · **10/320** acquired capabilities · **0/167** reference texts completed · **23** structured concepts
+> **Active Run Telemetry (Day 2):** Phase 3 (*Builder & Explorer*) · **3** verified consolidation cycles · **14/320** acquired capabilities · **0/167** reference texts completed · **45** structured concepts
 
 This document specifies the **experimental environment, measurement methodology, and verification controls** used in this live continual-learning proof-of-concept. In accordance with our disclosure policy, model architecture, internal memory structures, training algorithms, and optimization mechanics are proprietary and intentionally omitted.
 
@@ -34,11 +34,11 @@ Progress is evaluated along four independent empirical axes:
 
 | Capability Dimension | Verification Surface | Current Measurement |
 |---|---|---|
-| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **10 / 320** unlocked |
-| **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **23** concepts · **9** inquiries resolved · **0/167** texts |
+| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **14 / 320** unlocked |
+| **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **45** concepts · **10** inquiries resolved · **0/167** texts |
 | **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T0** · Art **T0** · Code **T0** · Audio **T0** |
-| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **2** verified cycles |
-| **Spatial Environment Discovery** | Autonomous navigation and mapping across a persistent multi-biome 3D testbed. | **1 / 12** regions discovered |
+| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **3** verified cycles |
+| **Spatial Environment Discovery** | Autonomous navigation and mapping across a persistent multi-biome 3D testbed. | **2 / 12** regions discovered |
 
 ---
 
@@ -55,8 +55,9 @@ Progress is evaluated along four independent empirical axes:
 
 | Domain | Scope | Consolidated Lessons | Measured Recall Lift | Latest Update |
 |---|---|---:|---:|---|
-| **World Craft** | 3D structures, architecture & trails | 2 | +98.5% | Day 1 |
-| **Social & Wonders** | Reflections, questions & community | 32 | +93.5% | Day 1 |
+| **Books & Lore** | Library books, encyclopedia & science | 5 | +98.5% | Day 2 |
+| **World Craft** | 3D structures, architecture & trails | 5 | +96.4% | Day 2 |
+| **Social & Wonders** | Reflections, questions & community | 47 | +95.5% | Day 2 |
 
 ---
 

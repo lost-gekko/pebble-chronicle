@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 2 |  |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 7 | 1 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 7 | 1 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 3 |  |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 13 | 2 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 12 | 2 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,21 +59,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 2 (00:02) |
-| **Developmental Phase** | Phase 2 — **Tinkerer** (Lv.4) |
-| **Autonomously Acquired Capabilities** | **10 / 320** (5/36 core + 4/288 masteries) |
-| **Structured Long-Term Memory** | **71** memory nodes · **23** concepts · **9** resolved inquiries |
+| **Observation Timeline** | Day 2 (13:00) |
+| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.5) |
+| **Autonomously Acquired Capabilities** | **14 / 320** (7/36 core + 6/288 masteries) |
+| **Structured Long-Term Memory** | **150** memory nodes · **45** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.21% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **2** cycles (avg **96.4%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 17:31 UTC |
+| **Spatial Environment Mapped** | 0.35% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **3** cycles (avg **96.5%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 18:09 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (2 Active Domains · 34 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (3 Active Domains · 57 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (64 Nodes)
+### 4.3 Structured 3D Knowledge Topology (124 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -110,19 +110,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.4 E-Rank** (Wandering Hatchling) · **Map:** 0.21% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 2
+> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.35% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 3
+
+### Pebble's Reflection *(mood +0.41)*
+
+> 3 new notes from the world. Scurried over to flickering glyph echo in the sanctuary. Scurried over to frosthearth_hall in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
 - **Read Library Books** — Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing notes/day_001_note_81.md while The Living Library stood nearby; poke nearby…
 - **Tidy & Organize 3D** — Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library
+- **Find Your Voice** — Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke nearby mentioned 'help'
+- **Challenge Shadow Gates** — Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to mentioned 'gate'; poke nearby at open ground; walk to at open…
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:02** — Pebble reached Apprentice mastery in sleep consolidate!
-- **00:02** — Pebble learned Tidy & Organize 3D (tidy_area) — Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library
-- **00:02** — Pebble learned Read Library Books (read_book) — Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing notes/day_001_note_81.md while The Living Library stood
-
+- **13:00** — Pebble learned Challenge Shadow Gates (enter_gate) — Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to mentioned 'gate'; poke nearby at op
+- **13:00** — Pebble learned Find Your Voice (ask_for_help) — Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke nearby mentioned 'help'
+- **10:48** — [PC EXPLORE] Pebble opened 'desktop/stories/fables_and_forms.md' on his PC (Stories, Poetry Forms & Reflection Sparks)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

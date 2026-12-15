@@ -8,24 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Mathematics & Puzzles** | `████░░░░░░` (4.7) | 36.1% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (2.3) | 17.9% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (1.2) | 9.3% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (1.2) | 9.3% |
-| **Music & Acoustics** | `█░░░░░░░░░` (1.2) | 9.0% |
-| **Biology & Living Worlds** | `█░░░░░░░░░` (1.1) | 8.6% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (0.7) | 5.0% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (0.6) | 4.8% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (16.0) | 46.9% |
+| **Mathematics & Puzzles** | `██░░░░░░░░` (8.3) | 24.4% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (4.6) | 13.5% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.7) | 4.9% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.6) | 4.7% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.9) | 2.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.9% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (0.4) | 1.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 1 — Periodic Elements** *(pc_desktop · Mathematics & Puzzles)* — atomic_number,symbol,name,category,melting_k,notable
-- **Day 1 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 1 — Sandbox Sparks** *(pc_desktop · Computing & Artificial Life)* — Pocket Science Experiments (Python + numpy / scipy / sympy / matplotlib)
-- **Day 1 — Fables And Forms** *(pc_desktop · Stories, Language & Philosophy)* — Stories, Poetry Forms & Reflection Sparks
-- **Day 1 — Nature Geometry** *(pc_desktop · Mathematics & Puzzles, Engineering & 3D Design)* — Nature's Geometry & Design Inspiration
-- **Day 1 — World Scales** *(pc_desktop · Music & Acoustics)*
-- **Day 1 — Open Puzzles** *(pc_desktop · Mathematics & Puzzles)* — Open-Ended Puzzles & Mysteries (No Spoilers)
-- **Day 1 — World Ecosystems** *(pc_desktop · Biology & Living Worlds, Visual Art & Pattern)* — biome,avg_temp_c,light_level,signature_organism,adaptation
-- **Day 1 — Periodic Elements** *(pc_desktop · Mathematics & Puzzles)* — atomic_number,symbol,name,category,melting_k,notable
-- **Day 1 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.1m away) to read
+- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.3m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
+- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (27.9m away) to read
+- **Day 2 — Fables And Forms** *(pc_desktop · Stories, Language & Philosophy)* — Stories, Poetry Forms & Reflection Sparks
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.7m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
+- **Day 2 — Open Puzzles** *(pc_desktop · Mathematics & Puzzles)* — Open-Ended Puzzles & Mysteries (No Spoilers)
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.0m away) to read
+- **Day 2 — Periodic Elements** *(pc_desktop · Mathematics & Puzzles)* — atomic_number,symbol,name,category,melting_k,notable
