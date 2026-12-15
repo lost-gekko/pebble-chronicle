@@ -4,39 +4,45 @@
 
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
-| **Scribble Notes** (`write_note`) | Apprentice | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
+| **Scribble Notes** (`write_note`) | Adept | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
-| **Stack & Build 3D** (`build_structure`) | Adept | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
+| **Stack & Build 3D** (`build_structure`) | Master | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
-| **Read Library Books** (`read_book`) | Master | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
+| **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
-| **Peek at the Web** (`browse_web`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
+| **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
+| **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
+| **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
 
-## 320-Skill Grand Mastery Atlas (16 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (24 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 11/2) |
-| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 14/16) |
+| **Scientific Discovery** | 5 / 30 | Golden Ratio Growth Patterns (Tier 2 · 11/15) |
+| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 16/22) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 0 / 30 | Primary Pigment Mixing (Tier 1 · 0/1) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 4/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 5/1) |
 
 ### Recently Mastered Specializations
 
+- **Cozy Reading Nook Layout** — Tier 2 *Architecture & Worldcraft* (Day 2)
+- **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 2)
+- **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 2)
+- **Basic Kinematics & Motion** — Tier 2 *Scientific Discovery* (Day 2)
+- **Controlled Hypothesis Framing** — Tier 2 *Scientific Discovery* (Day 2)
+- **Curiosity Observation Logging** — Tier 1 *Scientific Discovery* (Day 2)
 - **Symmetrical Gateway Framing** — Tier 2 *Architecture & Worldcraft* (Day 2)
 - **Sanctuary Perimeter Survey** — Tier 1 *Cartography & Expeditions* (Day 2)
 - **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 1)
 - **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 1)
-- **Stable Cairn Footings** — Tier 1 *Architecture & Worldcraft* (Day 1)
-- **Volumetric Mist Reading** — Tier 1 *Cartography & Expeditions* (Day 1)
 
 ## World Buildings Materialized
 

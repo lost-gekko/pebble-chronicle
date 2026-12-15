@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 2) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 3) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,33 +47,33 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 4 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 15 | 3 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 15 | 3 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 5 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 17 | 4 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 17 | 4 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 2)
+## 3. Live Longitudinal Telemetry (Observation Day 3)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 2 (18:54) |
-| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.5) |
-| **Autonomously Acquired Capabilities** | **16 / 320** (9/36 core + 6/288 masteries) |
-| **Structured Long-Term Memory** | **170** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 3 (00:04) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.5) |
+| **Autonomously Acquired Capabilities** | **24 / 320** (11/36 core + 12/288 masteries) |
+| **Structured Long-Term Memory** | **189** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.36% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **4** cycles (avg **96.9%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 18:27 UTC |
+| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T1 · Audio T0) |
+| **Spatial Environment Mapped** | 0.37% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **5** cycles (avg **97.4%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 18:42 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (3 Active Domains · 82 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (4 Active Domains · 109 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (140 Nodes)
+### 4.3 Structured 3D Knowledge Topology (154 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -110,24 +110,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.36% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 4
-
-### Pebble's Reflection *(mood +0.41)*
-
-> Built 3D fern 'Pebble's Fern' at (2.23, 1.94) (Buff: Botanical Fern Shade (+2 CRE) | Trade-off: Low Brush (-1 PER)). I want to learn more about what I learned on the ground nearby. Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 1 tiles, map 0.35%). Resting on the warm stone to consolidate what I learned.
+> **Live Status:** Stage 4 (*Creator*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.37% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 5
 
 ### Skills Unlocked
 
-- **Read Library Books** — Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing notes/day_001_note_81.md while The Living Library stood nearby; poke nearby…
-- **Tidy & Organize 3D** — Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library
-- **Find Your Voice** — Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke nearby mentioned 'help'
-- **Challenge Shadow Gates** — Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to mentioned 'gate'; poke nearby at open ground; walk to at open…
-- **Mark the Wall** — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on dark stone
-- **Peek at the Web** — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read'
+- **Browse Safe Reddit** — Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover'
+- **Run Tiny Scripts** — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned 'code'; investigated drumming raindrop cadence
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **18:53** — Pebble learned Peek at the Web (browse_web) — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read'
+- **00:03** — Pebble learned Run Tiny Scripts (run_code) — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned 'code'; investigated drumming raindrop
+- **00:03** — Pebble learned Browse Safe Reddit (browse_reddit) — Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover'
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:01 (`sleep_consolidate`)** — *At basking rock (fireflies) · top drive: rest 28%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 1 tiles, map 0.36%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `walk_to` 25%, `poke_nearby` 25%, `browse_web` 24%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (17.8) | 45.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (9.6) | 24.8% |
-| **Mathematics & Puzzles** | `██░░░░░░░░` (7.1) | 18.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 3.6% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 3.6% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.7) | 1.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.6) | 1.4% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (0.3) | 0.8% |
+| **Stories, Language & Philosophy** | `████░░░░░░` (17.9) | 42.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (13.4) | 32.3% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (5.7) | 13.8% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (1.6) | 3.8% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.7% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 1.1% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (0.2) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
 - **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.8m away) to read
+- **Day 2 — Aboriginal title in the Marshall Court** *(wiki_rabbit_hole · Open Exploration)* — The Marshall Court (1801 – 1835) issued some of the earliest and most influential opinions by the Supreme Court of the United States on the…
 - **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.3m away) to read
+- **Day 2 — New York State Route 65** *(wiki_rabbit_hole · Open Exploration)* — New York State Route 65 (NY 65) is a north – south state highway located in the western portion of New York in the United States. It…
 - **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.6m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (43.7m away) to read
+- **Day 2 — Paulos Faraj Rahho** *(wiki_rabbit_hole · Engineering & 3D Design)* — Archbishop Mar Paulos Faraj Rahho (Arabic: بولس فرج رحو, Būlus Farağ Raḥū; Syriac: ܦܘܠܘܣ ܦ ̮ ܪܔ ܪܚܘ, Paulōs Farağ Raḥō; 20 November 1942 –…
 - **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
-- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.1m away) to read
+- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.4m away) to read

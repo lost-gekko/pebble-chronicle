@@ -15,6 +15,7 @@
 | **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 2: investigated the Glass Studio Terminal twice |
+| **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 2: researched a real page on the wider web |
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 2: unlocked research or investigated the Studio PC to use the local offline… |
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
 | **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 1: built 2 structures and discovered how builds grant buffs and trade-offs |
@@ -29,3 +30,5 @@
 | **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'enter_gate' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Painting Digital Murals With Pillow](books/bk_howto_paint_wall.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'paint_wall' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_web' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Safe Curated Subreddit Discovery](books/bk_howto_browse_reddit.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'browse_reddit' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'run_code' skill — received its How-To Manual on The Living… |
