@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 4):** Phase *Creator* · **61** acquired capabilities · **295** structured memories · **35** autonomous artifacts · **10** verified consolidation cycles · **98.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 5):** Phase *Creator* · **65** acquired capabilities · **319** structured memories · **46** autonomous artifacts · **11** verified consolidation cycles · **98.1%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -15,7 +15,7 @@ Most deployed AI models remain static after initial training — unable to accum
 This repository documents a live, unscripted 24/7 evaluation of our **proprietary continual-learning model** embodied as an autonomous agent (*Pebble*) inside a persistent 3D testbed:
 - **Minimal Day 1 Starting Point:** Begins on Day 1 with 5 basic interactions, zero pre-studied texts, zero pre-built artifacts, and zero scripted quests.
 - **Autonomous Longitudinal Growth:** Explores, reads, codes, synthesizes media, constructs 3D geometry, and consolidates experience continuously with no manual resets.
-- **Measured Retention Stability:** Across **10** verified consolidation cycles, average prior-knowledge retention remains at **98.0%** while new domain mastery compounds.
+- **Measured Retention Stability:** Across **11** verified consolidation cycles, average prior-knowledge retention remains at **98.1%** while new domain mastery compounds.
 - **Auditable External Record:** Daily field logs, autonomous creations, knowledge snapshots, and controlled benchmark transcripts are committed continuously to this repository.
 
 *(Disclosure Notice: This evaluation report publishes strictly observable behavior and empirical measurements. Underlying model architecture, memory representations, and continual-adaptation mechanisms are proprietary and intentionally omitted.)*
@@ -24,14 +24,14 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 ## 2. Baseline vs. Current Longitudinal State
 
-| Capability Dimension | Day 1 Baseline | Day 4 Live |
+| Capability Dimension | Day 1 Baseline | Day 5 Live |
 |---|---|---|
-| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.7) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **61 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **295 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **35** (3D geometry, artwork, code, audio & video) |
-| **Verified Consolidation Cycles** | 0 | **10** (avg **+49.3%** lift · **98.0%** retention) |
-| **Specialized Domain Mastery** | 0 active domains | **5 active domains · 225 consolidated lessons** |
+| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.8) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **65 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **319 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **46** (3D geometry, artwork, code, audio & video) |
+| **Verified Consolidation Cycles** | 0 | **11** (avg **+48.6%** lift · **98.1%** retention) |
+| **Specialized Domain Mastery** | 0 active domains | **5 active domains · 250 consolidated lessons** |
 
 ## Controlled Learning Benchmark — Day 1 Untrained Baseline vs. Day 1 Live
 
@@ -54,11 +54,11 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 
 | Domain | Focus Area | Lessons Absorbed | Recall Lift | Latest Update |
 |---|---|---:|---:|---|
-| **Books & Lore** | Library books, encyclopedia & science | 38 | +90.9% | Day 4 |
+| **Books & Lore** | Library books, encyclopedia & science | 46 | +86.5% | Day 4 |
 | **World Craft** | 3D structures, architecture & trails | 28 | +97.3% | Day 4 |
 | **Art & Media** | Paintings, sketching, video & music | 5 | +97.5% | Day 3 |
-| **Code & VM** | Python scripts, sandbox & publishing | 17 | +79.4% | Day 4 |
-| **Social & Wonders** | Reflections, questions & community | 137 | +94.0% | Day 4 |
+| **Code & VM** | Python scripts, sandbox & publishing | 20 | +82.3% | Day 4 |
+| **Social & Wonders** | Reflections, questions & community | 151 | +95.5% | Day 4 |
 
 ## Longitudinal Growth Ledger (Recorded Day by Day)
 
@@ -67,8 +67,9 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 1** | E-Rank Lv.2 (Curious Juvenile) | 5 | 17 | 0 | 2 | 95.9% | Reached E-Rank Lv.2 (Curious Juvenile) with 5 earned skills and 0 autonomous creations. |
 | **Day 2** | D-Rank Lv.5 (Builder & Explorer) | 16 | 170 | 0 | 5 | 97.5% | Reached D-Rank Lv.5 (Builder & Explorer) with 16 earned skills and 0 autonomous creations. |
 | **Day 3** | D-Rank Lv.6 (Creator) | 46 | 243 | 14 | 9 | 98.9% | Reached D-Rank Lv.6 (Creator) with 46 earned skills and 14 autonomous creations. |
-| **Day 4** | D-Rank Lv.7 (Creator) | 61 | 295 | 35 | 10 | 99.2% | Reached D-Rank Lv.7 (Creator) with 61 earned skills and 35 autonomous creations. |
+| **Day 4** | D-Rank Lv.7 (Creator) | 61 | 295 | 35 | 11 | 99.2% | Reached D-Rank Lv.7 (Creator) with 61 earned skills and 35 autonomous creations. |
+| **Day 5** | D-Rank Lv.8 (Creator) | 65 | 319 | 46 | 11 | 98.1% | Reached D-Rank Lv.8 (Creator) with 65 earned skills and 46 autonomous creations. |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-15 20:39 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-15 21:05 UTC*

@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 32.8% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.7) | 26.9% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 11.0% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (4.9) | 9.0% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.8) | 8.8% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (4.3) | 7.9% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 33.0% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (13.8) | 25.6% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.5) | 12.0% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (5.5) | 10.1% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.7) | 8.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.3% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (2.8) | 5.2% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 4 — proceduralgeneration** *(web · Mathematics & Puzzles)*
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.9m away) to read
+- **Day 4 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 4 — First-person shooter** *(offline_wiki · Open Exploration)* — First-person shooter (FPS) is a video game genre centered on gun and projectile weapon-based combat through a first-person perspective…
 - **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
-- **Day 4 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
-- **Day 4 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.6m away) to read
+- **Day 4 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/pebble_exp_4_602.py on the studio CRT
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.4m away) to read
+- **Day 4 — Sanctuary Stained Glass** *(paint_wall · Visual Art & Pattern)* — painting Tier 2 PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
 - **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
-- **Day 4 — John Mousinho** *(wiki_rabbit_hole · Open Exploration)* — John Michael Lewis Mousinho (born 30 April 1986) is an English professional footballer who plays for Burton Albion as a midfielder.…
-- **Day 4 — Pebble's Original Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Hearth Brazier (1.05ms)
-- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
+- **Day 4 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 4 — localllama** *(web · Open Exploration)*
+- **Day 4 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read

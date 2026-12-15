@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 4) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 5) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,33 +47,33 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 14 | 0 | 10 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 31 | 9 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 31 | 9 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 17 | 0 | 11 | compose_music |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 34 | 10 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 34 | 10 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 4)
+## 3. Live Longitudinal Telemetry (Observation Day 5)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 4 (15:37) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.7) |
-| **Autonomously Acquired Capabilities** | **61 / 320** (16/36 core + 44/288 masteries) |
-| **Structured Long-Term Memory** | **295** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 5 (00:03) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
+| **Autonomously Acquired Capabilities** | **65 / 320** (16/36 core + 48/288 masteries) |
+| **Structured Long-Term Memory** | **319** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **35** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.53% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **10** cycles (avg **98.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 20:39 UTC |
+| **Autonomous Multi-Modal Artifacts** | **46** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.54% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **11** cycles (avg **98.1%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 21:05 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (5 Active Domains · 225 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (5 Active Domains · 250 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -110,29 +110,14 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d4_t544_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d4_t511_gear_monument.stl) — Tier 2 (668 triangles)
-- **3D Geometry Artifact:** [Pebble's Parametric Truss Footbridge](creations/cad/d4_t471_truss_footbridge.stl) — Tier 3 (412 triangles)
-- **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d4_t439_gear_monument.stl) — Tier 2 (668 triangles)
+![Latest Autonomous Artwork](creations/art/d4_t597_stained_lantern.png)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.7 D-Rank** (Wandering Hatchling) · **Map:** 0.53% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 10
+- **3D Geometry Artifact:** [Pebble's Parametric Truss Footbridge](creations/cad/d4_t591_truss_footbridge.stl) — Tier 3 (412 triangles)
 
-### Pebble's Reflection *(mood +0.42)*
+> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.54% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 11
 
-> Scurried over to glowing moss tuft in the sanctuary. Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing. Cool mist curls. Ran scripts/pebble_exp_3_422.py in VM -> 1.618033988749895. Resting on the warm stone to consolidate what I learned.
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **14:32** — Pebble reached Apprentice mastery in browse reddit!
-- **14:32** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **14:23** — Pebble reached Adept mastery in compose music!
-- **14:23** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **14:04** — [SKILL MASTERY] Pebble mastered 'Contour Terrain Reading' (T3 Cartography & Expeditions)!
-- **14:01** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (24.96, -6.92)!
-- **14:01** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (24.96, -6.92) became a Trail Waystation!
-- **13:55** — [RABBIT HOLE] Pebble stumbled onto 'John Mousinho' (Wikipedia) in his offline encyclopedia!
-- **13:53** — [SKILL MASTERY] Pebble mastered 'Luminous Fairy Grove Weaving' (T3 Architecture & Worldcraft)!
-- **13:47** — [SCULTA T1] Pebble sculpted 'Pebble's Original Nordic Hearth Brazier' (4 parts, 1.05ms watertight .glb) at (5.42, -10.93)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
