@@ -1,0 +1,262 @@
+{
+  "read_only": true,
+  "layout": "semantic_knowledge_constellation_v2",
+  "updated_day": 1,
+  "hubs": [
+    {
+      "id": "hub_core",
+      "kind": "core",
+      "domain": "identity",
+      "label": "Pebble's Mind",
+      "subtitle": "Day 1 \u00b7 5 Memories \u00b7 4 Cognitive Lobes",
+      "color": "#fef08a",
+      "coord_3d": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "count": 5
+    },
+    {
+      "id": "hub_dom_identity",
+      "kind": "domain",
+      "domain": "identity",
+      "parent_hub": "hub_core",
+      "label": "Core & Foundations",
+      "subtitle": "2 memories",
+      "color": "#fde047",
+      "coord_3d": [
+        0.0266,
+        0.4261,
+        0.1065
+      ],
+      "count": 2
+    },
+    {
+      "id": "hub_dom_creations",
+      "kind": "domain",
+      "domain": "creations",
+      "parent_hub": "hub_core",
+      "label": "Craft & Art",
+      "subtitle": "1 memories",
+      "color": "#c084fc",
+      "coord_3d": [
+        0.5097,
+        0.2327,
+        0.1551
+      ],
+      "count": 1
+    },
+    {
+      "id": "hub_dom_world",
+      "kind": "domain",
+      "domain": "world",
+      "parent_hub": "hub_core",
+      "label": "World & Nature",
+      "subtitle": "1 memories",
+      "color": "#2dd4bf",
+      "coord_3d": [
+        -0.5031,
+        0.2406,
+        0.1641
+      ],
+      "count": 1
+    },
+    {
+      "id": "hub_dom_bonds",
+      "kind": "domain",
+      "domain": "bonds",
+      "parent_hub": "hub_core",
+      "label": "Bonds & Community",
+      "subtitle": "1 memories",
+      "color": "#f472b6",
+      "coord_3d": [
+        0.3705,
+        0.1417,
+        -0.425
+      ],
+      "count": 1
+    }
+  ],
+  "hub_edges": [
+    {
+      "src": "hub_core",
+      "dst": "hub_dom_identity",
+      "domain": "identity",
+      "kind": "core_branch"
+    },
+    {
+      "src": "hub_core",
+      "dst": "hub_dom_creations",
+      "domain": "creations",
+      "kind": "core_branch"
+    },
+    {
+      "src": "hub_core",
+      "dst": "hub_dom_world",
+      "domain": "world",
+      "kind": "core_branch"
+    },
+    {
+      "src": "hub_core",
+      "dst": "hub_dom_bonds",
+      "domain": "bonds",
+      "kind": "core_branch"
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "domain": "identity",
+      "topic": "Origin & First Whisper",
+      "tier": "atomic",
+      "text": "Pebble is a newly hatched gecko in Season 2 waking on warm stone inside a sunlit 3D sanctuary powered by [redacted]Manifold-4B (0 [redacted]).",
+      "terms": [
+        "hatched",
+        "gecko",
+        "season",
+        "waking",
+        "warm",
+        "stone",
+        "inside",
+        "sunlit"
+      ],
+      "coord_3d": [
+        0.1083,
+        0.5951,
+        0.1027
+      ],
+      "radius": 0.6135,
+      "degree": 1,
+      "parent_hub": "hub_dom_identity"
+    },
+    {
+      "id": 1,
+      "domain": "identity",
+      "topic": "Origin & First Whisper",
+      "tier": "atomic",
+      "text": "A Pebble's First Whisper: follow what glints, touch what hums, listen to the water, and carry one small wonder into sleep.",
+      "terms": [
+        "whisper",
+        "follow",
+        "glints",
+        "touch",
+        "hums",
+        "listen",
+        "water",
+        "carry"
+      ],
+      "coord_3d": [
+        -0.0496,
+        0.2544,
+        0.1071
+      ],
+      "radius": 0.2805,
+      "degree": 1,
+      "parent_hub": "hub_dom_identity"
+    },
+    {
+      "id": 2,
+      "domain": "bonds",
+      "topic": "Lost & Community",
+      "tier": "atomic",
+      "text": "Followers placed a 3D lantern called 'First Follower Beacon' at (4.7, 10.5).",
+      "terms": [
+        "followers",
+        "lantern",
+        "follower",
+        "beacon"
+      ],
+      "coord_3d": [
+        0.5762,
+        0.0837,
+        -0.2953
+      ],
+      "radius": 0.6528,
+      "degree": 1,
+      "parent_hub": "hub_dom_bonds"
+    },
+    {
+      "id": 3,
+      "domain": "world",
+      "topic": "Sanctuary & Biomes",
+      "tier": "subtopic",
+      "text": "Scurried over to glowing moss tuft in the sanctuary",
+      "terms": [
+        "scurried",
+        "glowing",
+        "moss",
+        "tuft"
+      ],
+      "coord_3d": [
+        -0.4549,
+        0.2196,
+        0.3571
+      ],
+      "radius": 0.6186,
+      "degree": 1,
+      "parent_hub": "hub_dom_world"
+    },
+    {
+      "id": 4,
+      "domain": "creations",
+      "topic": "Botanical & Stone Builds",
+      "tier": "atomic",
+      "text": "Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing.",
+      "terms": [
+        "investigated",
+        "open",
+        "ground",
+        "cool",
+        "damp",
+        "moss",
+        "stone",
+        "stretch"
+      ],
+      "coord_3d": [
+        0.7105,
+        0.2137,
+        0.3028
+      ],
+      "radius": 0.8014,
+      "degree": 1,
+      "parent_hub": "hub_dom_creations"
+    }
+  ],
+  "tree_edges": [],
+  "hyperedges": [],
+  "domains": {
+    "identity": 2,
+    "bonds": 1,
+    "world": 1,
+    "creations": 1
+  },
+  "domain_labels": {
+    "identity": "Core & Foundations",
+    "creations": "Craft & Art",
+    "world": "World & Nature",
+    "bonds": "Bonds & Community"
+  },
+  "domain_colors": {
+    "identity": "#fde047",
+    "creations": "#c084fc",
+    "world": "#2dd4bf",
+    "bonds": "#f472b6"
+  },
+  "summary": {
+    "num_nodes": 5,
+    "num_hubs": 5,
+    "num_tree_edges": 9,
+    "num_hyperedges": 0,
+    "num_domains": 4
+  },
+  "skill_modules": {
+    "modules": [],
+    "active_label": "Base Mind",
+    "total_experiences": 0,
+    "total_routes": 0,
+    "engaged_routes": 0,
+    "base_mind_routes": 0,
+    "committed_sleeps": 0
+  }
+}

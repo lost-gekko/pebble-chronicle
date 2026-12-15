@@ -1,0 +1,30 @@
+# Pebble's Growth Milestones
+
+## Skills Unlocked (and Why)
+
+| Skill | Mastery | How Pebble Learned It |
+|---|---|---|
+| *(Hatchling — still learning first skills!)* | — | Exploring the Sanctuary Terrace |
+
+## 320-Skill Grand Mastery Atlas (1 / 320 Earned)
+
+| Discipline | Specialized Masteries | Next Target |
+|---|---|---|
+| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
+| **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
+| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 0/2) |
+| **Architecture & Worldcraft** | 0 / 28 | Stable Cairn Footings (Tier 1 · 0/2) |
+| **Cartography & Expeditions** | 0 / 29 | Volumetric Mist Reading (Tier 1 · 1/1) |
+| **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
+| **Visual Arts & Geometry** | 0 / 30 | Primary Pigment Mixing (Tier 1 · 0/1) |
+| **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
+| **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 0/1) |
+
+## World Buildings Materialized
+
+- None yet — Sanctuary Terrace is still brand new.
+
+## Discovered Settlements & Landmarks
+
+- **Sanctuary Terrace** (landmark) — A warm wet-basalt deck under a single glowing lamp — Pebble's birthplace at the center of the continent.

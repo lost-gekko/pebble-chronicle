@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pebble's 3D Knowledge Web · Day 1 (Read-Only)</title>
+<style>
+  :root {
+    --bg: #040711; --panel: rgba(10, 16, 32, 0.92); --border: rgba(148, 163, 184, 0.20);
+    --text: #e2e8f0; --dim: #94a3b8; --accent: #38bdf8; --pink: #f472b6; --emerald: #34d399; --gold: #fde047;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .hdr {
+    position: fixed; top: 0; left: 0; right: 0; height: 54px; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 18px;
+    background: rgba(6, 10, 22, 0.94); border-bottom: 1px solid var(--border); backdrop-filter: blur(10px);
+  }
+  .hdr-l { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; }
+  .badge { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(52, 211, 153, 0.15); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.42); font-weight: 600; }
+  .badge.ro { background: rgba(56, 189, 248, 0.13); color: var(--accent); border-color: rgba(56, 189, 248, 0.38); }
+  .hdr-r { display: flex; gap: 10px; font-size: 12px; }
+  .hdr-r a { color: var(--accent); text-decoration: none; padding: 5px 10px; border: 1px solid var(--border); border-radius: 8px; transition: 0.15s; }
+  .hdr-r a:hover { border-color: var(--accent); background: rgba(56, 189, 248, 0.12); }
+  .stage-wrap { position: fixed; top: 54px; left: 0; right: 344px; bottom: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 48%, #0b1530 0%, #050916 58%, #03050c 100%); }
+  #stage { width: 100%; height: 100%; display: block; cursor: grab; }
+  #stage:active { cursor: grabbing; }
+  .side {
+    position: fixed; top: 54px; right: 0; width: 344px; bottom: 0; z-index: 15;
+    background: var(--panel); border-left: 1px solid var(--border); padding: 13px;
+    display: flex; flex-direction: column; gap: 10px; overflow-y: auto;
+  }
+  .card { background: rgba(14, 22, 42, 0.82); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px; }
+  .card h3 { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); margin-bottom: 7px; display: flex; justify-content: space-between; align-items: center; }
+  input[type=search] {
+    width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+    background: #080f20; color: var(--text); font-size: 13px; outline: none;
+  }
+  input[type=search]:focus { border-color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 11px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--border);
+    background: rgba(12, 20, 38, 0.88); color: var(--text); cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: 0.15s;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip.off { opacity: 0.32; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 6px; }
+  button.btn {
+    font-size: 11px; padding: 5px 9px; border-radius: 7px; border: 1px solid var(--border);
+    background: #0d162c; color: var(--text); cursor: pointer; transition: 0.15s;
+  }
+  button.btn.on { border-color: var(--accent); color: var(--accent); background: rgba(56, 189, 248, 0.14); }
+  .insp-txt { font-size: 13px; line-height: 1.48; color: #f1f5f9; margin-top: 6px; }
+  .meta { font-size: 11px; color: var(--dim); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .links-box { margin-top: 9px; display: flex; flex-direction: column; gap: 5px; max-height: 138px; overflow-y: auto; }
+  .link-pill {
+    font-size: 11.5px; padding: 5px 8px; border-radius: 7px; background: rgba(7, 13, 28, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.16); cursor: pointer; line-height: 1.32;
+  }
+  .link-pill:hover { border-color: var(--pink); background: rgba(244, 114, 182, 0.10); }
+  .link-tag { font-size: 10px; color: var(--pink); font-family: ui-monospace, monospace; display: block; margin-top: 2px; }
+  .list { display: flex; flex-direction: column; gap: 5px; max-height: 195px; overflow-y: auto; }
+  .item {
+    font-size: 12px; padding: 6px 8px; border-radius: 7px; background: rgba(8, 14, 30, 0.86);
+    border: 1px solid transparent; cursor: pointer; line-height: 1.34;
+  }
+  .item:hover, .item.sel { border-color: var(--accent); background: rgba(56, 189, 248, 0.11); }
+  .hint { position: fixed; left: 16px; bottom: 14px; font-size: 11px; color: var(--dim); background: rgba(6, 10, 22, 0.82); padding: 6px 11px; border-radius: 8px; border: 1px solid var(--border); pointer-events: none; }
+  @media (max-width: 860px) {
+    .stage-wrap { right: 0; bottom: 45%; }
+    .side { top: 55%; width: 100%; border-left: none; border-top: 1px solid var(--border); }
+  }
+</style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-l">
+      <span>🦎 Pebble's 3D Knowledge Web · Day 1</span>
+      <span class="badge">Proprietary Continual-Learning Model</span>
+      <span class="badge ro">READ-ONLY SNAPSHOT</span>
+    </div>
+    <div class="hdr-r">
+      <a href="showcase.html" style="border-color:rgba(52,211,153,0.45);color:#34d399">Live Showcase</a>
+      <a href="https://github.com/lost-gekko/pebble-chronicle" target="_blank" rel="noopener">GitHub Chronicle</a>
+      <a href="https://www.twitch.tv/pebbles_the_gekko" target="_blank" rel="noopener">Watch Live on Twitch</a>
+    </div>
+  </header>
+
+  <div class="stage-wrap"><canvas id="stage"></canvas></div>
+  <div class="hint">Drag to orbit · Scroll to zoom · Click any memory or cognitive hub to trace its neural pathways · Click empty space to unfocus</div>
+
+  <aside class="side">
+    <div class="card">
+      <h3><span>Search Knowledge</span><span>5 Memories · 0 Bridges</span></h3>
+      <input id="q" type="search" placeholder="Search books, skills, wonders, builds…" />
+    </div>
+    <div class="card">
+      <h3>View Controls</h3>
+      <div class="btns">
+        <button id="bSpin" class="btn on">Auto-Orbit</button>
+        <button id="bDendrites" class="btn on">Branches</button>
+        <button id="bSynapses" class="btn on">Concept Bridges</button>
+        <button id="bPulses" class="btn on">Neural Pulses</button>
+        <button id="bLabels" class="btn on">Labels</button>
+        <button id="bGrid" class="btn">3D Grid</button>
+        <button id="bReset" class="btn">Reset View</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Cognitive Lobes</h3>
+      <div id="domChips" class="chips"></div>
+    </div>
+    <div class="card" id="modCard" style="display:none">
+      <h3><span>Growing Skill Modules</span><span id="modSummary"></span></h3>
+      <div id="modBars" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+    <div class="card">
+      <h3><span>Selected Knowledge</span><button id="bClear" class="btn" style="padding:2px 7px;font-size:10px;display:none">Unfocus</button></h3>
+      <div id="inspMeta" class="meta">Click any glowing star or hub in 3D…</div>
+      <div id="inspTxt" class="insp-txt">Pebble's memories self-organize from a central Mind Core into specialized Cognitive Lobes, Topic Clusters, and cross-domain Concept Bridges.</div>
+      <div id="inspLinks" class="links-box"></div>
+    </div>
+    <div class="card" style="flex:1; min-height:130px;">
+      <h3>Memory Index</h3>
+      <div id="nodeList" class="list"></div>
+    </div>
+  </aside>
+
+  <script id="manifoldData" type="application/json">{"read_only":true,"layout":"semantic_knowledge_constellation_v2","updated_day":1,"hubs":[{"id":"hub_core","kind":"core","domain":"identity","label":"Pebble's Mind","subtitle":"Day 1 · 5 Memories · 4 Cognitive Lobes","color":"#fef08a","coord_3d":[0.0,0.0,0.0],"count":5},{"id":"hub_dom_identity","kind":"domain","domain":"identity","parent_hub":"hub_core","label":"Core \u0026 Foundations","subtitle":"2 memories","color":"#fde047","coord_3d":[0.0266,0.4261,0.1065],"count":2},{"id":"hub_dom_creations","kind":"domain","domain":"creations","parent_hub":"hub_core","label":"Craft \u0026 Art","subtitle":"1 memories","color":"#c084fc","coord_3d":[0.5097,0.2327,0.1551],"count":1},{"id":"hub_dom_world","kind":"domain","domain":"world","parent_hub":"hub_core","label":"World \u0026 Nature","subtitle":"1 memories","color":"#2dd4bf","coord_3d":[-0.5031,0.2406,0.1641],"count":1},{"id":"hub_dom_bonds","kind":"domain","domain":"bonds","parent_hub":"hub_core","label":"Bonds \u0026 Community","subtitle":"1 memories","color":"#f472b6","coord_3d":[0.3705,0.1417,-0.425],"count":1}],"hub_edges":[{"src":"hub_core","dst":"hub_dom_identity","domain":"identity","kind":"core_branch"},{"src":"hub_core","dst":"hub_dom_creations","domain":"creations","kind":"core_branch"},{"src":"hub_core","dst":"hub_dom_world","domain":"world","kind":"core_branch"},{"src":"hub_core","dst":"hub_dom_bonds","domain":"bonds","kind":"core_branch"}],"nodes":[{"id":0,"domain":"identity","topic":"Origin \u0026 First Whisper","tier":"atomic","text":"Pebble is a newly hatched gecko in Season 2 waking on warm stone inside a sunlit 3D sanctuary powered by [redacted]Manifold-4B (0 [redacted]).","terms":["hatched","gecko","season","waking","warm","stone","inside","sunlit"],"coord_3d":[0.1083,0.5951,0.1027],"radius":0.6135,"degree":1,"parent_hub":"hub_dom_identity"},{"id":1,"domain":"identity","topic":"Origin \u0026 First Whisper","tier":"atomic","text":"A Pebble's First Whisper: follow what glints, touch what hums, listen to the water, and carry one small wonder into sleep.","terms":["whisper","follow","glints","touch","hums","listen","water","carry"],"coord_3d":[-0.0496,0.2544,0.1071],"radius":0.2805,"degree":1,"parent_hub":"hub_dom_identity"},{"id":2,"domain":"bonds","topic":"Lost \u0026 Community","tier":"atomic","text":"Followers placed a 3D lantern called 'First Follower Beacon' at (4.7, 10.5).","terms":["followers","lantern","follower","beacon"],"coord_3d":[0.5762,0.0837,-0.2953],"radius":0.6528,"degree":1,"parent_hub":"hub_dom_bonds"},{"id":3,"domain":"world","topic":"Sanctuary \u0026 Biomes","tier":"subtopic","text":"Scurried over to glowing moss tuft in the sanctuary","terms":["scurried","glowing","moss","tuft"],"coord_3d":[-0.4549,0.2196,0.3571],"radius":0.6186,"degree":1,"parent_hub":"hub_dom_world"},{"id":4,"domain":"creations","topic":"Botanical \u0026 Stone Builds","tier":"atomic","text":"Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing.","terms":["investigated","open","ground","cool","damp","moss","stone","stretch"],"coord_3d":[0.7105,0.2137,0.3028],"radius":0.8014,"degree":1,"parent_hub":"hub_dom_creations"}],"tree_edges":[],"hyperedges":[],"domains":{"identity":2,"bonds":1,"world":1,"creations":1},"domain_labels":{"identity":"Core \u0026 Foundations","creations":"Craft \u0026 Art","world":"World \u0026 Nature","bonds":"Bonds \u0026 Community"},"domain_colors":{"identity":"#fde047","creations":"#c084fc","world":"#2dd4bf","bonds":"#f472b6"},"summary":{"num_nodes":5,"num_hubs":5,"num_tree_edges":9,"num_hyperedges":0,"num_domains":4},"skill_modules":{"modules":[],"active_label":"Base Mind","total_experiences":0,"total_routes":0,"engaged_routes":0,"base_mind_routes":0,"committed_sleeps":0}}</script>
+  <script>
+  (() => {
+    const DATA = JSON.parse(document.getElementById("manifoldData").textContent || "{}");
+    const nodes = DATA.nodes || [];
+    const hubs = DATA.hubs || [];
+    const hubEdges = DATA.hub_edges || [];
+    const hyperEdges = DATA.hyperedges || [];
+    const domColors = DATA.domain_colors || {};
+    const domLabels = DATA.domain_labels || {};
+    const activeDoms = new Set(Object.keys(DATA.domains || {}));
+
+    const hubById = new Map(hubs.map((h) => [h.id, h]));
+    const nodeById = new Map(nodes.map((n) => [n.id, n]));
+
+    // Build adjacency map for instant neural neighborhood tracing
+    const adj = new Map();
+    const addAdj = (u, v, info) => {
+      if (!adj.has(u)) adj.set(u, []);
+      adj.get(u).push({ id: v, ...info });
+    };
+    for (const e of hyperEdges) {
+      const terms = (e.terms || []).join(", ");
+      addAdj(`n:${e.src}`, `n:${e.dst}`, { kind: "synapse", terms, cross: !!e.cross_domain });
+      addAdj(`n:${e.dst}`, `n:${e.src}`, { kind: "synapse", terms, cross: !!e.cross_domain });
+    }
+    for (const nd of nodes) {
+      if (nd.parent_hub) {
+        addAdj(`n:${nd.id}`, `h:${nd.parent_hub}`, { kind: "branch" });
+        addAdj(`h:${nd.parent_hub}`, `n:${nd.id}`, { kind: "branch" });
+      }
+    }
+    for (const he of hubEdges) {
+      addAdj(`h:${he.src}`, `h:${he.dst}`, { kind: "backbone" });
+      addAdj(`h:${he.dst}`, `h:${he.src}`, { kind: "backbone" });
+    }
+
+    const cvs = document.getElementById("stage");
+    const ctx = cvs.getContext("2d");
+    let W = 900, H = 640, dpr = Math.min(2, window.devicePixelRatio || 1);
+    let yaw = 0.48, pitch = 0.24, zoom = 1.02;
+    let targetYaw = null, targetPitch = null;
+    let autoSpin = true, showDendrites = true, showSynapses = true, showPulses = true, showLabels = true, showGrid = false;
+    let dragging = false, movedDrag = false, lx = 0, ly = 0;
+    let selectedKey = null, hoveredKey = null, query = "";
+    let projectedHits = [];
+
+    // Deterministic parallax starfield
+    const stars = Array.from({ length: 110 }, (_, i) => ({
+      x: ((i * 197.3) % 1000) / 1000,
+      y: ((i * 313.7) % 1000) / 1000,
+      r: 0.6 + (i % 3) * 0.45,
+      a: 0.14 + (i % 5) * 0.06,
+      sp: 0.3 + (i % 4) * 0.2,
+    }));
+
+    // Animated synaptic impulse particles
+    const pulses = [];
+    const pulsePool = [
+      ...hubEdges.map((e) => ({ a: `h:${e.src}`, b: `h:${e.dst}`, col: domColors[e.domain] || "#38bdf8", bend: 0.14 })),
+      ...hyperEdges.slice(0, 42).map((e) => ({ a: `n:${e.src}`, b: `n:${e.dst}`, col: e.cross_domain ? "#f472b6" : "#38bdf8", bend: 0.18 })),
+    ];
+    for (let i = 0; i < Math.min(34, pulsePool.length); i++) {
+      const edge = pulsePool[(i * 7) % pulsePool.length];
+      pulses.push({ ...edge, t: (i * 0.17) % 1, speed: 0.0022 + (i % 5) * 0.00055 });
+    }
+
+    function hexRgba(hex, a) {
+      const h = (hex || "#38bdf8").replace("#", "");
+      if (h.length !== 6) return `rgba(56,189,248,${a})`;
+      const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
+      return `rgba(${r},${g},${b},${a})`;
+    }
+
+    function resize() {
+      const wrap = cvs.parentElement;
+      const r = wrap ? wrap.getBoundingClientRect() : cvs.getBoundingClientRect();
+      W = Math.max(300, Math.floor(r.width)); H = Math.max(240, Math.floor(r.height));
+      cvs.width = Math.round(W * dpr); cvs.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener("resize", resize);
+    resize();
+    setTimeout(resize, 60);
+
+    function proj(x, y, z) {
+      const cy = Math.cos(yaw), sy = Math.sin(yaw);
+      const cp = Math.cos(pitch), sp = Math.sin(pitch);
+      const rx = x * cy - z * sy;
+      const rz = x * sy + z * cy;
+      const ry = y * cp - rz * sp;
+      const rz2 = y * sp + rz * cp;
+      const scale = Math.min(W, H) * 0.39 * zoom;
+      const p = 2.85 / Math.max(0.85, 2.85 - rz2);
+      return { x: W * 0.5 + rx * scale * p, y: H * 0.5 + (-ry) * scale * p, z: rz2, p };
+    }
+
+    function matchesNode(nd) {
+      if (!activeDoms.has(nd.domain)) return false;
+      if (!query) return true;
+      return (nd.text + " " + nd.domain + " " + (nd.topic || "") + " " + (domLabels[nd.domain] || "")).toLowerCase().includes(query);
+    }
+
+    function computeFocusSet(focusKey) {
+      if (!focusKey) return null;
+      const s = new Set([focusKey]);
+      const direct = adj.get(focusKey) || [];
+      for (const link of direct) s.add(link.id);
+      // Trace lineage all the way back to Mind Core
+      let cur = focusKey;
+      for (let step = 0; step < 4; step++) {
+        if (cur.startsWith("n:")) {
+          const nd = nodeById.get(Number(cur.slice(2)));
+          if (nd && nd.parent_hub) { cur = `h:${nd.parent_hub}`; s.add(cur); continue; }
+        } else if (cur.startsWith("h:")) {
+          const h = hubById.get(cur.slice(2));
+          if (h && h.parent_hub) { cur = `h:${h.parent_hub}`; s.add(cur); continue; }
+        }
+        break;
+      }
+      // If focusing a domain hub, include its topic hubs + memories
+      if (focusKey.startsWith("h:")) {
+        const h = hubById.get(focusKey.slice(2));
+        if (h && h.kind === "domain") {
+          for (const th of hubs) if (th.parent_hub === h.id) s.add(`h:${th.id}`);
+          for (const nd of nodes) if (nd.domain === h.domain) s.add(`n:${nd.id}`);
+        }
+      }
+      return s;
+    }
+
+    function focusCameraOn(c3) {
+      if (!c3 || (Math.abs(c3[0]) < 1e-4 && Math.abs(c3[2]) < 1e-4)) return;
+      targetYaw = Math.atan2(c3[0], c3[2]);
+      targetPitch = Math.max(-0.9, Math.min(0.9, Math.asin(Math.max(-0.95, Math.min(0.95, c3[1] / (Math.hypot(c3[0], c3[1], c3[2]) || 1)))) * 0.65));
+      autoSpin = false;
+      document.getElementById("bSpin").classList.remove("on");
+    }
+
+    function selectEntity(key, panCamera = false) {
+      selectedKey = key;
+      const meta = document.getElementById("inspMeta");
+      const txt = document.getElementById("inspTxt");
+      const linksBox = document.getElementById("inspLinks");
+      const clearBtn = document.getElementById("bClear");
+      linksBox.innerHTML = "";
+      clearBtn.style.display = key ? "inline-block" : "none";
+
+      if (!key) {
+        meta.textContent = "Click any glowing star or hub in 3D…";
+        txt.textContent = "Pebble's memories self-organize from a central Mind Core into specialized Cognitive Lobes, Topic Clusters, and cross-domain Concept Bridges.";
+        renderList();
+        return;
+      }
+
+      if (key.startsWith("h:")) {
+        const h = hubById.get(key.slice(2));
+        if (!h) return;
+        meta.textContent = `${h.kind.toUpperCase()} HUB · ${domLabels[h.domain] || h.domain} · ${h.count || 0} items`;
+        txt.textContent = `${h.label} — ${h.subtitle || ""}`;
+        if (panCamera) focusCameraOn(h.coord_3d);
+        const childNodes = nodes.filter((nd) => (h.kind === "domain" ? nd.domain === h.domain : h.kind === "topic" ? nd.parent_hub === h.id : true)).slice(0, 10);
+        for (const cn of childNodes) {
+          const pill = document.createElement("div");
+          pill.className = "link-pill";
+          pill.innerHTML = `<span class="dot" style="background:${domColors[cn.domain] || '#38bdf8'};margin-right:6px"></span>${cn.text.slice(0, 82).replace(/</g, "&lt;")}`;
+          pill.onclick = () => selectEntity(`n:${cn.id}`, true);
+          linksBox.appendChild(pill);
+        }
+      } else if (key.startsWith("n:")) {
+        const nd = nodeById.get(Number(key.slice(2)));
+        if (!nd) return;
+        const dLabel = domLabels[nd.domain] || nd.domain;
+        meta.textContent = `${dLabel} · ${nd.topic || "Cluster"} · ${nd.degree || 1} connections`;
+        txt.textContent = nd.text;
+        if (panCamera) focusCameraOn(nd.coord_3d);
+        const neighbors = (adj.get(key) || []).filter((l) => l.id.startsWith("n:"));
+        if (neighbors.length) {
+          for (const nb of neighbors.slice(0, 8)) {
+            const other = nodeById.get(Number(nb.id.slice(2)));
+            if (!other) continue;
+            const pill = document.createElement("div");
+            pill.className = "link-pill";
+            const tag = nb.terms ? `bridge via: ${nb.terms}` : (nb.cross ? "cross-domain synapse" : "related memory");
+            pill.innerHTML = `<span class="dot" style="background:${domColors[other.domain] || '#38bdf8'};margin-right:6px"></span>${other.text.slice(0, 74).replace(/</g, "&lt;")}<span class="link-tag">✦ ${tag}</span>`;
+            pill.onclick = () => selectEntity(`n:${other.id}`, true);
+            linksBox.appendChild(pill);
+          }
+        } else {
+          const siblings = nodes.filter((o) => o.id !== nd.id && o.parent_hub === nd.parent_hub).slice(0, 5);
+          for (const other of siblings) {
+            const pill = document.createElement("div");
+            pill.className = "link-pill";
+            pill.innerHTML = `<span class="dot" style="background:${domColors[other.domain] || '#38bdf8'};margin-right:6px"></span>${other.text.slice(0, 74).replace(/</g, "&lt;")}<span class="link-tag">↳ same cluster: ${(nd.topic || "").replace(/</g, "&lt;")}</span>`;
+            pill.onclick = () => selectEntity(`n:${other.id}`, true);
+            linksBox.appendChild(pill);
+          }
+        }
+      }
+      renderList();
+    }
+
+    function renderChips() {
+      const host = document.getElementById("domChips");
+      host.innerHTML = "";
+      Object.entries(DATA.domains || {}).sort((a, b) => b[1] - a[1]).forEach(([d, cnt]) => {
+        const el = document.createElement("span");
+        el.className = "chip" + (activeDoms.has(d) ? "" : " off");
+        el.innerHTML = `<span class="dot" style="background:${domColors[d] || '#38bdf8'}"></span>${domLabels[d] || d} (${cnt})`;
+        el.onclick = () => {
+          if (activeDoms.has(d)) activeDoms.delete(d); else { activeDoms.add(d); const dh = hubById.get(`hub_dom_${d}`); if (dh) focusCameraOn(dh.coord_3d); }
+          renderChips(); renderList();
+        };
+        host.appendChild(el);
+      });
+
+      const sm = DATA.skill_modules || {};
+      const mods = sm.modules || [];
+      const modCard = document.getElementById("modCard");
+      const modBars = document.getElementById("modBars");
+      const modSum = document.getElementById("modSummary");
+      if (modCard && modBars && mods.length) {
+        modCard.style.display = "block";
+        if (modSum) modSum.textContent = `${sm.committed_sleeps || 0} Evolutions`;
+        const maxExp = Math.max(20, ...mods.map((m) => Number(m.experiences || 0)));
+        modBars.innerHTML = mods.map((m) => {
+          const pct = Math.max(10, Math.min(100, Math.round((Number(m.experiences || 0) / maxExp) * 100)));
+          const col = m.color_hex || "#38bdf8";
+          const act = m.active ? ' <span style="color:#f472b6;font-weight:700">⚡</span>' : "";
+          return `<div style="font-size:11px;display:flex;flex-direction:column;gap:2px;">
+            <div style="display:flex;justify-content:space-between;color:#e2e8f0;">
+              <span><span class="dot" style="background:${col};margin-right:5px"></span>${String(m.label || "").replace(/</g,"&lt;")}${act}</span>
+              <span style="font-family:ui-monospace,monospace;color:#7ae5a8;">${m.experiences || 0} · +${Number(m.recall_gain_pct || 0).toFixed(0)}%</span>
+            </div>
+            <div style="height:5px;border-radius:99px;background:rgba(255,255,255,0.08);overflow:hidden;">
+              <div style="height:100%;width:${pct}%;background:${col};border-radius:99px;"></div>
+            </div>
+          </div>`;
+        }).join("");
+      }
+    }
+
+    function renderList() {
+      const host = document.getElementById("nodeList");
+      host.innerHTML = "";
+      nodes.filter(matchesNode).slice(0, 90).forEach((nd) => {
+        const el = document.createElement("div");
+        el.className = "item" + (`n:${nd.id}` === selectedKey ? " sel" : "");
+        const col = domColors[nd.domain] || "#38bdf8";
+        el.innerHTML = `<span class="dot" style="background:${col};margin-right:6px"></span><b>${nd.topic || nd.domain}</b>: ${nd.text.slice(0, 74).replace(/</g, "&lt;")}`;
+        el.onclick = () => selectEntity(`n:${nd.id}`, true);
+        host.appendChild(el);
+      });
+    }
+
+    document.getElementById("q").addEventListener("input", (e) => {
+      query = String(e.target.value || "").trim().toLowerCase();
+      renderList();
+    });
+    document.getElementById("bSpin").onclick = (e) => { autoSpin = !autoSpin; targetYaw = null; targetPitch = null; e.target.classList.toggle("on", autoSpin); };
+    document.getElementById("bDendrites").onclick = (e) => { showDendrites = !showDendrites; e.target.classList.toggle("on", showDendrites); };
+    document.getElementById("bSynapses").onclick = (e) => { showSynapses = !showSynapses; e.target.classList.toggle("on", showSynapses); };
+    document.getElementById("bPulses").onclick = (e) => { showPulses = !showPulses; e.target.classList.toggle("on", showPulses); };
+    document.getElementById("bLabels").onclick = (e) => { showLabels = !showLabels; e.target.classList.toggle("on", showLabels); };
+    document.getElementById("bGrid").onclick = (e) => { showGrid = !showGrid; e.target.classList.toggle("on", showGrid); };
+    document.getElementById("bClear").onclick = () => selectEntity(null);
+    document.getElementById("bReset").onclick = () => { yaw = 0.48; pitch = 0.24; zoom = 1.02; targetYaw = null; targetPitch = null; selectEntity(null); };
+
+    cvs.addEventListener("pointerdown", (e) => {
+      dragging = true; movedDrag = false; lx = e.clientX; ly = e.clientY;
+      targetYaw = null; targetPitch = null; autoSpin = false;
+      document.getElementById("bSpin").classList.remove("on");
+    });
+    window.addEventListener("pointerup", () => { dragging = false; });
+    window.addEventListener("pointermove", (e) => {
+      if (dragging) {
+        const dx = e.clientX - lx, dy = e.clientY - ly;
+        if (Math.hypot(dx, dy) > 3) movedDrag = true;
+        yaw += dx * 0.0065;
+        pitch = Math.max(-1.35, Math.min(1.35, pitch + dy * 0.0065));
+        lx = e.clientX; ly = e.clientY;
+        return;
+      }
+      const rect = cvs.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      let best = null, bestD = 18;
+      for (const item of projectedHits) {
+        const d = Math.hypot(item.p.x - mx, item.p.y - my);
+        if (d < bestD) { bestD = d; best = item.key; }
+      }
+      hoveredKey = best;
+      cvs.style.cursor = best ? "pointer" : "grab";
+    });
+    cvs.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      zoom = Math.max(0.48, Math.min(2.8, zoom * (e.deltaY > 0 ? 0.92 : 1.08)));
+    }, { passive: false });
+    cvs.addEventListener("click", (e) => {
+      if (movedDrag) return;
+      const rect = cvs.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      let best = null, bestD = 18;
+      for (const item of projectedHits) {
+        const d = Math.hypot(item.p.x - mx, item.p.y - my);
+        if (d < bestD) { bestD = d; best = item.key; }
+      }
+      selectEntity(best, false);
+    });
+
+    function drawCurve(a, b, bend, stroke, width) {
+      const mx = (a.x + b.x) * 0.5, my = (a.y + b.y) * 0.5;
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const cpx = mx - dy * bend, cpy = my + dx * bend;
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.quadraticCurveTo(cpx, cpy, b.x, b.y);
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = width;
+      ctx.stroke();
+      return { cpx, cpy };
+    }
+
+    function drawRing(r, plane, color) {
+      ctx.beginPath();
+      for (let i = 0; i <= 64; i++) {
+        const a = (i / 64) * Math.PI * 2;
+        const pt = plane === 0 ? proj(r * Math.cos(a), 0, r * Math.sin(a)) : proj(r * Math.cos(a), r * Math.sin(a), 0);
+        if (i === 0) ctx.moveTo(pt.x, pt.y); else ctx.lineTo(pt.x, pt.y);
+      }
+      ctx.strokeStyle = color; ctx.lineWidth = 1; ctx.stroke();
+    }
+
+    function frame(ts) {
+      if (autoSpin) yaw += 0.0024;
+      if (targetYaw !== null) {
+        let dYaw = targetYaw - yaw;
+        while (dYaw > Math.PI) dYaw -= Math.PI * 2;
+        while (dYaw < -Math.PI) dYaw += Math.PI * 2;
+        yaw += dYaw * 0.08;
+        if (Math.abs(dYaw) < 0.005) targetYaw = null;
+      }
+      if (targetPitch !== null) {
+        const dP = targetPitch - pitch;
+        pitch += dP * 0.08;
+        if (Math.abs(dP) < 0.005) targetPitch = null;
+      }
+
+      ctx.clearRect(0, 0, W, H);
+
+      // Subtle parallax cosmic starfield
+      for (const s of stars) {
+        const sx = ((s.x * W - yaw * 40 * s.sp) % W + W) % W;
+        const sy = ((s.y * H + pitch * 26 * s.sp) % H + H) % H;
+        ctx.fillStyle = `rgba(186,214,255,${s.a})`;
+        ctx.beginPath(); ctx.arc(sx, sy, s.r, 0, Math.PI * 2); ctx.fill();
+      }
+
+      if (showGrid) {
+        drawRing(0.45, 0, "rgba(56,189,248,0.14)");
+        drawRing(0.85, 0, "rgba(167,139,250,0.12)");
+        drawRing(0.85, 1, "rgba(52,211,153,0.08)");
+      }
+
+      const focusKey = hoveredKey || selectedKey;
+      const focusSet = computeFocusSet(focusKey);
+
+      const posMap = new Map();
+      projectedHits = [];
+      for (const h of hubs) {
+        const c = h.coord_3d || [0, 0, 0];
+        const p = proj(c[0], c[1], c[2]);
+        const key = `h:${h.id}`;
+        posMap.set(key, p);
+        const visible = h.kind === "core" || activeDoms.has(h.domain);
+        if (visible) projectedHits.push({ key, kind: "hub", obj: h, p, hit: !query || h.kind === "core" });
+      }
+      for (const nd of nodes) {
+        const c = nd.coord_3d || [0, 0, 0];
+        const p = proj(c[0], c[1], c[2]);
+        const key = `n:${nd.id}`;
+        posMap.set(key, p);
+        const hit = matchesNode(nd);
+        if (activeDoms.has(nd.domain)) projectedHits.push({ key, kind: "node", obj: nd, p, hit });
+      }
+
+      // 1. Translucent Domain Nebula Halos (organic cognitive regions!)
+      for (const h of hubs) {
+        if (h.kind !== "domain" || !activeDoms.has(h.domain)) continue;
+        const p = posMap.get(`h:${h.id}`);
+        if (!p) continue;
+        const inFocus = !focusSet || focusSet.has(`h:${h.id}`);
+        const rad = 76 * p.p * zoom;
+        const g = ctx.createRadialGradient(p.x, p.y, 4, p.x, p.y, rad);
+        g.addColorStop(0, hexRgba(h.color, inFocus ? 0.16 : 0.04));
+        g.addColorStop(0.55, hexRgba(h.color, inFocus ? 0.06 : 0.015));
+        g.addColorStop(1, "rgba(0,0,0,0)");
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(p.x, p.y, rad, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // 2. Curved Dendritic Knowledge Branches (Core -> Domain -> Topic -> Memory)
+      if (showDendrites) {
+        for (const he of hubEdges) {
+          if (!activeDoms.has(he.domain)) continue;
+          const kA = `h:${he.src}`, kB = `h:${he.dst}`;
+          const a = posMap.get(kA), b = posMap.get(kB);
+          if (!a || !b) continue;
+          const hi = focusSet && focusSet.has(kA) && focusSet.has(kB);
+          const alpha = focusSet ? (hi ? 0.85 : 0.08) : (he.kind === "core_branch" ? 0.42 : 0.30);
+          drawCurve(a, b, he.kind === "core_branch" ? 0.13 : -0.13, hexRgba(domColors[he.domain], alpha), hi ? 2.4 : (he.kind === "core_branch" ? 1.8 : 1.2));
+        }
+        for (const nd of nodes) {
+          if (!activeDoms.has(nd.domain) || !nd.parent_hub) continue;
+          const kA = `h:${nd.parent_hub}`, kB = `n:${nd.id}`;
+          const a = posMap.get(kA), b = posMap.get(kB);
+          if (!a || !b) continue;
+          const hi = focusSet && focusSet.has(kA) && focusSet.has(kB);
+          const alpha = focusSet ? (hi ? 0.68 : 0.04) : (matchesNode(nd) ? 0.19 : 0.03);
+          drawCurve(a, b, 0.11, hexRgba(domColors[nd.domain], alpha), hi ? 1.6 : 0.9);
+        }
+      }
+
+      // 3. Curved Cross-Domain Semantic Concept Bridges
+      if (showSynapses) {
+        for (const e of hyperEdges) {
+          const na = nodeById.get(e.src), nb = nodeById.get(e.dst);
+          if (!na || !nb || !activeDoms.has(na.domain) || !activeDoms.has(nb.domain)) continue;
+          const kA = `n:${e.src}`, kB = `n:${e.dst}`;
+          const a = posMap.get(kA), b = posMap.get(kB);
+          if (!a || !b) continue;
+          const hi = focusSet && ((focusKey === kA && focusSet.has(kB)) || (focusKey === kB && focusSet.has(kA)));
+          const alpha = focusSet ? (hi ? 0.90 : 0.04) : (e.cross_domain ? 0.25 : 0.14);
+          const col = e.cross_domain ? `rgba(244,114,182,${alpha})` : `rgba(148,163,184,${alpha})`;
+          const ctrl = drawCurve(a, b, 0.18, col, hi ? 2.0 : 1.0);
+          // Show shared concept tag right on the glowing bridge when focused!
+          if (hi && e.terms && e.terms.length) {
+            const lx = 0.25 * a.x + 0.5 * ctrl.cpx + 0.25 * b.x;
+            const ly = 0.25 * a.y + 0.5 * ctrl.cpy + 0.25 * b.y;
+            ctx.font = "10px ui-monospace, monospace";
+            ctx.fillStyle = "rgba(251, 207, 232, 0.95)";
+            ctx.fillText("✦ " + e.terms.slice(0, 2).join(", "), lx + 4, ly - 3);
+          }
+        }
+      }
+
+      // 4. Animated Neural Impulse Sparks gliding along knowledge pathways
+      if (showPulses) {
+        for (const pl of pulses) {
+          pl.t = (pl.t + pl.speed) % 1;
+          const a = posMap.get(pl.a), b = posMap.get(pl.b);
+          if (!a || !b) continue;
+          if (focusSet && !focusSet.has(pl.a) && !focusSet.has(pl.b)) continue;
+          const mx = (a.x + b.x) * 0.5, my = (a.y + b.y) * 0.5;
+          const cpx = mx - (b.y - a.y) * pl.bend, cpy = my + (b.x - a.x) * pl.bend;
+          const u = 1 - pl.t;
+          const px = u * u * a.x + 2 * u * pl.t * cpx + pl.t * pl.t * b.x;
+          const py = u * u * a.y + 2 * u * pl.t * cpy + pl.t * pl.t * b.y;
+          ctx.beginPath();
+          ctx.arc(px, py, 2.2, 0, Math.PI * 2);
+          ctx.fillStyle = pl.col;
+          ctx.fill();
+        }
+      }
+
+      // 5. Depth-sorted glowing stars & Cognitive Hubs (labels queued for final zero-overlap pass!)
+      projectedHits.sort((a, b) => a.p.z - b.p.z);
+      const breath = 0.5 + 0.5 * Math.sin(ts * 0.0035);
+      const labelQueue = [];
+      for (const item of projectedHits) {
+        const { key, kind, obj, p, hit } = item;
+        const isSel = key === selectedKey;
+        const isHov = key === hoveredKey;
+        const inFocus = !focusSet || focusSet.has(key);
+        const depthAlpha = Math.max(0.38, Math.min(1.0, (p.z + 1.35) / 2.2));
+
+        if (kind === "hub") {
+          const col = obj.color || "#fde047";
+          const baseR = (obj.kind === "core" ? 11.0 : obj.kind === "domain" ? 7.8 : 4.8) * Math.max(0.75, p.p * 0.90);
+          ctx.globalAlpha = inFocus ? depthAlpha : 0.18;
+          // Multi-layer luminous halo
+          const hr = baseR * (obj.kind === "core" ? (2.8 + breath * 0.6) : (isSel || isHov ? 2.8 : 2.2));
+          const hg = ctx.createRadialGradient(p.x, p.y, 1, p.x, p.y, hr);
+          hg.addColorStop(0, hexRgba(col, 0.72));
+          hg.addColorStop(0.5, hexRgba(col, 0.22));
+          hg.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = hg;
+          ctx.beginPath(); ctx.arc(p.x, p.y, hr, 0, Math.PI * 2); ctx.fill();
+
+          ctx.beginPath(); ctx.arc(p.x, p.y, (isSel || isHov) ? baseR * 1.25 : baseR, 0, Math.PI * 2);
+          ctx.fillStyle = col; ctx.fill();
+          ctx.strokeStyle = "rgba(255,255,255,0.85)"; ctx.lineWidth = obj.kind === "core" ? 2.0 : 1.3; ctx.stroke();
+
+          if (showLabels && (obj.kind !== "topic" || zoom > 1.18 || isSel || isHov || (focusSet && inFocus))) {
+            labelQueue.push({
+              x: p.x, y: p.y, r: baseR, text: obj.label || "", col,
+              pill: obj.kind !== "topic", isCore: obj.kind === "core",
+              alpha: inFocus ? Math.max(0.72, depthAlpha) : 0.20,
+              font: obj.kind === "core" ? "bold 12px -apple-system, sans-serif" : (obj.kind === "domain" ? "600 11.5px -apple-system, sans-serif" : "10.5px ui-monospace, monospace"),
+              prio: obj.kind === "core" ? 3 : (obj.kind === "domain" ? 2 : 1),
+            });
+          }
+        } else {
+          const col = domColors[obj.domain] || "#38bdf8";
+          const deg = obj.degree || 1;
+          const baseR = (2.9 + Math.min(2.5, deg * 0.55)) * Math.max(0.72, p.p * 0.86);
+          ctx.globalAlpha = (hit && inFocus) ? depthAlpha : (hit ? 0.14 : 0.08);
+          if (hit && inFocus) {
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, baseR * (isSel || isHov ? (2.7 + breath * 0.5) : 1.9), 0, Math.PI * 2);
+            ctx.fillStyle = hexRgba(isSel ? "#fde047" : col, isSel || isHov ? 0.34 : 0.14);
+            ctx.fill();
+          }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, (isSel || isHov) ? baseR * 1.45 : baseR, 0, Math.PI * 2);
+          ctx.fillStyle = col; ctx.fill();
+          if (isSel || isHov) {
+            ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.8; ctx.stroke();
+          }
+          if (showLabels && (isSel || isHov || (query && hit && p.z > -0.2))) {
+            const lbl = obj.text.length > 44 ? obj.text.slice(0, 44) + "…" : obj.text;
+            labelQueue.push({
+              x: p.x, y: p.y, r: baseR, text: lbl, col: isSel ? "#fde047" : col,
+              pill: isSel || isHov, isCore: isSel, alpha: 1.0,
+              font: "11px ui-monospace, monospace", prio: isSel || isHov ? 4 : 1,
+            });
+          }
+        }
+      }
+
+      // 6. Final Top Pass: Crisp, Zero-Overlap Labels!
+      labelQueue.sort((a, b) => b.prio - a.prio);
+      const placed = [];
+      for (const lb of labelQueue) {
+        ctx.font = lb.font;
+        const tw = ctx.measureText(lb.text).width;
+        const th = 18;
+        let lx = lb.x >= W * 0.48 ? lb.x + lb.r + 8 : lb.x - lb.r - tw - 8;
+        lx = Math.max(12, Math.min(W - tw - 14, lx));
+        let ly = lb.y - 6;
+        for (let k = 0; k < 10; k++) {
+          const hitBox = placed.some((b) => !(lx + tw + 8 < b.x1 || lx - 8 > b.x2 || ly + th + 4 < b.y1 || ly - 4 > b.y2));
+          if (!hitBox) break;
+          ly += (lb.y >= H * 0.5 ? 21 : -21);
+        }
+        placed.push({ x1: lx, y1: ly, x2: lx + tw, y2: ly + th });
+        ctx.globalAlpha = lb.alpha;
+        if (lb.pill) {
+          ctx.fillStyle = "rgba(6, 11, 24, 0.86)";
+          ctx.strokeStyle = hexRgba(lb.col, 0.55);
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.roundRect(lx - 6, ly - 1, tw + 12, th + 2, 6);
+          ctx.fill(); ctx.stroke();
+        }
+        ctx.fillStyle = lb.isCore ? "#fef08a" : "#f1f5f9";
+        ctx.fillText(lb.text, lx, ly + 12);
+      }
+      ctx.globalAlpha = 1.0;
+      requestAnimationFrame(frame);
+    }
+
+    renderChips();
+    renderList();
+    requestAnimationFrame(frame);
+  })();
+  </script>
+</body>
+</html>
