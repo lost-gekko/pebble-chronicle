@@ -8,6 +8,16 @@
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
+| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 0/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
+| **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
+| **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
+| **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts |
+| **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
+| **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
+| **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 1: built 2 structures and discovered how builds grant buffs and trade-offs |
+| **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Ch. 0/2 | Earned on Day 1: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'write_note' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Building Balanced 3D Structures](books/bk_howto_build_structure.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'build_structure' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Tidying & Keeping Sanctuary Flow](books/bk_howto_tidy_area.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'tidy_area' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Studying Effectively at The Living Library](books/bk_howto_read_book.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'read_book' skill — received its How-To Manual on The… |

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 16:58 UTC",
-  "current_day": 1,
+  "updated_at": "2026-12-15 17:31 UTC",
+  "current_day": 2,
   "baseline": {
     "day": 1,
     "stage_num": 1,
@@ -17,7 +17,7 @@
     "towns_found": 1,
     "fog_pct": 0.05,
     "memory_nodes": 17,
-    "learning_cycles": 1,
+    "learning_cycles": 2,
     "avg_learning_gain_pct": 59.3,
     "retention_stability_pct": 95.93,
     "module_experiences": 12,
@@ -26,47 +26,47 @@
     "recorded_at": "2026-12-15 16:58 UTC"
   },
   "latest": {
-    "day": 1,
-    "stage_num": 1,
-    "stage_name": "Curious Juvenile",
-    "level": 2,
+    "day": 2,
+    "stage_num": 2,
+    "stage_name": "Tinkerer",
+    "level": 4,
     "rank": "E",
-    "skills_done": 5,
+    "skills_done": 10,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
-    "concepts_count": 7,
-    "wonders_resolved": 0,
+    "concepts_count": 23,
+    "wonders_resolved": 9,
     "creations_total": 0,
     "towns_found": 1,
-    "fog_pct": 0.05,
-    "memory_nodes": 17,
-    "learning_cycles": 1,
-    "avg_learning_gain_pct": 59.3,
-    "retention_stability_pct": 95.93,
-    "module_experiences": 12,
-    "highlight": "Reached E-Rank Lv.2 (Curious Juvenile) with 5 earned skills and 0 autonomous creations.",
+    "fog_pct": 0.21,
+    "memory_nodes": 71,
+    "learning_cycles": 2,
+    "avg_learning_gain_pct": 62.9,
+    "retention_stability_pct": 96.37,
+    "module_experiences": 34,
+    "highlight": "Reached E-Rank Lv.4 (Tinkerer) with 10 earned skills and 0 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-15 16:58 UTC"
+    "recorded_at": "2026-12-15 17:31 UTC"
   },
   "summary": {
-    "world_day": 1,
-    "stage_name": "Curious Juvenile",
-    "level": 2,
+    "world_day": 2,
+    "stage_name": "Tinkerer",
+    "level": 4,
     "rank": "E",
-    "skills_done": 5,
+    "skills_done": 10,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
-    "concepts_count": 7,
-    "wonders_resolved": 0,
+    "concepts_count": 23,
+    "wonders_resolved": 9,
     "creations_total": 0,
-    "memory_nodes": 17,
-    "learning_cycles": 1,
-    "avg_learning_gain_pct": 59.3,
-    "avg_retention_pct": 95.93,
-    "active_modules": 1,
-    "module_experiences": 12
+    "memory_nodes": 71,
+    "learning_cycles": 2,
+    "avg_learning_gain_pct": 62.9,
+    "avg_retention_pct": 96.37,
+    "active_modules": 2,
+    "module_experiences": 34
   },
   "days": [
     {
@@ -85,18 +85,48 @@
       "towns_found": 1,
       "fog_pct": 0.05,
       "memory_nodes": 17,
-      "learning_cycles": 1,
+      "learning_cycles": 2,
       "avg_learning_gain_pct": 59.3,
       "retention_stability_pct": 95.93,
       "module_experiences": 12,
       "highlight": "Reached E-Rank Lv.2 (Curious Juvenile) with 5 earned skills and 0 autonomous creations.",
       "estimated": false,
       "recorded_at": "2026-12-15 16:58 UTC"
+    },
+    {
+      "day": 2,
+      "stage_num": 2,
+      "stage_name": "Tinkerer",
+      "level": 4,
+      "rank": "E",
+      "skills_done": 10,
+      "skills_total": 320,
+      "books_done": 0,
+      "books_total": 167,
+      "concepts_count": 23,
+      "wonders_resolved": 9,
+      "creations_total": 0,
+      "towns_found": 1,
+      "fog_pct": 0.21,
+      "memory_nodes": 71,
+      "learning_cycles": 2,
+      "avg_learning_gain_pct": 62.9,
+      "retention_stability_pct": 96.37,
+      "module_experiences": 34,
+      "highlight": "Reached E-Rank Lv.4 (Tinkerer) with 10 earned skills and 0 autonomous creations.",
+      "estimated": false,
+      "recorded_at": "2026-12-15 17:31 UTC"
     }
   ],
   "cycles": [
     {
       "cycle": 1,
+      "day": 1,
+      "learning_gain_pct": 66.5,
+      "retention_pct": 96.8
+    },
+    {
+      "cycle": 2,
       "day": 1,
       "learning_gain_pct": 59.3,
       "retention_pct": 95.93
@@ -105,22 +135,33 @@
   "skill_modules": {
     "modules": [
       {
+        "id": "world_craft",
+        "label": "World Craft",
+        "description": "3D structures, architecture & trails",
+        "color_hex": "#34d399",
+        "experiences": 2,
+        "last_day": 1,
+        "recall_gain_pct": 98.5,
+        "activations": 0,
+        "active": false
+      },
+      {
         "id": "sanctuary_social",
         "label": "Social & Wonders",
         "description": "Reflections, questions & community",
         "color_hex": "#f472b6",
-        "experiences": 12,
+        "experiences": 32,
         "last_day": 1,
-        "recall_gain_pct": 97.5,
+        "recall_gain_pct": 93.5,
         "activations": 0,
         "active": false
       }
     ],
     "active_label": "Base Mind",
-    "total_experiences": 12,
-    "total_routes": 22,
+    "total_experiences": 34,
+    "total_routes": 167,
     "engaged_routes": 0,
-    "base_mind_routes": 22,
-    "committed_sleeps": 1
+    "base_mind_routes": 167,
+    "committed_sleeps": 2
   }
 }
