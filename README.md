@@ -48,8 +48,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 17 | 0 | 11 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 34 | 10 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 34 | 10 | Logged logic proof |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 46 | 10 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 46 | 10 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 5 (02:41) |
+| **Observation Timeline** | Day 5 (17:18) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
 | **Autonomously Acquired Capabilities** | **65 / 320** (16/36 core + 48/288 masteries) |
-| **Structured Long-Term Memory** | **319** memory nodes · **48** concepts · **10** resolved inquiries |
-| **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
+| **Structured Long-Term Memory** | **348** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Reference Texts Studied** | 0/167 completed (1 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **46** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.54% explored (2/12 regions discovered) |
 | **Verified Consolidation Cycles** | **11** cycles (avg **98.1%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 21:12 UTC |
+| **Last Telemetry Sync** | 2026-12-15 21:56 UTC |
 
 ---
 
@@ -118,16 +118,16 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region in the eastern part of France, bordering with Germany. Its principal cities are Metz and Strasbourg. Alsace-Mo
-- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
-- Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
-- Completed quest 'Shape the Living Observatory' on Day 4!
-- Painted Tier 2 digital PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:00 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 46%*
-  - **Recalled:** - Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal) - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary…
+- **16:42** — [RABBIT HOLE] Pebble stumbled onto 'Ryan Burge' (Wikipedia) in his offline encyclopedia!
+- **16:07** — [RABBIT HOLE] Pebble stumbled onto 'Netball' (Wikipedia) in his offline encyclopedia!
+- **15:34** — [RABBIT HOLE] Pebble stumbled onto 'Dave Karofsky' (Wikipedia) in his offline encyclopedia!
+- **14:58** — [RABBIT HOLE] Pebble stumbled onto 'Bleeding Through' (Wikipedia) in his offline encyclopedia!
+- **14:22** — [RABBIT HOLE] Pebble stumbled onto 'We Belong Together' (Wikipedia) in his offline encyclopedia!
+- **13:46** — Pebble reached Grandmaster mastery in browse web!
+- **13:46** — [RABBIT HOLE] Pebble stumbled onto 'Mikoyan-Gurevich I-211' (Wikipedia) in his offline encyclopedia!
+- **13:12** — [RABBIT HOLE] Pebble stumbled onto 'SMS Arcona' (Wikipedia) in his offline encyclopedia!
+- **12:38** — [RABBIT HOLE] Pebble stumbled onto 'New Jersey Route 24' (Wikipedia) in his offline encyclopedia!
+- **11:58** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

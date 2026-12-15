@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 33.0% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (13.8) | 25.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.5) | 12.0% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (5.5) | 10.1% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.7) | 8.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.3% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (2.8) | 5.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.1% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (22.8) | 46.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (10.5) | 21.4% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.9) | 12.0% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (3.8) | 7.7% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (2.7) | 5.6% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (1.7) | 3.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.7) | 3.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 4 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 4 — First-person shooter** *(offline_wiki · Open Exploration)* — First-person shooter (FPS) is a video game genre centered on gun and projectile weapon-based combat through a first-person perspective…
-- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.6m away) to read
-- **Day 4 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/pebble_exp_4_602.py on the studio CRT
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.4m away) to read
-- **Day 4 — Sanctuary Stained Glass** *(paint_wall · Visual Art & Pattern)* — painting Tier 2 PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
-- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 4 — localllama** *(web · Open Exploration)*
-- **Day 4 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.4m away) to read
+- **Day 5 — Ryan Burge** *(wiki_rabbit_hole · Open Exploration)* — Ryan James Burge (born 12 October 1988) is an English footballer who plays as a midfielder for National League club Sutton United. In his…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.4m away) to read
+- **Day 5 — Dave Karofsky** *(wiki_rabbit_hole · Music & Acoustics)* — David " Dave " Karofsky, often referred to as Karofsky, is a recurring fictional character from the Fox musical comedy-drama series Glee.…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 5 — Bleeding Through** *(wiki_rabbit_hole · Open Exploration)* — Bleeding Through was an American metalcore band from Orange County, California. Formed in 1999, the band blended influences stemming from…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.6m away) to read
+- **Day 5 — We Belong Together** *(wiki_rabbit_hole · Music & Acoustics, Engineering & 3D Design)* — " We Belong Together " is a song by American singer Mariah Carey from her tenth studio album, The Emancipation of Mimi (2005). The song was…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 5 — Mikoyan-Gurevich I-211** *(wiki_rabbit_hole · Open Exploration)* — The Mikoyan-Gurevich I-211 was a prototype high-altitude Soviet fighter aircraft built during World War II. It was a version of the…

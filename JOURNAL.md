@@ -16,21 +16,34 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **16:42** — [RABBIT HOLE] Pebble stumbled onto 'Ryan Burge' (Wikipedia) in his offline encyclopedia!
+- **16:07** — [RABBIT HOLE] Pebble stumbled onto 'Netball' (Wikipedia) in his offline encyclopedia!
+- **15:34** — [RABBIT HOLE] Pebble stumbled onto 'Dave Karofsky' (Wikipedia) in his offline encyclopedia!
+- **14:58** — [RABBIT HOLE] Pebble stumbled onto 'Bleeding Through' (Wikipedia) in his offline encyclopedia!
+- **14:22** — [RABBIT HOLE] Pebble stumbled onto 'We Belong Together' (Wikipedia) in his offline encyclopedia!
+- **13:46** — Pebble reached Grandmaster mastery in browse web!
+- **13:46** — [RABBIT HOLE] Pebble stumbled onto 'Mikoyan-Gurevich I-211' (Wikipedia) in his offline encyclopedia!
+- **13:12** — [RABBIT HOLE] Pebble stumbled onto 'SMS Arcona' (Wikipedia) in his offline encyclopedia!
+- **12:38** — [RABBIT HOLE] Pebble stumbled onto 'New Jersey Route 24' (Wikipedia) in his offline encyclopedia!
+- **11:58** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
+- **11:26** — Pebble discovered dew spiral on dark stone: Tracing the wet spiral with one toe leaves a clean dark line behind.
 - Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region in the eastern part of France, bordering with Germany. Its principal cities are Metz and Strasbourg. Alsace-Mo
-- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
-- Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
-- Completed quest 'Shape the Living Observatory' on Day 4!
-- Painted Tier 2 digital PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:00 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 46%*
-  - **Recalled:** - Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal) - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary…
-  - **Scratchpad:** 3D bookshelf glow pops into view. (confirmed 3x)
-  - **Neural Weighing:** `run_code` 21%, `write_note` 20%, `walk_to` 20%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-- **02:41 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: social 12%*
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **17:10 (`tidy_area`)** — *At open ground (rain) · top drive: rest 84%*
+  - **Recalled:** - Aha! Answered 'How many colors hide inside a single bright beam of light?' -> 2 new places open up on the map. - Aha! Answered 'How many…
+  - **Thought:** *"Pushing outward into the dark fog to uncover what lies beyond open ground."*
+- **17:14 (`walk_to`)** — *At open ground (rain) · top drive: rest 85%*
+  - **Recalled:** - Aha! Answered 'How many colors hide inside a single bright beam of light?' -> 2 new places open up on the map. - Aha! Answered 'How many…
+  - **Thought:** *"Exploring the path over to flickering glyph echo to see what changed."*
+- **17:17 (`sleep_consolidate`)** — *At open ground (rain) · top drive: rest 85%*
+  - **Recalled:** - Aha! Answered 'How many colors hide inside a single bright beam of light?' -> 2 new places open up on the map. - Aha! Answered 'How many…
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 19 items evaluated)*.
 
 ---
 
@@ -42,36 +55,17 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:57** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **22:05** — [SKILL MASTERY] Pebble mastered 'Primary Pigment Mixing' (T1 Visual Arts & Geometry)!
-- **21:26** — [SKILL MASTERY] Pebble mastered 'Warm Twilight Pad Chords' (T2 Sound & Acoustics)!
-- **21:03** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-24.09, 6.68)!
-- **21:03** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-24.09, 6.68) became a Trail Waystation!
-- **20:38** — LEVEL UP! Pebble reached Lv.8 (D-Rank)!
-- **20:38** — Pebble reached Adept mastery in craft sculta!
-- **20:38** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.17ms watertight .glb) at (2.5, -6.04)!
-- **20:31** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
-- **19:55** — Pebble reached Master mastery in write note!
-- **19:41** — [RABBIT HOLE] Pebble stumbled onto 'Fighting Tommy Riley' (Wikipedia) in his offline encyclopedia!
-- **19:24** — Pebble reached Apprentice mastery in tidy area!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:34 (`inspect_workspace`)** — *At tinker workshop (fireflies) · top drive: rest 43%*
-  - **Recalled:** - 3D print (world) (confirmed 1x) (mist, read book) (confirmed 1x) (mist. - Aha! Answered 'Could I build something that pairs with First…
-  - **Scratchpad:** I noticed the bookshelf glow pops into view. (confirmed 4x)
-  - **Neural Weighing:** `inspect_workspace` 22%, `build_structure` 18%, `walk_to` 15%
-  - **Thought:** *"Taking a quiet breath on the warm stone at tinker workshop."*
-- **23:42 (`browse_web`)** — *At postbox beacon (fireflies) · top drive: rest 44%*
-  - **Recalled:** - Aha! Answered 'Could I build something that pairs with First Follower Beacon?' -> SCRATCHPAD:I have 1 new on-ground notes (confirmed 1x)…
-  - **Scratchpad:** I have not tried this yet: explore a warm crack in the wet stone. (confirmed 4x)
-  - **Neural Weighing:** `browse_web` 33%, `build_structure` 14%, `walk_to` 14%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to drifting firefly cluster."*
-- **23:52 (`compose_music`)** — *At starlight observatory (fireflies) · top drive: rest 45%*
-  - **Recalled:** - Read about First-person shooter: First-person shooter (FPS) is a video game genre centered on gun and projectile weapon-based combat…
-  - **Scratchpad:** Tinkerer's Workshop (Architect's Foundry): The Fourfold Vale's misty air
-  - **Neural Weighing:** `compose_music` 39%, `build_structure` 20%, `walk_to` 10%
-  - **Thought:** *"Taking a quiet breath on the warm stone at starlight observatory."*
+- Read about John Mousinho: John Michael Lewis Mousinho (born 30 April 1986) is an English professional footballer who plays for Burton Albion as a midfielder. Mousinho began his professional football career at Brentford, having
+- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (24.96, -6.92)
+- Scurried over to glowing moss tuft in the sanctuary
+- 3D book 'A Fern's Fern' (world) and 'Fern's Fern (rain)' (world) are already.
+- Composed Tier 1 WAV synth track 'Sanctuary Wind Chimes' (4.2s, mood: calm)
+- Browsed safe subreddit r/proceduralgeneration for inspiration (noticed: A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated san)
+- Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing. Cool mist curls softly around the stone.
+- Ran scripts/pebble_exp_3_422.py in VM -> 1.618033988749895
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 11 tiles, map 0.45%)
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
