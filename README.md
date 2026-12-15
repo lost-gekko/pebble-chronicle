@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 3) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 4) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,33 +47,33 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 8 | 0 | 8 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 24 | 7 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 24 | 7 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 9 | 0 | 9 | check_email |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 25 | 8 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 25 | 8 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 3)
+## 3. Live Longitudinal Telemetry (Observation Day 4)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 3 (20:31) |
+| **Observation Timeline** | Day 4 (00:03) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.6) |
-| **Autonomously Acquired Capabilities** | **46 / 320** (16/36 core + 29/288 masteries) |
-| **Structured Long-Term Memory** | **243** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **48 / 320** (16/36 core + 31/288 masteries) |
+| **Structured Long-Term Memory** | **253** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **14** total (CAD T2 · Art T2 · Code T2 · Audio T1) |
-| **Spatial Environment Mapped** | 0.44% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **8** cycles (avg **98.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 19:42 UTC |
+| **Autonomous Multi-Modal Artifacts** | **17** total (CAD T3 · Art T2 · Code T3 · Audio T1) |
+| **Spatial Environment Mapped** | 0.45% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **9** cycles (avg **97.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 19:52 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (5 Active Domains · 179 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (5 Active Domains · 207 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -114,23 +114,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **3D Geometry Artifact:** [Pebble's Fluted Astral Chalice](creations/cad/d3_t380_hollow_chalice.stl) — Tier 2 (3092 triangles)
 - **3D Geometry Artifact:** [Pebble's Faceted Crystal Obelisk](creations/cad/d3_t354_crystal_obelisk.stl) — Tier 1 (828 triangles)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.44% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 8
+> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.45% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 9
 
-### Pebble's Reflection *(mood +0.29)*
-
-> Today I 3D bookshelf glow pops into view. Nothing is pre-decided — warm rocks, rippling water, glowing glass, and quiet shadows wait to be touched.
-
-### Skills Unlocked
-
-- **Browse Safe Reddit** — Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover'
-- **Run Tiny Scripts** — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned 'code'; investigated drumming raindrop cadence
-- **Sculpt in Sculta 3D** — Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop
-- **Check Mail** — Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message'
-- **Publish to GitHub** — Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push'
-- **Design in FreeCAD** — Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio hut; walk to at tinker workshop
-- **Compose Music & Sound** — Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned 'rhythm'
-
-### What Happened (Builds, Studies & Discoveries)
+- Quiet day basking on the warm stone and observing the sanctuary.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

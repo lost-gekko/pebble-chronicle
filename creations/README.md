@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 2 (6 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (7 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (0 Pillow PNG artworks)
-- **Coding Academy:** Tier 2 (8 passing Python labs)
-- **Music Synth Studio:** Tier 1 (0 WAV tracks)
+- **Coding Academy:** Tier 3 (9 passing Python labs)
+- **Music Synth Studio:** Tier 1 (1 WAV tracks)
 
 ## 3D FreeCAD Models (Interactive STL)
 
@@ -25,7 +25,12 @@
 - [lab_rule110.py](code/lab_rule110.py)
 - [pebble_exp_13_1836.py](code/pebble_exp_13_1836.py)
 - [pebble_exp_30_4744.py](code/pebble_exp_30_4744.py)
+- [pebble_exp_3_422.py](code/pebble_exp_3_422.py)
 - [pebble_exp_8_1064.py](code/pebble_exp_8_1064.py)
 - [pebble_exp_8_888.py](code/pebble_exp_8_888.py)
 - [pebble_exp_9_1184.py](code/pebble_exp_9_1184.py)
 - [pebble_exp_9_1246.py](code/pebble_exp_9_1246.py)
+
+## Synthesized Music Tracks (WAV)
+
+- [d3_t431_pentatonic_chimes.wav](music/d3_t431_pentatonic_chimes.wav)
