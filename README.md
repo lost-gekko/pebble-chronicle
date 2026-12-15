@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 3 |  |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 13 | 2 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 12 | 2 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 4 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 15 | 3 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 15 | 3 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,21 +59,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 2 (13:00) |
+| **Observation Timeline** | Day 2 (18:54) |
 | **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.5) |
-| **Autonomously Acquired Capabilities** | **14 / 320** (7/36 core + 6/288 masteries) |
-| **Structured Long-Term Memory** | **150** memory nodes · **45** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **16 / 320** (9/36 core + 6/288 masteries) |
+| **Structured Long-Term Memory** | **170** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.35% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **3** cycles (avg **96.5%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 18:09 UTC |
+| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T0 · Audio T0) |
+| **Spatial Environment Mapped** | 0.36% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **4** cycles (avg **96.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 18:27 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (3 Active Domains · 57 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (3 Active Domains · 82 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (124 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -110,11 +110,11 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.35% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 3
+> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.36% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 4
 
 ### Pebble's Reflection *(mood +0.41)*
 
-> 3 new notes from the world. Scurried over to flickering glyph echo in the sanctuary. Scurried over to frosthearth_hall in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Built 3D fern 'Pebble's Fern' at (2.23, 1.94) (Buff: Botanical Fern Shade (+2 CRE) | Trade-off: Low Brush (-1 PER)). I want to learn more about what I learned on the ground nearby. Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 1 tiles, map 0.35%). Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
@@ -122,12 +122,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **Tidy & Organize 3D** — Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library
 - **Find Your Voice** — Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke nearby mentioned 'help'
 - **Challenge Shadow Gates** — Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to mentioned 'gate'; poke nearby at open ground; walk to at open…
+- **Mark the Wall** — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on dark stone
+- **Peek at the Web** — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read'
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **13:00** — Pebble learned Challenge Shadow Gates (enter_gate) — Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to mentioned 'gate'; poke nearby at op
-- **13:00** — Pebble learned Find Your Voice (ask_for_help) — Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke nearby mentioned 'help'
-- **10:48** — [PC EXPLORE] Pebble opened 'desktop/stories/fables_and_forms.md' on his PC (Stories, Poetry Forms & Reflection Sparks)!
+- **18:53** — Pebble learned Peek at the Web (browse_web) — Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read'
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

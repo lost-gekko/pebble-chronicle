@@ -19,6 +19,7 @@
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
 | **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 1: built 2 structures and discovered how builds grant buffs and trade-offs |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Ch. 0/2 | Earned on Day 1: built creations and opened the Sanctuary Gold Ledger & Market |
+| **[📖 Of Wings & Ember: The Natural History of Dragons (by lost)](books/bk_dragon_lore.md)** | Myth & Imagination | Ch. 0/4 | Earned on Day 2: gifted to The Living Library by lost — learn about dragons, swept wings… |
 | **[📖 How-To Manual: Asking Clear Questions & Self-Reliance](books/bk_howto_ask_for_help.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'ask_for_help' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'write_note' skill — received its How-To Manual on The… |
@@ -26,3 +27,5 @@
 | **[📖 How-To Manual: Tidying & Keeping Sanctuary Flow](books/bk_howto_tidy_area.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'tidy_area' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Studying Effectively at The Living Library](books/bk_howto_read_book.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'read_book' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'enter_gate' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Painting Digital Murals With Pillow](books/bk_howto_paint_wall.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'paint_wall' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_web' skill — received its How-To Manual on The… |
