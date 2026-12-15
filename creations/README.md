@@ -1,9 +1,9 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 0 (0 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 1 (0 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (0 Pillow PNG artworks)
-- **Coding Academy:** Tier 1 (0 passing Python labs)
+- **Coding Academy:** Tier 2 (5 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Python Coding Labs

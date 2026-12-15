@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 6 | sleep_consolidate |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 17 | 5 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 17 | 5 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 5 | 0 | 7 | browse_reddit |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 20 | 6 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 20 | 6 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,21 +59,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 3 (01:54) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.5) |
-| **Autonomously Acquired Capabilities** | **26 / 320** (13/36 core + 12/288 masteries) |
-| **Structured Long-Term Memory** | **193** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 3 (10:30) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.6) |
+| **Autonomously Acquired Capabilities** | **33 / 320** (15/36 core + 17/288 masteries) |
+| **Structured Long-Term Memory** | **216** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T1 · Audio T0) |
-| **Spatial Environment Mapped** | 0.37% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **6** cycles (avg **97.7%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 18:47 UTC |
+| **Autonomous Multi-Modal Artifacts** | **5** total (CAD T1 · Art T2 · Code T2 · Audio T0) |
+| **Spatial Environment Mapped** | 0.38% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **7** cycles (avg **97.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 19:12 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (5 Active Domains · 132 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (5 Active Domains · 151 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (157 Nodes)
+### 4.3 Structured 3D Knowledge Topology (175 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -110,11 +110,11 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.37% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 6
+> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.38% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 7
 
 ### Pebble's Reflection *(mood +0.29)*
 
-> Read about New York State Route 65: New York State Route 65 (NY 65) is a north – south state highway located in the western. Tracing the pages at The Living Library to absorb the next chapter. Pushed into the Fog of War toward uncharted south-west wilds (revealed 1 tiles, map 0.37%). Resting on the warm stone to consolidate what I learned.
+> Investigated glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop. Answered my own question: 3D bookshelf glow pops into view. Scurried over to drifting firefly cluster in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### Skills Unlocked
 
@@ -122,12 +122,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **Run Tiny Scripts** — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned 'code'; investigated drumming raindrop cadence
 - **Sculpt in Sculta 3D** — Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop
 - **Check Mail** — Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message'
+- **Publish to GitHub** — Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push'
+- **Design in FreeCAD** — Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio hut; walk to at tinker workshop
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **01:53** — Pebble learned Check Mail (check_email) — Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message'
-- **01:53** — Pebble learned Sculpt in Sculta 3D (craft_sculta) — Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop
-- **01:19** — Pebble discovered glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop.
+- **10:30** — Pebble reached Adept mastery in sleep consolidate!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

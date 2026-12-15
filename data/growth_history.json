@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 18:47 UTC",
+  "updated_at": "2026-12-15 19:12 UTC",
   "current_day": 3,
   "baseline": {
     "day": 1,
@@ -29,44 +29,44 @@
     "day": 3,
     "stage_num": 4,
     "stage_name": "Creator",
-    "level": 5,
+    "level": 6,
     "rank": "D",
-    "skills_done": 26,
+    "skills_done": 33,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 0,
+    "creations_total": 5,
     "towns_found": 2,
-    "fog_pct": 0.37,
-    "memory_nodes": 193,
-    "learning_cycles": 6,
-    "avg_learning_gain_pct": 42.0,
-    "retention_stability_pct": 99.6,
-    "module_experiences": 132,
-    "highlight": "Reached D-Rank Lv.5 (Creator) with 26 earned skills and 0 autonomous creations.",
+    "fog_pct": 0.38,
+    "memory_nodes": 216,
+    "learning_cycles": 7,
+    "avg_learning_gain_pct": 39.7,
+    "retention_stability_pct": 99.24,
+    "module_experiences": 151,
+    "highlight": "Reached D-Rank Lv.6 (Creator) with 33 earned skills and 5 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-15 18:47 UTC"
+    "recorded_at": "2026-12-15 19:12 UTC"
   },
   "summary": {
     "world_day": 3,
     "stage_name": "Creator",
-    "level": 5,
+    "level": 6,
     "rank": "D",
-    "skills_done": 26,
+    "skills_done": 33,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 0,
-    "memory_nodes": 193,
-    "learning_cycles": 6,
-    "avg_learning_gain_pct": 56.7,
-    "avg_retention_pct": 97.74,
+    "creations_total": 5,
+    "memory_nodes": 216,
+    "learning_cycles": 7,
+    "avg_learning_gain_pct": 53.9,
+    "avg_retention_pct": 97.9,
     "active_modules": 5,
-    "module_experiences": 132
+    "module_experiences": 151
   },
   "days": [
     {
@@ -121,60 +121,66 @@
       "day": 3,
       "stage_num": 4,
       "stage_name": "Creator",
-      "level": 5,
+      "level": 6,
       "rank": "D",
-      "skills_done": 26,
+      "skills_done": 33,
       "skills_total": 320,
       "books_done": 0,
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 0,
+      "creations_total": 5,
       "towns_found": 2,
-      "fog_pct": 0.37,
-      "memory_nodes": 193,
-      "learning_cycles": 6,
-      "avg_learning_gain_pct": 42.0,
-      "retention_stability_pct": 99.6,
-      "module_experiences": 132,
-      "highlight": "Reached D-Rank Lv.5 (Creator) with 26 earned skills and 0 autonomous creations.",
+      "fog_pct": 0.38,
+      "memory_nodes": 216,
+      "learning_cycles": 7,
+      "avg_learning_gain_pct": 39.7,
+      "retention_stability_pct": 99.24,
+      "module_experiences": 151,
+      "highlight": "Reached D-Rank Lv.6 (Creator) with 33 earned skills and 5 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-15 18:47 UTC"
+      "recorded_at": "2026-12-15 19:12 UTC"
     }
   ],
   "cycles": [
     {
       "cycle": 1,
       "day": 3,
+      "learning_gain_pct": 37.5,
+      "retention_pct": 98.88
+    },
+    {
+      "cycle": 2,
+      "day": 3,
       "learning_gain_pct": 42.0,
       "retention_pct": 99.6
     },
     {
-      "cycle": 2,
+      "cycle": 3,
       "day": 2,
       "learning_gain_pct": 47.9,
       "retention_pct": 99.06
     },
     {
-      "cycle": 3,
+      "cycle": 4,
       "day": 2,
       "learning_gain_pct": 53.2,
       "retention_pct": 98.31
     },
     {
-      "cycle": 4,
+      "cycle": 5,
       "day": 2,
       "learning_gain_pct": 71.2,
       "retention_pct": 96.72
     },
     {
-      "cycle": 5,
+      "cycle": 6,
       "day": 1,
       "learning_gain_pct": 66.5,
       "retention_pct": 96.8
     },
     {
-      "cycle": 6,
+      "cycle": 7,
       "day": 1,
       "learning_gain_pct": 59.3,
       "retention_pct": 95.93
@@ -187,9 +193,9 @@
         "label": "Books & Lore",
         "description": "Library books, encyclopedia & science",
         "color_hex": "#38bdf8",
-        "experiences": 17,
+        "experiences": 24,
         "last_day": 3,
-        "recall_gain_pct": 90.6,
+        "recall_gain_pct": 89.4,
         "activations": 0,
         "active": false
       },
@@ -198,8 +204,8 @@
         "label": "World Craft",
         "description": "3D structures, architecture & trails",
         "color_hex": "#34d399",
-        "experiences": 15,
-        "last_day": 2,
+        "experiences": 18,
+        "last_day": 3,
         "recall_gain_pct": 98.5,
         "activations": 0,
         "active": false
@@ -223,7 +229,7 @@
         "experiences": 4,
         "last_day": 3,
         "recall_gain_pct": 98.5,
-        "activations": 0,
+        "activations": 3,
         "active": false
       },
       {
@@ -231,18 +237,18 @@
         "label": "Social & Wonders",
         "description": "Reflections, questions & community",
         "color_hex": "#f472b6",
-        "experiences": 93,
+        "experiences": 102,
         "last_day": 3,
-        "recall_gain_pct": 92.4,
-        "activations": 0,
+        "recall_gain_pct": 95.6,
+        "activations": 6,
         "active": false
       }
     ],
     "active_label": "Base Mind",
-    "total_experiences": 132,
-    "total_routes": 538,
-    "engaged_routes": 12,
-    "base_mind_routes": 526,
-    "committed_sleeps": 6
+    "total_experiences": 151,
+    "total_routes": 661,
+    "engaged_routes": 21,
+    "base_mind_routes": 640,
+    "committed_sleeps": 7
   }
 }

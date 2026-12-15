@@ -12,39 +12,41 @@
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
-| **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
+| **Peek at the Web** (`browse_web`) | Adept | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
-| **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
+| **Run Tiny Scripts** (`run_code`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
+| **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push' |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
-| **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
+| **Design in FreeCAD** (`craft_cad`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
+| **Check Mail** (`check_email`) | Apprentice | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (26 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (33 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
-| **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 5 / 30 | Golden Ratio Growth Patterns (Tier 2 · 12/15) |
+| **Software & Algorithms** | 4 / 29 | Edge-Case Error Guarding (Tier 2 · 5/6) |
+| **Scientific Discovery** | 6 / 30 | Harmonic Oscillation Laws (Tier 3 · 17/22) |
 | **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 16/22) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 0 / 30 | Primary Pigment Mixing (Tier 1 · 0/1) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 6/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 7/1) |
 
 ### Recently Mastered Specializations
 
+- **Modular Function Design** — Tier 2 *Software & Algorithms* (Day 3)
+- **Iterative Sequence Solvers** — Tier 1 *Software & Algorithms* (Day 3)
+- **Golden Ratio Growth Patterns** — Tier 2 *Scientific Discovery* (Day 3)
+- **List & Dict Transformations** — Tier 1 *Software & Algorithms* (Day 3)
+- **Python Control Flow** — Tier 1 *Software & Algorithms* (Day 3)
 - **Cozy Reading Nook Layout** — Tier 2 *Architecture & Worldcraft* (Day 2)
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 2)
 - **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 2)
 - **Basic Kinematics & Motion** — Tier 2 *Scientific Discovery* (Day 2)
 - **Controlled Hypothesis Framing** — Tier 2 *Scientific Discovery* (Day 2)
-- **Curiosity Observation Logging** — Tier 1 *Scientific Discovery* (Day 2)
-- **Symmetrical Gateway Framing** — Tier 2 *Architecture & Worldcraft* (Day 2)
-- **Sanctuary Perimeter Survey** — Tier 1 *Cartography & Expeditions* (Day 2)
-- **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 1)
-- **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 1)
 
 ## World Buildings Materialized
 

@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `████░░░░░░` (17.6) | 43.0% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (13.2) | 32.3% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (5.6) | 13.8% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (1.6) | 3.8% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 1.1% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (0.2) | 0.6% |
+| **Stories, Language & Philosophy** | `████░░░░░░` (17.8) | 37.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.8) | 30.8% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (6.9) | 14.4% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 8.3% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (1.6) | 3.4% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 3.0% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (1.1) | 2.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.7% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 3 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
-- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.8m away) to read
-- **Day 2 — Aboriginal title in the Marshall Court** *(wiki_rabbit_hole · Open Exploration)* — The Marshall Court (1801 – 1835) issued some of the earliest and most influential opinions by the Supreme Court of the United States on the…
-- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.3m away) to read
-- **Day 2 — New York State Route 65** *(wiki_rabbit_hole · Open Exploration)* — New York State Route 65 (NY 65) is a north – south state highway located in the western portion of New York in the United States. It…
-- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 2 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (43.7m away) to read
-- **Day 2 — Paulos Faraj Rahho** *(wiki_rabbit_hole · Engineering & 3D Design)* — Archbishop Mar Paulos Faraj Rahho (Arabic: بولس فرج رحو, Būlus Farağ Raḥū; Syriac: ܦܘܠܘܣ ܦ ̮ ܪܔ ܪܚܘ, Paulōs Farağ Raḥō; 20 November 1942 –…
-- **Day 2 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.1m away) to read
+- **Day 3 — S.R. 819** *(wiki_rabbit_hole · Computing & Artificial Life)* — " S.R. 819 " is the ninth episode of the sixth season of the science fiction television series The X-Files. It premiered on the Fox network…
+- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.0m away) to read
+- **Day 3 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_rule110.py on the studio CRT
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.8m away) to read
+- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 3 — run_code** *(run_code · Mathematics & Puzzles, Computing & Artificial Life)* — running scripts/lab_caesar_cipher.py on the studio CRT
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.8m away) to read
+- **Day 3 — run_code** *(run_code · Music & Acoustics, Computing & Artificial Life)* — running scripts/lab_ripple_wave.py on the studio CRT
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (20.0m away) to read
