@@ -32,3 +32,5 @@
 | **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_web' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Safe Curated Subreddit Discovery](books/bk_howto_browse_reddit.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'browse_reddit' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'run_code' skill — received its How-To Manual on The Living… |
+| **[📖 How-To Manual: Polyhedral 3D Sculpting with Sculta-Pipe](books/bk_howto_craft_sculta.md)** | Skill Manual | Ch. 0/3 | Earned on Day 3: unlocked the 'craft_sculta' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'check_email' skill — received its How-To Manual on The… |

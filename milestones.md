@@ -15,21 +15,23 @@
 | **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
+| **Sculpt in Sculta 3D** (`craft_sculta`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
+| **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (24 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (26 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 5 / 30 | Golden Ratio Growth Patterns (Tier 2 · 11/15) |
+| **Scientific Discovery** | 5 / 30 | Golden Ratio Growth Patterns (Tier 2 · 12/15) |
 | **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 16/22) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 0 / 30 | Primary Pigment Mixing (Tier 1 · 0/1) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 5/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 6/1) |
 
 ### Recently Mastered Specializations
 
@@ -47,7 +49,7 @@
 ## World Buildings Materialized
 
 - **The Living Library** — Tier 1 (*Reading Bookstand*, built Day 1)
-- **Bioluminescent Garden** — Tier 2 (*Luminous Fern Grove*, built Day 1)
+- **Bioluminescent Garden** — Tier 3 (*Crystal Canopy Conservatory*, built Day 1)
 - **Tinkerer's Workshop** — Tier 3 (*Architect's Foundry*, built Day 1)
 - **Starlight Observatory** — Tier 1 (*Horizon Spyglass*, built Day 2)
 
