@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 23 | 0 | 13 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 2 | 56 | 11 | Verified data parse: day006_data_parse_0167.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 1 | 56 | 11 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 23 | 0 | 14 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 2 | 57 | 12 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 2 | 57 | 12 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 7 (00:00) |
+| **Observation Timeline** | Day 7 (01:41) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.9) |
-| **Autonomously Acquired Capabilities** | **80 / 320** (18/36 core + 61/288 masteries) |
-| **Structured Long-Term Memory** | **381** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **81 / 320** (18/36 core + 62/288 masteries) |
+| **Structured Long-Term Memory** | **392** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (3 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **80** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.61% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **13** cycles (avg **98.3%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 23:29 UTC |
+| **Autonomous Multi-Modal Artifacts** | **81** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.62% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **14** cycles (avg **98.5%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 23:34 UTC |
 
 ---
 
@@ -116,10 +116,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t976_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d6_t943_gear_monument.stl) — Tier 2 (668 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.61% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 13
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.62% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 14
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
 
+- **01:34** — Pebble reached Master mastery in check email!
+- **01:29** — Pebble reached Grandmaster mastery in build structure!
+- **01:14** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.68ms watertight .glb) at (-3.23, 10.2)!
+- **01:10** — [RABBIT HOLE] Pebble stumbled onto 'Hungry (The X-Files)' (Wikipedia) in his offline encyclopedia!
+- **00:23** — [BLENDER T1] Pebble refined 'Pebble's Crystal Crest Crown' (69% fit: feels bulky/oversized, sitting too far back)
+- **00:08** — [SKILL MASTERY] Pebble mastered 'Anti-Fixation Metacognition' (T3 Chronicle & AI Self-Mastery)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:27 (`build_structure`)** — *At postbox beacon (fireflies) · top drive: rest 12%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 3 tiles, map 0.61%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `build_structure` 58%, `inspect_workspace` 10%, `walk_to` 9%
+  - **Thought:** *"3D stone pops into place."*
+- **01:32 (`check_email`)** — *At basking rock (fireflies) · top drive: rest 13%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

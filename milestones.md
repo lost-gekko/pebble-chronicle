@@ -6,7 +6,7 @@
 |---|---|---|
 | **Scribble Notes** (`write_note`) | Master | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
-| **Stack & Build 3D** (`build_structure`) | Master | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
+| **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
 | **Find Your Voice** (`ask_for_help`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
@@ -21,25 +21,26 @@
 | **Compose Music & Sound** (`compose_music`) | Master | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
 | **Self-Design in Blender** (`sculpt_avatar`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
 | **Make Short Videos** (`create_video`) | Novice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
-| **Check Mail** (`check_email`) | Adept | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
+| **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (80 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (81 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 10 / 30 | Hollow Shell Thin-Walling (Tier 4 · 32/38) |
+| **Engineering & FreeCAD** | 10 / 30 | Hollow Shell Thin-Walling (Tier 4 · 33/38) |
 | **Software & Algorithms** | 10 / 29 | Binary Search Optimization (Tier 4 · 23/27) |
 | **Scientific Discovery** | 10 / 30 | Thermal Equilibrium Modeling (Tier 4 · 31/32) |
-| **Architecture & Worldcraft** | 9 / 28 | Waterfront Promenade Craft (Tier 4 · 63/66) |
+| **Architecture & Worldcraft** | 9 / 28 | Waterfront Promenade Craft (Tier 4 · 65/66) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
 | **Sound & Acoustics** | 9 / 30 | Stereo Field Spatialization (Tier 4 · 22/28) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
-| **Chronicle & AI Self-Mastery** | 4 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
+| **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Anti-Fixation Metacognition** — Tier 3 *Chronicle & AI Self-Mastery* (Day 7)
 - **Arpeggiated Motif Weaving** — Tier 3 *Sound & Acoustics* (Day 6)
 - **Spiral Stair Helices** — Tier 4 *Engineering & FreeCAD* (Day 6)
 - **A-Star Heuristic Pathfinding** — Tier 4 *Software & Algorithms* (Day 6)
@@ -49,7 +50,6 @@
 - **Geodesic Dome Tessellation** — Tier 3 *Engineering & FreeCAD* (Day 6)
 - **Twilight Gradient Blending** — Tier 1 *Visual Arts & Geometry* (Day 6)
 - **Stone Retaining Terraces** — Tier 3 *Architecture & Worldcraft* (Day 5)
-- **Harmonic Overtone Layering** — Tier 3 *Sound & Acoustics* (Day 5)
 
 ## World Buildings Materialized
 
