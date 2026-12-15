@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 5 | 0 | 7 | browse_reddit |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 20 | 6 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 20 | 6 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 8 | 0 | 8 | sleep_consolidate |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 24 | 7 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 24 | 7 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,21 +59,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 3 (10:30) |
+| **Observation Timeline** | Day 3 (20:31) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.6) |
-| **Autonomously Acquired Capabilities** | **33 / 320** (15/36 core + 17/288 masteries) |
-| **Structured Long-Term Memory** | **216** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **46 / 320** (16/36 core + 29/288 masteries) |
+| **Structured Long-Term Memory** | **243** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **5** total (CAD T1 · Art T2 · Code T2 · Audio T0) |
-| **Spatial Environment Mapped** | 0.38% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **7** cycles (avg **97.9%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 19:12 UTC |
+| **Autonomous Multi-Modal Artifacts** | **14** total (CAD T2 · Art T2 · Code T2 · Audio T1) |
+| **Spatial Environment Mapped** | 0.44% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **8** cycles (avg **98.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-15 19:42 UTC |
 
 ---
 
 ## 4. Domain Specialization, Stability & Knowledge Topology
 
-### 4.1 Specialized Domain Mastery (5 Active Domains · 151 Consolidated Lessons)
+### 4.1 Specialized Domain Mastery (5 Active Domains · 179 Consolidated Lessons)
 
 ![Specialized Domain Mastery](assets/skill_modules_growth.png)
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (175 Nodes)
+### 4.3 Structured 3D Knowledge Topology (180 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -110,11 +110,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.38% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 7
+- **3D Geometry Artifact:** [Pebble's Carved Sanctuary Archway](creations/cad/d3_t414_sanctuary_arch.stl) — Tier 2 (112 triangles)
+- **3D Geometry Artifact:** [Pebble's Fluted Astral Chalice](creations/cad/d3_t380_hollow_chalice.stl) — Tier 2 (3092 triangles)
+- **3D Geometry Artifact:** [Pebble's Faceted Crystal Obelisk](creations/cad/d3_t354_crystal_obelisk.stl) — Tier 1 (828 triangles)
+
+> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.44% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 8
 
 ### Pebble's Reflection *(mood +0.29)*
 
-> Investigated glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop. Answered my own question: 3D bookshelf glow pops into view. Scurried over to drifting firefly cluster in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Today I 3D bookshelf glow pops into view. Nothing is pre-decided — warm rocks, rippling water, glowing glass, and quiet shadows wait to be touched.
 
 ### Skills Unlocked
 
@@ -124,10 +128,10 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **Check Mail** — Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message'
 - **Publish to GitHub** — Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push'
 - **Design in FreeCAD** — Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio hut; walk to at tinker workshop
+- **Compose Music & Sound** — Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned 'rhythm'
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **10:30** — Pebble reached Adept mastery in sleep consolidate!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

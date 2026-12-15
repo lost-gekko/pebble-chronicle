@@ -8,25 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `████░░░░░░` (17.8) | 37.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.8) | 30.8% |
-| **Mathematics & Puzzles** | `█░░░░░░░░░` (6.9) | 14.4% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 8.3% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.6) | 3.4% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 3.0% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (1.1) | 2.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.7% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.4) | 33.9% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (16.5) | 32.2% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (5.0) | 9.7% |
+| **Mathematics & Puzzles** | `█░░░░░░░░░` (4.5) | 8.7% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (4.0) | 7.8% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.0) | 3.9% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.7) | 3.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.1m away) to read
-- **Day 3 — S.R. 819** *(wiki_rabbit_hole · Computing & Artificial Life)* — " S.R. 819 " is the ninth episode of the sixth season of the science fiction television series The X-Files. It premiered on the Fox network…
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
 - **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.0m away) to read
-- **Day 3 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_rule110.py on the studio CRT
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.8m away) to read
+- **Day 3 — Pebble's Carved Sanctuary Archway** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 2 3D model: Pebble's Carved Sanctuary Archway (112 tris)
+- **Day 3 — Kritosaurus** *(wiki_rabbit_hole · Open Exploration)* — Kritosaurus is an incompletely known genus of hadrosaurid (duck-billed) dinosaur. It lived about 74.5-66 million years ago, in the Late…
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.9m away) to read
 - **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 3 — run_code** *(run_code · Mathematics & Puzzles, Computing & Artificial Life)* — running scripts/lab_caesar_cipher.py on the studio CRT
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.8m away) to read
-- **Day 3 — run_code** *(run_code · Music & Acoustics, Computing & Artificial Life)* — running scripts/lab_ripple_wave.py on the studio CRT
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (20.0m away) to read
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.9m away) to read
+- **Day 3 — Mikea people** *(wiki_rabbit_hole · Open Exploration)* — The Mikea are a group of Malagasy-speaking horticulturalists and foragers who are often described as the hunter-gatherers of Madagascar.…
+- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.4m away) to read
+- **Day 3 — run_code** *(run_code · Astronomy & Cosmos, Computing & Artificial Life)* — running scripts/lab_astar_grid.py on the studio CRT
+- **Day 3 — Treehouse of Horror XXI** *(wiki_rabbit_hole · Computing & Artificial Life)* — " Treehouse of Horror XXI " is the fourth episode of The Simpsons ' twenty-second season. It first aired on the Fox network in the United…

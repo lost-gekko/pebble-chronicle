@@ -12,6 +12,7 @@
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts |
+| **[📖 Boolean Craft: Fusing, Carving & Hollowing Solids](books/bk_cad_booleans.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: fabricated a first real 3D model in FreeCAD |
 | **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
 | **[📖 The Coder's Workbench: Simulations, Pathfinding & Tiny Minds (by lost)](books/bk_python_craft.md)** | Code & Science | Ch. 0/2 | Earned on Day 3: ran 2 passing Python labs inside the isolated VM |
@@ -41,5 +42,6 @@
 | **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'run_code' skill — received its How-To Manual on The Living… |
 | **[📖 How-To Manual: Polyhedral 3D Sculpting with Sculta-Pipe](books/bk_howto_craft_sculta.md)** | Skill Manual | Ch. 0/3 | Earned on Day 3: unlocked the 'craft_sculta' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Parametric 3D Solid Modeling in FreeCAD](books/bk_howto_craft_cad.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'craft_cad' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Synthesizing Melodies & Soundscapes](books/bk_howto_compose_music.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'compose_music' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Maintaining a Clean Public GitHub Chronicle](books/bk_howto_publish_github.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'publish_github' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'check_email' skill — received its How-To Manual on The… |
