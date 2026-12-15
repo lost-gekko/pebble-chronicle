@@ -4,9 +4,9 @@
 
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
-| *(Hatchling — still learning first skills!)* | — | Exploring the Sanctuary Terrace |
+| **Brave the Shadow** (`venture_fog`) | Novice | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 
-## 320-Skill Grand Mastery Atlas (1 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (2 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|

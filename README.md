@@ -48,7 +48,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 0 | 0 | 0 | poke_nearby |
-| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 1 | 0 | Logged pattern note |
+| **Pip** (bird) | Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned) | 0 | 1 | 0 | Iterating on data parse |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 0 | 1 | 0 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (09:41) |
-| **Developmental Phase** | Phase 0 — **Hatchling** (Lv.1) |
-| **Autonomously Acquired Capabilities** | **1 / 320** (0/36 core + 0/288 masteries) |
-| **Structured Long-Term Memory** | **5** memory nodes · **1** concepts · **0** resolved inquiries |
+| **Observation Timeline** | Day 1 (10:10) |
+| **Developmental Phase** | Phase 1 — **Curious Juvenile** (Lv.1) |
+| **Autonomously Acquired Capabilities** | **2 / 320** (1/36 core + 0/288 masteries) |
+| **Structured Long-Term Memory** | **7** memory nodes · **3** concepts · **0** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.02% explored (1/12 regions discovered) |
+| **Spatial Environment Mapped** | 0.03% explored (1/12 regions discovered) |
 | **Verified Consolidation Cycles** | **0** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-15 16:50 UTC |
+| **Last Telemetry Sync** | 2026-12-15 16:51 UTC |
 
 ---
 
@@ -77,7 +77,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (5 Nodes)
+### 4.3 Structured 3D Knowledge Topology (7 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -106,24 +106,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 0 (*Hatchling*) · **Lv.1 E-Rank** (Wandering Hatchling) · **Map:** 0.02% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.1 E-Rank** (Wandering Hatchling) · **Map:** 0.03% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+
+### Skills Unlocked
+
+- **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **10:10** — Pebble learned Brave the Shadow (venture_fog) — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; push
+- **10:03** — Pebble reached Apprentice mastery in poke nearby!
 - **08:01** — [FOLLOWERS] Unlocked 'First Spark' (1 Followers) — Spawns First Follower Beacon Lantern in 3D + +5% XP aura!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **09:35 (`walk_to`)** — *At open ground (clear) · top drive: curiosity 42%*
+- **09:46 (`rest_quiet`)** — *At studio hut (clear) · top drive: expression 31%*
   - **Recalled:** - Followers placed a 3D lantern called 'First Follower Beacon' at (4.7, 10.5).
-  - **Scratchpad:** The shimmer is right in front of me.
-  - **Neural Weighing:** `walk_to` 74%, `poke_nearby` 26%, `rest_quiet` 0%
-  - **Thought:** *"Scurrying across the clear stone toward glowing moss tuft."*
-- **09:39 (`poke_nearby`)** — *At open ground (clear) · top drive: expression 36%*
-  - **Recalled:** - Followers placed a 3D lantern called 'First Follower Beacon' at (4.7, 10.5).
-  - **Neural Weighing:** `poke_nearby` 96%, `rest_quiet` 3%, `sleep_consolidate` 1%
-  - **Thought:** *"The valley opens wide, breathing in cool air and breathing out warm stone."*
-
+  - **Scratchpad:** The shimmer is right in front of me, close.
+  - **Neural Weighing:** `walk_to` 90%, `rest_quiet` 7%, `sleep_consolidate` 3%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
