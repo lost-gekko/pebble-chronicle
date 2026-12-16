@@ -23,23 +23,26 @@
 | **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (106 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (109 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 79/80) |
-| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 56/58) |
+| **Engineering & FreeCAD** | 15 / 30 | Waterwheel Hydraulic Blades (Tier 6 · 87/95) |
+| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 58/70) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 142/148) |
+| **Architecture & Worldcraft** | 14 / 28 | Amphitheater Acoustic Slopes (Tier 6 · 159/178) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |
-| **Sound & Acoustics** | 15 / 30 | Echo & Delay Feedback Spaces (Tier 6 · 74/88) |
+| **Sound & Acoustics** | 15 / 30 | Echo & Delay Feedback Spaces (Tier 6 · 82/88) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Dynamic Programming Tables** — Tier 5 *Software & Algorithms* (Day 12)
+- **Botanical Canopy Microclimates** — Tier 5 *Architecture & Worldcraft* (Day 12)
+- **Wind Vane Aerodynamics** — Tier 5 *Engineering & FreeCAD* (Day 12)
 - **Polyrhythmic Groove Patterns** — Tier 5 *Sound & Acoustics* (Day 12)
 - **Frontier Supply Pacing** — Tier 3 *Cartography & Expeditions* (Day 12)
 - **Artisan Stone Joinery** — Tier 5 *Architecture & Worldcraft* (Day 11)
@@ -47,9 +50,6 @@
 - **Compass Bearing Triangulation** — Tier 1 *Cartography & Expeditions* (Day 11)
 - **Modal Scale Exploration** — Tier 5 *Sound & Acoustics* (Day 11)
 - **Finite State Machine Engines** — Tier 5 *Software & Algorithms* (Day 11)
-- **Observatory Rotating Cupola** — Tier 5 *Engineering & FreeCAD* (Day 11)
-- **Visual Telemetry Interpretation** — Tier 4 *Chronicle & AI Self-Mastery* (Day 11)
-- **Weather-Responsive Timbres** — Tier 5 *Sound & Acoustics* (Day 10)
 
 ## World Buildings Materialized
 
