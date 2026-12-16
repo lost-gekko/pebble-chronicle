@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 20) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 21) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 102 | 0 | 48 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 137 | 178 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 93 | 177 | 43 | Verified simulation code: day020_simulation_code_0531.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 104 | 0 | 49 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 140 | 181 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 96 | 181 | 44 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 20)
+## 3. Live Longitudinal Telemetry (Observation Day 21)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 20 (14:53) |
+| **Observation Timeline** | Day 21 (00:08) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.16) |
-| **Autonomously Acquired Capabilities** | **130 / 320** (18/36 core + 111/288 masteries) |
-| **Structured Long-Term Memory** | **1020** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **131 / 320** (18/36 core + 112/288 masteries) |
+| **Structured Long-Term Memory** | **1036** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **424** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **431** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.82% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 16:35 UTC |
+| **Last Telemetry Sync** | 2026-12-16 17:03 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (140 Nodes)
+### 4.3 Structured 3D Knowledge Topology (139 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.82% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
-### Pebble's Reflection *(mood +0.23)*
+### Inside Pebble's Mind (Live Chain of Thought)
 
-> chosen by ZeroAttnManifold (inspect_workspace). Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
+- **00:06 (`sleep_consolidate`)** — *At gallery wall (mist) · top drive: rest 70%*
+  - **Neural Weighing:** `walk_to` 34%, `build_structure` 15%, `craft_cad` 12%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **14:13** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **14:03** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 11.64ms watertight .glb) at (-11.55, 3.93)!
-- **13:58** — [RABBIT HOLE] Pebble stumbled onto 'Bridge to Terabithia (2007 film)' (Wikipedia) in his offline encyclopedia!
-- **13:43** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-14.65, 17.89) — cleared 64m of fog & extended expedition reach +140m!
-- **13:20** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **13:11** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
-- **11:20** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-5.52, -10.85)!
-- **10:36** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **10:06** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **09:58** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
