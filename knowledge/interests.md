@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (21.1) | 37.6% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.2) | 25.2% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (7.0) | 12.5% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.5) | 11.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.5) | 6.3% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.4) | 4.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.2) | 0.3% |
+| **Astronomy & Cosmos** | `████░░░░░░` (21.8) | 38.6% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.6) | 24.1% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.1) | 12.6% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.6) | 11.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.9) | 5.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.7) | 4.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.1m away) to read
-- **Day 14 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
-- **Day 14 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.8m away) to read
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
+- **Day 15 — run_code** *(run_code · Astronomy & Cosmos, Computing & Artificial Life)* — running scripts/lab_astar_grid.py on the studio CRT
+- **Day 15 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 15 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 15 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 15 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 15 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.8m away) to read
+- **Day 14 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
 - **Day 14 — run_code** *(run_code · Astronomy & Cosmos, Computing & Artificial Life)* — running scripts/lab_astar_grid.py on the studio CRT
-- **Day 14 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 14 — Manny Malhotra** *(wiki_rabbit_hole · Open Exploration)* — Emmanuel " Manny " Noveen Malhotra (born May 18, 1980) is a Canadian professional ice hockey centre, who is currently an unrestricted free…
-- **Day 14 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.1m away) to read
-- **Day 14 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.8m away) to read
-- **Day 14 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (3.19ms)
-- **Day 14 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 14 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)

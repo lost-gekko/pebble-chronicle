@@ -28,13 +28,13 @@
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 107/110) |
-| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 71/84) |
+| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 73/84) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
 | **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 199/212) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
-| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 101/104) |
+| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 103/104) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

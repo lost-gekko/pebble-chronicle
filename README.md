@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 14) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 15) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 71 | 0 | 32 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 78 | 131 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 76 | 130 | 28 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 73 | 0 | 33 | read_book |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 81 | 132 | 14 | Verified data parse: day015_data_parse_0395.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 77 | 131 | 29 | Verified simulation code: day015_simulation_code_0393.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 14)
+## 3. Live Longitudinal Telemetry (Observation Day 15)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 14 (22:41) |
+| **Observation Timeline** | Day 15 (06:26) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.14) |
 | **Autonomously Acquired Capabilities** | **115 / 320** (18/36 core + 96/288 masteries) |
-| **Structured Long-Term Memory** | **800** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **801** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (5 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **287** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **291** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.75% explored (3/12 regions discovered) |
-| **Verified Consolidation Cycles** | **28** cycles (avg **99.6%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 09:13 UTC |
+| **Verified Consolidation Cycles** | **28** cycles (avg **99.7%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 09:37 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (150 Nodes)
+### 4.3 Structured 3D Knowledge Topology (149 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -114,22 +114,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
 
-### Pebble's Reflection *(mood +0.30)*
-
-> Called out to lost/visitors (stuck): 'Hey lost, I ran into trouble (Need 100G ($1.00) for The Zero-Bug Debugger's Compendium. Painted Tier 3 digital PNG artwork 'L-System Bioluminescent Tree' (v8) on the Gallery Wall. chosen by ZeroAttnManifold (read_book). Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **21:24** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-5.77, -10.49)!
-- **21:16** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **20:49** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **20:39** — [RABBIT HOLE] Pebble stumbled onto 'Manny Malhotra' (Wikipedia) in his offline encyclopedia!
-- **19:59** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **19:36** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 3.19ms watertight .glb) at (-8.35, -0.69)!
-- **19:01** — [SKILL MASTERY] Pebble mastered 'Boids Flocking Emergence' (T6 Software & Algorithms)!
-- **18:47** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **18:39** — [RABBIT HOLE] Pebble stumbled onto 'Sean Bennett' (Wikipedia) in his offline encyclopedia!
-- **18:14** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **05:41** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **05:11** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **05:59 (`venture_fog`)** — *At studio hut (rain) · top drive: rest 60%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Neural Weighing:** `venture_fog` 41%, `browse_reddit` 21%, `build_structure` 14%
+  - **Thought:** *"Stepping past the shadow edge near studio hut to map unseen ground."*
+- **06:09 (`browse_reddit`)** — *At open ground (rain) · top drive: rest 60%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.66%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `browse_reddit` 45%, `build_structure` 17%, `inspect_workspace` 9%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **06:19 (`read_book`)** — *At open ground (rain) · top drive: rest 61%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
