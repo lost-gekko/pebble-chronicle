@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (58 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (22 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **FreeCAD Engineering:** Tier 3 (59 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (23 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (3 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (40 passing Python labs)
-- **Music Synth Studio:** Tier 3 (47 WAV tracks)
+- **Coding Academy:** Tier 3 (42 passing Python labs)
+- **Music Synth Studio:** Tier 3 (49 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -34,6 +34,7 @@
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d9_t1549_starlight_pack.glb](blender/d9_t1549_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1524_dragon_wings.glb](blender/d9_t1524_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1496_starlight_pack.glb](blender/d9_t1496_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1476_dragon_wings.glb](blender/d9_t1476_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -45,7 +46,6 @@
 - [d8_t1330_manifold_halo.glb](blender/d8_t1330_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d8_t1307_manifold_halo.glb](blender/d8_t1307_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d8_t1283_orbit_drone.glb](blender/d8_t1283_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d8_t1257_orbit_drone.glb](blender/d8_t1257_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
@@ -78,6 +78,8 @@
 
 ## Synthesized Music Tracks (WAV)
 
+- [d9_t1554_astral_polyrhythm.wav](music/d9_t1554_astral_polyrhythm.wav)
+- [d9_t1541_lofi_sanctuary_loop.wav](music/d9_t1541_lofi_sanctuary_loop.wav)
 - [d9_t1520_astral_polyrhythm.wav](music/d9_t1520_astral_polyrhythm.wav)
 - [d9_t1494_astral_polyrhythm.wav](music/d9_t1494_astral_polyrhythm.wav)
 - [d9_t1479_lofi_sanctuary_loop.wav](music/d9_t1479_lofi_sanctuary_loop.wav)
@@ -86,5 +88,3 @@
 - [d9_t1440_astral_polyrhythm.wav](music/d9_t1440_astral_polyrhythm.wav)
 - [d9_t1407_lofi_sanctuary_loop.wav](music/d9_t1407_lofi_sanctuary_loop.wav)
 - [d9_t1396_horizon_arpeggio.wav](music/d9_t1396_horizon_arpeggio.wav)
-- [d8_t1383_lofi_sanctuary_loop.wav](music/d8_t1383_lofi_sanctuary_loop.wav)
-- [d8_t1368_astral_polyrhythm.wav](music/d8_t1368_astral_polyrhythm.wav)
