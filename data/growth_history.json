@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:00 UTC",
+  "updated_at": "2026-12-16 13:25 UTC",
   "current_day": 17,
   "baseline": {
     "day": 1,
@@ -31,38 +31,38 @@
     "stage_name": "Master Architect",
     "level": 15,
     "rank": "C",
-    "skills_done": 122,
+    "skills_done": 123,
     "skills_total": 320,
     "books_done": 1,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 350,
+    "creations_total": 360,
     "towns_found": 3,
-    "fog_pct": 0.78,
-    "memory_nodes": 883,
-    "learning_cycles": 29,
-    "avg_learning_gain_pct": 16.8,
+    "fog_pct": 0.79,
+    "memory_nodes": 899,
+    "learning_cycles": 30,
+    "avg_learning_gain_pct": 18.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 350 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.15 (Master Architect) with 123 earned skills and 360 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-16 13:00 UTC"
+    "recorded_at": "2026-12-16 13:25 UTC"
   },
   "summary": {
     "world_day": 17,
     "stage_name": "Master Architect",
     "level": 15,
     "rank": "C",
-    "skills_done": 122,
+    "skills_done": 123,
     "skills_total": 320,
     "books_done": 1,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 350,
-    "memory_nodes": 883,
-    "learning_cycles": 29,
+    "creations_total": 360,
+    "memory_nodes": 899,
+    "learning_cycles": 30,
     "avg_learning_gain_pct": 29.1,
     "avg_retention_pct": 100.0,
     "active_modules": 5,
@@ -459,23 +459,23 @@
       "stage_name": "Master Architect",
       "level": 15,
       "rank": "C",
-      "skills_done": 122,
+      "skills_done": 123,
       "skills_total": 320,
       "books_done": 1,
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 350,
+      "creations_total": 360,
       "towns_found": 3,
-      "fog_pct": 0.78,
-      "memory_nodes": 883,
-      "learning_cycles": 29,
-      "avg_learning_gain_pct": 16.8,
+      "fog_pct": 0.79,
+      "memory_nodes": 899,
+      "learning_cycles": 30,
+      "avg_learning_gain_pct": 18.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 350 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.15 (Master Architect) with 123 earned skills and 360 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-16 13:00 UTC"
+      "recorded_at": "2026-12-16 13:25 UTC"
     }
   ],
   "cycles": [
@@ -634,7 +634,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 8,
+        "activations": 9,
         "active": false
       },
       {
@@ -656,8 +656,8 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 151,
-        "active": false
+        "activations": 185,
+        "active": true
       },
       {
         "id": "code_vm",
@@ -678,15 +678,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 264,
-        "active": true
+        "activations": 313,
+        "active": false
       }
     ],
-    "active_label": "Social & Wonders",
+    "active_label": "Art & Media",
     "total_experiences": 287,
-    "total_routes": 614,
-    "engaged_routes": 450,
-    "base_mind_routes": 164,
-    "committed_sleeps": 29
+    "total_routes": 726,
+    "engaged_routes": 534,
+    "base_mind_routes": 192,
+    "committed_sleeps": 30
   }
 }
