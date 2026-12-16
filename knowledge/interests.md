@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `███░░░░░░░` (16.7) | 30.0% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.6) | 29.7% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (8.9) | 15.9% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.8) | 12.2% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.6) | 4.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.2) | 3.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.8) | 3.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.1) | 0.3% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (18.0) | 31.4% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (16.0) | 27.9% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (8.2) | 14.4% |
+| **Music & Acoustics** | `█░░░░░░░░░` (7.8) | 13.7% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.6) | 6.3% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.4) | 4.2% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.2m away) to read
-- **Day 23 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
-- **Day 23 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.6m away) to read
-- **Day 23 — 10 Songs for the New Depression** *(wiki_rabbit_hole · Music & Acoustics)* — 10 Songs for the New Depression is the twenty-first studio album by American singer-songwriter Loudon Wainwright III, released in July 2010…
 - **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.4m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.8m away) to read
-- **Day 23 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.3m away) to read
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.0m away) to read
+- **Day 23 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (11.56ms)
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
+- **Day 23 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
+- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 23 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
+- **Day 23 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 23 — Master Juba** *(wiki_rabbit_hole · Open Exploration)* — Master Juba (ca. 1825 – ca. 1852 or 1853) was an African-American dancer active in the 1840s. He was one of the first black performers in…
+- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
+- **Day 23 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.65ms)
+- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*

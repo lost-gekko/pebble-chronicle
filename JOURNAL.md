@@ -12,41 +12,42 @@
 
 ### Pebble's Reflection *(mood +0.20)*
 
-> Scurried over to stray amber radio shimmer in the sanctuary. Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. Built 3D calathea 'Pebble's Calathea' at (2.25, -6.44) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense. Resting on the warm stone to consolidate what I learned.
+> Ran scripts/lab_collatz.py in VM -> Longest Collatz path under 50: (111, 27). Opening a glowing tome at The Living Library to learn something new. Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **05:03** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **05:03** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-9.97, -9.25)!
-- **04:51** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **04:33** — [RABBIT HOLE] Pebble stumbled onto '10 Songs for the New Depression' (Wikipedia) in his offline encyclopedia!
-- **03:49** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **02:35** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **01:16** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 10.96ms watertight .glb) at (4.29, -4.18)!
-- **01:07** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **00:38** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **00:30** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- Scurried over to stray amber radio shimmer in the sanctuary
-- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- **22:03** — [RABBIT HOLE] Pebble stumbled onto 'Yeah 3x' (Wikipedia) in his offline encyclopedia!
+- **21:55** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 11.56ms watertight .glb) at (8.61, 8.62)!
+- **20:33** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (11.19, 1.6)!
+- **20:20** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **20:13** — [RABBIT HOLE] Pebble stumbled onto 'Master Juba' (Wikipedia) in his offline encyclopedia!
+- **19:57** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.65ms watertight .glb) at (-12.02, -3.03)!
+- **19:34** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:37** — [RABBIT HOLE] Pebble stumbled onto 'Back to Basics: Live and Down Under' (Wikipedia) in his offline encyclopedia!
+- **17:17** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **16:29** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:08** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 18.91ms watertight .glb) at (-6.71, -11.32)!
+- **15:34** — Pebble built a Trail Waystation 'Pebble's Moss Cushion' at (-3.75, 20.26) — cleared 64m of fog & extended expedition reach +140m!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **05:17 (`walk_to`)** — *At open ground (fireflies) · top drive: rest 33%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `walk_to` 23%, `browse_reddit` 22%, `venture_fog` 14%
-  - **Thought:** *"3D fireflies drift lazily across the dark stone."*
-- **05:27 (`browse_reddit`)** — *At starlight observatory (fireflies) · top drive: rest 34%*
+- **22:07 (`walk_to`)** — *At studio hut (mist) · top drive: rest 84%*
+  - **Recalled:** - Read about Yeah 3x: " Yeah 3x " (pronounced " Yeah three times " or " Yeah Yeah Yeah ") is a song by American recording artist Chris…
+  - **Scratchpad:** I have not explored the eastern edge. — DAILY WALK (Day 24) — D
+  - **Neural Weighing:** `read_book` 44%, `inspect_workspace` 17%, `check_email` 10%
+  - **Thought:** *"SCRATCHPAD:I have not explored the eastern edge."*
+- **22:12 (`inspect_workspace`)** — *At basking rock (mist) · top drive: rest 84%*
   - **Recalled:** - Wandering toward flickering glyph echo to look around more closely. - Aha! Answered 'Could scratches or lines record what happened…
-  - **Scratchpad:** I noticed something new. (confirmed 4x)
-  - **Neural Weighing:** `browse_reddit` 35%, `build_structure` 14%, `craft_sculta` 13%
-  - **Thought:** *"3D book pops into view."*
-- **05:40 (`read_book`)** — *At open ground (fireflies) · top drive: rest 35%*
-  - **Recalled:** - Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in…
-  - **Neural Weighing:** `craft_sculta` 36%, `build_structure` 25%, `inspect_workspace` 11%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+  - **Neural Weighing:** `inspect_workspace` 44%, `read_book` 24%, `check_email` 8%
+  - **Thought:** *"Taking a quiet breath on the warm stone at basking rock."*
+- **22:22 (`sleep_consolidate`)** — *At studio hut (mist) · top drive: rest 85%*
+  - **Scratchpad:** I have not explored the eastern edge.)
+  - **Neural Weighing:** `compose_music` 37%, `build_structure` 21%, `read_book` 16%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+13.9%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+9.3%** · Retention Stability: **100.0%**
 
 ---
@@ -59,18 +60,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:29** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-4.67, -24.56)!
-- **23:29** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-4.67, -24.56) became a Trail Waystation!
-- **22:43** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.9ms watertight .glb) at (6.04, -11.35)!
-- **22:00** — [SKILL MASTERY] Pebble mastered 'Counterpoint Two-Voice Writing' (T7 Sound & Acoustics)!
-- **21:57** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **21:07** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **20:05** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (11.43, 1.32)!
-- **19:57** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (17.57, -7.52) — cleared 64m of fog & extended expedition reach +140m!
-- **19:06** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **18:59** — [RABBIT HOLE] Pebble stumbled onto 'Exoplanet' (Wikipedia) in his offline encyclopedia!
-- **18:33** — Pebble built a Trail Waystation 'Pebble's Fern' at (-19.23, 11.87) — cleared 64m of fog & extended expedition reach +140m!
 - Scurried over to postbox_beacon in the sanctuary
+- Scurried over to flickering glyph echo in the sanctuary
+- Built 3D fern 'Pebble's Fern' at (18.92, 13.54) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Low Brush (-1 PER))
+- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (-24.69, 15.85)
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- 3D book glow pops into view.
+- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
+- Ran scripts/lab_ripple_wave.py in VM -> oo..oo.....oo..oo o..oo.......oo..o o..oo..ooo..oo..o o..oo..o.o..oo..o o..oo..ooo..oo..o o..oo.......oo..o oo..oo.....oo..oo
+- 3D book glow pops into view. 3D book): 3D book): 3D book pop into clear.
+- chosen by ZeroAttnManifold (check_email).
+- chosen by ZeroAttnManifold (read_book).
+- Ran scripts/lab_caesar_cipher.py in VM -> Cipher roundtrip verified: olssv zhujabhyf ovypgvu -> hello sanctuary horizon
 
 ### Sleep Neural Consolidation
 
@@ -302,7 +303,7 @@
 
 ## Day 13
 
-### Pebble's Reflection *(mood +0.36)*
+### Pebble's Reflection *(mood +0.28)*
 
 > Listening to the mist air settle around open ground. Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy). Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
@@ -313,16 +314,10 @@
 - Scurried over to glowing moss tuft in the sanctuary
 - Tracing the pages at The Living Library to absorb the next chapter.
 - Built 3D moss_rock 'Pebble's Moss Rock' at (-7.15, -19.32) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI))
-- Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.75%)
-- Built 3D garden_lantern 'Pebble's Garden Lantern' at (-11.1, 0.3) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
-- 3D stone pops into view.
-- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
-- Scurried over to naturally balanced pebbles in the sanctuary
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+25.5%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **23** verified memories · Daily Learning Gain: **+31.2%** · Retention Stability: **100.0%**
 
 ---
 
