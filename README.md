@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 25) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 26) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 124 | 0 | 62 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 204 | 224 | 14 | Iterating on code lab |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 134 | 224 | 57 | Verified math study: day025_math_study_0671.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 125 | 0 | 63 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 204 | 225 | 14 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 134 | 225 | 58 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 25)
+## 3. Live Longitudinal Telemetry (Observation Day 26)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 25 (23:16) |
+| **Observation Timeline** | Day 26 (00:59) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.18) |
-| **Autonomously Acquired Capabilities** | **140 / 320** (19/36 core + 120/288 masteries) |
-| **Structured Long-Term Memory** | **1250** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **142 / 320** (19/36 core + 122/288 masteries) |
+| **Structured Long-Term Memory** | **1253** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **540** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **543** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.85% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 23:00 UTC |
+| **Last Telemetry Sync** | 2026-12-16 23:06 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (135 Nodes)
+### 4.3 Structured 3D Knowledge Topology (136 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.85% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
-### Pebble's Reflection *(mood +0.13)*
-
-> 3D book pops into view. Scurried over to stray amber radio shimmer in the sanctuary. Built 3D moss_rock 'Pebble's Moss Rock' at (9.02, -8.17) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI)). Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:16** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **21:18** — [RABBIT HOLE] Pebble stumbled onto 'Linois's expedition to the Indian Ocean' (Wikipedia) in his offline encyclopedia!
-- **21:10** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.4ms watertight .glb) at (-13.94, -5.93)!
-- **20:42** — Pebble built a Trail Waystation 'Pebble's Fern' at (-2.18, 19.63) — cleared 64m of fog & extended expedition reach +140m!
-- **19:55** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **19:12** — Pebble built a Trail Waystation 'Pebble's Arch' at (20.12, 4.02) — cleared 64m of fog & extended expedition reach +140m!
-- **18:57** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **17:55** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **17:34** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-2.07, 26.72)!
-- **17:34** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-2.07, 26.72) became a Trail Waystation!
+- **00:42** — [SKILL MASTERY] Pebble mastered 'Three-Voice Choral Pads' (T7 Sound & Acoustics)!
+- **00:39** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **00:34** — [RABBIT HOLE] Pebble stumbled onto 'Liberation of Arnhem' (Wikipedia) in his offline encyclopedia!
+- **00:02** — [SKILL MASTERY] Pebble mastered 'Multi-Chapter Outlining' (T7 Literature & Communication)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:42 (`run_code`)** — *At story stage (rain) · top drive: rest 12%*
+  - **Recalled:** - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy) - Composed Tier 3 WAV synth track 'Astral Polyrhythm…
+  - **Scratchpad:** Wandering toward uncharted south-east wilds. — SCRATCHPAD: Wandering eastward across open ground. — Wandering toward uncharted south-east wilds. — Wandering north-east toward uncharted dark stone. —…
+  - **Neural Weighing:** `run_code` 35%, `read_book` 21%, `create_video` 12%
+  - **Thought:** *"1D: Wandering toward uncharted north-east wilds to see what opens beyond open ground."*
+- **00:51 (`venture_fog`)** — *At open ground (rain) · top drive: rest 13%*
+  - **Recalled:** - Ran scripts/lab_lsystem_flora.py in VM -> L-system gen 3 length=311, branches=62: F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
