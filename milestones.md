@@ -28,10 +28,10 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 178/200) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 179/200) |
 | **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 111/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 365/400) |
+| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 368/400) |
 | **Cartography & Expeditions** | 10 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 15/17) |
