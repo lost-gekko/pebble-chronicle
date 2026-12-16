@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.1) | 30.0% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.7) | 25.6% |
-| **Music & Acoustics** | `██░░░░░░░░` (9.2) | 16.1% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.1) | 15.9% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.4) | 7.7% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.7) | 2.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 0.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (19.8) | 34.0% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (14.9) | 25.5% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (8.7) | 14.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (8.4) | 14.3% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.7) | 6.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.6% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (1.2) | 2.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 9 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 9 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/pebble_exp_9_1440.py on the studio CRT
+- **Day 9 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.3m away) to read
+- **Day 9 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (9.13ms)
+- **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 9 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
 - **Day 9 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 9 — Valhalla** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — In Norse mythology, Valhalla (from Old Norse Valhöll " hall of the slain ") is a majestic, enormous hall located in Asgard, ruled over by…
-- **Day 9 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (10.21ms)
+- **Day 9 — McLaughlin Planetarium** *(wiki_rabbit_hole · Astronomy & Cosmos)* — The McLaughlin Planetarium is a former working planetarium whose building occupies a space immediately to the south of the Royal Ontario…
 - **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
-- **Day 9 — Pebble's Harmonic Tail Rings** *(sculpt_avatar · Music & Acoustics)* — refined 'Pebble's Harmonic Tail Rings' fit to 74% (feels bulky/oversized)
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
-- **Day 9 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.2m away) to read

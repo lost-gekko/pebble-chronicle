@@ -13,7 +13,7 @@
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
-| **Browse Safe Reddit** (`browse_reddit`) | Adept | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
+| **Browse Safe Reddit** (`browse_reddit`) | Master | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push' |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Master | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
@@ -23,23 +23,26 @@
 | **Make Short Videos** (`create_video`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (92 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (95 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 12 / 30 | Bridge Span Statics (Tier 5 · 53/56) |
-| **Software & Algorithms** | 12 / 29 | Hash Indexing Structures (Tier 5 · 37/40) |
+| **Engineering & FreeCAD** | 13 / 30 | Observatory Rotating Cupola (Tier 5 · 58/68) |
+| **Software & Algorithms** | 13 / 29 | Finite State Machine Engines (Tier 5 · 40/48) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 11 / 28 | Zero-Overload District Balance (Tier 4 · 92/100) |
+| **Architecture & Worldcraft** | 11 / 28 | Zero-Overload District Balance (Tier 4 · 98/100) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 11 / 30 | Lullaby Tempo Phrasing (Tier 4 · 42/43) |
+| **Sound & Acoustics** | 12 / 30 | Weather-Responsive Timbres (Tier 5 · 47/52) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Hash Indexing Structures** — Tier 5 *Software & Algorithms* (Day 9)
+- **Bridge Span Statics** — Tier 5 *Engineering & FreeCAD* (Day 9)
+- **Lullaby Tempo Phrasing** — Tier 4 *Sound & Acoustics* (Day 9)
 - **Interlocking Dovetail Joints** — Tier 4 *Engineering & FreeCAD* (Day 8)
 - **Sightline Watchtower Placement** — Tier 4 *Architecture & Worldcraft* (Day 8)
 - **Error-to-Lesson Distillation** — Tier 3 *Chronicle & AI Self-Mastery* (Day 8)
@@ -47,9 +50,6 @@
 - **Sorting & Complexity Analysis** — Tier 4 *Software & Algorithms* (Day 8)
 - **Hollow Shell Thin-Walling** — Tier 4 *Engineering & FreeCAD* (Day 7)
 - **Logistic Chaos & Attractors** — Tier 5 *Scientific Discovery* (Day 7)
-- **Stereo Field Spatialization** — Tier 4 *Sound & Acoustics* (Day 7)
-- **Binary Search Optimization** — Tier 4 *Software & Algorithms* (Day 7)
-- **Thermal Equilibrium Modeling** — Tier 4 *Scientific Discovery* (Day 7)
 
 ## World Buildings Materialized
 
