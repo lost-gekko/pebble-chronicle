@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (18.2) | 33.0% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.5) | 24.5% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (7.1) | 12.9% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.8) | 12.3% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (6.5) | 11.9% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.6) | 2.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.8) | 1.4% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.2% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (19.5) | 34.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.7) | 24.3% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (6.5) | 11.6% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 10.6% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.7) | 8.3% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.6) | 4.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.5) | 4.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.7% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
-- **Day 7 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_game_of_life.py on the studio CRT
-- **Day 7 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 7 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.5m away) to read
+- **Day 7 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — refined 'Pebble's Starlight Dorsal Thruster Pack' fit to 83% (feels snug, balanced, and tailored to my body)
+- **Day 7 — Cyclone Leon – Eline** *(wiki_rabbit_hole · Biology & Living Worlds, Mathematics & Puzzles)* — Cyclone Leon – Eline was the longest-lived Indian Ocean tropical cyclone on record, traveling over 11,000 km (6,800 mi) during its 29 day…
 - **Day 7 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 7 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (20.5ms)
+- **Day 7 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_game_of_life.py on the studio CRT
+- **Day 7 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 7 — Toby Creek** *(wiki_rabbit_hole · Open Exploration)* — Toby Creek (also known as Toby's Creek) is a tributary of the Susquehanna River in Luzerne County, Pennsylvania, in the United States. It…
 - **Day 7 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
-- **Day 7 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_game_of_life.py on the studio CRT
-- **Day 7 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 7 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
+- **Day 7 — r/SideProject: Made redundant after five years. Rewrote my CV, practise** *(reddit_curated · Open Exploration)* — Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually worked.
+- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 7 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)

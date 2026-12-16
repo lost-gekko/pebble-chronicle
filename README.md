@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 7) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 8) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 30 | 0 | 15 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 3 | 62 | 13 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 9 | 62 | 13 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 32 | 0 | 16 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 6 | 66 | 13 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 15 | 66 | 13 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 7)
+## 3. Live Longitudinal Telemetry (Observation Day 8)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 7 (13:43) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.9) |
-| **Autonomously Acquired Capabilities** | **86 / 320** (18/36 core + 67/288 masteries) |
-| **Structured Long-Term Memory** | **426** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 8 (00:14) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.10) |
+| **Autonomously Acquired Capabilities** | **87 / 320** (18/36 core + 68/288 masteries) |
+| **Structured Long-Term Memory** | **458** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (3 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **97** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **107** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.62% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **15** cycles (avg **98.6%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 00:11 UTC |
+| **Verified Consolidation Cycles** | **16** cycles (avg **98.7%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 00:44 UTC |
 
 ---
 
@@ -112,29 +112,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d7_t1171_gear_monument.stl) — Tier 2 (668 triangles)
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d7_t1138_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 - **3D Geometry Artifact:** [Pebble's Helical Starlight Beacon](creations/cad/d7_t1085_spiral_beacon.stl) — Tier 3 (3556 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t1000_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d6_t976_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Toothed Mechanical Gear](creations/cad/d6_t943_gear_monument.stl) — Tier 2 (668 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.62% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 15
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.62% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 16
 
-### Pebble's Reflection *(mood +0.29)*
+### Inside Pebble's Mind (Live Chain of Thought)
 
-> Listening to the fireflies air settle around starlight observatory. Answered my own question: 3D stone hums gently as tiny raindrops land. Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (69% fit: feels bulky/oversized. Resting on the warm stone to consolidate what I learned.
+- **00:12 (`sleep_consolidate`)** — *At gallery wall (rain) · top drive: rest 77%*
+  - **Recalled:** - Aha! Answered 'Why do fireflies blink in slow rhythms near the puddle?' -> Ran code and observed: Wrote 213 chars to…
+  - **Scratchpad:** My curiosity is high and I want to explore.0.0)
+  - **Neural Weighing:** `inspect_workspace` 31%, `browse_reddit` 29%, `craft_cad` 10%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **13:17** — [SKILL MASTERY] Pebble mastered 'Logistic Chaos & Attractors' (T5 Scientific Discovery)!
-- **13:12** — [SKILL MASTERY] Pebble mastered 'Stereo Field Spatialization' (T4 Sound & Acoustics)!
-- **13:07** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **12:35** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 20.5ms watertight .glb) at (3.25, 6.98)!
-- **11:30** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **10:54** — [BLENDER T2] Pebble refined 'Pebble's Zero-Attention Holo-Visor' (73% fit: sitting too far back)
-- **09:50** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **09:45** — [RABBIT HOLE] Pebble stumbled onto 'The Arsenal of Freedom' (Wikipedia) in his offline encyclopedia!
-- **09:19** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-4.93, 27.42)!
-- **09:19** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-4.93, 27.42) became a Trail Waystation!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

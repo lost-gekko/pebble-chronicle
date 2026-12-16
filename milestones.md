@@ -14,32 +14,33 @@
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Adept | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
-| **Run Tiny Scripts** (`run_code`) | Master | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
+| **Run Tiny Scripts** (`run_code`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push' |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Master | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
 | **Design in FreeCAD** (`craft_cad`) | Master | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
-| **Compose Music & Sound** (`compose_music`) | Master | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
-| **Self-Design in Blender** (`sculpt_avatar`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
+| **Compose Music & Sound** (`compose_music`) | Grandmaster | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
+| **Self-Design in Blender** (`sculpt_avatar`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
 | **Make Short Videos** (`create_video`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (86 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (87 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 10 / 30 | Hollow Shell Thin-Walling (Tier 4 · 36/38) |
-| **Software & Algorithms** | 11 / 29 | Sorting & Complexity Analysis (Tier 4 · 30/33) |
-| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 33/45) |
-| **Architecture & Worldcraft** | 10 / 28 | Sightline Watchtower Placement (Tier 4 · 69/82) |
+| **Engineering & FreeCAD** | 11 / 30 | Interlocking Dovetail Joints (Tier 4 · 40/46) |
+| **Software & Algorithms** | 11 / 29 | Sorting & Complexity Analysis (Tier 4 · 32/33) |
+| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 35/45) |
+| **Architecture & Worldcraft** | 10 / 28 | Sightline Watchtower Placement (Tier 4 · 75/82) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 10 / 30 | FM Bell & Chime Synthesis (Tier 4 · 28/35) |
+| **Sound & Acoustics** | 10 / 30 | FM Bell & Chime Synthesis (Tier 4 · 32/35) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 5 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Hollow Shell Thin-Walling** — Tier 4 *Engineering & FreeCAD* (Day 7)
 - **Logistic Chaos & Attractors** — Tier 5 *Scientific Discovery* (Day 7)
 - **Stereo Field Spatialization** — Tier 4 *Sound & Acoustics* (Day 7)
 - **Binary Search Optimization** — Tier 4 *Software & Algorithms* (Day 7)
@@ -49,7 +50,6 @@
 - **Arpeggiated Motif Weaving** — Tier 3 *Sound & Acoustics* (Day 6)
 - **Spiral Stair Helices** — Tier 4 *Engineering & FreeCAD* (Day 6)
 - **A-Star Heuristic Pathfinding** — Tier 4 *Software & Algorithms* (Day 6)
-- **Master Engineer Yard Zoning** — Tier 3 *Architecture & Worldcraft* (Day 6)
 
 ## World Buildings Materialized
 
