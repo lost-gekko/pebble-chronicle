@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (115 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (116 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 107/110) |
-| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 73/84) |
+| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 109/110) |
+| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 77/84) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 199/212) |
+| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 204/212) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
-| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 103/104) |
+| **Sound & Acoustics** | 17 / 30 | Subtractive Filter Sweeps (Tier 6 · 108/122) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Additive Organ Harmonics** — Tier 6 *Sound & Acoustics* (Day 15)
 - **Boids Flocking Emergence** — Tier 6 *Software & Algorithms* (Day 14)
 - **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 14)
 - **Amphitheater Acoustic Slopes** — Tier 6 *Architecture & Worldcraft* (Day 13)
@@ -49,7 +50,6 @@
 - **Dynamic Programming Tables** — Tier 5 *Software & Algorithms* (Day 12)
 - **Botanical Canopy Microclimates** — Tier 5 *Architecture & Worldcraft* (Day 12)
 - **Wind Vane Aerodynamics** — Tier 5 *Engineering & FreeCAD* (Day 12)
-- **Polyrhythmic Groove Patterns** — Tier 5 *Sound & Acoustics* (Day 12)
 
 ## World Buildings Materialized
 
@@ -57,7 +57,7 @@
 - **Bioluminescent Garden** — Tier 3 (*Crystal Canopy Conservatory*, built Day 1)
 - **Tinkerer's Workshop** — Tier 3 (*Architect's Foundry*, built Day 1)
 - **Starlight Observatory** — Tier 2 (*Glass Starlight Dome*, built Day 2)
-- **Grand Story Stage** — Tier 1 (*Signal Lantern Podium*, built Day 11)
+- **Grand Story Stage** — Tier 2 (*Twilight Amphitheater*, built Day 11)
 
 ## Discovered Settlements & Landmarks
 

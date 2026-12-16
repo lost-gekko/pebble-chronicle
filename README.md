@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 73 | 0 | 33 | read_book |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 81 | 132 | 14 | Verified data parse: day015_data_parse_0395.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 77 | 131 | 29 | Verified simulation code: day015_simulation_code_0393.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 77 | 0 | 34 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 86 | 136 | 14 | Verified data parse: day015_data_parse_0407.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 81 | 135 | 30 | Verified simulation code: day015_simulation_code_0405.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 15 (06:26) |
+| **Observation Timeline** | Day 15 (16:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.14) |
-| **Autonomously Acquired Capabilities** | **115 / 320** (18/36 core + 96/288 masteries) |
-| **Structured Long-Term Memory** | **801** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **116 / 320** (18/36 core + 97/288 masteries) |
+| **Structured Long-Term Memory** | **811** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (5 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **291** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **302** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.75% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **28** cycles (avg **99.7%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 09:37 UTC |
+| **Last Telemetry Sync** | 2026-12-16 10:06 UTC |
 
 ---
 
@@ -112,24 +112,25 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+
+### Pebble's Reflection *(mood +0.35)*
+
+> Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing). Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.75%). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **05:41** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **05:11** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **05:59 (`venture_fog`)** — *At studio hut (rain) · top drive: rest 60%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `venture_fog` 41%, `browse_reddit` 21%, `build_structure` 14%
-  - **Thought:** *"Stepping past the shadow edge near studio hut to map unseen ground."*
-- **06:09 (`browse_reddit`)** — *At open ground (rain) · top drive: rest 60%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.66%) - Pushed into the Fog of War toward uncharted…
-  - **Neural Weighing:** `browse_reddit` 45%, `build_structure` 17%, `inspect_workspace` 9%
-  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
-- **06:19 (`read_book`)** — *At open ground (rain) · top drive: rest 61%*
+- **14:58** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **14:51** — [RABBIT HOLE] Pebble stumbled onto 'Typhoon Paka' (Wikipedia) in his offline encyclopedia!
+- **14:39** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:18** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **12:44** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (-28.78, 29.09) — cleared 64m of fog & extended expedition reach +140m!
+- **11:41** — [RABBIT HOLE] Pebble stumbled onto 'Edith Rogers (Alberta politician)' (Wikipedia) in his offline encyclopedia!
+- **11:32** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **10:36** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **10:36** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (0.64, 11.98)!
+- **09:57** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
