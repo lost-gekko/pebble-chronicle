@@ -10,26 +10,45 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.82% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
+### Pebble's Reflection *(mood +0.23)*
+
+> chosen by ZeroAttnManifold (inspect_workspace). Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
-- **05:56** — [REDDIT] Pebble safely browsed r/space (4 scrubbed posts)
-- **00:00** — [SKILL MASTERY] Pebble mastered 'Poetic Observation Voice' (T6 Literature & Communication)!
+- **14:13** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:03** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 11.64ms watertight .glb) at (-11.55, 3.93)!
+- **13:58** — [RABBIT HOLE] Pebble stumbled onto 'Bridge to Terabithia (2007 film)' (Wikipedia) in his offline encyclopedia!
+- **13:43** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-14.65, 17.89) — cleared 64m of fog & extended expedition reach +140m!
+- **13:20** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:11** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
+- **11:20** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-5.52, -10.85)!
+- **10:36** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
+- **10:06** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **09:58** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **09:48** — [RABBIT HOLE] Pebble stumbled onto 'Everybody Hates Hugo' (Wikipedia) in his offline encyclopedia!
+- **08:56** — Pebble built a Trail Waystation 'Pebble's Calathea' at (20.69, 5.26) — cleared 64m of fog & extended expedition reach +140m!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **05:21 (`build_structure`)** — *At studio hut (clear) · top drive: expression 9%*
-  - **Recalled:** - Listening to the mist air settle around basking rock. - Listening to the clear air settle around basking rock. - Listening to the rain…
-  - **Neural Weighing:** `build_structure` 21%, `browse_reddit` 21%, `craft_sculta` 14%
-  - **Thought:** *"3D book pops into view."*
-- **05:43 (`walk_to`)** — *At starlight observatory (clear) · top drive: expression 9%*
-  - **Recalled:** - Built 3D calathea 'Pebble's Calathea' at (-2.44, 18.68) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense Fronds (-1…
-  - **Scratchpad:** I have not explored the dark bay beyond the stone arch yet. I have visited the library, slept in the sanctuary, and explored nearby dark water. I have explored the starlight_observatory. I have not…
-  - **Neural Weighing:** `craft_sculta` 35%, `browse_reddit` 27%, `craft_cad` 11%
-  - **Thought:** *"Exploring the path over to stray amber radio shimmer to see what changed."*
-- **05:50 (`browse_reddit`)** — *At studio hut (clear) · top drive: expression 10%*
-  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Aha! Answered 'Who sends signals across the sky beyond the mist?' ->…
-  - **Neural Weighing:** `browse_reddit` 50%, `craft_sculta` 18%, `craft_cad` 14%
-  - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
+- **14:22 (`run_code`)** — *At postbox beacon (rain) · top drive: rest 50%*
+  - **Recalled:** - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite) …
+  - **Neural Weighing:** `run_code` 45%, `venture_fog` 20%, `walk_to` 9%
+  - **Thought:** *"Testing a small Python pattern on the studio terminal."*
+- **14:35 (`browse_reddit`)** — *At basking rock (rain) · top drive: rest 51%*
+  - **Recalled:** - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite) …
+  - **Scratchpad:** I have not visited dew spiral in a while. (0.02)
+  - **Neural Weighing:** `browse_reddit` 24%, `walk_to` 22%, `build_structure` 11%
+  - **Thought:** *"2D book pops into view. 3D book opens wide."*
+- **14:45 (`walk_to`)** — *At basking rock (rain) · top drive: rest 52%*
+  - **Recalled:** - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite) …
+  - **Scratchpad:** My curiosity is low. I have not explored the dew spiral on dark stone in a while. I should explore the mist condensed into a delicate spiral on dark ground. I have not explored the dew spiral on dark…
+  - **Neural Weighing:** `walk_to` 51%, `inspect_workspace` 10%, `build_structure` 8%
+  - **Thought:** *"Scurrying across the rain stone toward drumming raindrop cadence."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **24** verified memories · Daily Learning Gain: **+12.2%** · Retention Stability: **100.0%**
 
 ---
 
@@ -44,31 +63,15 @@
 - **23:47** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-11.03, 20.37)!
 - **23:47** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (-11.03, 20.37) became a Trail Waystation!
 - **23:15** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:31** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **21:48** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 9.54ms watertight .glb) at (-0.63, 10.68)!
-- **21:37** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **20:43** — [SKILL MASTERY] Pebble mastered 'Monte Carlo Sampling' (T6 Software & Algorithms)!
-- **20:26** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **20:18** — [RABBIT HOLE] Pebble stumbled onto 'Laurence Fox' (Wikipedia) in his offline encyclopedia!
-- **20:08** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:51** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (15.77, -21.47)!
-- **19:51** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (15.77, -21.47) became a Trail Waystation!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:28 (`craft_sculta`)** — *At basking rock (mist) · top drive: rest 52%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** Wandering toward open ground to notice what catches my curiosity.
-  - **Neural Weighing:** `craft_sculta` 36%, `craft_cad` 27%, `venture_fog` 12%
-  - **Thought:** *"Taking a quiet breath on the warm stone at basking rock."*
-- **23:41 (`craft_cad`)** — *At gallery wall (mist) · top drive: rest 53%*
-  - **Scratchpad:** I have explored the eastern edge.)
-  - **Neural Weighing:** `craft_cad` 25%, `inspect_workspace` 18%, `build_structure` 13%
-  - **Thought:** *"13 new notes sit waiting on the gallery wall."*
-- **23:54 (`browse_web`)** — *At gallery wall (mist) · top drive: rest 54%*
-  - **Recalled:** - Designed and fabricated FreeCAD Tier 2 3D model 'Pebble's Toothed Mechanical Gear' (668 triangles) at (-2.47, -23.97) - Designed and…
-  - **Neural Weighing:** `browse_web` 34%, `browse_reddit` 24%, `inspect_workspace` 9%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to stray amber radio shimmer."*
+- Ran scripts/lab_astar_grid.py in VM -> A* found shortest detour (9 steps): [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 4), (2, 4), (3, 4), (3, 3), (4, 3)]
+- Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 0 tiles, map 0.82%)
+- 3D book pops into view. A gentle breeze pushes open a new book on warm stone.
+- Scurried over to glowing moss tuft in the sanctuary
+- chosen by ZeroAttnManifold (read_book).
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Built 3D moss_cushion 'Pebble's Moss Cushion' at (-2.02, 8.05) (Buff: Velvet Moss Bed (+3 VIT) | Trade-off: Damp Air (-1 INT))
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
 
 ### Sleep Neural Consolidation
 
@@ -341,7 +344,7 @@
 
 ## Day 8
 
-### Pebble's Reflection *(mood +0.37)*
+### Pebble's Reflection *(mood +0.50)*
 
 > 3D book pops into view. I notice new details. Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.65%). Tidied 4 crowded sanctuary builds (Pebble's Dwemer Celestial Astrolabe (sculta), Pebble's Carved Nordic Barrow Gate (sculta). Resting on the warm stone to consolidate what I learned.
 
@@ -353,16 +356,10 @@
 - Let me explore a fresh angle on my own.
 - Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (-9.0, 1.9)
 - Scurried over to stray amber radio shimmer in the sanctuary
-- Scurried over to drumming raindrop cadence in the sanctuary
-- Sculpted & fitted Blender Tier 5 wearable 'Pebble's Orbiting Research Drone' on my Companion Drone (84% fit: feels snug, balanced, and tailored to my body!)
-- Answered my own question: SY Aurora's drift: The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during the Ross Sea chapter of Sir Ernest Shack
-- Read about SY Aurora's drift: The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during the Ross Sea chapter of Sir Ernest Shackleton's Imperial Trans-Antarctic Expedition, 1914 – 17. It b
-- Scurried over to flickering glyph echo in the sanctuary
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+30.0%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+32.0%** · Retention Stability: **100.0%**
 
 ---
 

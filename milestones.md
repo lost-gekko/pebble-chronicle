@@ -27,14 +27,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 19 / 30 | Articulated Hinge Linkages (Tier 7 · 155/175) |
-| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 100/120) |
+| **Engineering & FreeCAD** | 19 / 30 | Articulated Hinge Linkages (Tier 7 · 159/175) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 102/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 18 / 28 | Bridge & Causeway Spanning (Tier 7 · 303/345) |
+| **Architecture & Worldcraft** | 18 / 28 | Bridge & Causeway Spanning (Tier 7 · 312/345) |
 | **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 12/13) |
-| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 147/165) |
+| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 151/165) |
 | **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
