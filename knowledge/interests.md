@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.9) | 33.1% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.5) | 26.8% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.8) | 18.2% |
-| **Music & Acoustics** | `█░░░░░░░░░` (4.7) | 8.7% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.7) | 5.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.7) | 4.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.1) | 30.8% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (15.8) | 28.6% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.2) | 18.4% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.1) | 11.1% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.4) | 4.4% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.3) | 4.2% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 21 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.4m away) to read
-- **Day 21 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 21 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 21 — Wallace G. Wilkinson** *(wiki_rabbit_hole · Open Exploration)* — Wallace Glenn Wilkinson (December 12, 1941 – July 5, 2002) was an American businessman and politician from the Commonwealth of Kentucky.…
-- **Day 21 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (3.25ms)
-- **Day 21 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 21 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.2m away) to read
-- **Day 21 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 21 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 21 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 21 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
-- **Day 21 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (7.14ms)
+- **Day 22 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
+- **Day 22 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 22 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 22 — HMAS Australia (1911)** *(wiki_rabbit_hole · Open Exploration)* — HMAS Australia was one of three Indefatigable-class battlecruisers built for the defence of the British Empire. Ordered by the Australian…
+- **Day 22 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v15) on the Gallery Wall
+- **Day 22 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (2.38ms)
+- **Day 22 — run_code** *(run_code · Mathematics & Puzzles, Computing & Artificial Life)* — running scripts/lab_caesar_cipher.py on the studio CRT
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.2m away) to read
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
+- **Day 22 — run_code** *(run_code · Music & Acoustics, Computing & Artificial Life)* — running scripts/lab_ripple_wave.py on the studio CRT
+- **Day 22 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)

@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (171 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (109 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (14 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (109 passing Python labs)
-- **Music Synth Studio:** Tier 3 (159 WAV tracks)
+- **FreeCAD Engineering:** Tier 3 (178 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (114 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 3 (15 Pillow PNG artworks)
+- **Coding Academy:** Tier 3 (111 passing Python labs)
+- **Music Synth Studio:** Tier 3 (163 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -17,6 +17,9 @@
 ### `d4_t597_stained_lantern.png`
 ![d4_t597_stained_lantern.png](art/d4_t597_stained_lantern.png)
 
+### `d22_t3657_aurora_flow.png`
+![d22_t3657_aurora_flow.png](art/d22_t3657_aurora_flow.png)
+
 ### `d21_t3440_recursive_tree.png`
 ![d21_t3440_recursive_tree.png](art/d21_t3440_recursive_tree.png)
 
@@ -28,9 +31,6 @@
 
 ### `d18_t2992_twilight_puddle.png`
 ![d18_t2992_twilight_puddle.png](art/d18_t2992_twilight_puddle.png)
-
-### `d18_t2909_recursive_tree.png`
-![d18_t2909_recursive_tree.png](art/d18_t2909_recursive_tree.png)
 
 ## 3D FreeCAD Models (Interactive STL)
 

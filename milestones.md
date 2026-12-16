@@ -24,23 +24,24 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (134 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (135 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 19 / 30 | Articulated Hinge Linkages (Tier 7 · 171/175) |
-| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 109/120) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 178/200) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 111/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 348/400) |
+| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 365/400) |
 | **Cartography & Expeditions** | 10 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 14/17) |
-| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 159/165) |
+| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 15/17) |
+| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 163/165) |
 | **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Articulated Hinge Linkages** — Tier 7 *Engineering & FreeCAD* (Day 22)
 - **Bridge & Causeway Spanning** — Tier 7 *Architecture & Worldcraft* (Day 21)
 - **Fog-Edge Vision Amplification** — Tier 4 *Cartography & Expeditions* (Day 21)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 20)
@@ -50,7 +51,6 @@
 - **Catenary Vault Engineering** — Tier 7 *Engineering & FreeCAD* (Day 19)
 - **Markov Chain Melody Engine** — Tier 7 *Sound & Acoustics* (Day 19)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 18)
-- **Masterwork Monument Finishing** — Tier 6 *Architecture & Worldcraft* (Day 18)
 
 ## World Buildings Materialized
 

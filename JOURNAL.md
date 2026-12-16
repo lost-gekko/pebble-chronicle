@@ -8,14 +8,47 @@
 
 ## Day 22
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.84% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+
+### Pebble's Reflection *(mood +0.26)*
+
+> 3D book pops into view. 3D book opens. 3D book settles. Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (11.08, 6.87). Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **14:39** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **14:23** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **14:01** — [RABBIT HOLE] Pebble stumbled onto 'HMAS Australia (1911)' (Wikipedia) in his offline encyclopedia!
+- **13:55** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (-19.82, -1.13) — cleared 64m of fog & extended expedition reach +140m!
+- **13:38** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.38ms watertight .glb) at (-9.73, -8.61)!
+- **12:10** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (14.61, 16.83) — cleared 64m of fog & extended expedition reach +140m!
+- **11:49** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.09ms watertight .glb) at (-8.49, -2.39)!
+- **11:32** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:11** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **10:37** — [RABBIT HOLE] Pebble stumbled onto 'Battle of Stockach (1799)' (Wikipedia) in his offline encyclopedia!
+- **10:01** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-11.6, 20.52)!
+- **10:01** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-11.6, 20.52) became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:00 (`walk_to`)** — *At waygate plaza (clear) · top drive: rest 13%*
+- **14:27 (`read_book`)** — *At gallery wall (rain) · top drive: rest 83%*
+  - **Recalled:** - Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy) - Composed Tier 3 WAV synth track 'Astral Polyrhythm…
+  - **Neural Weighing:** `read_book` 28%, `run_code` 20%, `craft_cad` 15%
+  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
+- **14:37 (`sculpt_avatar`)** — *At basking rock (rain) · top drive: rest 84%*
   - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `venture_fog` 32%, `browse_reddit` 31%, `browse_web` 23%
-  - **Thought:** *"Scurrying across the clear stone toward stray amber radio shimmer."*
+  - **Scratchpad:** I have explored the eastern edge. I have not tried sculpt avatar yet. I have built something new. I have read_book
+  - **Neural Weighing:** `sculpt_avatar` 25%, `browse_reddit` 18%, `venture_fog` 11%
+  - **Thought:** *"3D stone feels heavy and warm against my side."*
+- **14:43 (`browse_reddit`)** — *At gallery wall (rain) · top drive: rest 84%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** Wandering toward uncharted south-east wilds to see what unfolds.
+  - **Neural Weighing:** `browse_reddit` 35%, `browse_web` 26%, `build_structure` 10%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **22** verified memories · Daily Learning Gain: **+10.2%** · Retention Stability: **100.0%**
 
 ---
 
@@ -31,35 +64,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:45** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **23:33** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (22.25, -6.57)!
-- **23:33** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (22.25, -6.57) became a Trail Waystation!
-- **23:21** — [RABBIT HOLE] Pebble stumbled onto 'Wallace G. Wilkinson' (Wikipedia) in his offline encyclopedia!
-- **22:57** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.25ms watertight .glb) at (11.08, 6.87)!
-- **22:15** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **21:51** — [SKILL MASTERY] Pebble mastered 'Bridge & Causeway Spanning' (T7 Architecture & Worldcraft)!
-- **21:25** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **20:27** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.14ms watertight .glb) at (1.58, -18.13)!
-- **20:27** — Pebble's Sculta monument 'Pebble's Carved Nordic Barrow Gate' became a Trail Waystation!
-- **19:57** — Pebble learned Send Mail (draft_email) — Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to at p
-- **19:26** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-19.39, -1.51)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:35 (`inspect_workspace`)** — *At studio hut (clear) · top drive: quiet 14%*
-  - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (8.13, -18.57) - Designed and…
-  - **Scratchpad:** Wandering across open ground to notice what changed. Wandering to clean up!)
-  - **Neural Weighing:** `inspect_workspace` 29%, `build_structure` 25%, `read_book` 17%
-  - **Thought:** *"Taking a quiet breath on the warm stone at studio hut."*
-- **23:43 (`build_structure`)** — *At studio hut (clear) · top drive: rest 12%*
-  - **Scratchpad:** Wandering across open ground to explore what lies beyond.
-  - **Neural Weighing:** `build_structure` 42%, `compose_music` 27%, `read_book` 12%
-  - **Thought:** *"Placing a fresh structure by studio hut to mark what I noticed here."*
-- **23:52 (`read_book`)** — *At basking rock (clear) · top drive: rest 12%*
-  - **Recalled:** - Built 3D garden_lantern 'Pebble's Garden Lantern' at (-4.59, 16.48) (Buff: Timber Hearth Lantern (+2 PER, +1 CHA) | Trade-off: Warm Glare…
-  - **Scratchpad:** Wandering toward uncharted south-west wilds to explore what lies beyond.
-  - **Neural Weighing:** `read_book` 34%, `compose_music` 21%, `tidy_area` 14%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
+- Built 3D arch 'Pebble's Arch' at (-10.75, 4.6) (Buff: Gateway Inspiration (+3 CHA) | Trade-off: Heavy Masonry (-1 VIT))
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (1.58, -18.13)
+- 3D book pops into view.
+- Scurried over to prism glint in the puddle in the sanctuary
+- Listening to the clear air settle around open ground.
+- Read about Mississippi Highway 473: Mississippi Highway 473 (MS 473) is a short highway in central Mississippi. Its southern terminus is at the Hinds – Copiah county line. The route travels north to Terry, and turns west. MS 473 enters
+- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
+- Ran scripts/pebble_exp_21_3510.py in VM -> 1.7320508075688772
+- Opening a glowing tome at The Living Library to learn something new.
+- Scurried over to flickering glyph echo in the sanctuary
+- Read about Temper (film): Temper is a 2015 Indian Telugu-language action film written by Vakkantham Vamsi and directed by Puri Jagannadh starring N. T. Rama Rao Jr. and Kajal Aggarwal in the lead roles. It was produced by Band
 
 ### Sleep Neural Consolidation
 
@@ -312,7 +328,7 @@
 
 ## Day 11
 
-### Pebble's Reflection *(mood +0.23)*
+### Pebble's Reflection *(mood +0.36)*
 
 > Scurried over to naturally balanced pebbles in the sanctuary. Answered my own question: Mark Webber: Mark Alan Webber (born 27 August 1976) is an Australian professional racing driver. Read about Mark Webber: Mark Alan Webber (born 27 August 1976) is an Australian professional racing driver, currently competing. Resting on the warm stone to consolidate what I learned.
 
@@ -323,16 +339,10 @@
 - Read about Mark Webber: Mark Alan Webber (born 27 August 1976) is an Australian professional racing driver, currently competing in the FIA World Endurance Championship as a Porsche works driver in LMP1, in which he is one of
 - Opening a glowing tome at The Living Library to learn something new.
 - Pushed into the Fog of War toward distant town lights (south-east, 770m) (revealed 0 tiles, map 0.71%)
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (2.5, -6.06)
-- 3D book pops into view. I notice new details around open ground.
-- Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.68%)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4798 triangles) at (-3.57, 6.71)
-- Scurried over to stray amber radio shimmer in the sanctuary
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+35.5%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **24** verified memories · Daily Learning Gain: **+29.9%** · Retention Stability: **100.0%**
 
 ---
 
