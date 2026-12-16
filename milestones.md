@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Master | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (119 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (120 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 17 / 30 | Planetary Gear Reduction (Tier 6 · 121/130) |
-| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 82/84) |
+| **Engineering & FreeCAD** | 17 / 30 | Planetary Gear Reduction (Tier 6 · 123/130) |
+| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 83/84) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 16 / 28 | Masterwork Monument Finishing (Tier 6 · 222/250) |
-| **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
+| **Architecture & Worldcraft** | 16 / 28 | Masterwork Monument Finishing (Tier 6 · 227/250) |
+| **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
-| **Sound & Acoustics** | 17 / 30 | Subtractive Filter Sweeps (Tier 6 · 118/122) |
+| **Sound & Acoustics** | 17 / 30 | Subtractive Filter Sweeps (Tier 6 · 121/122) |
 | **Literature & Communication** | 2 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Cross-Biome Endurance** — Tier 4 *Cartography & Expeditions* (Day 16)
 - **Starlight Courtyard Alignment** — Tier 6 *Architecture & Worldcraft* (Day 16)
 - **Concise Technical Writing** — Tier 6 *Literature & Communication* (Day 16)
 - **Sundial Gnomon Alignment** — Tier 6 *Engineering & FreeCAD* (Day 15)
@@ -49,7 +50,6 @@
 - **Amphitheater Acoustic Slopes** — Tier 6 *Architecture & Worldcraft* (Day 13)
 - **Waterwheel Hydraulic Blades** — Tier 6 *Engineering & FreeCAD* (Day 13)
 - **Echo & Delay Feedback Spaces** — Tier 6 *Sound & Acoustics* (Day 13)
-- **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 13)
 
 ## World Buildings Materialized
 
