@@ -30,7 +30,7 @@
 | **Engineering & FreeCAD** | 19 / 30 | Articulated Hinge Linkages (Tier 7 · 155/175) |
 | **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 100/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 18 / 28 | Bridge & Causeway Spanning (Tier 7 · 302/345) |
+| **Architecture & Worldcraft** | 18 / 28 | Bridge & Causeway Spanning (Tier 7 · 303/345) |
 | **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 12/13) |

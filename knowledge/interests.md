@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (20.4) | 36.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.1) | 21.6% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (10.1) | 18.0% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.4) | 11.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.1) | 5.6% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.4) | 4.3% |
+| **Astronomy & Cosmos** | `████░░░░░░` (21.0) | 37.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 21.2% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (9.9) | 17.7% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.3) | 11.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.1) | 5.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.4) | 4.2% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.7% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 20 — r/space: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
 - **Day 19 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 19 — Pebble's Toothed Mechanical Gear** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 2 3D model: Pebble's Toothed Mechanical Gear (668 tris)
 - **Day 19 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
@@ -30,4 +31,3 @@
 - **Day 19 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 19 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 19 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (9.54ms)
-- **Day 19 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
