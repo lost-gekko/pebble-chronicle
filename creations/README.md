@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (44 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (12 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **FreeCAD Engineering:** Tier 3 (49 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (16 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (3 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (33 passing Python labs)
-- **Music Synth Studio:** Tier 3 (36 WAV tracks)
+- **Coding Academy:** Tier 3 (35 passing Python labs)
+- **Music Synth Studio:** Tier 3 (39 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -19,6 +19,8 @@
 
 ## 3D FreeCAD Models (Interactive STL)
 
+- [d8_t1380_observatory_orrery.stl](cad/d8_t1380_observatory_orrery.stl) (3D STL)
+- [d8_t1305_spiral_beacon.stl](cad/d8_t1305_spiral_beacon.stl) (3D STL)
 - [d8_t1258_geodesic_pavilion.stl](cad/d8_t1258_geodesic_pavilion.stl) (3D STL)
 - [d8_t1217_spiral_beacon.stl](cad/d8_t1217_spiral_beacon.stl) (3D STL)
 - [d7_t1171_gear_monument.stl](cad/d7_t1171_gear_monument.stl) (3D STL)
@@ -29,11 +31,13 @@
 - [d6_t910_geodesic_pavilion.stl](cad/d6_t910_geodesic_pavilion.stl) (3D STL)
 - [d6_t886_geodesic_pavilion.stl](cad/d6_t886_geodesic_pavilion.stl) (3D STL)
 - [d6_t1000_twin_cairn.stl](cad/d6_t1000_twin_cairn.stl) (3D STL)
-- [d5_t860_observatory_orrery.stl](cad/d5_t860_observatory_orrery.stl) (3D STL)
-- [d5_t832_twin_cairn.stl](cad/d5_t832_twin_cairn.stl) (3D STL)
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
+- [d8_t1384_manifold_halo.glb](blender/d8_t1384_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d8_t1358_manifold_halo.glb](blender/d8_t1358_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d8_t1330_manifold_halo.glb](blender/d8_t1330_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d8_t1307_manifold_halo.glb](blender/d8_t1307_manifold_halo.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d8_t1283_orbit_drone.glb](blender/d8_t1283_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d8_t1257_orbit_drone.glb](blender/d8_t1257_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d8_t1226_orbit_drone.glb](blender/d8_t1226_orbit_drone.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
@@ -42,10 +46,6 @@
 - [d7_t1146_starlight_pack.glb](blender/d7_t1146_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d7_t1124_holo_visor.glb](blender/d7_t1124_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d7_t1098_holo_visor.glb](blender/d7_t1098_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d7_t1069_holo_visor.glb](blender/d7_t1069_holo_visor.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d7_t1044_crystal_crest.glb](blender/d7_t1044_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d7_t1013_crystal_crest.glb](blender/d7_t1013_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d6_t991_crystal_crest.glb](blender/d6_t991_crystal_crest.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
@@ -77,6 +77,9 @@
 
 ## Synthesized Music Tracks (WAV)
 
+- [d8_t1383_lofi_sanctuary_loop.wav](music/d8_t1383_lofi_sanctuary_loop.wav)
+- [d8_t1368_astral_polyrhythm.wav](music/d8_t1368_astral_polyrhythm.wav)
+- [d8_t1355_lofi_sanctuary_loop.wav](music/d8_t1355_lofi_sanctuary_loop.wav)
 - [d8_t1287_lofi_sanctuary_loop.wav](music/d8_t1287_lofi_sanctuary_loop.wav)
 - [d8_t1267_pentatonic_chimes.wav](music/d8_t1267_pentatonic_chimes.wav)
 - [d8_t1216_horizon_arpeggio.wav](music/d8_t1216_horizon_arpeggio.wav)
@@ -84,6 +87,3 @@
 - [d7_t1188_astral_polyrhythm.wav](music/d7_t1188_astral_polyrhythm.wav)
 - [d7_t1178_astral_polyrhythm.wav](music/d7_t1178_astral_polyrhythm.wav)
 - [d7_t1162_horizon_arpeggio.wav](music/d7_t1162_horizon_arpeggio.wav)
-- [d7_t1132_horizon_arpeggio.wav](music/d7_t1132_horizon_arpeggio.wav)
-- [d7_t1117_pentatonic_chimes.wav](music/d7_t1117_pentatonic_chimes.wav)
-- [d7_t1103_lofi_sanctuary_loop.wav](music/d7_t1103_lofi_sanctuary_loop.wav)

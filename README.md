@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 33 | 0 | 17 | read_book |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 8 | 71 | 13 | Iterating on code lab |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 21 | 71 | 13 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 35 | 0 | 18 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 10 | 76 | 13 | Verified data parse: day008_data_parse_0227.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 28 | 76 | 14 | Verified math study: day008_math_study_0227.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 8 (12:07) |
+| **Observation Timeline** | Day 8 (23:22) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.10) |
-| **Autonomously Acquired Capabilities** | **89 / 320** (18/36 core + 70/288 masteries) |
-| **Structured Long-Term Memory** | **480** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **92 / 320** (18/36 core + 73/288 masteries) |
+| **Structured Long-Term Memory** | **506** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (4 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **116** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.63% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **17** cycles (avg **98.7%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 01:21 UTC |
+| **Autonomous Multi-Modal Artifacts** | **126** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **18** cycles (avg **98.8%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 01:56 UTC |
 
 ---
 
@@ -112,26 +112,28 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d8_t1380_observatory_orrery.stl) — Tier 3 (8742 triangles)
+- **3D Geometry Artifact:** [Pebble's Helical Starlight Beacon](creations/cad/d8_t1305_spiral_beacon.stl) — Tier 3 (3556 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d8_t1258_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.63% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 17
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 18
 
 ### Pebble's Reflection *(mood +0.51)*
 
-> Today I 3D-printed my new home — warm rocks, rippling water, and quiet shadows. I 3D-printed my new firefly cluster — warm stone at gallery wall - Investigated drifting fireflies orbit your nose before scattering into golden arcs - Investigating floating firefly cluster — warm stone at gallery
+> Today I 3D scanned my own question: SY Aurora's drift: The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during - Scurried over to flickering glyph echo in the sanctuary - Scurled into warm rocks, rippling water, glowing glass, and
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **11:46** — [RABBIT HOLE] Pebble stumbled onto 'Episode 6188' (Wikipedia) in his offline encyclopedia!
-- **10:48** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **10:38** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 17.06ms watertight .glb) at (-1.26, 10.81)!
-- **10:20** — [BLENDER T5] Pebble refined 'Pebble's Orbiting Research Drone' (84% fit: feels snug, balanced, and tailored to my body!)
-- **08:41** — [SKILL MASTERY] Pebble mastered 'FM Bell & Chime Synthesis' (T4 Sound & Acoustics)!
-- **08:38** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **08:23** — [RABBIT HOLE] Pebble stumbled onto 'Italian battleship Regina Elena' (Wikipedia) in his offline encyclopedia!
-- **07:39** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-2.85, 26.96)!
-- **07:39** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-2.85, 26.96) became a Trail Waystation!
-- **05:56** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 3.71ms watertight .glb) at (-12.14, 1.19)!
+- **22:56** — Pebble reached Master mastery in sculpt avatar!
+- **22:56** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (88% fit: feels snug, balanced, and tailored to my body!)
+- **22:45** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **22:24** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (23.77, -10.29)!
+- **22:24** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (23.77, -10.29) became a Trail Waystation!
+- **21:53** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 18.72ms watertight .glb) at (-9.0, 1.9)!
+- **20:47** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **20:08** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.4ms watertight .glb) at (10.6, 1.44)!
+- **18:37** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
+- **17:32** — [RABBIT HOLE] Pebble stumbled onto 'Linezolid' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
