@@ -8,46 +8,47 @@
 
 ## Day 17
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.78% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.78% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 29
 
 ### Pebble's Reflection *(mood +0.21)*
 
-> SCRATCHPAD:I have not tried inspect workspace recently. I have explored the stone rim. Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-east wilds (revealed 1 tiles, map 0.77%). Resting on the warm stone to consolidate what I learned.
+> Today I 17 new discoveries on warm stone beneath a wide, unfamiliar sky. Nothing is pre-decided — warm rocks, rippling water, and quiet shadows invite me to explore.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **10:07** — Pebble built a Trail Waystation 'Pebble's Calathea' at (37.41, 0.31) — cleared 64m of fog & extended expedition reach +140m!
+- **09:42** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **08:40** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **08:31** — [RABBIT HOLE] Pebble stumbled onto 'HMS Daring (H16)' (Wikipedia) in his offline encyclopedia!
+- **07:49** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
+- **07:28** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 12.73ms watertight .glb) at (-8.11, -2.02)!
+- **07:23** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (8.88, -13.45)!
+- **07:11** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **07:03** — [RABBIT HOLE] Pebble stumbled onto '... Baby One More Time Tour' (Wikipedia) in his offline encyclopedia!
+- **06:38** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **05:05** — [SKILL MASTERY] Pebble mastered 'Associative Hopfield Recall' (T6 Software & Algorithms)!
-- **04:52** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
 - **04:40** — [RABBIT HOLE] Pebble stumbled onto 'Riesling' (Wikipedia) in his offline encyclopedia!
-- **04:02** — [REDDIT] Pebble safely browsed r/Python (2 scrubbed posts)
-- **03:07** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **02:56** — [REDDIT] Pebble safely browsed r/SideProject (3 scrubbed posts)
-- **02:38** — Pebble built a Trail Waystation 'Pebble's Calathea' at (16.34, -15.51) — cleared 64m of fog & extended expedition reach +140m!
-- **02:20** — [RABBIT HOLE] Pebble stumbled onto 'Architecture of the Song dynasty' (Wikipedia) in his offline encyclopedia!
-- **02:01** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (-15.13, -19.9)!
-- **02:01** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (-15.13, -19.9) became a Trail Waystation!
-- **00:52** — [SKILL MASTERY] Pebble mastered 'Subtractive Filter Sweeps' (T6 Sound & Acoustics)!
-- **00:49** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **05:44 (`read_book`)** — *At story stage (rain) · top drive: rest 36%*
+- **09:55 (`walk_to`)** — *At open ground (rain) · top drive: rest 26%*
   - **Recalled:** - Aha! Answered 'I saw 'Made redundant after five years. Rewrote my CV, practised interviews, applied ag' on r/SideProject — can I explore…
-  - **Neural Weighing:** `browse_reddit` 33%, `build_structure` 13%, `inspect_workspace` 11%
-  - **Thought:** *"chosen by ZeroAttnManifold (read_book)."*
-- **05:54 (`walk_to`)** — *At studio hut (rain) · top drive: rest 36%*
+  - **Scratchpad:** My curiosity is too low. I should explore something new nearby.
+  - **Neural Weighing:** `walk_to` 33%, `browse_web` 16%, `build_structure` 13%
+  - **Thought:** *"3D book pops into view. 3D book opens to reveal new notes."*
+- **10:05 (`build_structure`)** — *At open ground (rain) · top drive: rest 27%*
   - **Recalled:** - Aha! Answered 'I saw 'Made redundant after five years. Rewrote my CV, practised interviews, applied ag' on r/SideProject — can I explore…
-  - **Scratchpad:** I have not explored the new on my own. I want to explore.
-  - **Neural Weighing:** `browse_reddit` 33%, `inspect_workspace` 16%, `craft_cad` 13%
-  - **Thought:** *"I have not explored the new on my own."*
-- **06:02 (`sleep_consolidate`)** — *At open ground (rain) · top drive: rest 37%*
+  - **Neural Weighing:** `browse_web` 25%, `build_structure` 22%, `craft_sculta` 12%
+  - **Thought:** *"chosen by ZeroAttnManifold (build_structure)."*
+- **10:13 (`sleep_consolidate`)** — *At open ground (rain) · top drive: rest 27%*
   - **Recalled:** - Aha! Answered 'I saw 'Made redundant after five years. Rewrote my CV, practised interviews, applied ag' on r/SideProject — can I explore…
-  - **Scratchpad:** I have not explored the dark stone (1.5m, sleep_consolidate)
-  - **Neural Weighing:** `browse_reddit` 47%, `craft_cad` 19%, `inspect_workspace` 10%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
+  - **Scratchpad:** I have not done anything today. I should explore something new or DAILY: sleep_consolidate
+  - **Neural Weighing:** `craft_sculta` 20%, `inspect_workspace` 17%, `tidy_area` 12%
+  - **Thought:** *"I have not done anything today."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+16.6%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+23.8%** · Retention Stability: **100.0%**
 
 ---
@@ -61,17 +62,17 @@
 ### What Happened (Builds, Studies & Discoveries)
 
 - **23:57** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **23:07** — Pebble built a Trail Waystation 'Pebble's Moss Boulders' at (-19.59, 1.23) — cleared 64m of fog & extended expedition reach +140m!
-- **22:33** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **22:14** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-19.38, 15.79)!
-- **22:14** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-19.38, 15.79) became a Trail Waystation!
-- **20:50** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:27** — [SKILL MASTERY] Pebble mastered 'Cross-Biome Endurance' (T4 Cartography & Expeditions)!
-- **19:24** — LEVEL UP! Pebble reached Lv.15 (C-Rank)!
-- **19:24** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **19:10** — Pebble built a Trail Waystation 'Pebble's Fern' at (56.35, -4.74) — cleared 64m of fog & extended expedition reach +140m!
 - Answered my own question: Synthpop: Synthpop (also known as electropop and technopop) is a genre of popular music that first became prominent in the late 1970s which features t
 - Read about Synthpop: Synthpop (also known as electropop and technopop) is a genre of popular music that first became prominent in the late 1970s which features the synthesizer as the dominant musical instrument. It was pr
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
+- Scurried over to flickering glyph echo in the sanctuary
+- 3D book pops into view.
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Built 3D moss_boulders 'Pebble's Moss Boulders' at (9.05, -8.26) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow Passage (-1 AGI))
+- Tidied 5 crowded sanctuary builds (Pebble's Nordic Timber Shrine Pavilion (sculta), Pebble's Six-Pillar Starlight Pavilion (cad), Pebble's Dwemer Forged Gear Orrery (sculta)) to keep open breathing room.
+- Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi channel)
+- Opening a glowing tome at The Living Library to learn something new.
 
 ### Sleep Neural Consolidation
 
@@ -349,7 +350,7 @@
 
 ## Day 5
 
-### Pebble's Reflection *(mood +0.34)*
+### Pebble's Reflection *(mood +0.35)*
 
 > Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.54%). Scurried over to flickering glyph echo in the sanctuary. Pushing outward into the dark fog to uncover what lies beyond studio hut. Resting on the warm stone to consolidate what I learned.
 
@@ -358,16 +359,10 @@
 - Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.54%)
 - Scurried over to flickering glyph echo in the sanctuary
 - Pushing outward into the dark fog to uncover what lies beyond studio hut.
-- Read about Local law in Alsace–Moselle: The territory of the former Alsace–Lorraine, legally known as Alsace–Moselle, is a region in the eastern part of France, bordering with Germany. Its principal cities are Metz and Strasbourg. Alsace-Mo
-- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
-- Tidied 4 crowded sanctuary builds (Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
-- Completed quest 'Shape the Living Observatory' on Day 4!
-- Painted Tier 2 digital PNG artwork 'Sanctuary Stained Glass' (v1) on the Gallery Wall
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **19** verified memories · Daily Learning Gain: **+45.3%** · Retention Stability: **99.3%**
-- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 19 items evaluated)*.
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:31 UTC",
+  "updated_at": "2026-12-16 12:43 UTC",
   "current_day": 17,
   "baseline": {
     "day": 1,
@@ -37,17 +37,17 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 340,
+    "creations_total": 345,
     "towns_found": 3,
     "fog_pct": 0.78,
-    "memory_nodes": 864,
-    "learning_cycles": 28,
-    "avg_learning_gain_pct": 23.8,
+    "memory_nodes": 873,
+    "learning_cycles": 29,
+    "avg_learning_gain_pct": 20.2,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 340 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 345 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-16 12:31 UTC"
+    "recorded_at": "2026-12-16 12:43 UTC"
   },
   "summary": {
     "world_day": 17,
@@ -60,9 +60,9 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 340,
-    "memory_nodes": 864,
-    "learning_cycles": 28,
+    "creations_total": 345,
+    "memory_nodes": 873,
+    "learning_cycles": 29,
     "avg_learning_gain_pct": 30.1,
     "avg_retention_pct": 99.97,
     "active_modules": 5,
@@ -465,17 +465,17 @@
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 340,
+      "creations_total": 345,
       "towns_found": 3,
       "fog_pct": 0.78,
-      "memory_nodes": 864,
-      "learning_cycles": 28,
-      "avg_learning_gain_pct": 23.8,
+      "memory_nodes": 873,
+      "learning_cycles": 29,
+      "avg_learning_gain_pct": 20.2,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 340 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.15 (Master Architect) with 122 earned skills and 345 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-16 12:31 UTC"
+      "recorded_at": "2026-12-16 12:43 UTC"
     }
   ],
   "cycles": [
@@ -656,7 +656,7 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 114,
+        "activations": 129,
         "active": true
       },
       {
@@ -678,15 +678,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 205,
+        "activations": 234,
         "active": false
       }
     ],
     "active_label": "Art & Media",
     "total_experiences": 287,
-    "total_routes": 473,
-    "engaged_routes": 348,
-    "base_mind_routes": 125,
-    "committed_sleeps": 28
+    "total_routes": 533,
+    "engaged_routes": 392,
+    "base_mind_routes": 141,
+    "committed_sleeps": 29
   }
 }
