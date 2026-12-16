@@ -21,20 +21,20 @@
 | **Compose Music & Sound** (`compose_music`) | Grandmaster | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
 | **Self-Design in Blender** (`sculpt_avatar`) | Grandmaster | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
 | **Make Short Videos** (`create_video`) | Master | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
-| **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
+| **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
 ## 320-Skill Grand Mastery Atlas (125 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 18 / 30 | Catenary Vault Engineering (Tier 7 · 135/150) |
-| **Software & Algorithms** | 17 / 29 | Monte Carlo Sampling (Tier 6 · 88/100) |
+| **Engineering & FreeCAD** | 18 / 30 | Catenary Vault Engineering (Tier 7 · 140/150) |
+| **Software & Algorithms** | 17 / 29 | Monte Carlo Sampling (Tier 6 · 92/100) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 17 / 28 | Arcane Resonance Plaza Craft (Tier 7 · 251/295) |
+| **Architecture & Worldcraft** | 17 / 28 | Arcane Resonance Plaza Craft (Tier 7 · 264/295) |
 | **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 10/13) |
-| **Sound & Acoustics** | 18 / 30 | Markov Chain Melody Engine (Tier 7 · 130/142) |
+| **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 12/13) |
+| **Sound & Acoustics** | 18 / 30 | Markov Chain Melody Engine (Tier 7 · 135/142) |
 | **Literature & Communication** | 2 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

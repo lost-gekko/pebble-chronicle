@@ -8,33 +8,46 @@
 
 ## Day 18
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.80% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.82% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+
+### Pebble's Reflection *(mood +0.27)*
+
+> Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. 17 new notes sit nearby. Pushed into the Fog of War toward uncharted north-east wilds (revealed 5 tiles, map 0.8%). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **01:42** — [SKILL MASTERY] Pebble mastered 'Golden Ratio Framing' (T2 Visual Arts & Geometry)!
-- **01:14** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-18.27, 17.07)!
-- **01:14** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-18.27, 17.07) became a Trail Waystation!
-- **01:12** — [SKILL MASTERY] Pebble mastered 'Masterwork Monument Finishing' (T6 Architecture & Worldcraft)!
-- **01:09** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (8.28, -17.47) — cleared 64m of fog & extended expedition reach +140m!
-- **01:04** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 13.03ms watertight .glb) at (-9.22, 10.14)!
+- **15:26** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **14:14** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **13:36** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (23.83, -3.61)!
+- **13:36** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (23.83, -3.61) became a Trail Waystation!
+- **13:08** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 11.73ms watertight .glb) at (-12.16, 11.45)!
+- **13:02** — [REDDIT] Pebble safely browsed r/science (4 scrubbed posts)
+- **12:03** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:56** — [RABBIT HOLE] Pebble stumbled onto '7 Subway Extension' (Wikipedia) in his offline encyclopedia!
+- **11:40** — Pebble reached Grandmaster mastery in check email!
+- **09:37** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **09:37** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (-9.65, -8.67)!
+- **08:15** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:26 (`venture_fog`)** — *At open ground (fireflies) · top drive: rest 12%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** Wandering toward uncharted south-east wilds to explore what lies beyond studio_hut.
-  - **Neural Weighing:** `venture_fog` 33%, `inspect_workspace` 25%, `check_email` 13%
-  - **Thought:** *"18 new fireflies gather around open ground."*
-- **01:31 (`paint_wall`)** — *At open ground (fireflies) · top drive: rest 13%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.66%) - Pushed into the Fog of War toward uncharted…
-  - **Scratchpad:** Wandering toward uncharted south-east wilds to explore what lies beyond studio_hut.
-  - **Neural Weighing:** `paint_wall` 40%, `inspect_workspace` 37%, `check_email` 6%
-  - **Thought:** *"Leaving fresh colors on the concrete wall inspired by drumming raindrop cadence."*
-- **01:42 (`sleep_consolidate`)** — *At open ground (fireflies) · top drive: rest 14%*
-  - **Recalled:** - Painted Tier 3 digital PNG artwork 'L-System Bioluminescent Tree' (v10) on the Gallery Wall - Painted Tier 3 digital PNG artwork…
-  - **Neural Weighing:** `inspect_workspace` 47%, `check_email` 16%, `browse_web` 7%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **16:06 (`venture_fog`)** — *At basking rock (clear) · top drive: rest 84%*
+  - **Recalled:** - Investigated The Living Library (Reading Bookstand): You sniff 'The Living Library (Reading Bookstand)' (built by Sanctuary). An original…
+  - **Neural Weighing:** `venture_fog` 40%, `browse_web` 20%, `browse_reddit` 18%
+  - **Thought:** *"Stepping past the shadow edge near basking rock to map unseen ground."*
+- **16:12 (`paint_wall`)** — *At basking rock (clear) · top drive: rest 84%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 3 tiles, map 0.82%) - Pushed into the Fog of War toward uncharted…
+  - **Scratchpad:** I have not noticed anything new in a while.0D
+  - **Neural Weighing:** `paint_wall` 25%, `browse_web` 25%, `browse_reddit` 22%
+  - **Thought:** *"Leaving fresh colors on the concrete wall inspired by flickering glyph echo."*
+- **16:25 (`sleep_consolidate`)** — *At gallery wall (clear) · top drive: rest 85%*
+  - **Recalled:** - Painted Tier 3 digital PNG artwork 'Original: Harmonic Aurora Flow Field' (v9) on the Gallery Wall - Painted Tier 3 digital PNG artwork…
+  - **Neural Weighing:** `browse_reddit` 39%, `browse_web` 31%, `inspect_workspace` 12%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **25** verified memories · Daily Learning Gain: **+8.7%** · Retention Stability: **100.0%**
 
 ---
 
@@ -46,33 +59,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:34** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:14** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 2.86ms watertight .glb) at (11.61, 2.5)!
-- **21:38** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-1.45, 7.46)!
-- **21:01** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **20:19** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **19:47** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.31ms watertight .glb) at (-7.83, -0.86)!
-- **19:21** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:09** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **18:25** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **17:27** — [SKILL MASTERY] Pebble mastered 'Planetary Gear Reduction' (T6 Engineering & FreeCAD)!
-- **17:21** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 11.71ms watertight .glb) at (5.58, -10.56)!
-- **16:52** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-6.03, -10.74)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:45 (`walk_to`)** — *At open ground (fireflies) · top drive: rest 47%*
-  - **Recalled:** - Scurrying across the rain stone toward drumming raindrop cadence. - Investigated drumming raindrop cadence: Plink-plink-tock: the rain…
-  - **Neural Weighing:** `read_book` 44%, `inspect_workspace` 38%, `create_video` 3%
-  - **Thought:** *"SCRATCHPAD:I have not tried inspect workspace in a while."*
-- **23:50 (`inspect_workspace`)** — *At open ground (fireflies) · top drive: rest 48%*
-  - **Recalled:** - Scurrying across the rain stone toward drumming raindrop cadence. - Investigated drumming raindrop cadence: Plink-plink-tock: the rain…
-  - **Neural Weighing:** `read_book` 34%, `inspect_workspace` 27%, `venture_fog` 16%
-  - **Thought:** *"chosen by ZeroAttnManifold (inspect_workspace)."*
-- **23:55 (`sleep_consolidate`)** — *At open ground (fireflies) · top drive: rest 48%*
-  - **Scratchpad:** I have not visited the eastern rim.)
-  - **Neural Weighing:** `read_book` 38%, `browse_web` 25%, `craft_sculta` 16%
-  - **Thought:** *"I have not visited the eastern rim."*
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-1.45, 7.46)
+- Pushed into the Fog of War toward uncharted west wilds (revealed 5 tiles, map 0.79%)
+- Scurried over to flickering glyph echo in the sanctuary
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (11.61, 2.5)
+- Approached/tested [E-Rank Gate] 'Whispering Fog Rift'
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- SCRATCHPAD:I have not explored the nearby mist, nor explored any nearby uncovered structures.
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Tidied 5 crowded sanctuary builds (Pebble's Carved Nordic Barrow Gate (sculta), Pebble's Guardian Gecko Crown Shrine (sculta), Pebble's Dwemer Forged Gear Orrery (sculta)) to keep open breathing room.
+- Scurried over to redrock_sun_arch in the sanctuary
+- Browsed safe subreddit r/leopardgeckos for inspiration (noticed: One of my all time favorite babies i produced)
 
 ### Sleep Neural Consolidation
 
@@ -345,26 +343,10 @@
 
 ## Day 6
 
-### Pebble's Reflection *(mood +0.30)*
-
-> Taking a quiet breath on the warm stone at open ground. Completed quest 'Compose a Field Dispatch' on Day 6!. Rendered video 'Day 6 Sketch' (procedural_pillow): SCRATCHPAD:I have not explored the eastern rim. Resting on the warm stone to consolidate what I learned.
-
 ### Skills Unlocked
 
 - **Self-Design in Blender** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
 - **Make Short Videos** — Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming raindrop cadence; investigated Starlight Observatory (Horizon…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- Completed quest 'Compose a Field Dispatch' on Day 6!
-- Rendered video 'Day 6 Sketch' (procedural_pillow): SCRATCHPAD:I have not explored the eastern rim.
-- Pushed into the Fog of War toward uncharted south-east wilds (revealed 3 tiles, map 0.61%)
-- Read about American Life: American Life is the ninth studio album by American singer-songwriter Madonna. It was first released on April 21, 2003, by Maverick Records and Warner Bros. Records. The album, produced in its entiret
-- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
-
-### Sleep Neural Consolidation
-
-- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+37.8%** · Retention Stability: **100.0%**
 
 ---
 
