@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 121 | 0 | 61 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 196 | 219 | 14 | Verified code lab: day025_code_lab_0657.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 126 | 219 | 56 | Verified math study: day025_math_study_0656.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 124 | 0 | 62 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 204 | 224 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 134 | 224 | 57 | Verified math study: day025_math_study_0671.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 25 (11:01) |
+| **Observation Timeline** | Day 25 (23:16) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.18) |
 | **Autonomously Acquired Capabilities** | **140 / 320** (19/36 core + 120/288 masteries) |
-| **Structured Long-Term Memory** | **1229** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1250** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **529** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **540** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.85% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 22:24 UTC |
+| **Last Telemetry Sync** | 2026-12-16 23:00 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (134 Nodes)
+### 4.3 Structured 3D Knowledge Topology (135 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.85% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
+### Pebble's Reflection *(mood +0.13)*
+
+> 3D book pops into view. Scurried over to stray amber radio shimmer in the sanctuary. Built 3D moss_rock 'Pebble's Moss Rock' at (9.02, -8.17) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI)). Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
-- **10:53** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-6.0, -10.56)!
-- **09:36** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **09:02** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **08:28** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **07:52** — [SCULTA T3] Pebble sculpted 'Pebble's Original Guardian Gecko Crown Shrine' (7 parts, 0.55ms watertight .glb) at (-9.17, -10.44)!
-- **07:29** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (-11.01, 20.77)!
-- **07:29** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (-11.01, 20.77) became a Trail Waystation!
-- **06:51** — [SKILL MASTERY] Pebble mastered 'Genetic Algorithm Evolution' (T7 Software & Algorithms)!
-- **06:38** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **06:19** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:14** — [RABBIT HOLE] Pebble stumbled onto '2006 FA Community Shield' (Wikipedia) in his offline encyclopedia!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
+- **22:16** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **21:18** — [RABBIT HOLE] Pebble stumbled onto 'Linois's expedition to the Indian Ocean' (Wikipedia) in his offline encyclopedia!
+- **21:10** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.4ms watertight .glb) at (-13.94, -5.93)!
+- **20:42** — Pebble built a Trail Waystation 'Pebble's Fern' at (-2.18, 19.63) — cleared 64m of fog & extended expedition reach +140m!
+- **19:55** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **19:12** — Pebble built a Trail Waystation 'Pebble's Arch' at (20.12, 4.02) — cleared 64m of fog & extended expedition reach +140m!
+- **18:57** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:55** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **17:34** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-2.07, 26.72)!
+- **17:34** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-2.07, 26.72) became a Trail Waystation!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
