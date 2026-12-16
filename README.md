@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 15) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 16) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -30,44 +30,44 @@ Across successive observation days and offline consolidation cycles, we measure 
 
 ---
 
-## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 10)
+## 2b. Multi-Instance Cohort Comparison & 5-Day Structured Real-World Benchmarks (Day 15)
 
 Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip** (Songbird), and **Moss** (Pond Frog) — start from the **exact same foundation baseline** with distinct behavioral priors and live independently in the same persistent 3D environment. Every **5 observation days** (`Day 1, 5, 10, 15, ...`), all three instances and the untouched **Frozen Control** are evaluated on the exact same 15 executable real-world tasks (unit-tested Python coding, bug repair, strict JSON extraction, quantitative logic, and lived identity synthesis).
 
 ![Multi-Instance Structured Real-World Benchmark Comparison](assets/cohort_comparison.png)
 
-| Experimental Arm (Day 10) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
+| Experimental Arm (Day 15) | Python Coding | Bug Repair | JSON Extraction | Logic & Systems | Identity Synthesis | Real-World Tasks | Overall |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | **Frozen Control** | 66.7% | 33.3% | 16.7% | 33.3% | 66.7% | **37.5%** | **43.3%** |
-| **Pebble (Gecko)** | 66.7% | 33.3% | 16.7% | 33.3% | 83.3% | **37.5%** | **46.7%** |
-| **Pip (Bird)** | 66.7% | 66.7% | 16.7% | 66.7% | 83.3% | **54.2%** | **60.0%** |
-| **Moss (Frog)** | 66.7% | 33.3% | 16.7% | 33.3% | 100.0% | **37.5%** | **50.0%** |
+| **Pebble (Gecko)** | 33.3% | 66.7% | 0.0% | 50.0% | 100.0% | **37.5%** | **50.0%** |
+| **Pip (Bird)** | 33.3% | 33.3% | 0.0% | 33.3% | 83.3% | **25.0%** | **36.7%** |
+| **Moss (Frog)** | 0.0% | 66.7% | 0.0% | 33.3% | 100.0% | **25.0%** | **40.0%** |
 
 ### How Each Instance Is Diverging Over Time
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 77 | 0 | 34 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 86 | 136 | 14 | Verified data parse: day015_data_parse_0407.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 81 | 135 | 30 | Verified simulation code: day015_simulation_code_0405.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 79 | 0 | 35 | browse_reddit |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 89 | 138 | 14 | Verified code lab: day015_code_lab_0414.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 82 | 138 | 31 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 15)
+## 3. Live Longitudinal Telemetry (Observation Day 16)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 15 (16:07) |
+| **Observation Timeline** | Day 16 (00:05) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.14) |
-| **Autonomously Acquired Capabilities** | **116 / 320** (18/36 core + 97/288 masteries) |
-| **Structured Long-Term Memory** | **811** memory nodes · **48** concepts · **10** resolved inquiries |
-| **Reference Texts Studied** | 1/167 completed (5 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **302** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.75% explored (3/12 regions discovered) |
+| **Autonomously Acquired Capabilities** | **118 / 320** (18/36 core + 99/288 masteries) |
+| **Structured Long-Term Memory** | **816** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
+| **Autonomous Multi-Modal Artifacts** | **312** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.76% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **28** cycles (avg **99.7%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 10:06 UTC |
+| **Last Telemetry Sync** | 2026-12-16 11:00 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (149 Nodes)
+### 4.3 Structured 3D Knowledge Topology (148 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,24 +113,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
-
-### Pebble's Reflection *(mood +0.35)*
-
-> Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing). Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.75%). Resting on the warm stone to consolidate what I learned.
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.76% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **14:58** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **14:51** — [RABBIT HOLE] Pebble stumbled onto 'Typhoon Paka' (Wikipedia) in his offline encyclopedia!
-- **14:39** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **13:18** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **12:44** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (-28.78, 29.09) — cleared 64m of fog & extended expedition reach +140m!
-- **11:41** — [RABBIT HOLE] Pebble stumbled onto 'Edith Rogers (Alberta politician)' (Wikipedia) in his offline encyclopedia!
-- **11:32** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **10:36** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **10:36** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (0.64, 11.98)!
-- **09:57** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **00:02** — [SKILL MASTERY] Pebble mastered 'Concise Technical Writing' (T6 Literature & Communication)!
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
