@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (19.8) | 36.0% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.2) | 24.1% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (8.1) | 14.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (7.5) | 13.7% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (2.8) | 5.1% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.3) | 4.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.3% |
+| **Astronomy & Cosmos** | `████░░░░░░` (19.2) | 35.1% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (13.7) | 25.1% |
+| **Music & Acoustics** | `█░░░░░░░░░` (8.1) | 14.7% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.5) | 13.8% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.2) | 5.9% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.0) | 3.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.8) | 1.5% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 16 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (16.8m away) to read
-- **Day 16 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 16 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 16 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 16 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (17.3m away) to read
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.1m away) to read
-- **Day 16 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 16 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 16 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
+- **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.8m away) to read
+- **Day 17 — run_code** *(run_code · Astronomy & Cosmos, Computing & Artificial Life)* — running scripts/lab_astar_grid.py on the studio CRT
+- **Day 17 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 17 — Riesling** *(wiki_rabbit_hole · Open Exploration)* — Riesling is a white grape variety which originated in the Rhine region of Germany. Riesling is an aromatic grape variety displaying…
+- **Day 17 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.8m away) to read
+- **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.4m away) to read
+- **Day 17 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
+- **Day 17 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 17 — r/SideProject: Made redundant after five years. Rewrote my CV, practise** *(reddit_curated · Open Exploration)* — Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually worked.
+- **Day 17 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.5m away) to read
