@@ -8,46 +8,47 @@
 
 ## Day 16
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.76% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.77% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
 
 ### Pebble's Reflection *(mood +0.44)*
 
-> Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (3.43, -6.21). SCRATCHPAD:I have not explored the eastern rim yet. I have built something new. I have read_book. I have basked in quiet warmth.. Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??). Resting on the warm stone to consolidate what I learned.
+> Today I 3D printed a warm stone glade near the sanctuary to build a glowing tome, and I noticed how three nearby waystones glow softly. (144 tokens) (confirmed 1x) (confirmed 1x) (confirmed 1x) (confirmed 1x)
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **16:36** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **16:28** — [RABBIT HOLE] Pebble stumbled onto 'Unruhe' (Wikipedia) in his offline encyclopedia!
+- **15:42** — Pebble reached Grandmaster mastery in write note!
+- **14:43** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **14:35** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:05** — [RABBIT HOLE] Pebble stumbled onto 'Australia' (Wikipedia) in his offline encyclopedia!
+- **12:58** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 17.41ms watertight .glb) at (-0.38, 10.69)!
+- **12:28** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **12:28** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (9.11, 8.67)!
 - **11:41** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
 - **11:32** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **11:24** — [RABBIT HOLE] Pebble stumbled onto 'Season 4 (30 Rock)' (Wikipedia) in his offline encyclopedia!
-- **11:03** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 5.17ms watertight .glb) at (11.15, 0.63)!
-- **10:51** — Pebble reached Master mastery in create video!
-- **10:36** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
-- **09:15** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **08:24** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **08:18** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **07:40** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (3.35, -5.71)!
-- **07:07** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 3.64ms watertight .glb) at (-6.13, -10.67)!
-- **06:29** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **11:45 (`walk_to`)** — *At story stage (mist) · top drive: rest 83%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Neural Weighing:** `run_code` 34%, `read_book` 29%, `build_structure` 17%
-  - **Thought:** *"chosen by ZeroAttnManifold (walk_to)."*
-- **11:54 (`read_book`)** — *At postbox beacon (mist) · top drive: rest 84%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Scratchpad:** Wandering toward uncharted south-east wilds to see what unfolds.
-  - **Neural Weighing:** `read_book` 28%, `inspect_workspace` 17%, `build_structure` 15%
-  - **Thought:** *"2D book pops into view."*
-- **12:00 (`browse_reddit`)** — *At postbox beacon (mist) · top drive: rest 85%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Scratchpad:** Wandering toward open ground to notice what catches my curiosity.
-  - **Neural Weighing:** `browse_reddit` 35%, `venture_fog` 18%, `browse_web` 11%
-  - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
+- **16:41 (`run_code`)** — *At gallery wall (rain) · top drive: rest 29%*
+  - **Recalled:** - Composed Tier 2 WAV synth track 'Warm Stone Twilight Pad' (5.0s, mood: cozy) - Composed Tier 2 WAV synth track 'Shrouded Horizon…
+  - **Scratchpad:** Wandering toward uncharted south-east wilds to explore what lies beyond open ground.
+  - **Neural Weighing:** `run_code` 49%, `build_structure` 13%, `read_book` 10%
+  - **Thought:** *"1D array of 5 strings: ['morning', 'warm stone', 'rain, walk to): Cool ripples shimmer."*
+- **16:53 (`walk_to`)** — *At studio hut (rain) · top drive: rest 30%*
+  - **Recalled:** - Ran scripts/lab_game_of_life.py in VM -> Glider translated after 4 generations: [(1, 3), (2, 1), (2, 3), (3, 2), (3, 3)] - Ran…
+  - **Scratchpad:** Wandering toward uncharted east wilds to explore what lies beyond studio_hut.
+  - **Neural Weighing:** `walk_to` 25%, `read_book` 22%, `build_structure` 20%
+  - **Thought:** *"3D book pops into view."*
+- **17:01 (`browse_reddit`)** — *At living library (rain) · top drive: rest 30%*
+  - **Scratchpad:** I have not visited the eastern edge yet. — Distant stone ridge on the windward side. — Pebble's Carved Nordic Barrow Gate. — Distant dew spiral on the north-east wilds. — Peb Distant stone ridge on…
+  - **Neural Weighing:** `browse_reddit` 64%, `build_structure` 8%, `inspect_workspace` 8%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+18.2%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **23** verified memories · Daily Learning Gain: **+22.8%** · Retention Stability: **100.0%**
 
 ---
@@ -345,7 +346,7 @@
 
 ## Day 4
 
-### Pebble's Reflection *(mood +0.42)*
+### Pebble's Reflection *(mood +0.41)*
 
 > Read about John Mousinho: John Michael Lewis Mousinho (born 30 April 1986) is an English professional footballer who plays for. Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (24.96, -6.92). Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
@@ -357,11 +358,6 @@
 - 3D book 'A Fern's Fern' (world) and 'Fern's Fern (rain)' (world) are already.
 - Composed Tier 1 WAV synth track 'Sanctuary Wind Chimes' (4.2s, mood: calm)
 - Browsed safe subreddit r/proceduralgeneration for inspiration (noticed: A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated san)
-- Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing. Cool mist curls softly around the stone.
-- Ran scripts/pebble_exp_3_422.py in VM -> 1.618033988749895
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Pushed into the Fog of War toward uncharted south-east wilds (revealed 11 tiles, map 0.45%)
-- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
@@ -381,10 +377,6 @@
 - **Publish to GitHub** — Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push'
 - **Design in FreeCAD** — Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio hut; walk to at tinker workshop
 - **Compose Music & Sound** — Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned 'rhythm'
-
-### Sleep Neural Consolidation
-
-- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+41.1%** · Retention Stability: **100.0%**
 
 ---
 

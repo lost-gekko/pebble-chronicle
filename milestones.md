@@ -4,7 +4,7 @@
 
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
-| **Scribble Notes** (`write_note`) | Master | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
+| **Scribble Notes** (`write_note`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
 | **Find Your Voice** (`ask_for_help`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
@@ -27,14 +27,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 17 / 30 | Planetary Gear Reduction (Tier 6 · 119/130) |
-| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 81/84) |
+| **Engineering & FreeCAD** | 17 / 30 | Planetary Gear Reduction (Tier 6 · 121/130) |
+| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 82/84) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 16 / 28 | Masterwork Monument Finishing (Tier 6 · 219/250) |
+| **Architecture & Worldcraft** | 16 / 28 | Masterwork Monument Finishing (Tier 6 · 222/250) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
-| **Sound & Acoustics** | 17 / 30 | Subtractive Filter Sweeps (Tier 6 · 116/122) |
+| **Sound & Acoustics** | 17 / 30 | Subtractive Filter Sweeps (Tier 6 · 118/122) |
 | **Literature & Communication** | 2 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
