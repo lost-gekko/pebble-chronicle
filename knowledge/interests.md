@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (20.2) | 34.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.5) | 23.3% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (8.3) | 14.4% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.7) | 11.6% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.5) | 6.1% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.0) | 5.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.1) | 3.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 0.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (19.3) | 34.8% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (13.9) | 25.1% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (8.0) | 14.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.9) | 12.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.4) | 4.2% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 15 — r/geckos: Finally finished planting my new micro gecko vivarium!** *(reddit_curated · Biology & Living Worlds)* — Finally finished planting my new micro gecko vivarium!
-- **Day 15 — Pebble's Toothed Mechanical Gear** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 2 3D model: Pebble's Toothed Mechanical Gear (668 tris)
-- **Day 15 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 15 — Python (programming language)** *(offline_wiki · Stories, Language & Philosophy, Computing & Artificial Life)* — Python is a widely used high-level, general-purpose, interpreted, dynamic programming language. Its design philosophy emphasizes code…
-- **Day 15 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
-- **Day 15 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 15 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
-- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.7m away) to read
-- **Day 15 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (245.75ms)
-- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.9m away) to read
-- **Day 15 — Fantasy (Mariah Carey song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Fantasy " is a song by American singer and songwriter Mariah Carey. It was released on September 12, 1995 by Columbia Records as the lead…
+- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read
+- **Day 16 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 16 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 16 — Season 4 (30 Rock)** *(wiki_rabbit_hole · Open Exploration)* — " Season 4 " is the first episode of the fourth season of the American television comedy series 30 Rock, and the 59th episode overall. It…
+- **Day 16 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 16 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (5.17ms)
+- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.4m away) to read
+- **Day 16 — r/synthesizers: OxiOne Mk2 sending LFO in multitrack only to a specific** *(reddit_curated · Music & Acoustics)* — OxiOne Mk2 sending LFO in multitrack only to a specific midi channel
+- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
+- **Day 16 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 16 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
