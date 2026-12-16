@@ -8,13 +8,46 @@
 
 ## Day 21
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.82% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+
+### Pebble's Reflection *(mood +0.16)*
+
+> 3D book glow pops into view. 3D book): 3D book pops open. Pushed into the Fog of War toward distant village lights (south-west, 656m) (revealed 0 tiles, map 0.82%). Built 3D garden_lantern 'Pebble's Garden Lantern' at (-5.36, -19.27) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **11:08** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (3.68, -24.73)!
+- **11:08** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (3.68, -24.73) became a Trail Waystation!
+- **10:59** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 5.8ms watertight .glb) at (-11.87, 8.72)!
+- **10:08** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **10:02** — [RABBIT HOLE] Pebble stumbled onto 'Temper (film)' (Wikipedia) in his offline encyclopedia!
+- **09:32** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-20.94, 7.54) — cleared 64m of fog & extended expedition reach +140m!
+- **08:32** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **08:29** — [SKILL MASTERY] Pebble mastered 'Fog-Edge Vision Amplification' (T4 Cartography & Expeditions)!
+- **07:18** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (16.61, -13.76) — cleared 64m of fog & extended expedition reach +140m!
+- **06:54** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **06:48** — [RABBIT HOLE] Pebble stumbled onto 'Battle of Goliad' (Wikipedia) in his offline encyclopedia!
+- **06:14** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.76ms watertight .glb) at (-6.47, -15.36)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:06 (`sleep_consolidate`)** — *At gallery wall (mist) · top drive: rest 70%*
-  - **Neural Weighing:** `walk_to` 34%, `build_structure` 15%, `craft_cad` 12%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **11:47 (`walk_to`)** — *At postbox beacon (mist) · top drive: rest 84%*
+  - **Recalled:** - Built 3D fern 'Pebble's Fern' at (-5.91, 9.61) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Low Brush (-1 PER)) - Built 3D fern…
+  - **Neural Weighing:** `browse_web` 31%, `sculpt_avatar` 24%, `browse_reddit` 22%
+  - **Thought:** *"Exploring the path over to stray amber radio shimmer to see what changed."*
+- **11:56 (`browse_web`)** — *At open ground (mist) · top drive: rest 84%*
+  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Exploring the path over to stray amber radio shimmer to see what changed. …
+  - **Neural Weighing:** `browse_web` 31%, `sculpt_avatar` 25%, `browse_reddit` 22%
+  - **Thought:** *"Looking up fresh ideas on the terminal related to stray amber radio shimmer."*
+- **12:02 (`create_video`)** — *At studio hut (mist) · top drive: rest 85%*
+  - **Recalled:** - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field…
+  - **Scratchpad:** I have completed the book 'The Art of Tidying & Intentional Building' (Day 2:
+  - **Neural Weighing:** `sculpt_avatar` 56%, `read_book` 20%, `check_email` 6%
+  - **Thought:** *"SCRATCHPAD:I have completed the book 'The Art of Tidying & Intentional Building' (Day 2:."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+15.1%** · Retention Stability: **100.0%**
 
 ---
 
@@ -26,35 +59,17 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:42** — [SKILL MASTERY] Pebble mastered 'Stained-Glass Lantern Light' (T3 Visual Arts & Geometry)!
-- **22:52** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:46** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **22:27** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (19.6, -2.28) — cleared 64m of fog & extended expedition reach +140m!
-- **21:41** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-5.36, -19.27) — cleared 64m of fog & extended expedition reach +140m!
-- **20:57** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **20:51** — [RABBIT HOLE] Pebble stumbled onto 'Michelle Williams (actress)' (Wikipedia) in his offline encyclopedia!
-- **20:41** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **19:56** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (21.3, -11.27)!
-- **19:56** — Pebble's FreeCAD monument 'Pebble's Stepped Stone Pedestal' at (21.3, -11.27) became a Trail Waystation!
-- **19:46** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **18:43** — [RABBIT HOLE] Pebble stumbled onto 'Fourth Fitna' (Wikipedia) in his offline encyclopedia!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:34 (`paint_wall`)** — *At open ground (mist) · top drive: rest 67%*
-  - **Recalled:** - Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 0 tiles, map 0.82%) - Pushed into the Fog of War…
-  - **Scratchpad:** I have explored 3D Design (5D) and found 3D Design (5D) (Day 2: None
-  - **Neural Weighing:** `build_structure` 19%, `inspect_workspace` 14%, `craft_cad` 12%
-  - **Thought:** *"SCRATCHPAD:I have explored 3D Design (5D) and found 3D Design (5D) (Day 2: None."*
-- **23:42 (`check_email`)** — *At open ground (mist) · top drive: rest 68%*
-  - **Recalled:** - Painted Tier 2 digital PNG artwork 'Moonlit Horizon & Reflections' (v5) on the Gallery Wall - Painted Tier 2 digital PNG artwork 'Moonlit…
-  - **Neural Weighing:** `check_email` 18%, `build_structure` 17%, `inspect_workspace` 13%
-  - **Thought:** *"Listening to the mist air settle around open ground."*
-- **23:48 (`craft_sculta`)** — *At open ground (mist) · top drive: rest 68%*
-  - **Recalled:** - Listening to the rain air settle around postbox beacon. - Listening to the clear air settle around postbox beacon. - Taking a quiet…
-  - **Scratchpad:** I have not tried building the new on my own yet. (1.3)
-  - **Neural Weighing:** `craft_sculta` 36%, `craft_cad` 28%, `build_structure` 12%
-  - **Thought:** *"3D stone pops into view. 3D stone hums gently."*
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Ran scripts/lab_astar_grid.py in VM -> A* found shortest detour (9 steps): [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 4), (2, 4), (3, 4), (3, 3), (4, 3)]
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- chosen by ZeroAttnManifold (inspect_workspace).
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- Opening a glowing tome at The Living Library to learn something new.
+- Built 3D bookshelf 'Pebble's Bookshelf' at (-12.29, -3.9) (Buff: Field Study Bookshelf (+4 INT) | Trade-off: Quiet Stillness (-1 AGI))
+- Scurried over to glowing_garden in the sanctuary
 
 ### Sleep Neural Consolidation
 
@@ -326,7 +341,7 @@
 
 ## Day 9
 
-### Pebble's Reflection *(mood +0.36)*
+### Pebble's Reflection *(mood +0.38)*
 
 > chosen by ZeroAttnManifold (inspect_workspace). Read about McLaughlin Planetarium: The McLaughlin Planetarium is a former working planetarium whose building occupies a space. Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal). Resting on the warm stone to consolidate what I learned.
 
@@ -342,8 +357,6 @@
 - Wandering toward flickering glyph echo to look around more closely.
 - Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (74% fit: feels bulky/oversized)
 - Scurried over to stray amber radio shimmer in the sanctuary
-- 3D stone pops into view.
-- Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi channel)
 
 ### Sleep Neural Consolidation
 
