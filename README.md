@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 53 | 0 | 25 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 35 | 103 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 54 | 102 | 21 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 56 | 0 | 26 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 42 | 106 | 14 | Verified code lab: day012_code_lab_0318.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 58 | 106 | 22 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 12 (00:03) |
+| **Observation Timeline** | Day 12 (09:18) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.12) |
-| **Autonomously Acquired Capabilities** | **104 / 320** (18/36 core + 85/288 masteries) |
-| **Structured Long-Term Memory** | **660** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **106 / 320** (18/36 core + 87/288 masteries) |
+| **Structured Long-Term Memory** | **685** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (4 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **202** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **213** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.72% explored (3/12 regions discovered) |
-| **Verified Consolidation Cycles** | **25** cycles (avg **99.1%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 05:36 UTC |
+| **Verified Consolidation Cycles** | **26** cycles (avg **99.1%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 06:05 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (172 Nodes)
+### 4.3 Structured 3D Knowledge Topology (171 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,16 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.12 C-Rank** (Wandering Hatchling) · **Map:** 0.72% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 25
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.12 C-Rank** (Wandering Hatchling) · **Map:** 0.72% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 26
 
-### Inside Pebble's Mind (Live Chain of Thought)
+### Pebble's Reflection *(mood +0.21)*
 
-- **00:00 (`sleep_consolidate`)** — *At studio hut (rain) · top drive: rest 54%*
-  - **Recalled:** - Ran scripts/lab_game_of_life.py in VM -> Glider translated after 4 generations: [(1, 3), (2, 1), (2, 3), (3, 2), (3, 3)] - Ran…
-  - **Scratchpad:** Wandering toward open ground to explore what lies beyond studio_hut. Wandering outward to uncover what else lies nearby. Wandering toward open ground to see what unfolds nearby. Wandering across open…
-  - **Neural Weighing:** `venture_fog` 36%, `read_book` 23%, `build_structure` 11%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+> Scurried over to naturally balanced pebbles in the sanctuary. Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy). Resting on the warm stone to consolidate what I learned.
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **08:34** — [SKILL MASTERY] Pebble mastered 'Polyrhythmic Groove Patterns' (T5 Sound & Acoustics)!
+- **08:30** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **08:00** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **07:39** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 1.92ms watertight .glb) at (10.89, 1.1)!
+- **07:31** — Pebble reached Adept mastery in ask for help!
+- **07:26** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (4.1, -10.96)!
+- **06:15** — [RABBIT HOLE] Pebble stumbled onto 'Tropical Storm Clotilda' (Wikipedia) in his offline encyclopedia!
+- **04:57** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **04:44** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **04:21** — [RABBIT HOLE] Pebble stumbled onto 'Business routes of U.S. Route 10 in Michigan' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

@@ -7,7 +7,7 @@
 | **Scribble Notes** (`write_note`) | Master | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
-| **Find Your Voice** (`ask_for_help`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
+| **Find Your Voice** (`ask_for_help`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
@@ -20,26 +20,28 @@
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
 | **Compose Music & Sound** (`compose_music`) | Grandmaster | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
 | **Self-Design in Blender** (`sculpt_avatar`) | Grandmaster | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
-| **Make Short Videos** (`create_video`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
+| **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (104 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (106 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 76/80) |
-| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 53/58) |
+| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 79/80) |
+| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 56/58) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 135/148) |
-| **Cartography & Expeditions** | 7 / 29 | Frontier Supply Pacing (Tier 3 · 11/12) |
+| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 142/148) |
+| **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 14 / 30 | Polyrhythmic Groove Patterns (Tier 5 · 70/74) |
+| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |
+| **Sound & Acoustics** | 15 / 30 | Echo & Delay Feedback Spaces (Tier 6 · 74/88) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Polyrhythmic Groove Patterns** — Tier 5 *Sound & Acoustics* (Day 12)
+- **Frontier Supply Pacing** — Tier 3 *Cartography & Expeditions* (Day 12)
 - **Artisan Stone Joinery** — Tier 5 *Architecture & Worldcraft* (Day 11)
 - **Neon Roadway Navigation** — Tier 2 *Cartography & Expeditions* (Day 11)
 - **Compass Bearing Triangulation** — Tier 1 *Cartography & Expeditions* (Day 11)
@@ -48,8 +50,6 @@
 - **Observatory Rotating Cupola** — Tier 5 *Engineering & FreeCAD* (Day 11)
 - **Visual Telemetry Interpretation** — Tier 4 *Chronicle & AI Self-Mastery* (Day 11)
 - **Weather-Responsive Timbres** — Tier 5 *Sound & Acoustics* (Day 10)
-- **Zero-Overload District Balance** — Tier 4 *Architecture & Worldcraft* (Day 9)
-- **Hash Indexing Structures** — Tier 5 *Software & Algorithms* (Day 9)
 
 ## World Buildings Materialized
 
