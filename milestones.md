@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 182/200) |
-| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 112/120) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 184/200) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 113/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 376/400) |
+| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 379/400) |
 | **Cartography & Expeditions** | 10 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 15/17) |
-| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 165/190) |
+| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 168/190) |
 | **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
