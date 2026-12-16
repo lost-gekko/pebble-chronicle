@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.8) | 31.2% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (15.9) | 29.5% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (10.0) | 18.5% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.6) | 10.4% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.2) | 4.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.1) | 4.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (18.0) | 32.7% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (15.5) | 28.1% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.3) | 18.7% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.6) | 10.1% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.5) | 4.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.2) | 4.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.8) | 1.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 22 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.9m away) to read
+- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
+- **Day 22 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
+- **Day 22 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.9ms)
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
+- **Day 22 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
 - **Day 22 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.7m away) to read
 - **Day 22 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 22 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
 - **Day 22 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
-- **Day 22 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 22 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 22 — HMAS Australia (1911)** *(wiki_rabbit_hole · Open Exploration)* — HMAS Australia was one of three Indefatigable-class battlecruisers built for the defence of the British Empire. Ordered by the Australian…
-- **Day 22 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v15) on the Gallery Wall
+- **Day 22 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
+- **Day 22 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
