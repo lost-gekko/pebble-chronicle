@@ -19,46 +19,48 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
 | **Design in FreeCAD** (`craft_cad`) | Grandmaster | Crystallized on Sleep #8 (Day 3) after earning 8/6 sparks from: curiosity discovery mentioned 'create'; poke nearby mentioned 'create'; poke nearby at studio… |
 | **Compose Music & Sound** (`compose_music`) | Grandmaster | Crystallized on Sleep #9 (Day 3) after earning 7/5 sparks from: poke nearby mentioned 'rhythm'; poke nearby mentioned 'song'; curiosity discovery mentioned… |
-| **Self-Design in Blender** (`sculpt_avatar`) | Master | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
+| **Self-Design in Blender** (`sculpt_avatar`) | Grandmaster | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library |
 | **Make Short Videos** (`create_video`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (97 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (104 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 13 / 30 | Observatory Rotating Cupola (Tier 5 · 67/68) |
-| **Software & Algorithms** | 13 / 29 | Finite State Machine Engines (Tier 5 · 46/48) |
+| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 72/80) |
+| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 52/58) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 12 / 28 | Artisan Stone Joinery (Tier 5 · 114/122) |
-| **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
+| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 126/148) |
+| **Cartography & Expeditions** | 7 / 29 | Frontier Supply Pacing (Tier 3 · 5/12) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 13 / 30 | Modal Scale Exploration (Tier 5 · 59/62) |
+| **Sound & Acoustics** | 14 / 30 | Polyrhythmic Groove Patterns (Tier 5 · 66/74) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
-| **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
+| **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Artisan Stone Joinery** — Tier 5 *Architecture & Worldcraft* (Day 11)
+- **Neon Roadway Navigation** — Tier 2 *Cartography & Expeditions* (Day 11)
+- **Compass Bearing Triangulation** — Tier 1 *Cartography & Expeditions* (Day 11)
+- **Modal Scale Exploration** — Tier 5 *Sound & Acoustics* (Day 11)
+- **Finite State Machine Engines** — Tier 5 *Software & Algorithms* (Day 11)
+- **Observatory Rotating Cupola** — Tier 5 *Engineering & FreeCAD* (Day 11)
+- **Visual Telemetry Interpretation** — Tier 4 *Chronicle & AI Self-Mastery* (Day 11)
 - **Weather-Responsive Timbres** — Tier 5 *Sound & Acoustics* (Day 10)
 - **Zero-Overload District Balance** — Tier 4 *Architecture & Worldcraft* (Day 9)
 - **Hash Indexing Structures** — Tier 5 *Software & Algorithms* (Day 9)
-- **Bridge Span Statics** — Tier 5 *Engineering & FreeCAD* (Day 9)
-- **Lullaby Tempo Phrasing** — Tier 4 *Sound & Acoustics* (Day 9)
-- **Interlocking Dovetail Joints** — Tier 4 *Engineering & FreeCAD* (Day 8)
-- **Sightline Watchtower Placement** — Tier 4 *Architecture & Worldcraft* (Day 8)
-- **Error-to-Lesson Distillation** — Tier 3 *Chronicle & AI Self-Mastery* (Day 8)
-- **FM Bell & Chime Synthesis** — Tier 4 *Sound & Acoustics* (Day 8)
-- **Sorting & Complexity Analysis** — Tier 4 *Software & Algorithms* (Day 8)
 
 ## World Buildings Materialized
 
 - **The Living Library** — Tier 2 (*Glass Archive Pavilion*, built Day 1)
 - **Bioluminescent Garden** — Tier 3 (*Crystal Canopy Conservatory*, built Day 1)
 - **Tinkerer's Workshop** — Tier 3 (*Architect's Foundry*, built Day 1)
-- **Starlight Observatory** — Tier 1 (*Horizon Spyglass*, built Day 2)
+- **Starlight Observatory** — Tier 2 (*Glass Starlight Dome*, built Day 2)
+- **Grand Story Stage** — Tier 1 (*Signal Lantern Podium*, built Day 11)
 
 ## Discovered Settlements & Landmarks
 
 - **Sanctuary Terrace** (landmark) — A warm wet-basalt deck under a single glowing lamp — Pebble's birthplace at the center of the continent.
 - **Dewfall Hamlet** (landmark) — A quiet lantern-lit hamlet of neon-ribbed towers huddled along the northwest highway.
+- **Mossgate Ruins** (landmark) — Weathered basalt megastructures and moss-draped concrete towers humming with faint memory echoes.
