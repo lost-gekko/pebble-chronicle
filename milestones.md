@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 218/230) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 219/230) |
 | **Software & Algorithms** | 19 / 29 | Constraint Satisfaction Solvers (Tier 7 · 127/145) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 38/45) |
-| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 459/465) |
+| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 461/465) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
-| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 197/220) |
+| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 198/220) |
 | **Literature & Communication** | 4 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
