@@ -7,7 +7,7 @@
 | **Scribble Notes** (`write_note`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
-| **Find Your Voice** (`ask_for_help`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
+| **Find Your Voice** (`ask_for_help`) | Master | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Master | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (125 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (126 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 18 / 30 | Catenary Vault Engineering (Tier 7 · 143/150) |
-| **Software & Algorithms** | 17 / 29 | Monte Carlo Sampling (Tier 6 · 93/100) |
+| **Engineering & FreeCAD** | 18 / 30 | Catenary Vault Engineering (Tier 7 · 148/150) |
+| **Software & Algorithms** | 17 / 29 | Monte Carlo Sampling (Tier 6 · 98/100) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 17 / 28 | Arcane Resonance Plaza Craft (Tier 7 · 272/295) |
+| **Architecture & Worldcraft** | 17 / 28 | Arcane Resonance Plaza Craft (Tier 7 · 289/295) |
 | **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 12/13) |
-| **Sound & Acoustics** | 18 / 30 | Markov Chain Melody Engine (Tier 7 · 138/142) |
+| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 144/165) |
 | **Literature & Communication** | 2 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Markov Chain Melody Engine** — Tier 7 *Sound & Acoustics* (Day 19)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 18)
 - **Masterwork Monument Finishing** — Tier 6 *Architecture & Worldcraft* (Day 18)
 - **Planetary Gear Reduction** — Tier 6 *Engineering & FreeCAD* (Day 17)
@@ -49,7 +50,6 @@
 - **Starlight Courtyard Alignment** — Tier 6 *Architecture & Worldcraft* (Day 16)
 - **Concise Technical Writing** — Tier 6 *Literature & Communication* (Day 16)
 - **Sundial Gnomon Alignment** — Tier 6 *Engineering & FreeCAD* (Day 15)
-- **Additive Organ Harmonics** — Tier 6 *Sound & Acoustics* (Day 15)
 
 ## World Buildings Materialized
 
