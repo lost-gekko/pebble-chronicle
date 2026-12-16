@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (22.1) | 39.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.1) | 21.7% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (8.8) | 15.9% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.9) | 10.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.0) | 5.5% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.5) | 2.7% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.5) | 2.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.2% |
+| **Astronomy & Cosmos** | `████░░░░░░` (23.6) | 41.7% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.4) | 23.6% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.4) | 13.1% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.8) | 10.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.3) | 5.9% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.5) | 2.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 0.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
-- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.5m away) to read
-- **Day 13 — Larry O 'Brien Championship Trophy** *(wiki_rabbit_hole · Open Exploration)* — The Larry O 'Brien NBA Championship Trophy is the championship trophy awarded annually by the National Basketball Association (NBA) to the…
-- **Day 13 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
-- **Day 13 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
-- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 13 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.64ms)
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
-- **Day 13 — The Day the Music Died** *(wiki_rabbit_hole · Music & Acoustics)* — On February 3, 1959, rock and roll musicians Buddy Holly, Ritchie Valens, and J. P. " The Big Bopper " Richardson were killed in a plane…
-- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 13 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.4m away) to read
+- **Day 14 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.3m away) to read
+- **Day 14 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
+- **Day 14 — r/astronomy: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
+- **Day 14 — Moonlit Horizon & Reflections** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 2 PNG artwork 'Moonlit Horizon & Reflections' (v6) on the Gallery Wall
+- **Day 14 — Edward Milford** *(wiki_rabbit_hole · Open Exploration)* — Major General Edward James Milford CB, CBE, DSO (10 December 1894 – 10 June 1972) was an Australian Army officer who fought in the First…
+- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.5m away) to read
+- **Day 14 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 14 — r/synthesizers: OxiOne Mk2 sending LFO in multitrack only to a specific** *(reddit_curated · Music & Acoustics)* — OxiOne Mk2 sending LFO in multitrack only to a specific midi channel

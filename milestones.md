@@ -27,14 +27,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 100/110) |
-| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 63/70) |
+| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 101/110) |
+| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 64/70) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 186/212) |
+| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 188/212) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 5/7) |
-| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 92/104) |
+| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 6/7) |
+| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 93/104) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

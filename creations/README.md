@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (100 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (52 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 2 (5 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (63 passing Python labs)
-- **Music Synth Studio:** Tier 3 (92 WAV tracks)
+- **FreeCAD Engineering:** Tier 3 (101 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (53 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 3 (6 Pillow PNG artworks)
+- **Coding Academy:** Tier 3 (64 passing Python labs)
+- **Music Synth Studio:** Tier 3 (93 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -16,6 +16,9 @@
 
 ### `d4_t597_stained_lantern.png`
 ![d4_t597_stained_lantern.png](art/d4_t597_stained_lantern.png)
+
+### `d14_t2272_twilight_puddle.png`
+![d14_t2272_twilight_puddle.png](art/d14_t2272_twilight_puddle.png)
 
 ### `d13_t2110_twilight_puddle.png`
 ![d13_t2110_twilight_puddle.png](art/d13_t2110_twilight_puddle.png)

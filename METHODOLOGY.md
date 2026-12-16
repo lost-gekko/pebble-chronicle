@@ -36,7 +36,7 @@ Progress is evaluated along four independent empirical axes:
 |---|---|---|
 | **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **113 / 320** unlocked |
 | **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **48** concepts · **10** inquiries resolved · **1/167** texts |
-| **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T3** · Art **T2** · Code **T3** · Audio **T3** |
+| **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T3** · Art **T3** · Code **T3** · Audio **T3** |
 | **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **28** verified cycles |
 | **Spatial Environment Discovery** | Autonomous navigation and mapping across a persistent multi-biome 3D testbed. | **3 / 12** regions discovered |
 
