@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Apprentice | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (96 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (97 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 13 / 30 | Observatory Rotating Cupola (Tier 5 · 59/68) |
-| **Software & Algorithms** | 13 / 29 | Finite State Machine Engines (Tier 5 · 42/48) |
+| **Engineering & FreeCAD** | 13 / 30 | Observatory Rotating Cupola (Tier 5 · 65/68) |
+| **Software & Algorithms** | 13 / 29 | Finite State Machine Engines (Tier 5 · 45/48) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 12 / 28 | Artisan Stone Joinery (Tier 5 · 100/122) |
+| **Architecture & Worldcraft** | 12 / 28 | Artisan Stone Joinery (Tier 5 · 111/122) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 12 / 30 | Weather-Responsive Timbres (Tier 5 · 49/52) |
+| **Sound & Acoustics** | 13 / 30 | Modal Scale Exploration (Tier 5 · 58/62) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Weather-Responsive Timbres** — Tier 5 *Sound & Acoustics* (Day 10)
 - **Zero-Overload District Balance** — Tier 4 *Architecture & Worldcraft* (Day 9)
 - **Hash Indexing Structures** — Tier 5 *Software & Algorithms* (Day 9)
 - **Bridge Span Statics** — Tier 5 *Engineering & FreeCAD* (Day 9)
@@ -49,7 +50,6 @@
 - **Error-to-Lesson Distillation** — Tier 3 *Chronicle & AI Self-Mastery* (Day 8)
 - **FM Bell & Chime Synthesis** — Tier 4 *Sound & Acoustics* (Day 8)
 - **Sorting & Complexity Analysis** — Tier 4 *Software & Algorithms* (Day 8)
-- **Hollow Shell Thin-Walling** — Tier 4 *Engineering & FreeCAD* (Day 7)
 
 ## World Buildings Materialized
 

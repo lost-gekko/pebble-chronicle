@@ -8,9 +8,38 @@
 
 ## Day 10
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.11 D-Rank** (Wandering Hatchling) · **Map:** 0.66% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 22
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.11 D-Rank** (Wandering Hatchling) · **Map:** 0.68% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 22
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **21:21** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **21:10** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **21:04** — [RABBIT HOLE] Pebble stumbled onto 'Cyclone Inigo' (Wikipedia) in his offline encyclopedia!
+- **20:22** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-10.86, -20.38) — cleared 64m of fog & extended expedition reach +140m!
+- **19:43** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **18:13** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:58** — [RABBIT HOLE] Pebble stumbled onto 'Three Mile Island: A Nuclear Crisis in Historical Perspective' (Wikipedia) in his offline encyclopedia!
+- **17:39** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-32.36, -8.19)!
+- **17:39** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-32.36, -8.19) became a Trail Waystation!
+- **16:53** — Pebble built a Trail Waystation 'Pebble's Calathea' at (-18.84, -4.87) — cleared 64m of fog & extended expedition reach +140m!
+- **16:33** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **16:27** — [RABBIT HOLE] Pebble stumbled onto 'Taras Shevchenko Memorial' (Wikipedia) in his offline encyclopedia!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **21:07 (`compose_music`)** — *At basking rock (clear) · top drive: rest 75%*
+  - **Scratchpad:** Wandering to explore what surprises me. Wandering to test something new. Wandering to explore something unseen. Wandering to uncover what lies beyond. Wandering to uncover new patterns. Wandering to…
+  - **Neural Weighing:** `compose_music` 29%, `venture_fog` 29%, `craft_cad` 11%
+  - **Thought:** *"3D stone hums gently as tiny raindrops land."*
+- **21:18 (`sculpt_avatar`)** — *At basking rock (clear) · top drive: rest 76%*
+  - **Recalled:** - Composed Tier 2 WAV synth track 'Warm Stone Twilight Pad' (5.0s, mood: cozy) - Composed Tier 2 WAV synth track 'Shrouded Horizon…
+  - **Scratchpad:** I have not explored the eastern rim.); prism glint in the puddle.
+  - **Neural Weighing:** `sculpt_avatar` 56%, `walk_to` 14%, `craft_cad` 7%
+  - **Thought:** *"1D stone pops into view."*
+- **21:24 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 76%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Neural Weighing:** `inspect_workspace` 29%, `walk_to` 22%, `craft_cad` 15%
+  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
 
 ---
 
@@ -22,36 +51,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:57** — [RABBIT HOLE] Pebble stumbled onto 'Halo: Uprising' (Wikipedia) in his offline encyclopedia!
-- **21:54** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **21:29** — [RABBIT HOLE] Pebble stumbled onto 'John Baldwin (educator)' (Wikipedia) in his offline encyclopedia!
-- **21:12** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **20:51** — [SKILL MASTERY] Pebble mastered 'Zero-Overload District Balance' (T4 Architecture & Worldcraft)!
-- **20:48** — Pebble reached Grandmaster mastery in craft sculta!
-- **20:48** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 51.31ms watertight .glb) at (-8.72, -10.79)!
-- **20:41** — Daily Quest Complete! Streak x3 (+91 XP)
-- **20:06** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **19:50** — [RABBIT HOLE] Pebble stumbled onto 'John William Pitt Kinau' (Wikipedia) in his offline encyclopedia!
-- **19:06** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **19:06** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (1.21, 12.14)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:37 (`inspect_workspace`)** — *At open ground (clear) · top drive: rest 43%*
-  - **Recalled:** - Investigated The Living Library (Reading Bookstand): You sniff 'The Living Library (Reading Bookstand)' (built by Sanctuary). An original…
-  - **Scratchpad:** I have not explored the stone rim yet. I want to explore.
-  - **Neural Weighing:** `inspect_workspace` 39%, `browse_web` 19%, `venture_fog` 12%
-  - **Thought:** *"Taking a quiet breath on the warm stone at open ground."*
-- **23:47 (`write_note`)** — *At open ground (clear) · top drive: rest 44%*
-  - **Recalled:** - Investigated Tinkerer's Workshop (Architect's Foundry): You sniff 'Tinkerer's Workshop (Architect's Foundry)' (built by Sanctuary). An…
-  - **Scratchpad:** I have not explored the eastern rim.)
-  - **Neural Weighing:** `browse_web` 58%, `craft_cad` 11%, `build_structure` 10%
-  - **Thought:** *"SCRATCHPAD:I have not explored the eastern rim."*
-- **23:55 (`browse_web`)** — *At open ground (clear) · top drive: rest 45%*
-  - **Recalled:** - Aha! Answered 'Could I build something that pairs with Tinkerer's Workshop (Architect's Foundry)?' -> Ran code and observed: Wrote 245…
-  - **Scratchpad:** Wandering toward uncharted north-east wilds to see what surprises await.
-  - **Neural Weighing:** `browse_web` 50%, `build_structure` 15%, `walk_to` 12%
-  - **Thought:** *"Peeking through the terminal to learn more about naturally balanced pebbles."*
+- chosen by ZeroAttnManifold (inspect_workspace).
+- Read about McLaughlin Planetarium: The McLaughlin Planetarium is a former working planetarium whose building occupies a space immediately to the south of the Royal Ontario Museum in Toronto, at 100 Queen's Park. Founded by a grant from
+- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
+- Scurried over to prism glint in the puddle in the sanctuary
+- 3D book pops into view. — Pebble opens book. Pebby reads aloud. Pebby notices new details.
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Scurried over to flickering glyph echo in the sanctuary
+- Wandering toward flickering glyph echo to look around more closely.
+- Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (74% fit: feels bulky/oversized)
+- Scurried over to stray amber radio shimmer in the sanctuary
+- 3D stone pops into view.
+- Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi channel)
 
 ### Sleep Neural Consolidation
 
