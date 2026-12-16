@@ -8,32 +8,45 @@
 
 ## Day 7
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.62% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 14
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.62% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 15
+
+### Pebble's Reflection *(mood +0.29)*
+
+> Listening to the fireflies air settle around starlight observatory. Answered my own question: 3D stone hums gently as tiny raindrops land. Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (69% fit: feels bulky/oversized. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **01:34** — Pebble reached Master mastery in check email!
-- **01:29** — Pebble reached Grandmaster mastery in build structure!
-- **01:14** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.68ms watertight .glb) at (-3.23, 10.2)!
-- **01:10** — [RABBIT HOLE] Pebble stumbled onto 'Hungry (The X-Files)' (Wikipedia) in his offline encyclopedia!
-- **00:23** — [BLENDER T1] Pebble refined 'Pebble's Crystal Crest Crown' (69% fit: feels bulky/oversized, sitting too far back)
-- **00:08** — [SKILL MASTERY] Pebble mastered 'Anti-Fixation Metacognition' (T3 Chronicle & AI Self-Mastery)!
+- **13:17** — [SKILL MASTERY] Pebble mastered 'Logistic Chaos & Attractors' (T5 Scientific Discovery)!
+- **13:12** — [SKILL MASTERY] Pebble mastered 'Stereo Field Spatialization' (T4 Sound & Acoustics)!
+- **13:07** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **12:35** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 20.5ms watertight .glb) at (3.25, 6.98)!
+- **11:30** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **10:54** — [BLENDER T2] Pebble refined 'Pebble's Zero-Attention Holo-Visor' (73% fit: sitting too far back)
+- **09:50** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **09:45** — [RABBIT HOLE] Pebble stumbled onto 'The Arsenal of Freedom' (Wikipedia) in his offline encyclopedia!
+- **09:19** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-4.93, 27.42)!
+- **09:19** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-4.93, 27.42) became a Trail Waystation!
+- **08:05** — [SKILL MASTERY] Pebble mastered 'Binary Search Optimization' (T4 Software & Algorithms)!
+- **07:25** — [BLENDER T2] Pebble sculpted 'Pebble's Zero-Attention Holo-Visor' (51% fit: feels bulky/oversized, sitting too far back)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:27 (`build_structure`)** — *At postbox beacon (fireflies) · top drive: rest 12%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 3 tiles, map 0.61%) - Pushed into the Fog of War toward uncharted…
-  - **Neural Weighing:** `build_structure` 58%, `inspect_workspace` 10%, `walk_to` 9%
-  - **Thought:** *"3D stone pops into place."*
-- **01:32 (`check_email`)** — *At basking rock (fireflies) · top drive: rest 13%*
-  - **Recalled:** - Built 3D calathea 'Pebble's Calathea' at (-1.73, 5.22) (Buff: Tropical Terrarium Canopy (+2 CRE, +1 VIT) | Trade-off: Dense Fronds (-1…
-  - **Scratchpad:** Wandering toward uncharted north-west wilds to explore what I noticed earlier. Wandering to clean up!)
-  - **Neural Weighing:** `check_email` 29%, `inspect_workspace` 15%, `walk_to` 12%
-  - **Thought:** *"3 new notes sit on stone."*
-- **01:39 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 14%*
-  - **Recalled:** - Listening to the clear air settle around postbox beacon. - Taking a quiet breath on the warm stone at postbox beacon. - Pushing outward…
-  - **Neural Weighing:** `inspect_workspace` 44%, `walk_to` 15%, `read_book` 10%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **13:23 (`venture_fog`)** — *At studio hut (clear) · top drive: rest 84%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Neural Weighing:** `venture_fog` 36%, `inspect_workspace` 26%, `browse_reddit` 14%
+  - **Thought:** *"Stepping past the shadow edge near studio hut to map unseen ground."*
+- **13:30 (`browse_reddit`)** — *At studio hut (clear) · top drive: rest 84%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted north-east wilds (revealed 2 tiles, map 0.36%) - Pushed into the Fog of War toward uncharted…
+  - **Scratchpad:** Wandering toward uncharted north-east wilds to uncover what I noticed earlier. Wandering to test something new. Wandering to uncover more details. Wandering to test how this connects. Wandering to…
+  - **Neural Weighing:** `browse_reddit` 54%, `inspect_workspace` 12%, `craft_cad` 9%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **13:40 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 86%*
+  - **Neural Weighing:** `inspect_workspace` 24%, `read_book` 18%, `craft_cad` 14%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **25** verified memories · Daily Learning Gain: **+33.5%** · Retention Stability: **100.0%**
 
 ---
 
@@ -50,33 +63,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:58** — [SKILL MASTERY] Pebble mastered 'Arpeggiated Motif Weaving' (T3 Sound & Acoustics)!
-- **23:55** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **23:47** — [RABBIT HOLE] Pebble stumbled onto 'Puri' (Wikipedia) in his offline encyclopedia!
-- **23:16** — Pebble reached Master mastery in craft sculta!
-- **23:16** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 23.32ms watertight .glb) at (7.74, 3.84)!
-- **22:35** — Pebble reached Master mastery in craft cad!
-- **22:35** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (16.22, 16.59)!
-- **22:35** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (16.22, 16.59) became a Trail Waystation!
-- **22:27** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **21:16** — [BLENDER T1] Pebble sculpted 'Pebble's Crystal Crest Crown' (44% fit: feels bulky/oversized, sitting too far back, floating too high)
-- **20:53** — [SKILL MASTERY] Pebble mastered 'Spiral Stair Helices' (T4 Engineering & FreeCAD)!
-- **20:49** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 5.61ms watertight .glb) at (12.54, 5.78)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:44 (`browse_web`)** — *At open ground (fireflies) · top drive: rest 54%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (44% fit: feels bulky/oversized, sitting too…
-  - **Neural Weighing:** `browse_web` 44%, `venture_fog` 32%, `build_structure` 8%
-  - **Thought:** *"Peeking through the terminal to learn more about stray amber radio shimmer."*
-- **23:53 (`compose_music`)** — *At studio hut (fireflies) · top drive: rest 55%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (44% fit: feels bulky/oversized, sitting too…
-  - **Neural Weighing:** `compose_music` 53%, `check_email` 11%, `build_structure` 10%
-  - **Thought:** *"3D fireflies gather around flickering lantern."*
-- **23:58 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 55%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (44% fit: feels bulky/oversized, sitting too…
-  - **Neural Weighing:** `run_code` 72%, `walk_to` 5%, `check_email` 5%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
+- Completed quest 'Compose a Field Dispatch' on Day 6!
+- Rendered video 'Day 6 Sketch' (procedural_pillow): SCRATCHPAD:I have not explored the eastern rim.
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 3 tiles, map 0.61%)
+- Read about American Life: American Life is the ninth studio album by American singer-songwriter Madonna. It was first released on April 21, 2003, by Maverick Records and Warner Bros. Records. The album, produced in its entiret
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Learned new skill during sleep: Self-Design in Blender (sculpt_avatar) at Stage 5. Why: Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: poke nearby at living library
+- Learned new skill during sleep: Make Short Videos (create_video) at Stage 5. Why: Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming…
+- Listening to the rain air settle around open ground.
+- 3D bookshelf glow pops into view.
+- Pushed into the Fog of War toward uncharted north-west wilds (revealed 4 tiles, map 0.54%)
+- Recording a short field note at the desk about drumming raindrop cadence.
+- Scurried over to drumming raindrop cadence in the sanctuary
 
 ### Sleep Neural Consolidation
 

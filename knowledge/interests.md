@@ -8,25 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.9) | 31.8% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.8) | 26.2% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (8.5) | 15.1% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.8) | 10.3% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.9) | 8.7% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.5) | 4.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.6) | 2.8% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (18.2) | 33.0% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.5) | 24.5% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.1) | 12.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.8) | 12.3% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (6.5) | 11.9% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.8) | 1.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.5m away) to read
-- **Day 7 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.68ms)
-- **Day 7 — Hungry (The X-Files)** *(wiki_rabbit_hole · Computing & Artificial Life)* — " Hungry " is the third episode of the seventh season of the science fiction television series The X-Files. It premiered on the Fox network…
-- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
+- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
+- **Day 7 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_game_of_life.py on the studio CRT
+- **Day 7 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 7 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 7 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 7 — Pebble's Crystal Crest Crown** *(sculpt_avatar · Engineering & 3D Design)* — refined 'Pebble's Crystal Crest Crown' fit to 69% (feels bulky/oversized, sitting too far back)
+- **Day 7 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (20.5ms)
 - **Day 7 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 6 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
-- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 6 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (23.32ms)
+- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
+- **Day 7 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_game_of_life.py on the studio CRT
+- **Day 7 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 7 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 7 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
