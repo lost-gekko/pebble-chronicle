@@ -11,7 +11,7 @@
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
-| **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
+| **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (113 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (114 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 101/110) |
-| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 64/70) |
+| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 105/110) |
+| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 68/70) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 188/212) |
+| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 196/212) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 6/7) |
-| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 93/104) |
+| **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
+| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 97/104) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 14)
 - **Amphitheater Acoustic Slopes** — Tier 6 *Architecture & Worldcraft* (Day 13)
 - **Waterwheel Hydraulic Blades** — Tier 6 *Engineering & FreeCAD* (Day 13)
 - **Echo & Delay Feedback Spaces** — Tier 6 *Sound & Acoustics* (Day 13)
@@ -49,7 +50,6 @@
 - **Wind Vane Aerodynamics** — Tier 5 *Engineering & FreeCAD* (Day 12)
 - **Polyrhythmic Groove Patterns** — Tier 5 *Sound & Acoustics* (Day 12)
 - **Frontier Supply Pacing** — Tier 3 *Cartography & Expeditions* (Day 12)
-- **Artisan Stone Joinery** — Tier 5 *Architecture & Worldcraft* (Day 11)
 
 ## World Buildings Materialized
 

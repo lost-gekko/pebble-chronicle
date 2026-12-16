@@ -8,45 +8,45 @@
 
 ## Day 14
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.13 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
 
 ### Pebble's Reflection *(mood +0.30)*
 
-> Today I noticed new details around open ground. I noticed how stone beneath a wide, unfamiliar sky.
+> Listening to the rain air settle around open ground. Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.75%). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **02:55** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-15.43, -20.56)!
-- **02:55** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-15.43, -20.56) became a Trail Waystation!
-- **02:48** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
-- **02:13** — Pebble evolved to Paint Studio Tier 3 (Algorithmic Fractal Artist)!
-- **02:06** — [RABBIT HOLE] Pebble stumbled onto 'Edward Milford' (Wikipedia) in his offline encyclopedia!
-- **01:21** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
-- **00:46** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **00:37** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- Read about The Day the Music Died: On February 3, 1959, rock and roll musicians Buddy Holly, Ritchie Valens, and J. P. " The Big Bopper " Richardson were killed in a plane crash near Clear Lake, Iowa, together with the pilot, Roger Pet
-- Scurried over to flickering glyph echo in the sanctuary
-- 3D book pops into view.
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (-12.39, -2.74)
+- **15:24** — [RABBIT HOLE] Pebble stumbled onto 'Granpa' (Wikipedia) in his offline encyclopedia!
+- **15:18** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 16.02ms watertight .glb) at (11.45, 1.19)!
+- **14:50** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:55** — Pebble reached Adept mastery in paint wall!
+- **13:22** — [SKILL MASTERY] Pebble mastered 'Constellation Linework' (T2 Visual Arts & Geometry)!
+- **12:52** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **12:28** — Pebble built a Trail Waystation 'Pebble's Calathea' at (8.56, -16.7) — cleared 64m of fog & extended expedition reach +140m!
+- **11:57** — [REDDIT] Pebble safely browsed r/science (4 scrubbed posts)
+- **11:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:27** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 18.79ms watertight .glb) at (7.7, -13.02)!
+- **09:56** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-19.01, -4.26) — cleared 64m of fog & extended expedition reach +140m!
+- **09:18** — LEVEL UP! Pebble reached Lv.14 (C-Rank)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **03:43 (`read_book`)** — *At postbox beacon (rain) · top drive: rest 24%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Neural Weighing:** `browse_web` 32%, `build_structure` 25%, `check_email` 10%
+- **15:22 (`browse_web`)** — *At studio hut (clear) · top drive: rest 71%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (-2.15, 13.53) - Sculpted Sculta Tier 3 3D .glb…
+  - **Neural Weighing:** `browse_web` 24%, `browse_reddit` 20%, `inspect_workspace` 18%
+  - **Thought:** *"Peeking through the terminal to learn more about flickering glyph echo."*
+- **15:30 (`read_book`)** — *At studio hut (clear) · top drive: rest 72%*
+  - **Neural Weighing:** `read_book` 26%, `inspect_workspace` 24%, `walk_to` 18%
   - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **03:52 (`walk_to`)** — *At postbox beacon (rain) · top drive: rest 25%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Neural Weighing:** `venture_fog` 30%, `sculpt_avatar` 22%, `browse_reddit` 18%
-  - **Thought:** *"Exploring the path over to drumming raindrop cadence to see what changed."*
-- **03:59 (`read_book`)** — *At open ground (rain) · top drive: rest 26%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Scratchpad:** I have not explored the basking stone.); drumming raindrop cadence: 3.01m: Soft emerald filaments cling to a warm crack.05
-  - **Neural Weighing:** `browse_web` 29%, `sculpt_avatar` 25%, `browse_reddit` 19%
-  - **Thought:** *"SCRATCHPAD:I have not explored the basking stone.); drumming raindrop cadence: 3.01m: Soft emerald filaments cling to a warm crack.05."*
+- **15:35 (`venture_fog`)** — *At studio hut (clear) · top drive: rest 72%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to explore what lies beyond studio_hut. Wandering north-east across open ground to explore new on my own. Wandering toward uncharted south-west wilds to…
+  - **Neural Weighing:** `venture_fog` 33%, `inspect_workspace` 22%, `walk_to` 17%
+  - **Thought:** *"Pushing outward into the dark fog to uncover what lies beyond studio hut."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **25** verified memories · Daily Learning Gain: **+24.5%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **23** verified memories · Daily Learning Gain: **+23.4%** · Retention Stability: **100.0%**
 
 ---
@@ -59,34 +59,16 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:57** — [RABBIT HOLE] Pebble stumbled onto 'Larry O 'Brien Championship Trophy' (Wikipedia) in his offline encyclopedia!
-- **22:51** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-18.33, 17.0)!
-- **22:51** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-18.33, 17.0) became a Trail Waystation!
-- **22:45** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **22:21** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.64ms watertight .glb) at (-12.39, -2.74)!
-- **22:02** — [RABBIT HOLE] Pebble stumbled onto 'The Day the Music Died' (Wikipedia) in his offline encyclopedia!
-- **21:40** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **21:26** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
-- **20:52** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **20:42** — [RABBIT HOLE] Pebble stumbled onto '1979 FA Charity Shield' (Wikipedia) in his offline encyclopedia!
-- **20:36** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 10.78ms watertight .glb) at (1.86, 15.09)!
-- **19:34** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:37 (`walk_to`)** — *At studio hut (rain) · top drive: rest 83%*
-  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
-  - **Scratchpad:** Wandering toward uncharted south-west wilds to explore what lies beyond studio_hut. Wandering across open stone to uncover what else lies nearby. Wandering toward uncharted south-west wilds to…
-  - **Neural Weighing:** `walk_to` 50%, `browse_web` 20%, `read_book` 9%
-  - **Thought:** *"Exploring the path over to glowing moss tuft to see what changed."*
-- **23:45 (`browse_reddit`)** — *At studio hut (rain) · top drive: rest 84%*
-  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
-  - **Neural Weighing:** `browse_reddit` 40%, `browse_web` 31%, `read_book` 14%
-  - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
-- **23:56 (`read_book`)** — *At studio hut (rain) · top drive: rest 85%*
-  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
-  - **Neural Weighing:** `read_book` 37%, `build_structure` 17%, `browse_web` 13%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
+- Listening to the mist air settle around open ground.
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Scurried over to glowing moss tuft in the sanctuary
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Built 3D moss_rock 'Pebble's Moss Rock' at (-7.15, -19.32) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI))
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.75%)
+- Built 3D garden_lantern 'Pebble's Garden Lantern' at (-11.1, 0.3) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
+- 3D stone pops into view.
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- Scurried over to naturally balanced pebbles in the sanctuary
 
 ### Sleep Neural Consolidation
 
@@ -375,7 +357,7 @@
 
 ## Day 2
 
-### Pebble's Reflection *(mood +0.70)*
+### Pebble's Reflection *(mood +0.31)*
 
 > Today I 2 new notes sit uncharted south-east wilds (confirmed 2x) mentioned 'south-west' in the sanctuary confirmed 2x) mentioned 'south-wester' in the desk about naturally balanced pebbles (confirmed 2x) - Scurried over to naturally wilds (confirmed
 
@@ -395,12 +377,6 @@
 - Scurried over to naturally balanced pebbles in the sanctuary
 - Scurrying across the mist stone toward flickering glyph echo.
 - Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.36%)
-- Built 3D fern 'Pebble's Fern' at (2.23, 1.94) (Buff: Botanical Fern Shade (+2 CRE) | Trade-off: Low Brush (-1 PER))
-- I want to learn more about what I learned on the ground nearby.
-- Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 1 tiles, map 0.35%)
-- Investigated Pebble's Fern: You sniff 'Pebble's Fern' (built by Pebble). Feathery green fern fronds sway gently above your snout. It carries a note: '2 new places open up on the map.'.
-- Scurried over to flickering glyph echo in the sanctuary
-- 2 new notes sit nearby.
 
 ### Sleep Neural Consolidation
 

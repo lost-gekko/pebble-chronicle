@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 64 | 0 | 30 | read_book |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 66 | 124 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 72 | 123 | 26 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 68 | 0 | 31 | venture_fog |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 74 | 128 | 14 | Verified data parse: day014_data_parse_0383.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 74 | 128 | 27 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 14 (04:08) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.13) |
-| **Autonomously Acquired Capabilities** | **113 / 320** (18/36 core + 94/288 masteries) |
-| **Structured Long-Term Memory** | **767** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 14 (15:43) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.14) |
+| **Autonomously Acquired Capabilities** | **114 / 320** (18/36 core + 95/288 masteries) |
+| **Structured Long-Term Memory** | **789** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (5 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **264** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **278** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.75% explored (3/12 regions discovered) |
-| **Verified Consolidation Cycles** | **28** cycles (avg **99.4%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 08:16 UTC |
+| **Verified Consolidation Cycles** | **28** cycles (avg **99.5%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 08:51 UTC |
 
 ---
 
@@ -113,24 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.13 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.14 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
 
 ### Pebble's Reflection *(mood +0.30)*
 
-> Today I noticed new details around open ground. I noticed how stone beneath a wide, unfamiliar sky.
+> Listening to the rain air settle around open ground. Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-west wilds (revealed 0 tiles, map 0.75%). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **02:55** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-15.43, -20.56)!
-- **02:55** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-15.43, -20.56) became a Trail Waystation!
-- **02:48** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
-- **02:13** — Pebble evolved to Paint Studio Tier 3 (Algorithmic Fractal Artist)!
-- **02:06** — [RABBIT HOLE] Pebble stumbled onto 'Edward Milford' (Wikipedia) in his offline encyclopedia!
-- **01:21** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
-- **00:46** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **00:37** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- Read about The Day the Music Died: On February 3, 1959, rock and roll musicians Buddy Holly, Ritchie Valens, and J. P. " The Big Bopper " Richardson were killed in a plane crash near Clear Lake, Iowa, together with the pilot, Roger Pet
-- Scurried over to flickering glyph echo in the sanctuary
+- **15:24** — [RABBIT HOLE] Pebble stumbled onto 'Granpa' (Wikipedia) in his offline encyclopedia!
+- **15:18** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 16.02ms watertight .glb) at (11.45, 1.19)!
+- **14:50** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:55** — Pebble reached Adept mastery in paint wall!
+- **13:22** — [SKILL MASTERY] Pebble mastered 'Constellation Linework' (T2 Visual Arts & Geometry)!
+- **12:52** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **12:28** — Pebble built a Trail Waystation 'Pebble's Calathea' at (8.56, -16.7) — cleared 64m of fog & extended expedition reach +140m!
+- **11:57** — [REDDIT] Pebble safely browsed r/science (4 scrubbed posts)
+- **11:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:27** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 18.79ms watertight .glb) at (7.7, -13.02)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
