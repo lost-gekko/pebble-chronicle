@@ -49,3 +49,4 @@
 | **[📖 How-To Manual: Maintaining a Clean Public GitHub Chronicle](books/bk_howto_publish_github.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'publish_github' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Directing Short Studio Videos](books/bk_howto_create_video.md)** | Skill Manual | Ch. 0/2 | Earned on Day 6: unlocked the 'create_video' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'check_email' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Drafting Thoughtful Safe-Mode Letters](books/bk_howto_draft_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 21: unlocked the 'draft_email' skill — received its How-To Manual on The… |

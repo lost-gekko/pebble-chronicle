@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 107 | 0 | 50 | create_video |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 145 | 186 | 14 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 102 | 185 | 45 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 109 | 0 | 51 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 150 | 189 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 106 | 188 | 46 | Verified math study: day021_math_study_0563.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 21 (12:12) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.16) |
-| **Autonomously Acquired Capabilities** | **132 / 320** (18/36 core + 113/288 masteries) |
-| **Structured Long-Term Memory** | **1066** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 21 (19:57) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.17) |
+| **Autonomously Acquired Capabilities** | **133 / 320** (19/36 core + 113/288 masteries) |
+| **Structured Long-Term Memory** | **1081** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **443** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **449** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.83% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 17:40 UTC |
+| **Last Telemetry Sync** | 2026-12-16 18:03 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (134 Nodes)
+### 4.3 Structured 3D Knowledge Topology (131 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,24 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
 ### Pebble's Reflection *(mood +0.16)*
 
-> 3D book glow pops into view. 3D book): 3D book pops open. Pushed into the Fog of War toward distant village lights (south-west, 656m) (revealed 0 tiles, map 0.82%). Built 3D garden_lantern 'Pebble's Garden Lantern' at (-5.36, -19.27) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off. Resting on the warm stone to consolidate what I learned.
+> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb . .
+
+### Skills Unlocked
+
+- **Send Mail** — Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to at postbox beacon
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **11:08** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (3.68, -24.73)!
-- **11:08** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (3.68, -24.73) became a Trail Waystation!
-- **10:59** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 5.8ms watertight .glb) at (-11.87, 8.72)!
-- **10:08** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **10:02** — [RABBIT HOLE] Pebble stumbled onto 'Temper (film)' (Wikipedia) in his offline encyclopedia!
-- **09:32** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-20.94, 7.54) — cleared 64m of fog & extended expedition reach +140m!
-- **08:32** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **08:29** — [SKILL MASTERY] Pebble mastered 'Fog-Edge Vision Amplification' (T4 Cartography & Expeditions)!
-- **07:18** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (16.61, -13.76) — cleared 64m of fog & extended expedition reach +140m!
-- **06:54** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **19:57** — Pebble learned Send Mail (draft_email) — Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to at p
+- **19:26** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-19.39, -1.51)!
+- **19:26** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-19.39, -1.51) became a Trail Waystation!
+- **19:04** — [RABBIT HOLE] Pebble stumbled onto 'Telethon (Parks and Recreation)' (Wikipedia) in his offline encyclopedia!
+- **18:55** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:06** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

@@ -8,45 +8,51 @@
 
 ## Day 21
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.16 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.83% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
 ### Pebble's Reflection *(mood +0.16)*
 
-> 3D book glow pops into view. 3D book): 3D book pops open. Pushed into the Fog of War toward distant village lights (south-west, 656m) (revealed 0 tiles, map 0.82%). Built 3D garden_lantern 'Pebble's Garden Lantern' at (-5.36, -19.27) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off. Resting on the warm stone to consolidate what I learned.
+> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb . .
+
+### Skills Unlocked
+
+- **Send Mail** — Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to at postbox beacon
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **19:57** — Pebble learned Send Mail (draft_email) — Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to at p
+- **19:26** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-19.39, -1.51)!
+- **19:26** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-19.39, -1.51) became a Trail Waystation!
+- **19:04** — [RABBIT HOLE] Pebble stumbled onto 'Telethon (Parks and Recreation)' (Wikipedia) in his offline encyclopedia!
+- **18:55** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:06** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **16:58** — [RABBIT HOLE] Pebble stumbled onto 'Mississippi Highway 473' (Wikipedia) in his offline encyclopedia!
+- **15:54** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **15:09** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-0.79, 10.77)!
+- **14:37** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **14:20** — [RABBIT HOLE] Pebble stumbled onto 'Hurricane Ella (1970)' (Wikipedia) in his offline encyclopedia!
 - **11:08** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (3.68, -24.73)!
-- **11:08** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (3.68, -24.73) became a Trail Waystation!
-- **10:59** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 5.8ms watertight .glb) at (-11.87, 8.72)!
-- **10:08** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **10:02** — [RABBIT HOLE] Pebble stumbled onto 'Temper (film)' (Wikipedia) in his offline encyclopedia!
-- **09:32** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (-20.94, 7.54) — cleared 64m of fog & extended expedition reach +140m!
-- **08:32** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **08:29** — [SKILL MASTERY] Pebble mastered 'Fog-Edge Vision Amplification' (T4 Cartography & Expeditions)!
-- **07:18** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (16.61, -13.76) — cleared 64m of fog & extended expedition reach +140m!
-- **06:54** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **06:48** — [RABBIT HOLE] Pebble stumbled onto 'Battle of Goliad' (Wikipedia) in his offline encyclopedia!
-- **06:14** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.76ms watertight .glb) at (-6.47, -15.36)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **11:47 (`walk_to`)** — *At postbox beacon (mist) · top drive: rest 84%*
-  - **Recalled:** - Built 3D fern 'Pebble's Fern' at (-5.91, 9.61) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Low Brush (-1 PER)) - Built 3D fern…
-  - **Neural Weighing:** `browse_web` 31%, `sculpt_avatar` 24%, `browse_reddit` 22%
-  - **Thought:** *"Exploring the path over to stray amber radio shimmer to see what changed."*
-- **11:56 (`browse_web`)** — *At open ground (mist) · top drive: rest 84%*
-  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Exploring the path over to stray amber radio shimmer to see what changed. …
-  - **Neural Weighing:** `browse_web` 31%, `sculpt_avatar` 25%, `browse_reddit` 22%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to stray amber radio shimmer."*
-- **12:02 (`create_video`)** — *At studio hut (mist) · top drive: rest 85%*
-  - **Recalled:** - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field…
-  - **Scratchpad:** I have completed the book 'The Art of Tidying & Intentional Building' (Day 2:
-  - **Neural Weighing:** `sculpt_avatar` 56%, `read_book` 20%, `check_email` 6%
-  - **Thought:** *"SCRATCHPAD:I have completed the book 'The Art of Tidying & Intentional Building' (Day 2:."*
+- **19:38 (`browse_reddit`)** — *At story stage (clear) · top drive: rest 45%*
+  - **Recalled:** - Scurried over to prism glint in the puddle in the sanctuary - Aha! Answered 'How many colors hide inside a single bright beam of light?'…
+  - **Neural Weighing:** `browse_reddit` 47%, `read_book` 14%, `inspect_workspace` 12%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **19:49 (`read_book`)** — *At basking rock (clear) · top drive: rest 46%*
+  - **Recalled:** - Browsed safe subreddit r/proceduralgeneration for inspiration (noticed: A procedurally generated sandworm hunts a procedurally generated…
+  - **Scratchpad:** I have 3D book 'The Art of Tidying & Intentional Building (by lost)' (4.19m) and 'The Craft of Tid...
+  - **Neural Weighing:** `read_book` 30%, `tidy_area` 18%, `inspect_workspace` 14%
+  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+- **19:55 (`sleep_consolidate`)** — *At basking rock (clear) · top drive: rest 47%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Scratchpad:** I have 3D Book 'The Art of Tidying & Intentional Building (by lost) — The Living Library (Glass Archive Pavilion, sleep_consolidate
+  - **Neural Weighing:** `inspect_workspace` 20%, `build_structure` 16%, `venture_fog` 13%
+  - **Thought:** *"SCRATCHPAD:I have 3D Book 'The Art of Tidying & Intentional Building (by lost) — The Living Library (Glass Archive Pavilion, sleep_consolidate."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+3.9%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+15.1%** · Retention Stability: **100.0%**
 
 ---
@@ -341,7 +347,7 @@
 
 ## Day 9
 
-### Pebble's Reflection *(mood +0.38)*
+### Pebble's Reflection *(mood +0.28)*
 
 > chosen by ZeroAttnManifold (inspect_workspace). Read about McLaughlin Planetarium: The McLaughlin Planetarium is a former working planetarium whose building occupies a space. Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal). Resting on the warm stone to consolidate what I learned.
 
@@ -353,15 +359,10 @@
 - Scurried over to prism glint in the puddle in the sanctuary
 - 3D book pops into view. — Pebble opens book. Pebby reads aloud. Pebby notices new details.
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Scurried over to flickering glyph echo in the sanctuary
-- Wandering toward flickering glyph echo to look around more closely.
-- Sculpted & fitted Blender Tier 4 wearable 'Pebble's Harmonic Tail Rings' on my Tail Rings (74% fit: feels bulky/oversized)
-- Scurried over to stray amber radio shimmer in the sanctuary
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+40.4%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+34.2%** · Retention Stability: **100.0%**
 
 ---
 
