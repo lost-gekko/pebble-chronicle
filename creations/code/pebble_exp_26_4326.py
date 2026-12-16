@@ -1,0 +1,18 @@
+def explore_pebble(
+    x: int,
+    y: int,
+    direction: str,
+    current_time: int = 0,
+    current_state: str = "idle",
+    current_energy: int = 0,
+    current_status: str = "idle",
+    current_position: tuple = (0, 0),
+    current_state: str = "idle",
+    current_status: str = "idle",
+    current_time: int = 0,
+    current_position: tuple = (0, 0),
+    current_status: str = "idle",
+    current_state: str = "idle",
+    current_position: tuple = (0, 0),
+    current_status: str = "idle",
+    current_time: int =
