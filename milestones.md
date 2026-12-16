@@ -24,23 +24,24 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (138 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (139 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 199/200) |
-| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 118/120) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 204/230) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 119/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 38/45) |
-| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 412/465) |
+| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 423/465) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
-| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 180/190) |
+| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 183/190) |
 | **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Harmonic Suspension Bridges** — Tier 7 *Engineering & FreeCAD* (Day 24)
 - **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 24)
 - **Library Cloister Expansion** — Tier 7 *Architecture & Worldcraft* (Day 24)
 - **Counterpoint Two-Voice Writing** — Tier 7 *Sound & Acoustics* (Day 22)
@@ -50,7 +51,6 @@
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 20)
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
 - **Monte Carlo Sampling** — Tier 6 *Software & Algorithms* (Day 19)
-- **Arcane Resonance Plaza Craft** — Tier 7 *Architecture & Worldcraft* (Day 19)
 
 ## World Buildings Materialized
 
