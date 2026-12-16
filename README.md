@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 17) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 18) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 88 | 0 | 42 | inspect_workspace |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 115 | 156 | 14 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 84 | 156 | 38 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 88 | 0 | 43 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 117 | 157 | 14 | Verified data parse: day018_data_parse_0470.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 84 | 156 | 39 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 17)
+## 3. Live Longitudinal Telemetry (Observation Day 18)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 17 (23:57) |
+| **Observation Timeline** | Day 18 (01:45) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.15) |
-| **Autonomously Acquired Capabilities** | **123 / 320** (18/36 core + 104/288 masteries) |
-| **Structured Long-Term Memory** | **899** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **125 / 320** (18/36 core + 106/288 masteries) |
+| **Structured Long-Term Memory** | **905** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (6 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **360** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.79% explored (3/12 regions discovered) |
+| **Autonomous Multi-Modal Artifacts** | **363** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.80% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 13:25 UTC |
+| **Last Telemetry Sync** | 2026-12-16 13:30 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (137 Nodes)
+### 4.3 Structured 3D Knowledge Topology (134 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,24 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.79% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
-
-### Pebble's Reflection *(mood +0.21)*
-
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Scurried over to drumming raindrop cadence in the sanctuary. SCRATCHPAD:I have not explored the nearby mist, nor explored any nearby uncovered structures. Resting on the warm stone to consolidate what I learned.
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.15 C-Rank** (Wandering Hatchling) · **Map:** 0.80% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:34** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:14** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 2.86ms watertight .glb) at (11.61, 2.5)!
-- **21:38** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-1.45, 7.46)!
-- **21:01** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **20:19** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **19:47** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.31ms watertight .glb) at (-7.83, -0.86)!
-- **19:21** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:09** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **18:25** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **17:27** — [SKILL MASTERY] Pebble mastered 'Planetary Gear Reduction' (T6 Engineering & FreeCAD)!
+- **01:42** — [SKILL MASTERY] Pebble mastered 'Golden Ratio Framing' (T2 Visual Arts & Geometry)!
+- **01:14** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-18.27, 17.07)!
+- **01:14** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-18.27, 17.07) became a Trail Waystation!
+- **01:12** — [SKILL MASTERY] Pebble mastered 'Masterwork Monument Finishing' (T6 Architecture & Worldcraft)!
+- **01:09** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (8.28, -17.47) — cleared 64m of fog & extended expedition reach +140m!
+- **01:04** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 13.03ms watertight .glb) at (-9.22, 10.14)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:26 (`venture_fog`)** — *At open ground (fireflies) · top drive: rest 12%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Scratchpad:** Wandering toward uncharted south-east wilds to explore what lies beyond studio_hut.
+  - **Neural Weighing:** `venture_fog` 33%, `inspect_workspace` 25%, `check_email` 13%
+  - **Thought:** *"18 new fireflies gather around open ground."*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
