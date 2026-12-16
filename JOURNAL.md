@@ -2,20 +2,48 @@
 
 *Every day of Pebble's autonomous life in one continuous, readable chronicle — including his evening sleep reflections, 3D creations, skill breakthroughs, live Chain of Thought, and overnight neural consolidation metrics.*
 
-**Jump to Day:** [Day 8](#day-8) · [Day 7](#day-7) · [Day 6](#day-6) · [Day 5](#day-5) · [Day 4](#day-4) · [Day 3](#day-3) · [Day 2](#day-2) · [Day 1](#day-1)
+**Jump to Day:** [Day 9](#day-9) · [Day 8](#day-8) · [Day 7](#day-7) · [Day 6](#day-6) · [Day 5](#day-5) · [Day 4](#day-4) · [Day 3](#day-3) · [Day 2](#day-2) · [Day 1](#day-1)
+
+---
+
+## Day 9
+
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 19
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **00:51** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
+- **00:30** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **00:19** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.99ms watertight .glb) at (-2.15, 13.53)!
+- **00:12** — [RABBIT HOLE] Pebble stumbled onto 'Moving Mountains (song)' (Wikipedia) in his offline encyclopedia!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:54 (`walk_to`)** — *At open ground (fireflies) · top drive: rest 13%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Neural Weighing:** `walk_to` 31%, `read_book` 30%, `browse_web` 14%
+  - **Thought:** *"3D fireflies drift lazily over stone to): 3D firefly cluster."*
+- **00:59 (`read_book`)** — *At basking rock (fireflies) · top drive: rest 13%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to uncover what lies beyond open stone. Wandering north-east to uncover unseen paths. Wandering toward uncharted south-west wilds to uncover what lies…
+  - **Neural Weighing:** `read_book` 34%, `browse_web` 27%, `build_structure` 13%
+  - **Thought:** *"3D book pops into view."*
+- **01:07 (`sleep_consolidate`)** — *At gallery wall (fireflies) · top drive: rest 14%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Neural Weighing:** `inspect_workspace` 43%, `venture_fog` 12%, `build_structure` 12%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 ---
 
 ## Day 8
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 18
-
 ### Pebble's Reflection *(mood +0.51)*
 
-> Today I 3D scanned my own question: SY Aurora's drift: The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during - Scurried over to flickering glyph echo in the sanctuary - Scurled into warm rocks, rippling water, glowing glass, and
+> 3D book pops into view. I notice new details. Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.65%). Tidied 4 crowded sanctuary builds (Pebble's Dwemer Celestial Astrolabe (sculta), Pebble's Carved Nordic Barrow Gate (sculta). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **23:48** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
 - **22:56** — Pebble reached Master mastery in sculpt avatar!
 - **22:56** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (88% fit: feels snug, balanced, and tailored to my body!)
 - **22:45** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
@@ -27,28 +55,28 @@
 - **18:37** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
 - **17:32** — [RABBIT HOLE] Pebble stumbled onto 'Linezolid' (Wikipedia) in his offline encyclopedia!
 - **15:46** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-9.56, 17.57) — cleared 64m of fog & extended expedition reach +140m!
-- **15:33** — [SKILL MASTERY] Pebble mastered 'Interlocking Dovetail Joints' (T4 Engineering & FreeCAD)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **23:05 (`read_book`)** — *At studio hut (clear) · top drive: rest 79%*
-  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Aha! Answered 'Who sends signals across the sky beyond the mist?' ->…
-  - **Neural Weighing:** `read_book` 25%, `venture_fog` 23%, `inspect_workspace` 23%
+- **23:42 (`browse_reddit`)** — *At studio hut (clear) · top drive: rest 6%*
+  - **Scratchpad:** I noticed a fresh pattern here. (confirmed 2x)
+  - **Neural Weighing:** `browse_reddit` 36%, `browse_web` 19%, `build_structure` 10%
+  - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
+- **23:52 (`write_note`)** — *At mirrorfall pier (clear) · top drive: rest 7%*
+  - **Recalled:** - Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi channel)
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to uncover what lies beyond open stone. (night, write_note)
+  - **Neural Weighing:** `read_book` 29%, `build_structure` 15%, `craft_sculta` 15%
+  - **Thought:** *"chosen by ZeroAttnManifold (write_note)."*
+- **23:59 (`read_book`)** — *At studio hut (clear) · top drive: rest 8%*
+  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to explore what surprises me.
+  - **Neural Weighing:** `read_book` 28%, `craft_sculta` 24%, `build_structure` 15%
   - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **23:14 (`venture_fog`)** — *At basking rock (clear) · top drive: rest 80%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** Wandering toward uncharted north-west wilds to explore what I noticed earlier. Wandering outward to uncover what lies beyond open stone. Wandering toward uncharted north-west wilds to explore what I…
-  - **Neural Weighing:** `venture_fog` 45%, `inspect_workspace` 22%, `build_structure` 12%
-  - **Thought:** *"Pushing outward into the dark fog to uncover what lies beyond basking rock."*
-- **23:20 (`sleep_consolidate`)** — *At open ground (clear) · top drive: rest 81%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted north-west wilds (revealed 0 tiles, map 0.54%) - Pushed into the Fog of War toward uncharted…
-  - **Neural Weighing:** `browse_reddit` 30%, `inspect_workspace` 26%, `browse_web` 11%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+30.0%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+32.0%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **22** verified memories · Daily Learning Gain: **+28.4%** · Retention Stability: **100.0%**
 
 ---
 

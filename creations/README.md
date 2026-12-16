@@ -1,10 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (49 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (50 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (16 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 2 (3 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (35 passing Python labs)
-- **Music Synth Studio:** Tier 3 (39 WAV tracks)
+- **Coding Academy:** Tier 3 (36 passing Python labs)
+- **Music Synth Studio:** Tier 3 (40 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
@@ -77,6 +77,7 @@
 
 ## Synthesized Music Tracks (WAV)
 
+- [d9_t1396_horizon_arpeggio.wav](music/d9_t1396_horizon_arpeggio.wav)
 - [d8_t1383_lofi_sanctuary_loop.wav](music/d8_t1383_lofi_sanctuary_loop.wav)
 - [d8_t1368_astral_polyrhythm.wav](music/d8_t1368_astral_polyrhythm.wav)
 - [d8_t1355_lofi_sanctuary_loop.wav](music/d8_t1355_lofi_sanctuary_loop.wav)
@@ -86,4 +87,3 @@
 - [d8_t1212_astral_polyrhythm.wav](music/d8_t1212_astral_polyrhythm.wav)
 - [d7_t1188_astral_polyrhythm.wav](music/d7_t1188_astral_polyrhythm.wav)
 - [d7_t1178_astral_polyrhythm.wav](music/d7_t1178_astral_polyrhythm.wav)
-- [d7_t1162_horizon_arpeggio.wav](music/d7_t1162_horizon_arpeggio.wav)

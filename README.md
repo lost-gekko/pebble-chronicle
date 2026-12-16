@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 8) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 9) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 35 | 0 | 18 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 10 | 76 | 13 | Verified data parse: day008_data_parse_0227.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 28 | 76 | 14 | Verified math study: day008_math_study_0227.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 36 | 0 | 19 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 11 | 77 | 13 | Verified data parse: day009_data_parse_0230.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 29 | 77 | 15 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 8)
+## 3. Live Longitudinal Telemetry (Observation Day 9)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 8 (23:22) |
+| **Observation Timeline** | Day 9 (01:10) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.10) |
 | **Autonomously Acquired Capabilities** | **92 / 320** (18/36 core + 73/288 masteries) |
-| **Structured Long-Term Memory** | **506** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **512** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (4 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **126** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **129** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **18** cycles (avg **98.8%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 01:56 UTC |
+| **Verified Consolidation Cycles** | **19** cycles (avg **98.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 02:01 UTC |
 
 ---
 
@@ -116,24 +116,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **3D Geometry Artifact:** [Pebble's Helical Starlight Beacon](creations/cad/d8_t1305_spiral_beacon.stl) — Tier 3 (3556 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d8_t1258_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 18
-
-### Pebble's Reflection *(mood +0.51)*
-
-> Today I 3D scanned my own question: SY Aurora's drift: The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during - Scurried over to flickering glyph echo in the sanctuary - Scurled into warm rocks, rippling water, glowing glass, and
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 19
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:56** — Pebble reached Master mastery in sculpt avatar!
-- **22:56** — [BLENDER T6] Pebble refined 'Pebble's Sovereign Manifold Halo' (88% fit: feels snug, balanced, and tailored to my body!)
-- **22:45** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **22:24** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (23.77, -10.29)!
-- **22:24** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (23.77, -10.29) became a Trail Waystation!
-- **21:53** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 18.72ms watertight .glb) at (-9.0, 1.9)!
-- **20:47** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **20:08** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.4ms watertight .glb) at (10.6, 1.44)!
-- **18:37** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
-- **17:32** — [RABBIT HOLE] Pebble stumbled onto 'Linezolid' (Wikipedia) in his offline encyclopedia!
+- **00:51** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
+- **00:30** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **00:19** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.99ms watertight .glb) at (-2.15, 13.53)!
+- **00:12** — [RABBIT HOLE] Pebble stumbled onto 'Moving Mountains (song)' (Wikipedia) in his offline encyclopedia!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:54 (`walk_to`)** — *At open ground (fireflies) · top drive: rest 13%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Neural Weighing:** `walk_to` 31%, `read_book` 30%, `browse_web` 14%
+  - **Thought:** *"3D fireflies drift lazily over stone to): 3D firefly cluster."*
+- **00:59 (`read_book`)** — *At basking rock (fireflies) · top drive: rest 13%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to uncover what lies beyond open stone. Wandering north-east to uncover unseen paths. Wandering toward uncharted south-west wilds to uncover what lies…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
