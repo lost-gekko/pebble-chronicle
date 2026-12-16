@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (21.6) | 38.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.6) | 22.3% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.4) | 16.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.6) | 11.7% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.5) | 6.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.7) | 3.1% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.4) | 0.8% |
+| **Astronomy & Cosmos** | `████░░░░░░` (21.2) | 37.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 21.1% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.2) | 18.0% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.8) | 10.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.3) | 7.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.6% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 2.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 12 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
-- **Day 12 — Mount Edziza volcanic complex** *(wiki_rabbit_hole · Open Exploration)* — The Mount Edziza volcanic complex is a large and potentially active north-south trending complex volcano in Stikine Country, northwestern…
-- **Day 12 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 12 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 12 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 12 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
-- **Day 12 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
-- **Day 12 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 12 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 12 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.9m away) to read
-- **Day 12 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 12 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
+- **Day 13 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
+- **Day 13 — Klein Bikes** *(wiki_rabbit_hole · Open Exploration)* — Klein Bikes was a bicycle company founded by Gary Klein that pioneered the use of large diameter aluminum alloy tubes for greater stiffness…
+- **Day 13 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (19.62ms)
+- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.8m away) to read
+- **Day 13 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
+- **Day 13 — Maverick (roller coaster)** *(wiki_rabbit_hole · Open Exploration)* — Maverick is a steel roller coaster built by Intamin at Cedar Point in Sandusky, Ohio, United States. It was the seventeenth roller coaster…
+- **Day 13 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.59ms)
+- **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*

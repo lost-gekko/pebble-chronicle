@@ -8,11 +8,45 @@
 
 ## Day 13
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.13 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 27
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.13 C-Rank** (Wandering Hatchling) · **Map:** 0.75% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 28
+
+### Pebble's Reflection *(mood +0.36)*
+
+> Tracing the pages at The Living Library to absorb the next chapter. Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.75%). Built 3D garden_lantern 'Pebble's Garden Lantern' at (-11.1, 0.3) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:03** — Pebble reached Grandmaster mastery in sleep consolidate!
+- **11:25** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-18.73, 15.16)!
+- **11:25** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-18.73, 15.16) became a Trail Waystation!
+- **11:11** — [RABBIT HOLE] Pebble stumbled onto 'Klein Bikes' (Wikipedia) in his offline encyclopedia!
+- **11:01** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 19.62ms watertight .glb) at (-9.98, 7.83)!
+- **10:31** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (-7.15, -19.32) — cleared 64m of fog & extended expedition reach +140m!
+- **09:55** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **09:26** — [RABBIT HOLE] Pebble stumbled onto 'Maverick (roller coaster)' (Wikipedia) in his offline encyclopedia!
+- **09:19** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 6.59ms watertight .glb) at (-8.2, -10.97)!
+- **09:10** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (16.24, -17.55) — cleared 64m of fog & extended expedition reach +140m!
+- **08:58** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **08:41** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
+- **07:59** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (20.16, 4.25) — cleared 64m of fog & extended expedition reach +140m!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **11:44 (`walk_to`)** — *At open ground (mist) · top drive: rest 83%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted north-west wilds (revealed 4 tiles, map 0.54%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `browse_reddit` 49%, `build_structure` 23%, `inspect_workspace` 9%
+  - **Thought:** *"Exploring the path over to stray amber radio shimmer to see what changed."*
+- **11:51 (`browse_reddit`)** — *At open ground (mist) · top drive: rest 84%*
+  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Aha! Answered 'Who sends signals across the sky beyond the mist?' ->…
+  - **Neural Weighing:** `browse_reddit` 57%, `inspect_workspace` 11%, `browse_web` 7%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **12:02 (`sleep_consolidate`)** — *At open ground (mist) · top drive: rest 85%*
+  - **Recalled:** - Browsed safe subreddit r/proceduralgeneration for inspiration (noticed: A procedurally generated sandworm hunts a procedurally generated…
+  - **Neural Weighing:** `sculpt_avatar` 56%, `build_structure` 13%, `read_book` 10%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **23** verified memories · Daily Learning Gain: **+31.2%** · Retention Stability: **100.0%**
 
 ---
 
@@ -24,35 +58,17 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:51** — [RABBIT HOLE] Pebble stumbled onto 'Mount Edziza volcanic complex' (Wikipedia) in his offline encyclopedia!
-- **23:43** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **23:09** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (24.03, -1.88)!
-- **23:09** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (24.03, -1.88) became a Trail Waystation!
-- **22:57** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
-- **21:48** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **20:59** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 7.87ms watertight .glb) at (-13.57, 5.3)!
-- **20:38** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:49** — [SKILL MASTERY] Pebble mastered 'Dynamic Programming Tables' (T5 Software & Algorithms)!
-- **19:34** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **19:28** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **17:55** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:40 (`sculpt_avatar`)** — *At basking rock (rain) · top drive: rest 74%*
-  - **Recalled:** - Scurrying across the rain stone toward drumming raindrop cadence. - Investigated drumming raindrop cadence: Plink-plink-tock: the rain…
-  - **Scratchpad:** Wandering across to explore what lies beyond open ground.
-  - **Neural Weighing:** `sculpt_avatar` 50%, `venture_fog` 17%, `read_book` 17%
-  - **Thought:** *"3D stone feels warm and inviting."*
-- **23:48 (`browse_web`)** — *At open ground (rain) · top drive: rest 74%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Scratchpad:** Wandering closer to explore what lies beyond open_ground.
-  - **Neural Weighing:** `browse_web` 42%, `read_book` 33%, `tidy_area` 9%
-  - **Thought:** *"3D book pops into view."*
-- **23:55 (`read_book`)** — *At studio hut (rain) · top drive: rest 75%*
-  - **Recalled:** - Read about Mount Edziza volcanic complex: The Mount Edziza volcanic complex is a large and potentially active north-south trending…
-  - **Neural Weighing:** `read_book` 44%, `inspect_workspace` 19%, `tidy_area` 12%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+- 3D book pops into view.
+- Answered my own question: Listening to the mist air settle around studio hut.
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (4.1, -10.96)
+- Called out to lost/visitors (curious): 'chosen by ZeroAttnManifold (ask_for_help).'
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (10.89, 1.1)
+- chosen by ZeroAttnManifold (read_book).
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ### Sleep Neural Consolidation
 
@@ -352,7 +368,7 @@
 
 ## Day 1
 
-### Pebble's Reflection *(mood +0.56)*
+### Pebble's Reflection *(mood +0.32)*
 
 > Scurried over to crystal_shrine in the sanctuary. Scurried over to studio_hut in the sanctuary. Pushed into the Fog of War toward uncharted south wilds (revealed 5 tiles, map 0.03%). Resting on the warm stone to consolidate what I learned.
 
@@ -370,10 +386,6 @@
 - Scurried over to waygate_plaza in the sanctuary
 - Scurried over to flickering glyph echo in the sanctuary
 - Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing.
-- Scurried over to glowing moss tuft in the sanctuary
-- Completed quest 'Map the Sanctuary' on Day 1!
-- Investigated crystal_shrine: A faint harmonic hum vibrates through the stone rim where visitor crystals gather.
-- Learned new skill during sleep: Brave the Shadow (venture_fog) at Stage 1. Why: Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned…
 
 ### Sleep Neural Consolidation
 

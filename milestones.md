@@ -13,7 +13,7 @@
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
-| **Browse Safe Reddit** (`browse_reddit`) | Master | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
+| **Browse Safe Reddit** (`browse_reddit`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
 | **Publish to GitHub** (`publish_github`) | Novice | Crystallized on Sleep #8 (Day 3) after earning 7/5 sparks from: poke nearby at living library; poke nearby mentioned 'push' |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 4/4 sparks from: walk to at studio hut; poke nearby at studio hut; walk to at tinker workshop |
@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (109 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (110 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 15 / 30 | Waterwheel Hydraulic Blades (Tier 6 · 87/95) |
-| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 58/70) |
+| **Engineering & FreeCAD** | 15 / 30 | Waterwheel Hydraulic Blades (Tier 6 · 94/95) |
+| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 60/70) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 14 / 28 | Amphitheater Acoustic Slopes (Tier 6 · 159/178) |
+| **Architecture & Worldcraft** | 14 / 28 | Amphitheater Acoustic Slopes (Tier 6 · 174/178) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 4/5) |
-| **Sound & Acoustics** | 15 / 30 | Echo & Delay Feedback Spaces (Tier 6 · 82/88) |
+| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 5/7) |
+| **Sound & Acoustics** | 15 / 30 | Echo & Delay Feedback Spaces (Tier 6 · 87/88) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 13)
 - **Dynamic Programming Tables** — Tier 5 *Software & Algorithms* (Day 12)
 - **Botanical Canopy Microclimates** — Tier 5 *Architecture & Worldcraft* (Day 12)
 - **Wind Vane Aerodynamics** — Tier 5 *Engineering & FreeCAD* (Day 12)
@@ -49,7 +50,6 @@
 - **Neon Roadway Navigation** — Tier 2 *Cartography & Expeditions* (Day 11)
 - **Compass Bearing Triangulation** — Tier 1 *Cartography & Expeditions* (Day 11)
 - **Modal Scale Exploration** — Tier 5 *Sound & Acoustics* (Day 11)
-- **Finite State Machine Engines** — Tier 5 *Software & Algorithms* (Day 11)
 
 ## World Buildings Materialized
 
