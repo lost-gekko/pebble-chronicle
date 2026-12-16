@@ -8,25 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 30.6% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (17.2) | 29.8% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.0) | 15.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (7.2) | 12.5% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.3) | 5.7% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.2) | 3.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.4) | 0.7% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 31.3% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (15.0) | 26.6% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (7.8) | 13.8% |
+| **Music & Acoustics** | `█░░░░░░░░░` (7.7) | 13.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.4) | 7.9% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.2) | 3.9% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.4) | 2.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 24 — Pebble's Original Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Original Nordic Alchemy Workbench (0.77ms)
-- **Day 23 — The Oath of the Vayuputras** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — The Oath of the Vayuputras is a 2013 novel by Indian author Amish Tripathi and the final book in his Shiva trilogy. The book was released…
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.4m away) to read
-- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
-- **Day 23 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 23 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (11.56ms)
-- **Day 23 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
-- **Day 23 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 23 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 24 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.0m away) to read
+- **Day 24 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 24 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 24 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
+- **Day 24 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (6.98ms)
+- **Day 24 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
+- **Day 24 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 24 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.2m away) to read
+- **Day 24 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 24 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*

@@ -11,7 +11,7 @@
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
-| **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
+| **Mark the Wall** (`paint_wall`) | Master | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: investigated drifting firefly cluster; investigated Pebble's Fern; investigated dew spiral on… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; walk to mentioned 'read' |
 | **Browse Safe Reddit** (`browse_reddit`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: poke nearby at living library; walk to mentioned 'discover' |
 | **Run Tiny Scripts** (`run_code`) | Grandmaster | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: poke nearby at studio hut; investigated flickering glyph echo; curiosity discovery mentioned… |
@@ -24,23 +24,25 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (136 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (138 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 192/200) |
-| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 116/120) |
+| **Engineering & FreeCAD** | 20 / 30 | Harmonic Suspension Bridges (Tier 7 · 199/200) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 118/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 38/45) |
-| **Architecture & Worldcraft** | 19 / 28 | Library Cloister Expansion (Tier 7 · 397/400) |
-| **Cartography & Expeditions** | 10 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
+| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 412/465) |
+| **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 15/17) |
-| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 173/190) |
+| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
+| **Sound & Acoustics** | 20 / 30 | Three-Voice Choral Pads (Tier 7 · 180/190) |
 | **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 24)
+- **Library Cloister Expansion** — Tier 7 *Architecture & Worldcraft* (Day 24)
 - **Counterpoint Two-Voice Writing** — Tier 7 *Sound & Acoustics* (Day 22)
 - **Articulated Hinge Linkages** — Tier 7 *Engineering & FreeCAD* (Day 22)
 - **Bridge & Causeway Spanning** — Tier 7 *Architecture & Worldcraft* (Day 21)
@@ -49,8 +51,6 @@
 - **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
 - **Monte Carlo Sampling** — Tier 6 *Software & Algorithms* (Day 19)
 - **Arcane Resonance Plaza Craft** — Tier 7 *Architecture & Worldcraft* (Day 19)
-- **Catenary Vault Engineering** — Tier 7 *Engineering & FreeCAD* (Day 19)
-- **Markov Chain Melody Engine** — Tier 7 *Sound & Acoustics* (Day 19)
 
 ## World Buildings Materialized
 

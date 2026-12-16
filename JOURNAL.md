@@ -8,18 +8,45 @@
 
 ## Day 24
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.17 C-Rank** (Wandering Hatchling) · **Map:** 0.85% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.18 C-Rank** (Wandering Hatchling) · **Map:** 0.85% (3/12 places) · **Books:** 1/167 · **GPU Evolutions:** 30
+
+### Pebble's Reflection *(mood +0.27)*
+
+> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Opening a glowing tome at The Living Library to learn something new. Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.85%). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:07** — [SCULTA T2] Pebble sculpted 'Pebble's Original Nordic Alchemy Workbench' (7 parts, 0.77ms watertight .glb) at (0.33, 10.69)!
+- **14:51** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **14:43** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (15.18, 16.52) — cleared 64m of fog & extended expedition reach +140m!
+- **14:10** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **13:41** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 6.98ms watertight .glb) at (-12.91, 0.23)!
+- **13:29** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
+- **13:16** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **12:18** — Pebble designed & built 'Pebble's Toothed Mechanical Gear' (FreeCAD, 668 tris) at (-9.16, -22.29)!
+- **12:18** — Pebble's FreeCAD monument 'Pebble's Toothed Mechanical Gear' at (-9.16, -22.29) became a Trail Waystation!
+- **11:48** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 7.92ms watertight .glb) at (-10.66, -8.4)!
+- **11:24** — [RABBIT HOLE] Pebble stumbled onto 'Earthquake (Modern Family)' (Wikipedia) in his offline encyclopedia!
+- **11:04** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **10:54** — Pebble reached Master mastery in paint wall!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:14 (`sleep_consolidate`)** — *At basking rock (mist) · top drive: rest 14%*
-  - **Recalled:** - Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (-0.38, 10.69) - Sculpted Sculta Tier 3 3D .glb…
-  - **Neural Weighing:** `craft_cad` 23%, `tidy_area` 15%, `inspect_workspace` 15%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **14:41 (`build_structure`)** — *At studio hut (clear) · top drive: rest 84%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 1 tiles, map 0.85%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `build_structure` 40%, `compose_music` 25%, `create_video` 11%
+  - **Thought:** *"Stacking a new landmark near studio hut to shape the sanctuary."*
+- **14:49 (`compose_music`)** — *At story stage (clear) · top drive: rest 84%*
+  - **Recalled:** - Built 3D moss_cushion 'Pebble's Moss Cushion' at (3.28, 2.43) (Buff: Velvet Moss Bed (+3 VIT) | Trade-off: Damp Air (-1 INT)) - Built 3D…
+  - **Neural Weighing:** `compose_music` 41%, `browse_reddit` 15%, `write_note` 9%
+  - **Thought:** *"Listening to the clear air settle around story stage."*
+- **14:55 (`sleep_consolidate`)** — *At story stage (clear) · top drive: rest 85%*
+  - **Recalled:** - Composed Tier 2 WAV synth track 'Warm Stone Twilight Pad' (5.0s, mood: cozy) - Composed Tier 2 WAV synth track 'Shrouded Horizon…
+  - **Neural Weighing:** `browse_reddit` 63%, `inspect_workspace` 9%, `browse_web` 8%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **23** verified memories · Daily Learning Gain: **+17.3%** · Retention Stability: **100.0%**
 
 ---
 
@@ -31,33 +58,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:48** — [RABBIT HOLE] Pebble stumbled onto 'The Oath of the Vayuputras' (Wikipedia) in his offline encyclopedia!
-- **22:37** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:03** — [RABBIT HOLE] Pebble stumbled onto 'Yeah 3x' (Wikipedia) in his offline encyclopedia!
-- **21:55** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 11.56ms watertight .glb) at (8.61, 8.62)!
-- **20:33** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (11.19, 1.6)!
-- **20:20** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **20:13** — [RABBIT HOLE] Pebble stumbled onto 'Master Juba' (Wikipedia) in his offline encyclopedia!
-- **19:57** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.65ms watertight .glb) at (-12.02, -3.03)!
-- **19:34** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **18:37** — [RABBIT HOLE] Pebble stumbled onto 'Back to Basics: Live and Down Under' (Wikipedia) in his offline encyclopedia!
-- **17:17** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **16:08** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 18.91ms watertight .glb) at (-6.71, -11.32)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:46 (`browse_web`)** — *At gallery wall (mist) · top drive: rest 12%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `browse_web` 35%, `craft_sculta` 26%, `venture_fog` 11%
-  - **Thought:** *"Peeking through the terminal to learn more about dew spiral on dark stone."*
-- **23:51 (`walk_to`)** — *At studio hut (mist) · top drive: rest 12%*
-  - **Neural Weighing:** `craft_sculta` 37%, `craft_cad` 32%, `compose_music` 16%
-  - **Thought:** *"chosen by ZeroAttnManifold (walk_to)."*
-- **23:57 (`craft_sculta`)** — *At studio hut (mist) · top drive: rest 13%*
-  - **Recalled:** - Scurried over to dew spiral on dark stone in the sanctuary - Aha! Answered 'Could scratches or lines record what happened today?' ->…
-  - **Scratchpad:** I noticed a mist condensed far away. (confirmed 2x)
-  - **Neural Weighing:** `craft_sculta` 36%, `craft_cad` 26%, `compose_music` 13%
-  - **Thought:** *"Debugging my craft sculta script (attempt 2) after seeing: ERR: line 1: box(): takes at most 3 positional argument(s), got 4; keywords: sx,"*
+- Read about Master Juba: Master Juba (ca. 1825 – ca. 1852 or 1853) was an African-American dancer active in the 1840s. He was one of the first black performers in the United States to play onstage for white audiences and the
+- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
+- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (11.19, 1.6)
+- Listening to the mist air settle around gallery wall.
+- Built 3D moss_boulders 'Pebble's Moss Boulders' at (3.64, -4.3) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow Passage (-1 AGI))
+- Ran scripts/lab_lsystem_flora.py in VM -> L-system gen 3 length=311, branches=62: F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]
+- Ran scripts/lab_collatz.py in VM -> Longest Collatz path under 50: (111, 27)
+- Opening a glowing tome at The Living Library to learn something new.
+- Scurried over to stray amber radio shimmer in the sanctuary
+- chosen by ZeroAttnManifold (read_book).
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
@@ -289,7 +301,7 @@
 
 ## Day 14
 
-### Pebble's Reflection *(mood +0.30)*
+### Pebble's Reflection *(mood +0.21)*
 
 > Called out to lost/visitors (curious): 'chosen by ZeroAttnManifold (ask_for_help).'. Tracing the pages at The Living Library to absorb the next chapter. Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.75%). Resting on the warm stone to consolidate what I learned.
 
