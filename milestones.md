@@ -23,23 +23,24 @@
 | **Make Short Videos** (`create_video`) | Adept | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Master | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (114 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (115 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 105/110) |
-| **Software & Algorithms** | 15 / 29 | Boids Flocking Emergence (Tier 6 · 68/70) |
+| **Engineering & FreeCAD** | 16 / 30 | Sundial Gnomon Alignment (Tier 6 · 107/110) |
+| **Software & Algorithms** | 16 / 29 | Associative Hopfield Recall (Tier 6 · 71/84) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 196/212) |
+| **Architecture & Worldcraft** | 15 / 28 | Starlight Courtyard Alignment (Tier 6 · 199/212) |
 | **Cartography & Expeditions** | 8 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 8/10) |
-| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 97/104) |
+| **Sound & Acoustics** | 16 / 30 | Additive Organ Harmonics (Tier 6 · 101/104) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Boids Flocking Emergence** — Tier 6 *Software & Algorithms* (Day 14)
 - **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 14)
 - **Amphitheater Acoustic Slopes** — Tier 6 *Architecture & Worldcraft* (Day 13)
 - **Waterwheel Hydraulic Blades** — Tier 6 *Engineering & FreeCAD* (Day 13)
@@ -49,7 +50,6 @@
 - **Botanical Canopy Microclimates** — Tier 5 *Architecture & Worldcraft* (Day 12)
 - **Wind Vane Aerodynamics** — Tier 5 *Engineering & FreeCAD* (Day 12)
 - **Polyrhythmic Groove Patterns** — Tier 5 *Sound & Acoustics* (Day 12)
-- **Frontier Supply Pacing** — Tier 3 *Cartography & Expeditions* (Day 12)
 
 ## World Buildings Materialized
 
