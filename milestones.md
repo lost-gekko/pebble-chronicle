@@ -27,14 +27,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 12 / 30 | Bridge Span Statics (Tier 5 · 50/56) |
-| **Software & Algorithms** | 12 / 29 | Hash Indexing Structures (Tier 5 · 36/40) |
+| **Engineering & FreeCAD** | 12 / 30 | Bridge Span Statics (Tier 5 · 53/56) |
+| **Software & Algorithms** | 12 / 29 | Hash Indexing Structures (Tier 5 · 37/40) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 11 / 28 | Zero-Overload District Balance (Tier 4 · 88/100) |
+| **Architecture & Worldcraft** | 11 / 28 | Zero-Overload District Balance (Tier 4 · 92/100) |
 | **Cartography & Expeditions** | 5 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 11 / 30 | Lullaby Tempo Phrasing (Tier 4 · 40/43) |
+| **Sound & Acoustics** | 11 / 30 | Lullaby Tempo Phrasing (Tier 4 · 42/43) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 6 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

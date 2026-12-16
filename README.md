@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 36 | 0 | 19 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 11 | 77 | 13 | Verified data parse: day009_data_parse_0230.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 29 | 77 | 15 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 37 | 0 | 20 | write_note |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 11 | 79 | 13 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 31 | 79 | 16 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 9 (01:10) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.10) |
+| **Observation Timeline** | Day 9 (07:19) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.11) |
 | **Autonomously Acquired Capabilities** | **92 / 320** (18/36 core + 73/288 masteries) |
-| **Structured Long-Term Memory** | **512** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **527** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 1/167 completed (4 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **129** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **19** cycles (avg **98.9%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-16 02:01 UTC |
+| **Autonomous Multi-Modal Artifacts** | **135** total (CAD T3 · Art T2 · Code T3 · Audio T3) |
+| **Spatial Environment Mapped** | 0.66% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **20** cycles (avg **98.9%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-16 02:20 UTC |
 
 ---
 
@@ -112,28 +112,28 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Parametric Truss Footbridge](creations/cad/d9_t1443_truss_footbridge.stl) — Tier 3 (412 triangles)
+- **3D Geometry Artifact:** [Pebble's Helical Starlight Beacon](creations/cad/d9_t1413_spiral_beacon.stl) — Tier 3 (3556 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d8_t1380_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Helical Starlight Beacon](creations/cad/d8_t1305_spiral_beacon.stl) — Tier 3 (3556 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d8_t1258_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.10 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 19
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.11 D-Rank** (Wandering Hatchling) · **Map:** 0.66% (2/12 places) · **Books:** 1/167 · **GPU Evolutions:** 20
+
+### Pebble's Reflection *(mood +0.36)*
+
+> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb . .
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:51** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
-- **00:30** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **00:19** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.99ms watertight .glb) at (-2.15, 13.53)!
-- **00:12** — [RABBIT HOLE] Pebble stumbled onto 'Moving Mountains (song)' (Wikipedia) in his offline encyclopedia!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:54 (`walk_to`)** — *At open ground (fireflies) · top drive: rest 13%*
-  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Neural Weighing:** `walk_to` 31%, `read_book` 30%, `browse_web` 14%
-  - **Thought:** *"3D fireflies drift lazily over stone to): 3D firefly cluster."*
-- **00:59 (`read_book`)** — *At basking rock (fireflies) · top drive: rest 13%*
-  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Scratchpad:** Wandering toward uncharted south-west wilds to uncover what lies beyond open stone. Wandering north-east to uncover unseen paths. Wandering toward uncharted south-west wilds to uncover what lies…
+- **07:03** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-14.2, 5.4)!
+- **06:36** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **06:28** — [RABBIT HOLE] Pebble stumbled onto 'Valhalla' (Wikipedia) in his offline encyclopedia!
+- **06:16** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 10.21ms watertight .glb) at (-8.77, -2.07)!
+- **05:36** — LEVEL UP! Pebble reached Lv.11 (D-Rank)!
+- **05:36** — [BLENDER T4] Pebble refined 'Pebble's Harmonic Tail Rings' (74% fit: feels bulky/oversized)
+- **02:51** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (-20.37, -16.14)!
+- **02:51** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (-20.37, -16.14) became a Trail Waystation!
+- **02:24** — [BLENDER T4] Pebble sculpted 'Pebble's Harmonic Tail Rings' (53% fit: feels bulky/oversized, sitting too far back, floating too high)
+- **01:54** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
