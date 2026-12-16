@@ -27,14 +27,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 72/80) |
-| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 52/58) |
+| **Engineering & FreeCAD** | 14 / 30 | Wind Vane Aerodynamics (Tier 5 · 76/80) |
+| **Software & Algorithms** | 14 / 29 | Dynamic Programming Tables (Tier 5 · 53/58) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 126/148) |
-| **Cartography & Expeditions** | 7 / 29 | Frontier Supply Pacing (Tier 3 · 5/12) |
+| **Architecture & Worldcraft** | 13 / 28 | Botanical Canopy Microclimates (Tier 5 · 135/148) |
+| **Cartography & Expeditions** | 7 / 29 | Frontier Supply Pacing (Tier 3 · 11/12) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 3 / 30 | Concentric Ripple Studies (Tier 2 · 3/5) |
-| **Sound & Acoustics** | 14 / 30 | Polyrhythmic Groove Patterns (Tier 5 · 66/74) |
+| **Sound & Acoustics** | 14 / 30 | Polyrhythmic Groove Patterns (Tier 5 · 70/74) |
 | **Literature & Communication** | 1 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
