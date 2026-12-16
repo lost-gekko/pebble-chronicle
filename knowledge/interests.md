@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (21.2) | 37.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 21.1% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (10.2) | 18.0% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.8) | 10.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.3) | 7.6% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.6% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 2.4% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
+| **Astronomy & Cosmos** | `████░░░░░░` (22.1) | 39.8% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.1) | 21.7% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (8.8) | 15.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.9) | 10.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.0) | 5.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.5) | 2.7% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.5) | 2.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
-- **Day 13 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 13 — Klein Bikes** *(wiki_rabbit_hole · Open Exploration)* — Klein Bikes was a bicycle company founded by Gary Klein that pioneered the use of large diameter aluminum alloy tubes for greater stiffness…
-- **Day 13 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (19.62ms)
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
 - **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.8m away) to read
-- **Day 13 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.5m away) to read
+- **Day 13 — Larry O 'Brien Championship Trophy** *(wiki_rabbit_hole · Open Exploration)* — The Larry O 'Brien NBA Championship Trophy is the championship trophy awarded annually by the National Basketball Association (NBA) to the…
+- **Day 13 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
+- **Day 13 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
 - **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
-- **Day 13 — Maverick (roller coaster)** *(wiki_rabbit_hole · Open Exploration)* — Maverick is a steel roller coaster built by Intamin at Cedar Point in Sandusky, Ohio, United States. It was the seventeenth roller coaster…
-- **Day 13 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.59ms)
+- **Day 13 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.64ms)
+- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
+- **Day 13 — The Day the Music Died** *(wiki_rabbit_hole · Music & Acoustics)* — On February 3, 1959, rock and roll musicians Buddy Holly, Ritchie Valens, and J. P. " The Big Bopper " Richardson were killed in a plane…
 - **Day 13 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 13 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)

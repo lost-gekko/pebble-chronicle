@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 13):** Phase *Master Architect* · **110** acquired capabilities · **739** structured memories · **246** autonomous artifacts · **28** verified consolidation cycles · **99.1%** prior-knowledge retention
+> **Active Run Summary (Observation Day 14):** Phase *Master Architect* · **113** acquired capabilities · **762** structured memories · **260** autonomous artifacts · **28** verified consolidation cycles · **99.3%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -15,7 +15,7 @@ Most deployed AI models remain static after initial training — unable to accum
 This repository documents a live, unscripted 24/7 evaluation of our **proprietary continual-learning model** embodied as an autonomous agent (*Pebble*) inside a persistent 3D testbed:
 - **Minimal Day 1 Starting Point:** Begins on Day 1 with 5 basic interactions, zero pre-studied texts, zero pre-built artifacts, and zero scripted quests.
 - **Autonomous Longitudinal Growth:** Explores, reads, codes, synthesizes media, constructs 3D geometry, and consolidates experience continuously with no manual resets.
-- **Measured Retention Stability:** Across **28** verified consolidation cycles, average prior-knowledge retention remains at **99.1%** while new domain mastery compounds.
+- **Measured Retention Stability:** Across **28** verified consolidation cycles, average prior-knowledge retention remains at **99.3%** while new domain mastery compounds.
 - **Auditable External Record:** Daily field logs, autonomous creations, knowledge snapshots, and controlled benchmark transcripts are committed continuously to this repository.
 
 *(Disclosure Notice: This evaluation report publishes strictly observable behavior and empirical measurements. Underlying model architecture, memory representations, and continual-adaptation mechanisms are proprietary and intentionally omitted.)*
@@ -24,13 +24,13 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 ## 2. Baseline vs. Current Longitudinal State
 
-| Capability Dimension | Day 1 Baseline | Day 13 Live |
+| Capability Dimension | Day 1 Baseline | Day 14 Live |
 |---|---|---|
 | **Developmental Phase** | Stage 0 — Hatchling | **Master Architect** (Lv.13) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **110 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **739 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **246** (3D geometry, artwork, code, audio & video) |
-| **Verified Consolidation Cycles** | 0 | **28** (avg **+40.8%** lift · **99.1%** retention) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **113 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **762 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **260** (3D geometry, artwork, code, audio & video) |
+| **Verified Consolidation Cycles** | 0 | **28** (avg **+39.8%** lift · **99.3%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **5 active domains · 287 consolidated lessons** |
 
 ## Controlled Learning Benchmark — Day 1 Untrained Baseline vs. Day 1 Live
@@ -64,7 +64,7 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 
 | Day | Stage & Rank | Skills | Memories | Creations | Learning Cycles | Retention | Highlight |
 |---:|---|---:|---:|---:|---:|---:|---|
-| **Day 1** | E-Rank Lv.2 (Curious Juvenile) | 5 | 17 | 0 | 2 | 95.9% | Reached E-Rank Lv.2 (Curious Juvenile) with 5 earned skills and 0 autonomous creations. |
+| **Day 1** | E-Rank Lv.2 (Curious Juvenile) | 5 | 17 | 0 | 1 | 95.9% | Reached E-Rank Lv.2 (Curious Juvenile) with 5 earned skills and 0 autonomous creations. |
 | **Day 2** | D-Rank Lv.5 (Builder & Explorer) | 16 | 170 | 0 | 5 | 97.5% | Reached D-Rank Lv.5 (Builder & Explorer) with 16 earned skills and 0 autonomous creations. |
 | **Day 3** | D-Rank Lv.6 (Creator) | 46 | 243 | 14 | 9 | 98.9% | Reached D-Rank Lv.6 (Creator) with 46 earned skills and 14 autonomous creations. |
 | **Day 4** | D-Rank Lv.7 (Creator) | 61 | 295 | 35 | 11 | 99.2% | Reached D-Rank Lv.7 (Creator) with 61 earned skills and 35 autonomous creations. |
@@ -77,7 +77,8 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 11** | C-Rank Lv.12 (Master Architect) | 104 | 639 | 193 | 25 | 100.0% | Reached C-Rank Lv.12 (Master Architect) with 104 earned skills and 193 autonomous creation |
 | **Day 12** | C-Rank Lv.12 (Master Architect) | 106 | 685 | 213 | 27 | 100.0% | Reached C-Rank Lv.12 (Master Architect) with 106 earned skills and 213 autonomous creation |
 | **Day 13** | C-Rank Lv.13 (Master Architect) | 110 | 739 | 246 | 28 | 100.0% | Reached C-Rank Lv.13 (Master Architect) with 110 earned skills and 246 autonomous creation |
+| **Day 14** | C-Rank Lv.13 (Master Architect) | 113 | 762 | 260 | 28 | 98.6% | Reached C-Rank Lv.13 (Master Architect) with 113 earned skills and 260 autonomous creation |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-16 07:27 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-16 08:04 UTC*

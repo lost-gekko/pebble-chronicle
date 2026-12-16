@@ -1,14 +1,14 @@
 # The Living Library — Readable Books & Reading Log
 
 - **Books Completed:** 1 / 167
-- **Total Chapters Studied:** 4
+- **Total Chapters Studied:** 5
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
 
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Completed | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
-| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 2/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
+| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 3/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts |
