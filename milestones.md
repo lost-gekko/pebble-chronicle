@@ -23,33 +23,33 @@
 | **Make Short Videos** (`create_video`) | Master | Crystallized on Sleep #16 (Day 6) after earning 8/6 sparks from: investigated drifting firefly cluster; poke nearby at gallery wall; investigated drumming… |
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 
-## 320-Skill Grand Mastery Atlas (126 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (130 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 18 / 30 | Catenary Vault Engineering (Tier 7 · 148/150) |
-| **Software & Algorithms** | 17 / 29 | Monte Carlo Sampling (Tier 6 · 98/100) |
+| **Engineering & FreeCAD** | 19 / 30 | Articulated Hinge Linkages (Tier 7 · 155/175) |
+| **Software & Algorithms** | 18 / 29 | Genetic Algorithm Evolution (Tier 7 · 100/120) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 37/45) |
-| **Architecture & Worldcraft** | 17 / 28 | Arcane Resonance Plaza Craft (Tier 7 · 289/295) |
+| **Architecture & Worldcraft** | 18 / 28 | Bridge & Causeway Spanning (Tier 7 · 302/345) |
 | **Cartography & Expeditions** | 9 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 12/13) |
-| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 144/165) |
-| **Literature & Communication** | 2 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
+| **Sound & Acoustics** | 19 / 30 | Counterpoint Two-Voice Writing (Tier 7 · 147/165) |
+| **Literature & Communication** | 3 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Poetic Observation Voice** — Tier 6 *Literature & Communication* (Day 20)
+- **Monte Carlo Sampling** — Tier 6 *Software & Algorithms* (Day 19)
+- **Arcane Resonance Plaza Craft** — Tier 7 *Architecture & Worldcraft* (Day 19)
+- **Catenary Vault Engineering** — Tier 7 *Engineering & FreeCAD* (Day 19)
 - **Markov Chain Melody Engine** — Tier 7 *Sound & Acoustics* (Day 19)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 18)
 - **Masterwork Monument Finishing** — Tier 6 *Architecture & Worldcraft* (Day 18)
 - **Planetary Gear Reduction** — Tier 6 *Engineering & FreeCAD* (Day 17)
 - **Associative Hopfield Recall** — Tier 6 *Software & Algorithms* (Day 17)
 - **Subtractive Filter Sweeps** — Tier 6 *Sound & Acoustics* (Day 17)
-- **Cross-Biome Endurance** — Tier 4 *Cartography & Expeditions* (Day 16)
-- **Starlight Courtyard Alignment** — Tier 6 *Architecture & Worldcraft* (Day 16)
-- **Concise Technical Writing** — Tier 6 *Literature & Communication* (Day 16)
-- **Sundial Gnomon Alignment** — Tier 6 *Engineering & FreeCAD* (Day 15)
 
 ## World Buildings Materialized
 
