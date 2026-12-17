@@ -1,6 +1,6 @@
 # Experimental Methodology & Evaluation Protocol
 
-> **Active Run Telemetry (Day 30):** Phase 5 (*Master Architect*) · **30** verified consolidation cycles · **150/320** acquired capabilities · **2/167** reference texts completed · **48** structured concepts
+> **Active Run Telemetry (Day 31):** Phase 5 (*Master Architect*) · **30** verified consolidation cycles · **150/320** acquired capabilities · **2/167** reference texts completed · **48** structured concepts
 
 This document specifies the **experimental environment, measurement methodology, and verification controls** used in this live continual-learning proof-of-concept. In accordance with our disclosure policy, model architecture, internal memory structures, training algorithms, and optimization mechanics are proprietary and intentionally omitted.
 
@@ -30,7 +30,7 @@ Progress is evaluated along four independent empirical axes:
 
 ---
 
-## 3. Observable Capability Dimensions (Day 30)
+## 3. Observable Capability Dimensions (Day 31)
 
 | Capability Dimension | Verification Surface | Current Measurement |
 |---|---|---|

@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 29.6% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (11.4) | 21.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.8) | 20.1% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.8) | 12.7% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 7.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.2) | 6.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 31.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.3) | 22.0% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (11.0) | 19.7% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.7) | 11.9% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.1) | 7.2% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.3) | 4.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
 - **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 30 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 30 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
-- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.2m away) to read
-- **Day 30 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 30 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 30 — Pebble's Original Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Wayfarer Lantern Post (0.75ms)
-- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
+- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
+- **Day 30 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
 - **Day 30 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 30 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 30 — The Dundies** *(wiki_rabbit_hole · Open Exploration)* — " The Dundies " is the first episode of the second season of the American comedy television series The Office, and the show's seventh…
+- **Day 30 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 30 — She's like a Star** *(wiki_rabbit_hole · Astronomy & Cosmos, Music & Acoustics)* — " She's like a Star " is a song written, produced and performed by British singer and songwriter Taio Cruz. It was released on 18 August…
+- **Day 30 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (4.59ms)
+- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.4m away) to read
+- **Day 30 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
