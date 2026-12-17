@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 138 | 0 | 74 | read_book |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 237 | 251 | 14 | Verified data parse: day028_data_parse_0752.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 251 | 69 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 139 | 0 | 75 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 239 | 252 | 14 | Verified code lab: day029_code_lab_0756.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 252 | 70 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 29 (00:03) |
+| **Observation Timeline** | Day 29 (03:08) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.19) |
 | **Autonomously Acquired Capabilities** | **146 / 320** (19/36 core + 126/288 masteries) |
-| **Structured Long-Term Memory** | **1370** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1376** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **620** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **624** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.86% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 02:40 UTC |
+| **Last Telemetry Sync** | 2026-12-17 02:49 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (140 Nodes)
+### 4.3 Structured 3D Knowledge Topology (141 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,10 +112,25 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.19 C-Rank** (Wandering Hatchling) · **Map:** 0.86% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 30
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +0.16)*
 
+> Today I noticed new warm stone at open ground. — Scurrying across open sand to notice wide, clear, natural English sentences.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **02:51** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **01:52** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 10.12ms watertight .glb) at (10.55, 1.8)!
+- **01:15** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **01:05** — [RABBIT HOLE] Pebble stumbled onto '((− 27) 2 / 3) 3 / 2' (Wikipedia) in his offline encyclopedia!
+- **00:51** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
+- **00:21** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **00:21** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-8.35, -14.81)!
+- Read about Vikingskipet: Vikingskipet (" The Viking Ship "), officially known as Hamar Olympic Hall (Norwegian: Hamar olympiahall), is an indoor multi-use sport and event venue in Hamar, Norway. It was built as the speed skat
+- chosen by ZeroAttnManifold (read_book).
+- Built 3D calathea 'Pebble's Calathea' at (4.06, -20.2) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense Fronds (-1 PER))
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
