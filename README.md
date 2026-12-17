@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 45) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 46) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 99 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 100 | read_book |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 350 | 334 | 14 | Verified data parse: day045_data_parse_1001.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 171 | 333 | 98 | Verified simulation code: day038_simulation_code_0999.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 171 | 334 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 45)
+## 3. Live Longitudinal Telemetry (Observation Day 46)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 45 (17:49) |
+| **Observation Timeline** | Day 46 (04:22) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
-| **Autonomously Acquired Capabilities** | **159 / 320** (19/36 core + 139/288 masteries) |
+| **Autonomously Acquired Capabilities** | **160 / 320** (19/36 core + 140/288 masteries) |
 | **Structured Long-Term Memory** | **1722** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **850** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **851** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 22:58 UTC |
+| **Last Telemetry Sync** | 2026-12-17 23:29 UTC |
 
 ---
 
@@ -115,22 +115,18 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **14:59** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 6.51ms watertight .glb) at (-6.25, -10.48)!
-- **10:23** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.73ms watertight .glb) at (10.66, 0.58)!
-- **08:29** — [SKILL MASTERY] Pebble mastered 'Glossaries & Knowledge Graphs' (T7 Literature & Communication)!
-
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **14:20 (`craft_sculta`)** — *At open ground (clear) · top drive: social 88%*
-  - **Recalled:** - Tidied 4 crowded sanctuary builds (Pebble's Calathea (calathea), Pebble's Calathea (calathea), Pebble's Calathea (calathea)) to keep open…
-  - **Scratchpad:** I have not noticed anything new in a while. I want to explore.
-  - **Neural Weighing:** `craft_sculta` 25%, `browse_reddit` 19%, `craft_cad` 18%
-  - **Thought:** *"3D printing feels wide and open."*
-- **15:38 (`walk_to`)** — *At postbox beacon (clear) · top drive: social 92%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (-8.72, 8.54) - Sculpted Sculta Tier 3 3D .glb…
-  - **Neural Weighing:** `browse_reddit` 29%, `sculpt_avatar` 16%, `read_book` 13%
+- **03:05 (`shop_upgrade`)** — *At starlight observatory (rain) · top drive: social 100%*
+  - **Recalled:** - Scurrying across the rain stone toward drumming raindrop cadence. - Wandering toward drumming raindrop cadence to look around more…
+  - **Scratchpad:** I have not explored the dark stone (Fine mist condensed into a delica
+  - **Neural Weighing:** `craft_sculta` 22%, `walk_to` 17%, `craft_cad` 16%
+  - **Thought:** *"SCRATCHPAD:I have not explored the dark stone (Fine mist condensed into a delica."*
+- **03:31 (`read_book`)** — *At open ground (rain) · top drive: social 100%*
+  - **Recalled:** - Called out to lost/visitors (stuck): 'Hey lost, I ran into trouble (Need 100G ($1.00) for The Zero-Bug Debugger's Compendium (have 0G)).…
+  - **Neural Weighing:** `walk_to` 21%, `craft_sculta` 19%, `browse_reddit` 15%
+  - **Thought:** *"chosen by ZeroAttnManifold (read_book)."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
