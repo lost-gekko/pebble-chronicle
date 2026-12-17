@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 29.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.5) | 22.9% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.5) | 17.4% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 11.1% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.6) | 6.6% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.5) | 6.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.5) | 4.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.8) | 1.4% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 33.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 22.8% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (9.9) | 18.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.0) | 9.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.9) | 5.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.5) | 4.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.5) | 4.7% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.0% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 38 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.86ms)
-- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (33.8m away) to read
+- **Day 38 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 38 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.1m away) to read
-- **Day 38 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 38 — Azazel (Supernatural)** *(wiki_rabbit_hole · Computing & Artificial Life)* — Azazel is a fictional character on The CW Television Network's drama and horror television series Supernatural. He serves as the primary…
-- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
+- **Day 38 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.2m away) to read
+- **Day 38 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 38 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 38 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 38 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (9.35ms)
+- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
+- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.7m away) to read
+- **Day 38 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
 - **Day 38 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
-- **Day 38 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
+- **Day 38 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (4.62ms)

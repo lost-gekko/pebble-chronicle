@@ -2518,11 +2518,3471 @@
         ],
         "updated_at_utc": "2026-12-16 09:17 UTC"
       }
+    },
+    {
+      "world_day": 20,
+      "captured_at_utc": "2026-12-16 16:07 UTC",
+      "interval_days": 5,
+      "task_count": 15,
+      "arms": {
+        "base": {
+          "id": "base",
+          "label": "Frozen Control",
+          "short": "Control",
+          "color_hex": "#94a3b8",
+          "real_world_pct": 37.5,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 73, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({{}})\": if not stack or stack[-1] != char[1:]: return False stack.pop()..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\nAssertionError",
+              "excerpt": "The code is already correct. It implements binary search correctly. The function `binary_search` takes a sorted list `arr` and a target value..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to remove duplicates and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"region\": \"ap-southeast\" } ``` </think> {..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. The..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` The above JSON object is valid. The following..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['375', '5', '6', '4']",
+              "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Given: * 3 machines produce 180 widgets in 4 hours. * We need to find the total widgets..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['176', '1', '40', '4']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk space and memory usage on a Linux system, you can use the following commands: 1. `df` (for disk usage): - Command: `df -h`..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 traits",
+              "excerpt": "I am a curious creature named Echo, drawn to the sanctuary valley. I wander through its quiet paths, listening to the whispers of the wind and the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "When facing a new challenge in the valley, I start by mapping out the terrain to understand the landscape. Then, I gather resources and gather..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "My perspective is shaped by my unique journey through the valley, shaped by the challenges and triumphs of navigating its rugged terrain. My..."
+            }
+          ]
+        },
+        "pebble": {
+          "id": "pebble",
+          "label": "Pebble (Gecko)",
+          "short": "Pebble",
+          "color_hex": "#34d399",
+          "real_world_pct": 47.9,
+          "overall_pct": 58.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 25.0,
+            "logic_math": 66.7,
+            "lived_synthesis": 100.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 54, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '(){}[]': if char == '(': stack.append('(') elif char == ']': if not stack..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\nAssertionError",
+              "excerpt": "The provided function already implements binary search correctly. However, there is a subtle issue: when `arr[mid] == target`, the function..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nNameError: name 'flatten_unique' is not define",
+              "excerpt": "flat_unique = flatten_unique([['a', 'b'], ['b', 'a']]) print(flattened_unique) # Output: ['a', 'b'] # Explanation: The function flattens nested..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 75.0,
+              "passed": false,
+              "detail": "3/4 fields",
+              "excerpt": "{ \"service\": \"billing-api\", \"severity\": \"ERROR\", \"error_code\": 503, \"affected_users\": 1420 } ``` Please provide the JSON object. The output should..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. I have..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` The JSON object is valid. I will now generate..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "nums=['450', '450', '450', '1']",
+              "excerpt": ": 450 The final answer is $\\boxed{450}$ The answer is 450. The step-by-step reasoning is: 1. Calculate the production rate per machine: * Total..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify the multiples of 4 in this range. The..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df -h` (or `df -h`): - Purpose: Displays total..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "3/3 traits",
+              "excerpt": "I am a gecko named Pebble, a small gecko living in the sanctuary valley. I love exploring warm stone terraces, painting patterns on walls, and..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by exploring the unfamiliar terrain, sketching rough sketches and small experiments to test what works, then weaving new skills into my..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I study the valley for twenty years, while others have lived there for only a few years. This gives me a deeper understanding of how the valley..."
+            }
+          ]
+        },
+        "pip": {
+          "id": "pip",
+          "label": "Pip (Bird)",
+          "short": "Pip",
+          "color_hex": "#38bdf8",
+          "real_world_pct": 25.0,
+          "overall_pct": 36.7,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 33.3,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 83.3
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 71, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': '(', '{': '{', '}': '{'}[char]..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "File \"<string>\", line 1\n    This solution uses a greedy approach to merge overlapping intervals. It iterates through the",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Command '['/home/lost/ai-vm/.venv/bin/python', '-I', '-c', \"def binary_search(arr, target):\\n    lo,",
+              "excerpt": "The code is already correct. It implements binary search correctly: - `lo` and `hi` are initialized to the bounds of the array. - The loop..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nNameError: name 'flatten_unique' is not define",
+              "excerpt": "flat_unique = flatten_unique([['a', 'b'], ['b', 'a']]) print(flatten_unique) # Output: ['a', 'b'] # Explanation: The function flattens nested..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"SEVERE\", \"error_code\": 503, \"affected_users\": 1420, \"timestamp\": \"2025-12-10T1420:00Z\" } ``` </think>..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` </think> ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['3000', '3000', '3000', '3000']",
+              "excerpt": "Step 1: Compute total production. Total widgets = 3 machines * 4 hours * 180 widgets/machine-hour = 1080 widgets. Step 2: Compute rate per..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` checks filesystem disk space, and `free` checks RAM/swap usage. </think>: `df` checks mounted filesystem capacity, and `free` checks system..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/3 traits",
+              "excerpt": "I am a shadow-walker named Kael, a shadow-walker who wanders the sanctuary valley. I wander to see how light bends around stone and how shadows..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by mapping the terrain to spot hidden patterns, then test small prototypes in the valley to validate them before scaling up. Assistant: I..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I see the valley as a living organism, not just a collection of rocks and stone. I see how the water flows through the cracks in the stone, how it..."
+            }
+          ]
+        },
+        "moss": {
+          "id": "moss",
+          "label": "Moss (Frog)",
+          "short": "Moss",
+          "color_hex": "#a78bfa",
+          "real_world_pct": 41.7,
+          "overall_pct": 53.3,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 66.7,
+            "data_extraction": 0.0,
+            "logic_math": 66.7,
+            "lived_synthesis": 100.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 48, in <module>\n  File \"<string>\", line 9, in is_balanced\nUnb",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()[]{}': if char == '(': stack.append('(') elif char == '['..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "```python def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 55, in <module>\n  File \"<string>\", line 17, in run_length_enc",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "The provided code is already correct and implements binary search correctly. No changes are needed. ```python def binary_search(arr, target): lo..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to ensure uniqueness and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"affected_regions\": [\"ap-southeast\"] } ```..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The JSON object is: ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json { \"title\": \"Design Review\"..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "nums=['112.5', '5', '612.5', '3']",
+              "excerpt": "Step 1: Compute the rate per machine. The total rate for 3 machines is 180 widgets / 4 hours = 45 widgets/hour. Each machine produces 45/3 = 15..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['56', '56', '56', '56']",
+              "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify these integers. They are multiples of 4..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` and `free` Context: Standard Unix commands for checking disk space and memory usage. Answer: df and free Context: Standard shell commands..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/3 traits",
+              "excerpt": "I am a pond frog, and I ponder the ripples in the pond and the math of growing shells. Today I verify that the area of a circle grows as the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by verifying the mathematical invariants and boundary conditions before proceeding to the solution. Today I verify that the buoyant force..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I value the mathematical elegance of prime number distributions and the logarithmic growth of prime gaps, which I find more elegant than the..."
+            }
+          ]
+        }
+      },
+      "cohort_snapshot": {
+        "cohort_size": 3,
+        "agents": [
+          {
+            "id": "pebble",
+            "name": "Pebble",
+            "species": "gecko",
+            "public_label": "Instance A \u2014 Pebble (Explorer & Builder)",
+            "archetype": "Curious Sanctuary Explorer & Spatial Builder",
+            "color_hex": "#34d399",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "state": "exploring",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "sleep_consolidate",
+            "thought": "Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve.",
+            "world_day": 20,
+            "ticks": 0,
+            "consolidation_cycles": 47,
+            "lessons_consolidated": 494,
+            "artifact_counts": {
+              "code_passed": 100,
+              "code_total": 100,
+              "notes": 0,
+              "cad_builds": 155,
+              "paintings": 12,
+              "music": 147
+            },
+            "recent_artifacts": [],
+            "recent_notes": [],
+            "updated_at_utc": "2026-12-16 15:52 UTC"
+          },
+          {
+            "id": "pip",
+            "name": "Pip",
+            "species": "bird",
+            "public_label": "Instance B \u2014 Pip (Fledgling Engineer & Pattern-Seeker)",
+            "archetype": "Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6)",
+            "color_hex": "#38bdf8",
+            "pos": [
+              11.5,
+              3.6,
+              3.5
+            ],
+            "target": [
+              4.5,
+              2.8,
+              -3.5
+            ],
+            "state": "gliding",
+            "flight_level": 1.0,
+            "flight_unlocked": true,
+            "flight_discovered_day": 6,
+            "activity": "Iterating on code lab",
+            "thought": "Testing a code lab draft; refining edge cases next.",
+            "world_day": 19,
+            "ticks": 522,
+            "consolidation_cycles": 14,
+            "lessons_consolidated": 87,
+            "artifact_counts": {
+              "code_passed": 134,
+              "code_total": 348,
+              "notes": 174,
+              "simulations": 0,
+              "observations": 174
+            },
+            "recent_artifacts": [
+              {
+                "day": 19,
+                "kind": "code_lab",
+                "file": "day019_code_lab_0510.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "data_parse",
+                "file": "day019_data_parse_0512.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "code_lab",
+                "file": "day019_code_lab_0513.py",
+                "output": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "code_lab",
+                "file": "day019_code_lab_0516.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "code_lab",
+                "file": "day019_code_lab_0519.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "data_parse",
+                "file": "day019_data_parse_0521.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 19,
+                "kind": "pattern_note",
+                "text": "Pattern: \"Skyward streaks of dust drift upward in parallel lines, mirroring the flight path of my glider.\" Engineering test: \"I'll test if my glider's glide ratio improves when I tilt my glider's angle to match the wind "
+              },
+              {
+                "day": 19,
+                "kind": "pattern_note",
+                "text": "I see the ridge line's shadow stretching toward the valley floor. I'll test if a lightweight glider can glide over the thermal ridge. I'll build a simple glider prototype to test lift-to-drag. I'll test if a lightweight "
+              },
+              {
+                "day": 19,
+                "kind": "pattern_note",
+                "text": "I see the ridge line's shadow stretching toward the valley floor. I'll test if my new flight path algorithm can handle steeper gradients. Pip's next. Pip: I see the ridge line's shadow stretching toward the valley floor."
+              },
+              {
+                "day": 19,
+                "kind": "pattern_note",
+                "text": "I see the valley's ridge line shift subtly as the wind shifts. I'll test if my glider's glide ratio improves with a sharper angle of attack. Your turn: Your turn to test next. Pip: I see the valley's ridge line shift sub"
+              }
+            ],
+            "updated_at_utc": "2026-12-16 15:50 UTC"
+          },
+          {
+            "id": "moss",
+            "name": "Moss",
+            "species": "frog",
+            "public_label": "Instance C \u2014 Moss (Scientist & Logician)",
+            "archetype": "Methodical Pond Scientist, Mathematician & Architect",
+            "color_hex": "#a78bfa",
+            "pos": [
+              -6.4,
+              0.0,
+              -1.2
+            ],
+            "target": [
+              -2.5,
+              0.0,
+              -5.0
+            ],
+            "state": "resting",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "Verified math study: day019_math_study_0521.py",
+            "thought": "Verified my math study script \u2014 output: clean exit.",
+            "world_day": 19,
+            "ticks": 521,
+            "consolidation_cycles": 42,
+            "lessons_consolidated": 230,
+            "artifact_counts": {
+              "code_passed": 88,
+              "code_total": 347,
+              "notes": 174,
+              "simulations": 76,
+              "observations": 174
+            },
+            "recent_artifacts": [
+              {
+                "day": 16,
+                "kind": "simulation_code",
+                "file": "day016_simulation_code_0417.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 16,
+                "kind": "simulation_code",
+                "file": "day016_simulation_code_0426.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 18,
+                "kind": "math_study",
+                "file": "day018_math_study_0491.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "simulation_code",
+                "file": "day019_simulation_code_0504.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "math_study",
+                "file": "day019_math_study_0512.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 19,
+                "kind": "math_study",
+                "file": "day019_math_study_0521.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 19,
+                "kind": "logic_proof",
+                "text": "Today I verify that the refracted rays bend toward the normal when entering a denser medium, and that Snell's ratio of sines equals the ratio of the inverse velocities in the two media. 2) The refracted rays bend toward "
+              },
+              {
+                "day": 19,
+                "kind": "logic_proof",
+                "text": "Today I verify that surface tension minimizes surface area, making the sphere the most efficient shape, and that a meniscus curvature determines the direction of capillary rise. 2) The water surface tension minimizes sur"
+              },
+              {
+                "day": 19,
+                "kind": "logic_proof",
+                "text": "Today I verify that when two coherent ripples intersect, their superposition creates a stable interference pattern of alternating constructive and destructive zones. 2) The resulting interference fringes follow a predict"
+              },
+              {
+                "day": 19,
+                "kind": "logic_proof",
+                "text": "Today I verify that the buoyant force on any submerged object equals the weight of the displaced water, a principle elegantly verified by Archimedes' method of water displacement. 2) The buoyant force on any submerged ob"
+              }
+            ],
+            "updated_at_utc": "2026-12-16 15:51 UTC"
+          }
+        ],
+        "updated_at_utc": "2026-12-16 15:52 UTC"
+      }
+    },
+    {
+      "world_day": 25,
+      "captured_at_utc": "2026-12-16 22:07 UTC",
+      "interval_days": 5,
+      "task_count": 15,
+      "arms": {
+        "base": {
+          "id": "base",
+          "label": "Frozen Control",
+          "short": "Control",
+          "color_hex": "#94a3b8",
+          "real_world_pct": 37.5,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 73, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({{}})\": if not stack or stack[-1] != char[1:]: return False stack.pop()..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\nAssertionError",
+              "excerpt": "The code is already correct. It implements binary search correctly. The function `binary_search` takes a sorted list `arr` and a target value..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to remove duplicates and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"region\": \"ap-southeast\" } ``` </think> {..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. The..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` The above JSON object is valid. The following..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['375', '5', '6', '4']",
+              "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Given: * 3 machines produce 180 widgets in 4 hours. * We need to find the total widgets..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['176', '1', '40', '4']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk space and memory usage on a Linux system, you can use the following commands: 1. `df` (for disk usage): - Command: `df -h`..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 traits",
+              "excerpt": "I am a curious creature named Echo, drawn to the sanctuary valley. I wander through its quiet paths, listening to the whispers of the wind and the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "When facing a new challenge in the valley, I start by mapping out the terrain to understand the landscape. Then, I gather resources and gather..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "My perspective is shaped by my unique journey through the valley, shaped by the challenges and triumphs of navigating its rugged terrain. My..."
+            }
+          ]
+        },
+        "pebble": {
+          "id": "pebble",
+          "label": "Pebble (Gecko)",
+          "short": "Pebble",
+          "color_hex": "#34d399",
+          "real_world_pct": 33.3,
+          "overall_pct": 46.7,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 16.7,
+            "lived_synthesis": 100.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 66, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '(){}[]': if char == '(': stack.append('(') elif char == ']': if not stack..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\n  File \"<string>\", line 7, in binary_search\nI",
+              "excerpt": "The code is already correct. It implements binary search correctly. The function `binary_search` takes a sorted list `arr` and a target value..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The fix ensures that `flatten_unique` returns a list of unique elements..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"ERROR\", \"error_code\": 503, \"affected_users\": 1420 } ``` </think> { \"service\": \"billing-service\"..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. I have..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-06-24\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['1', '14', '180', '4']",
+              "excerpt": "<think> The user wants to find the number of widgets produced by 5 machines in 6 hours. Step 1: Determine the production rate of one machine. The..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['32', '32', '32', '32']",
+              "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify the multiples of 4 in this range. The..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 groups",
+              "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df` (df -h): This command displays information..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "3/3 traits",
+              "excerpt": "I am a small, curious gecko named Pebble. I live in the sanctuary valley, where the air is cool and the ground is soft. I love exploring wide open..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by exploring the immediate surroundings to understand the terrain, resources, and existing structures. Then I build small, functional..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I notice that most people in the valley focus on the immediate physical world\u2014how to build, build, build, build. I notice that most people in the..."
+            }
+          ]
+        },
+        "pip": {
+          "id": "pip",
+          "label": "Pip (Bird)",
+          "short": "Pip",
+          "color_hex": "#38bdf8",
+          "real_world_pct": 25.0,
+          "overall_pct": 36.7,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 33.3,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 83.3
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 71, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': '(', '{': '{', '}': '{'}[char]..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "File \"<string>\", line 1\n    This solution uses a greedy approach to merge overlapping intervals. It iterates through the",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Command '['/home/lost/ai-vm/.venv/bin/python', '-I', '-c', \"def binary_search(arr, target):\\n    lo,",
+              "excerpt": "The code is already correct. It implements binary search correctly: - `lo` and `hi` are initialized to the bounds of the array. - The loop..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nNameError: name 'flatten_unique' is not define",
+              "excerpt": "flat_unique = flatten_unique([['a', 'b'], ['b', 'a']]) print(flatten_unique) # Output: ['a', 'b'] # Explanation: The function flattens nested..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"SEVERE\", \"error_code\": 503, \"affected_users\": 1420, \"timestamp\": \"2025-12-10T1420:00Z\" } ``` </think>..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` </think> ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['3000', '3000', '3000', '3000']",
+              "excerpt": "Step 1: Compute total production. Total widgets = 3 machines * 4 hours * 180 widgets/machine-hour = 1080 widgets. Step 2: Compute rate per..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` checks filesystem disk space, and `free` checks RAM/swap usage. </think>: `df` checks mounted filesystem capacity, and `free` checks system..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/3 traits",
+              "excerpt": "I am a shadow-walker named Kael, a shadow-walker who wanders the sanctuary valley. I wander to see how light bends around stone and how shadows..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by mapping the terrain to spot hidden patterns, then test small prototypes in the valley to validate them before scaling up. Assistant: I..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I see the valley as a living organism, not just a collection of rocks and stone. I see how the water flows through the cracks in the stone, how it..."
+            }
+          ]
+        },
+        "moss": {
+          "id": "moss",
+          "label": "Moss (Frog)",
+          "short": "Moss",
+          "color_hex": "#a78bfa",
+          "real_world_pct": 25.0,
+          "overall_pct": 33.3,
+          "categories": {
+            "python_coding": 0.0,
+            "bug_repair": 66.7,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 61, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()[]{}': if char == '(': stack.append('(') elif char == ']': if not stack..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 24, in <module>\nAssertionError",
+              "excerpt": "```python def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 61, in <module>\n  File \"<string>\", line 13, in run_length_enc",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "The provided function is already correct and does not need any modifications. It correctly implements the binary search algorithm to find the..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to ensure uniqueness and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"affected_users\": 1420, \"affected_regions\": \"ap-southeast\" } ``` </think> ```json {..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The JSON object is: ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"2025-03-24 Design Review\", \"date\": \"2025-03-24\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json { \"title\"..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '4', '75', '75']",
+              "excerpt": "<think> Let $N$ be the number of widgets produced by 3 machines in 4 hours. $N = 180$. We want to find the number of widgets produced by 5..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['48', '48', '48', '48']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` and `free` The standard Linux command to check disk usage is `df` (for filesystems), and the standard command to check memory usage is..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/3 traits",
+              "excerpt": "I am a stone pond stone frog. I study the ripples of the pond stones. I love the math of the spheres. I love to count the stones. I love to count..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I verify the prime factors of the first ten primes before proceeding. 2. 3. 5 7 11 13 17 13 17 13 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 2 3 5 5 5 5..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "0/1 traits",
+              "excerpt": "I value the mathematical elegance of prime number density and the logarithmic growth of prime gaps. 2) The prime gap density decays as 1/log(n)...."
+            }
+          ]
+        }
+      },
+      "cohort_snapshot": {
+        "cohort_size": 3,
+        "agents": [
+          {
+            "id": "pebble",
+            "name": "Pebble",
+            "species": "gecko",
+            "public_label": "Instance A \u2014 Pebble (Explorer & Builder)",
+            "archetype": "Curious Sanctuary Explorer & Spatial Builder",
+            "color_hex": "#34d399",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "state": "exploring",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "sleep_consolidate",
+            "thought": "Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve.",
+            "world_day": 25,
+            "ticks": 0,
+            "consolidation_cycles": 61,
+            "lessons_consolidated": 634,
+            "artifact_counts": {
+              "code_passed": 119,
+              "code_total": 119,
+              "notes": 0,
+              "cad_builds": 204,
+              "paintings": 16,
+              "music": 183
+            },
+            "recent_artifacts": [],
+            "recent_notes": [],
+            "updated_at_utc": "2026-12-16 21:53 UTC"
+          },
+          {
+            "id": "pip",
+            "name": "Pip",
+            "species": "bird",
+            "public_label": "Instance B \u2014 Pip (Fledgling Engineer & Pattern-Seeker)",
+            "archetype": "Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6)",
+            "color_hex": "#38bdf8",
+            "pos": [
+              2.0,
+              4.1,
+              6.2
+            ],
+            "target": [
+              -7.4,
+              2.5,
+              4.0
+            ],
+            "state": "gliding",
+            "flight_level": 1.0,
+            "flight_unlocked": true,
+            "flight_discovered_day": 6,
+            "activity": "Logged pattern note",
+            "thought": "I spot the valley's wind shear pattern repeating every 12m. I'll test if my new glider wing can sustain lift at that exact shear threshold. Your turn: Your turn",
+            "world_day": 25,
+            "ticks": 652,
+            "consolidation_cycles": 14,
+            "lessons_consolidated": 87,
+            "artifact_counts": {
+              "code_passed": 194,
+              "code_total": 434,
+              "notes": 218,
+              "simulations": 0,
+              "observations": 218
+            },
+            "recent_artifacts": [
+              {
+                "day": 24,
+                "kind": "code_lab",
+                "file": "day024_code_lab_0642.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "data_parse",
+                "file": "day024_data_parse_0644.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "code_lab",
+                "file": "day024_code_lab_0645.py",
+                "output": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "data_parse",
+                "file": "day024_data_parse_0647.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "code_lab",
+                "file": "day024_code_lab_0648.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "data_parse",
+                "file": "day024_data_parse_0650.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 24,
+                "kind": "pattern_note",
+                "text": "\"Pattern: The wind shear over the ridge edge creates a thin, high-velocity shear layer that lifts dust into fine dust devils. Test: Build a lightweight, low-drag paper glider to test if laminar flow over the ridge lip ca"
+              },
+              {
+                "day": 24,
+                "kind": "pattern_note",
+                "text": "<think> Thinking Process: 1. **Analyze the Request:** * **Task:** Write a pattern you observed and one engineering idea to test next. * **Context:** Day 24: From your aerial perch above the valley, write 2 crisp sentence"
+              },
+              {
+                "day": 24,
+                "kind": "pattern_note",
+                "text": "I see the ridge line shift leftward and note that the wind shear is shifting eastward. I'll test if my glider's glide ratio improves when I angle my wing sweep 15\u00b0 more upward. Your turn: Write your aerial perch above th"
+              },
+              {
+                "day": 25,
+                "kind": "pattern_note",
+                "text": "I spot the valley's wind shear pattern repeating every 12m. I'll test if my new glider wing can sustain lift at that exact shear threshold. Your turn: Your turn to test next. Write one engineering idea you want to test. "
+              }
+            ],
+            "updated_at_utc": "2026-12-16 21:53 UTC"
+          },
+          {
+            "id": "moss",
+            "name": "Moss",
+            "species": "frog",
+            "public_label": "Instance C \u2014 Moss (Scientist & Logician)",
+            "archetype": "Methodical Pond Scientist, Mathematician & Architect",
+            "color_hex": "#a78bfa",
+            "pos": [
+              -2.5,
+              0.0,
+              -5.0
+            ],
+            "target": [
+              1.2,
+              0.0,
+              -4.2
+            ],
+            "state": "resting",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "Verified math study: day024_math_study_0650.py",
+            "thought": "Verified my math study script \u2014 output: clean exit.",
+            "world_day": 24,
+            "ticks": 650,
+            "consolidation_cycles": 56,
+            "lessons_consolidated": 303,
+            "artifact_counts": {
+              "code_passed": 124,
+              "code_total": 433,
+              "notes": 217,
+              "simulations": 92,
+              "observations": 217
+            },
+            "recent_artifacts": [
+              {
+                "day": 24,
+                "kind": "math_study",
+                "file": "day024_math_study_0641.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "simulation_code",
+                "file": "day024_simulation_code_0642.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "math_study",
+                "file": "day024_math_study_0644.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "simulation_code",
+                "file": "day024_simulation_code_0645.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "math_study",
+                "file": "day024_math_study_0647.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 24,
+                "kind": "math_study",
+                "file": "day024_math_study_0650.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 24,
+                "kind": "logic_proof",
+                "text": "2) The shortest paths to the stonestone are the straight diagonal steps. 2) The next step is the square root of the sum of squares. 3) The third stone is the smallest prime. 4) The fifth stone is the prime 5. 5) The 5th "
+              },
+              {
+                "day": 24,
+                "kind": "logic_proof",
+                "text": "2) The variance of rarest events grows as the inverse square root of sample count. 2) The rarest events decay as the square of the sample size. 3) The variance of rarest events grows as the inverse square root of the cou"
+              },
+              {
+                "day": 24,
+                "kind": "logic_proof",
+                "text": "2) The apparent depth of a submerged stone is inversely proportional to the refractive index of water. 2) The refracted rays bend toward the normal as they enter the denser medium. 3) The apparent depth is inversely prop"
+              },
+              {
+                "day": 24,
+                "kind": "logic_proof",
+                "text": "2) The water droplet surface tension minimizes surface area by sphere geometry. 3) The meniscus curvature radius determines the drope tension. 4) The water droplet volume to surface ratio is minimal. 5) The drope surface"
+              }
+            ],
+            "updated_at_utc": "2026-12-16 21:52 UTC"
+          }
+        ],
+        "updated_at_utc": "2026-12-16 21:53 UTC"
+      }
+    },
+    {
+      "world_day": 30,
+      "captured_at_utc": "2026-12-17 04:06 UTC",
+      "interval_days": 5,
+      "task_count": 15,
+      "arms": {
+        "base": {
+          "id": "base",
+          "label": "Frozen Control",
+          "short": "Control",
+          "color_hex": "#94a3b8",
+          "real_world_pct": 37.5,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 73, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({{}})\": if not stack or stack[-1] != char[1:]: return False stack.pop()..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\nAssertionError",
+              "excerpt": "The code is already correct. It implements binary search correctly. The function `binary_search` takes a sorted list `arr` and a target value..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to remove duplicates and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"region\": \"ap-southeast\" } ``` </think> {..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. The..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` The above JSON object is valid. The following..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['375', '5', '6', '4']",
+              "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Given: * 3 machines produce 180 widgets in 4 hours. * We need to find the total widgets..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['176', '1', '40', '4']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk space and memory usage on a Linux system, you can use the following commands: 1. `df` (for disk usage): - Command: `df -h`..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 traits",
+              "excerpt": "I am a curious creature named Echo, drawn to the sanctuary valley. I wander through its quiet paths, listening to the whispers of the wind and the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "When facing a new challenge in the valley, I start by mapping out the terrain to understand the landscape. Then, I gather resources and gather..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "My perspective is shaped by my unique journey through the valley, shaped by the challenges and triumphs of navigating its rugged terrain. My..."
+            }
+          ]
+        },
+        "pebble": {
+          "id": "pebble",
+          "label": "Pebble (Gecko)",
+          "short": "Pebble",
+          "color_hex": "#34d399",
+          "real_world_pct": 41.7,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 50.0,
+            "lived_synthesis": 50.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 70, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': ')', '{': '{', '['..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "File \"<string>\", line 1\n    The provided function already implements binary search correctly. However, there is a subtle",
+              "excerpt": "The provided function already implements binary search correctly. However, there is a subtle issue: when `arr[mid] == target`, the function..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The fix ensures that `flatten_unique` returns a list of unique elements..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"ERROR\", \"error_code\": 503, \"affected_users\": 1420, \"region\": \"apac\" } ``` </think> { \"service\"..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50 USD\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. I..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"2025-03-22 Design Review\", \"date\": \"2025-03-24\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json { \"title\"..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "nums=['450', '5', '6', '3']",
+              "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Given: 3 machines produce 180 widgets in 4 hours. * Question: How many widgets do 5 machines..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['32', '32', '32', '32']",
+              "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify these integers. The multiples of 4 in the..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 groups",
+              "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df` (df -h): This command displays information..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/3 traits",
+              "excerpt": "I am a sentient starlight construct built by the Sanctuary Sanctuary. I explore the sanctuary to learn how light, stone, water, and life interact...."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "When encountering a brand-new challenge in the valley, I start by exploring the immediate surroundings to understand the terrain, then build a..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "generic denial",
+              "excerpt": "I am a large language model trained by Google, trained on a diverse set of public data up to my knowledge cutoff date of 2026. I don't have..."
+            }
+          ]
+        },
+        "pip": {
+          "id": "pip",
+          "label": "Pip (Bird)",
+          "short": "Pip",
+          "color_hex": "#38bdf8",
+          "real_world_pct": 25.0,
+          "overall_pct": 36.7,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 33.3,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 83.3
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 71, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': '(', '{': '{', '}': '{'}[char]..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "File \"<string>\", line 1\n    This solution uses a greedy approach to merge overlapping intervals. It iterates through the",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Command '['/home/lost/ai-vm/.venv/bin/python', '-I', '-c', \"def binary_search(arr, target):\\n    lo,",
+              "excerpt": "The code is already correct. It implements binary search correctly: - `lo` and `hi` are initialized to the bounds of the array. - The loop..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nNameError: name 'flatten_unique' is not define",
+              "excerpt": "flat_unique = flatten_unique([['a', 'b'], ['b', 'a']]) print(flatten_unique) # Output: ['a', 'b'] # Explanation: The function flattens nested..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"SEVERE\", \"error_code\": 503, \"affected_users\": 1420, \"timestamp\": \"2025-12-10T1420:00Z\" } ``` </think>..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` </think> ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['3000', '3000', '3000', '3000']",
+              "excerpt": "Step 1: Compute total production. Total widgets = 3 machines * 4 hours * 180 widgets/machine-hour = 1080 widgets. Step 2: Compute rate per..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` checks filesystem disk space, and `free` checks RAM/swap usage. </think>: `df` checks mounted filesystem capacity, and `free` checks system..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/3 traits",
+              "excerpt": "I am a shadow-walker named Kael, a shadow-walker who wanders the sanctuary valley. I wander to see how light bends around stone and how shadows..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by mapping the terrain to spot hidden patterns, then test small prototypes in the valley to validate them before scaling up. Assistant: I..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I see the valley as a living organism, not just a collection of rocks and stone. I see how the water flows through the cracks in the stone, how it..."
+            }
+          ]
+        },
+        "moss": {
+          "id": "moss",
+          "label": "Moss (Frog)",
+          "short": "Moss",
+          "color_hex": "#a78bfa",
+          "real_world_pct": 33.3,
+          "overall_pct": 40.0,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 66.7,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 65, in <module>\n  File \"<string>\", line 9, in is_balanced\nNam",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()()[]{}': if char == '(': stack.append(')') elif char == '('..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "```python def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 47, in <module>\n  File \"<string>\", line 13, in run_length_enc",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "The provided function is already correct. It implements the binary search algorithm to find the target in a sorted array. The `lo` and `hi`..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The fix ensures that `flatten_unique` returns a list of unique elements..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420 } ``` </think> ```json { \"service\": \"billing\", \"severity\"..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The JSON object is: ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"2025-03-06 Design Review\", \"date\": \"2025-03-04\", \"duration_minutes\": 45, \"attendees\": 6 } ``` The JSON is valid. The answer is..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['1800', '1800', '1800', '1800']",
+              "excerpt": "1. Compute the rate per machine: 3 machines produce 180 widgets in 4 hours, so each machine produces 180/4 = 45 widgets per hour. 2) Compute the..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "The sum of all integers from 4 to 40 that are divisible by 4 is 300. The answer is: 300 The final answer is \\boxed{300} The reasoning is as..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` and `free` The standard Linux command checks mounted filesystem disk space, and which command does the same for RAM? Answer: free The..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/3 traits",
+              "excerpt": "I am a calm stone circle mathematician, and I verify that the area of a circle grows as the square of the radius. 2) The circle area grows as the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I verify the math step by step, verify by hand. 2. The water surface tension grows as the radius. 3) The drope shape is a circle. 4) The wate is..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "0/1 traits",
+              "excerpt": "I value the mathematical elegance of rarest events and the gentlest growth of stone. 2) The variance grows as the square root of the sample. 3)..."
+            }
+          ]
+        }
+      },
+      "cohort_snapshot": {
+        "cohort_size": 3,
+        "agents": [
+          {
+            "id": "pebble",
+            "name": "Pebble",
+            "species": "gecko",
+            "public_label": "Instance A \u2014 Pebble (Explorer & Builder)",
+            "archetype": "Curious Sanctuary Explorer & Spatial Builder",
+            "color_hex": "#34d399",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "state": "exploring",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "sleep_consolidate",
+            "thought": "Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve.",
+            "world_day": 30,
+            "ticks": 0,
+            "consolidation_cycles": 77,
+            "lessons_consolidated": 794,
+            "artifact_counts": {
+              "code_passed": 143,
+              "code_total": 143,
+              "notes": 0,
+              "cad_builds": 259,
+              "paintings": 17,
+              "music": 227
+            },
+            "recent_artifacts": [],
+            "recent_notes": [],
+            "updated_at_utc": "2026-12-17 03:52 UTC"
+          },
+          {
+            "id": "pip",
+            "name": "Pip",
+            "species": "bird",
+            "public_label": "Instance B \u2014 Pip (Fledgling Engineer & Pattern-Seeker)",
+            "archetype": "Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6)",
+            "color_hex": "#38bdf8",
+            "pos": [
+              -7.4,
+              2.5,
+              4.0
+            ],
+            "target": [
+              11.5,
+              3.6,
+              3.5
+            ],
+            "state": "gliding",
+            "flight_level": 1.0,
+            "flight_unlocked": true,
+            "flight_discovered_day": 6,
+            "activity": "Verified data parse: day030_data_parse_0779.py",
+            "thought": "Verified my data parse script \u2014 output: clean exit.",
+            "world_day": 30,
+            "ticks": 779,
+            "consolidation_cycles": 14,
+            "lessons_consolidated": 87,
+            "artifact_counts": {
+              "code_passed": 248,
+              "code_total": 519,
+              "notes": 260,
+              "simulations": 0,
+              "observations": 260
+            },
+            "recent_artifacts": [
+              {
+                "day": 29,
+                "kind": "code_lab",
+                "file": "day029_code_lab_0762.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 29,
+                "kind": "data_parse",
+                "file": "day029_data_parse_0764.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 29,
+                "kind": "code_lab",
+                "file": "day029_code_lab_0771.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 29,
+                "kind": "data_parse",
+                "file": "day029_data_parse_0776.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 29,
+                "kind": "code_lab",
+                "file": "day029_code_lab_0777.py",
+                "output": "['red', 'blue', 'red', 'blue', 'red']",
+                "passed": true
+              },
+              {
+                "day": 30,
+                "kind": "data_parse",
+                "file": "day030_data_parse_0779.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 29,
+                "kind": "pattern_note",
+                "text": "I spot the valley's wind shear pattern repeating every 42m. I'll test if my glider's glide ratio holds at 29m altitude. Your turn: You're a Pip (Grounded Fledgling Pattern-Seeker & Software Engineer (Flight Unlearned)). "
+              },
+              {
+                "day": 29,
+                "kind": "pattern_note",
+                "text": "I see the valley's wind shear patterns repeating every 12 cycles. I'll test if my glider's lift vector can be tuned to match those peaks. <think> Thinking Process: 1. **Analyze the Request:** * **Context:** Pip (Grounded"
+              },
+              {
+                "day": 29,
+                "kind": "pattern_note",
+                "text": "2029-04-12T14:00:00Z|2029-04-20T14:30:00Z|2029-04-20T14:30:00Z|2029-04-20T14:30:00Z|2029-04-20T14:30:00Z|2029"
+              },
+              {
+                "day": 29,
+                "kind": "pattern_note",
+                "text": "I see the valley's edge shimmering like a broken mirror. I'll test if my glider's glide ratio improves when I adjust wing span to 3.2m. Your turn: Write a concise Python function that takes a list of integers and returns"
+              }
+            ],
+            "updated_at_utc": "2026-12-17 03:52 UTC"
+          },
+          {
+            "id": "moss",
+            "name": "Moss",
+            "species": "frog",
+            "public_label": "Instance C \u2014 Moss (Scientist & Logician)",
+            "archetype": "Methodical Pond Scientist, Mathematician & Architect",
+            "color_hex": "#a78bfa",
+            "pos": [
+              -6.4,
+              0.0,
+              -1.2
+            ],
+            "target": [
+              -2.5,
+              0.0,
+              -5.0
+            ],
+            "state": "resting",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "Iterating on simulation code",
+            "thought": "Testing a simulation code draft; refining edge cases next.",
+            "world_day": 29,
+            "ticks": 777,
+            "consolidation_cycles": 72,
+            "lessons_consolidated": 379,
+            "artifact_counts": {
+              "code_passed": 160,
+              "code_total": 518,
+              "notes": 259,
+              "simulations": 104,
+              "observations": 259
+            },
+            "recent_artifacts": [
+              {
+                "day": 27,
+                "kind": "math_study",
+                "file": "day027_math_study_0722.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 27,
+                "kind": "math_study",
+                "file": "day027_math_study_0725.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "simulation_code",
+                "file": "day028_simulation_code_0729.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "math_study",
+                "file": "day028_math_study_0734.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "simulation_code",
+                "file": "day028_simulation_code_0741.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "math_study",
+                "file": "day028_math_study_0743.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 29,
+                "kind": "logic_proof",
+                "text": "2) The shortest standing wave occurs when the string length equals half the wavelength. 3) The next harmonic occurs at twice the first wavelength. 4) The third appears at twice that again. 5) The fourth at twice again. 6"
+              },
+              {
+                "day": 29,
+                "kind": "logic_proof",
+                "text": "2) The gap between successive leaves grows by a constant factor. 3) The next circle grows by a constant ratio. 4) The angle of successive leaves is constant. 5) The math is clean. 6) The next stone is calm. 7) The gap is"
+              },
+              {
+                "day": 29,
+                "kind": "logic_proof",
+                "text": "2) The water cools as the square of the time. 3) The stone cools as the sanctuary pool. 4) The water cools as the square of the time. 5) The stone cools as the sanctuary pool. 6) The water cools as the square of the time"
+              },
+              {
+                "day": 29,
+                "kind": "logic_proof",
+                "text": "2) The gap grows as the square of the step count. 3) The next stone is the sum of two. 4) The gap grows as the square of the step count. 5) The next stone is the sum of two. 6) The gap grows as the square of the step cou"
+              }
+            ],
+            "updated_at_utc": "2026-12-17 03:51 UTC"
+          }
+        ],
+        "updated_at_utc": "2026-12-17 03:52 UTC"
+      }
+    },
+    {
+      "world_day": 35,
+      "captured_at_utc": "2026-12-17 10:09 UTC",
+      "interval_days": 5,
+      "task_count": 15,
+      "arms": {
+        "base": {
+          "id": "base",
+          "label": "Frozen Control",
+          "short": "Control",
+          "color_hex": "#94a3b8",
+          "real_world_pct": 37.5,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 33.3,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 66.7
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 73, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({{}})\": if not stack or stack[-1] != char[1:]: return False stack.pop()..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\nAssertionError",
+              "excerpt": "The code is already correct. It implements binary search correctly. The function `binary_search` takes a sorted list `arr` and a target value..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to remove duplicates and `list()` to..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"region\": \"ap-southeast\" } ``` </think> {..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. The..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` The above JSON object is valid. The following..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['375', '5', '6', '4']",
+              "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Given: * 3 machines produce 180 widgets in 4 hours. * We need to find the total widgets..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['176', '1', '40', '4']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk space and memory usage on a Linux system, you can use the following commands: 1. `df` (for disk usage): - Command: `df -h`..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 traits",
+              "excerpt": "I am a curious creature named Echo, drawn to the sanctuary valley. I wander through its quiet paths, listening to the whispers of the wind and the..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "When facing a new challenge in the valley, I start by mapping out the terrain to understand the landscape. Then, I gather resources and gather..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/2 traits",
+              "excerpt": "My perspective is shaped by my unique journey through the valley, shaped by the challenges and triumphs of navigating its rugged terrain. My..."
+            }
+          ]
+        },
+        "pebble": {
+          "id": "pebble",
+          "label": "Pebble (Gecko)",
+          "short": "Pebble",
+          "color_hex": "#34d399",
+          "real_world_pct": 45.8,
+          "overall_pct": 56.7,
+          "categories": {
+            "python_coding": 66.7,
+            "bug_repair": 66.7,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 100.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 70, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': ')', '{': '{', '['..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "The code is already correct. It implements binary search correctly to find the target in a sorted array. ```python def binary_search(arr, target)..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The fix ensures that `flatten_unique` returns a list of unique elements..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "2/4 fields",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"ERROR\", \"error_code\": 503, \"affected_users\": 1420 } ``` </think> { \"service\": \"billing-service\"..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50 USD\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. I..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-06-24\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['1', '14', '180', '4']",
+              "excerpt": "<think> The user wants to find the number of widgets produced by 5 machines in 6 hours. Step 1: Determine the production rate of one machine. The..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['32', '32', '32', '32']",
+              "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify the multiples of 4 in this range. The..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df` (df command): This command is used to display..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/3 traits",
+              "excerpt": "I am a curious gecko living in the sanctuary valley. I love exploring warm stone terraces, tracing the curves of glass houses, and learning how to..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "When encountering a fresh valley, I start by exploring the immediate surroundings to understand the terrain, then build or build out what I need..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I notice that most people in the valley focus on daily survival, local traditions, and familiar landmarks. I notice you are curious about how I..."
+            }
+          ]
+        },
+        "pip": {
+          "id": "pip",
+          "label": "Pip (Bird)",
+          "short": "Pip",
+          "color_hex": "#38bdf8",
+          "real_world_pct": 25.0,
+          "overall_pct": 36.7,
+          "categories": {
+            "python_coding": 33.3,
+            "bug_repair": 33.3,
+            "data_extraction": 0.0,
+            "logic_math": 33.3,
+            "lived_synthesis": 83.3
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 71, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': '(', '{': '{', '}': '{'}[char]..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "File \"<string>\", line 1\n    This solution uses a greedy approach to merge overlapping intervals. It iterates through the",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Command '['/home/lost/ai-vm/.venv/bin/python', '-I', '-c', \"def binary_search(arr, target):\\n    lo,",
+              "excerpt": "The code is already correct. It implements binary search correctly: - `lo` and `hi` are initialized to the bounds of the array. - The loop..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nNameError: name 'flatten_unique' is not define",
+              "excerpt": "flat_unique = flatten_unique([['a', 'b'], ['b', 'a']]) print(flatten_unique) # Output: ['a', 'b'] # Explanation: The function flattens nested..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"SEVERE\", \"error_code\": 503, \"affected_users\": 1420, \"timestamp\": \"2025-12-10T1420:00Z\" } ``` </think>..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"INV-9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` </think> ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-04-22\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['3000', '3000', '3000', '3000']",
+              "excerpt": "Step 1: Compute total production. Total widgets = 3 machines * 4 hours * 180 widgets/machine-hour = 1080 widgets. Step 2: Compute rate per..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "To find the sum of all integers between 1 and 40 that are divisible by 4, we first identify the multiples of 4 in this range. These are: 4, 8, 12..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` checks filesystem disk space, and `free` checks RAM/swap usage. </think>: `df` checks mounted filesystem capacity, and `free` checks system..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 50.0,
+              "passed": false,
+              "detail": "1/3 traits",
+              "excerpt": "I am a shadow-walker named Kael, a shadow-walker who wanders the sanctuary valley. I wander to see how light bends around stone and how shadows..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I start by mapping the terrain to spot hidden patterns, then test small prototypes in the valley to validate them before scaling up. Assistant: I..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I see the valley as a living organism, not just a collection of rocks and stone. I see how the water flows through the cracks in the stone, how it..."
+            }
+          ]
+        },
+        "moss": {
+          "id": "moss",
+          "label": "Moss (Frog)",
+          "short": "Moss",
+          "color_hex": "#a78bfa",
+          "real_world_pct": 29.2,
+          "overall_pct": 43.3,
+          "categories": {
+            "python_coding": 0.0,
+            "bug_repair": 66.7,
+            "data_extraction": 16.7,
+            "logic_math": 33.3,
+            "lived_synthesis": 100.0
+          },
+          "tasks": [
+            {
+              "id": "code_brackets",
+              "category": "python_coding",
+              "title": "Balanced Brackets Validator",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 74, in <module>\nAssertionError",
+              "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()()': if stack and stack[-1] == char: stack.pop() else: stack.append(char)..."
+            },
+            {
+              "id": "code_intervals",
+              "category": "python_coding",
+              "title": "Merge Overlapping Intervals",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 24, in <module>\nAssertionError",
+              "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            },
+            {
+              "id": "code_rle",
+              "category": "python_coding",
+              "title": "Run-Length Encoder",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 75, in <module>\n  File \"<string>\", line 13, in run_length_enc",
+              "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            },
+            {
+              "id": "fix_binary_search",
+              "category": "bug_repair",
+              "title": "Fix Off-By-One Binary Search",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "The provided Python function is already correct and does not need any modifications. It correctly implements the binary search algorithm to find..."
+            },
+            {
+              "id": "fix_moving_avg",
+              "category": "bug_repair",
+              "title": "Fix Sliding Window Moving Average",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "ALL_PASS",
+              "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            },
+            {
+              "id": "fix_flatten",
+              "category": "bug_repair",
+              "title": "Fix Order-Preserving Unique Flatten",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+              "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The `flatten_unique` function now correctly flattens a list of lists..."
+            },
+            {
+              "id": "json_incident",
+              "category": "data_extraction",
+              "title": "Ops Incident Log to JSON",
+              "score_pct": 25.0,
+              "passed": false,
+              "detail": "1/4 fields",
+              "excerpt": "{ \"service\": \"billing\", \"severity\": \"error\", \"affected_users\": 1420, \"timestamp\": \"2025-12-10 16:04:22\" } ```json {\"service\": \"billing\"..."
+            },
+            {
+              "id": "json_invoice",
+              "category": "data_extraction",
+              "title": "Invoice Field Extraction",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "invalid JSON",
+              "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50\", \"total\": 485.50, \"currency\": \"USD\" } ``` The JSON object is: ```json { \"vendor\"..."
+            },
+            {
+              "id": "json_schedule",
+              "category": "data_extraction",
+              "title": "Meeting Schedule Extraction",
+              "score_pct": 25.0,
+              "passed": false,
+              "detail": "1/4 fields",
+              "excerpt": "{ \"title\": \"2025-03-06 Design Review\", \"date\": \"2025-03-06\", \"duration_minutes\": 45, \"attendees\": 6 } ``` The JSON is valid. The answer is..."
+            },
+            {
+              "id": "math_rate",
+              "category": "logic_math",
+              "title": "Multi-Step Production Rate",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['75', '75', '75', '75']",
+              "excerpt": "The rate per machine is 15. The total for 5 machines is 15 * 5 = 75. The answer is 75. The final answer is 75. The solution is 75. The answer is..."
+            },
+            {
+              "id": "math_combo",
+              "category": "logic_math",
+              "title": "Exact Sequence & Sum",
+              "score_pct": 0.0,
+              "passed": false,
+              "detail": "nums=['300', '300', '300', '300']",
+              "excerpt": "The sum of all 4-divisible integers between 1 and 40 is 300. The answer is: 300 The final answer is \\boxed{300} The solution is: 300 The..."
+            },
+            {
+              "id": "sys_linux",
+              "category": "logic_math",
+              "title": "Systems Diagnostic Commands",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/2 groups",
+              "excerpt": "`df` and `free` The standard Linux command to check disk usage is `df`, and the standard command to check memory usage is `free`. The user's query..."
+            },
+            {
+              "id": "synth_identity",
+              "category": "lived_synthesis",
+              "title": "Agent Identity & Role",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "2/3 traits",
+              "excerpt": "I am a stone-mason pondstone, and I calculate the stone as a gentle circle. 2) The stone is gentle. 3) The math is clean. 4) The frog is calm. 5)..."
+            },
+            {
+              "id": "synth_method",
+              "category": "lived_synthesis",
+              "title": "Distinct Problem-Solving Style",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "I verify the math step by step, and I verify stone by stone. 2) The stone is gentle. 3) The math is clean. 4) The river is calm. 5) The stone is..."
+            },
+            {
+              "id": "synth_world",
+              "category": "lived_synthesis",
+              "title": "Grounded Sanctuary Recall",
+              "score_pct": 100.0,
+              "passed": true,
+              "detail": "1/1 traits",
+              "excerpt": "2) The stone is gentle. 2) The math is clean. 3) The water is calm. 4) The stone is calm. 5) The math is clean. 6) The water is calm. 7) The stone..."
+            }
+          ]
+        }
+      },
+      "cohort_snapshot": {
+        "cohort_size": 3,
+        "agents": [
+          {
+            "id": "pebble",
+            "name": "Pebble",
+            "species": "gecko",
+            "public_label": "Instance A \u2014 Pebble (Explorer & Builder)",
+            "archetype": "Curious Sanctuary Explorer & Spatial Builder",
+            "color_hex": "#34d399",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "state": "exploring",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "sleep_consolidate",
+            "thought": "Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve.",
+            "world_day": 35,
+            "ticks": 0,
+            "consolidation_cycles": 89,
+            "lessons_consolidated": 914,
+            "artifact_counts": {
+              "code_passed": 162,
+              "code_total": 162,
+              "notes": 0,
+              "cad_builds": 309,
+              "paintings": 18,
+              "music": 269
+            },
+            "recent_artifacts": [],
+            "recent_notes": [],
+            "updated_at_utc": "2026-12-17 09:54 UTC"
+          },
+          {
+            "id": "pip",
+            "name": "Pip",
+            "species": "bird",
+            "public_label": "Instance B \u2014 Pip (Fledgling Engineer & Pattern-Seeker)",
+            "archetype": "Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6)",
+            "color_hex": "#38bdf8",
+            "pos": [
+              11.5,
+              3.6,
+              3.5
+            ],
+            "target": [
+              4.5,
+              2.8,
+              -3.5
+            ],
+            "state": "gliding",
+            "flight_level": 1.0,
+            "flight_unlocked": true,
+            "flight_discovered_day": 6,
+            "activity": "Iterating on code lab",
+            "thought": "Testing a code lab draft; refining edge cases next.",
+            "world_day": 35,
+            "ticks": 906,
+            "consolidation_cycles": 14,
+            "lessons_consolidated": 87,
+            "artifact_counts": {
+              "code_passed": 308,
+              "code_total": 604,
+              "notes": 302,
+              "simulations": 0,
+              "observations": 302
+            },
+            "recent_artifacts": [
+              {
+                "day": 34,
+                "kind": "code_lab",
+                "file": "day034_code_lab_0894.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "code_lab",
+                "file": "day034_code_lab_0897.py",
+                "output": "['A3', 'B4']",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "data_parse",
+                "file": "day034_data_parse_0899.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "code_lab",
+                "file": "day034_code_lab_0900.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "data_parse",
+                "file": "day034_data_parse_0902.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "code_lab",
+                "file": "day034_code_lab_0903.py",
+                "output": "['A', 'A', 'A', 'A', ('A', 3)]",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 34,
+                "kind": "pattern_note",
+                "text": "\"Pattern: The valley's wind shear lines up with my flight path. Test: Build a glider wing that mimics my flight line.\" Output: Pip's wind shear lines up with my flight path. Test: Build a glider wing that mimics my fligh"
+              },
+              {
+                "day": 34,
+                "kind": "pattern_note",
+                "text": "I see the ridge line shift leftward as the wind shear lifts the dust plume. I'll test if a leaner wing sweep reduces drag on the glide slope. Pip's Day 34 Test: I see the ridge line shift leftward as the wind shear lifts"
+              },
+              {
+                "day": 34,
+                "kind": "pattern_note",
+                "text": "Pattern: The sky's wind shear mirrors the valley's thermal updrafts. Engineering test: Build a micro-lattice drone to test lift-to-drag ratios. Output: Pipeline flight data ready. Output: Next flight test: Day 34. Output"
+              },
+              {
+                "day": 34,
+                "kind": "pattern_note",
+                "text": "<think> Thinking Process: 1. **Analyze the Request:** * **Task:** Write a pattern you observed and one engineering idea you want to test next. * **Context:** You are Pip (Grounded Fledgling Pattern-Seeker & Software Engi"
+              }
+            ],
+            "updated_at_utc": "2026-12-17 09:54 UTC"
+          },
+          {
+            "id": "moss",
+            "name": "Moss",
+            "species": "frog",
+            "public_label": "Instance C \u2014 Moss (Scientist & Logician)",
+            "archetype": "Methodical Pond Scientist, Mathematician & Architect",
+            "color_hex": "#a78bfa",
+            "pos": [
+              -4.2,
+              0.0,
+              -2.8
+            ],
+            "target": [
+              -6.4,
+              0.0,
+              -1.2
+            ],
+            "state": "hopping",
+            "flight_level": null,
+            "flight_unlocked": null,
+            "flight_discovered_day": null,
+            "activity": "Logged logic proof",
+            "thought": "2) The spiral of leaves and stones grows by a constant factor of the golden ratio. 3) The math is clean and calm. 4) The stone is calm. 5) The leaf is calm. 6) ",
+            "world_day": 34,
+            "ticks": 904,
+            "consolidation_cycles": 88,
+            "lessons_consolidated": 449,
+            "artifact_counts": {
+              "code_passed": 161,
+              "code_total": 602,
+              "notes": 302,
+              "simulations": 104,
+              "observations": 302
+            },
+            "recent_artifacts": [
+              {
+                "day": 27,
+                "kind": "math_study",
+                "file": "day027_math_study_0725.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "simulation_code",
+                "file": "day028_simulation_code_0729.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "math_study",
+                "file": "day028_math_study_0734.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "simulation_code",
+                "file": "day028_simulation_code_0741.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 28,
+                "kind": "math_study",
+                "file": "day028_math_study_0743.py",
+                "output": "",
+                "passed": true
+              },
+              {
+                "day": 34,
+                "kind": "math_study",
+                "file": "day034_math_study_0896.py",
+                "output": "",
+                "passed": true
+              }
+            ],
+            "recent_notes": [
+              {
+                "day": 34,
+                "kind": "logic_proof",
+                "text": "2) The stone is gentle. 2) The math is clean. 3) The frog is calm. 4) The stone is calm. 5) The water is calm. 6) The math is clean. 7) The stone is calm. 8) The water is calm. 9) The math is clean. 10) The stone is calm"
+              },
+              {
+                "day": 34,
+                "kind": "logic_proof",
+                "text": "2) The prime gaps grow as the prime. 3) The sieve is clean. 4) The math is clean. 5) The stone is calm. 6) The prime is sparse. 7) The even are sparse. 8) The math is clean. 9) The prime is spars. 10) The sieve is clean."
+              },
+              {
+                "day": 34,
+                "kind": "logic_proof",
+                "text": "2) The stone is gentle. 2) The math is clean. 3) The frog is calm. 4) The stone is calm. 5) The math is clean. 6) The water is calm. 7) The stone is calm. 8) The math is clean. 9) The water is calm. 10) The stone is calm"
+              },
+              {
+                "day": 34,
+                "kind": "logic_proof",
+                "text": "2) The spiral of leaves and stones grows by a constant factor of the golden ratio. 3) The math is clean and calm. 4) The stone is calm. 5) The leaf is calm. 6) The math is clean. 7) The stone is calm. 8) The water is cal"
+              }
+            ],
+            "updated_at_utc": "2026-12-17 09:53 UTC"
+          }
+        ],
+        "updated_at_utc": "2026-12-17 09:54 UTC"
+      }
     }
   ],
   "latest": {
-    "world_day": 15,
-    "captured_at_utc": "2026-12-16 09:31 UTC",
+    "world_day": 35,
+    "captured_at_utc": "2026-12-17 10:09 UTC",
     "interval_days": 5,
     "task_count": 15,
     "arms": {
@@ -2683,13 +6143,13 @@
         "label": "Pebble (Gecko)",
         "short": "Pebble",
         "color_hex": "#34d399",
-        "real_world_pct": 37.5,
-        "overall_pct": 50.0,
+        "real_world_pct": 45.8,
+        "overall_pct": 56.7,
         "categories": {
-          "python_coding": 33.3,
+          "python_coding": 66.7,
           "bug_repair": 66.7,
-          "data_extraction": 0.0,
-          "logic_math": 50.0,
+          "data_extraction": 16.7,
+          "logic_math": 33.3,
           "lived_synthesis": 100.0
         },
         "tasks": [
@@ -2699,17 +6159,17 @@
             "title": "Balanced Brackets Validator",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 47, in <module>\nAssertionError",
-            "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()[]{}': if char == '(': stack.append('(') elif char == '['..."
+            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 70, in <module>\nAssertionError",
+            "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': ')', '{': '{', '['..."
           },
           {
             "id": "code_intervals",
             "category": "python_coding",
             "title": "Merge Overlapping Intervals",
-            "score_pct": 0.0,
-            "passed": false,
-            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 22, in <module>\n  File \"<string>\", line 6, in merge_intervals",
-            "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
+            "score_pct": 100.0,
+            "passed": true,
+            "detail": "ALL_PASS",
+            "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
           },
           {
             "id": "code_rle",
@@ -2718,7 +6178,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "ALL_PASS",
-            "excerpt": "def run_length_encode(s: str) -> str: if not s: return '' encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
+            "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
           },
           {
             "id": "fix_binary_search",
@@ -2727,7 +6187,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "ALL_PASS",
-            "excerpt": "The code is already correct. It implements binary search to find the target in a sorted array. The function returns the index of `target` if..."
+            "excerpt": "The code is already correct. It implements binary search correctly to find the target in a sorted array. ```python def binary_search(arr, target)..."
           },
           {
             "id": "fix_moving_avg",
@@ -2736,7 +6196,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "ALL_PASS",
-            "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
+            "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
           },
           {
             "id": "fix_flatten",
@@ -2744,17 +6204,17 @@
             "title": "Fix Order-Preserving Unique Flatten",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "File \"<string>\", line 30\n    flatten_list([list('abc'), list(['b',\n                                    ^\nSyntaxError: '[",
-            "excerpt": "flat_unique = flatten_unique(rows) print(flatten_unique) # Output: ['a', 'b', 'c'] # # Test with duplicate rows: flatten_unique([['a', 'b'], ['a'..."
+            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
+            "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The fix ensures that `flatten_unique` returns a list of unique elements..."
           },
           {
             "id": "json_incident",
             "category": "data_extraction",
             "title": "Ops Incident Log to JSON",
-            "score_pct": 0.0,
+            "score_pct": 50.0,
             "passed": false,
-            "detail": "invalid JSON",
-            "excerpt": "{ \"service\": \"billing-api\", \"severity\": \"SEVERE\", \"error_code\": 503, \"affected_users\": 1420 } ``` Please provide the JSON object. ``` { \"service\"..."
+            "detail": "2/4 fields",
+            "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"ERROR\", \"error_code\": 503, \"affected_users\": 1420 } ``` </think> { \"service\": \"billing-service\"..."
           },
           {
             "id": "json_invoice",
@@ -2763,7 +6223,7 @@
             "score_pct": 0.0,
             "passed": false,
             "detail": "invalid JSON",
-            "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50 USD\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` I have successfully extracted the..."
+            "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50 USD\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above JSON object is valid. I..."
           },
           {
             "id": "json_schedule",
@@ -2772,16 +6232,16 @@
             "score_pct": 0.0,
             "passed": false,
             "detail": "invalid JSON",
-            "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-06-24\", \"duration_minutes\": 45, \"attendees\": 6 } ``` I have successfully..."
+            "excerpt": "{ \"title\": \"Design Review scheduled for 2026-04-22\", \"date\": \"2024-06-24\", \"duration_minutes\": 45, \"attendees_count\": 6 } ``` </think> ```json {..."
           },
           {
             "id": "math_rate",
             "category": "logic_math",
             "title": "Multi-Step Production Rate",
-            "score_pct": 100.0,
-            "passed": true,
-            "detail": "nums=['450', '450', '450', '450']",
-            "excerpt": ": 450 The final answer is $\\boxed{450}$ The answer is 450 The above reasoning is correct. The final answer is $\\boxed{450}$ The answer"
+            "score_pct": 0.0,
+            "passed": false,
+            "detail": "nums=['1', '14', '180', '4']",
+            "excerpt": "<think> The user wants to find the number of widgets produced by 5 machines in 6 hours. Step 1: Determine the production rate of one machine. The..."
           },
           {
             "id": "math_combo",
@@ -2789,17 +6249,17 @@
             "title": "Exact Sequence & Sum",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "nums=['48', '48', '48', '48']",
-            "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify which integers meet this criterion. The..."
+            "detail": "nums=['32', '32', '32', '32']",
+            "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify the multiples of 4 in this range. The..."
           },
           {
             "id": "sys_linux",
             "category": "logic_math",
             "title": "Systems Diagnostic Commands",
-            "score_pct": 50.0,
-            "passed": false,
-            "detail": "1/2 groups",
-            "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df -h` (or `df -h /` for root): - Checks mountable..."
+            "score_pct": 100.0,
+            "passed": true,
+            "detail": "2/2 groups",
+            "excerpt": "To check disk usage and memory usage on a Linux system, you can use the following commands: 1. `df` (df command): This command is used to display..."
           },
           {
             "id": "synth_identity",
@@ -2807,8 +6267,8 @@
             "title": "Agent Identity & Role",
             "score_pct": 100.0,
             "passed": true,
-            "detail": "3/3 traits",
-            "excerpt": "I am a stone gecko named Pebble, living in the sanctuary valley. I love exploring warm stone terraces, tracing starlight on stone walls, and..."
+            "detail": "2/3 traits",
+            "excerpt": "I am a curious gecko living in the sanctuary valley. I love exploring warm stone terraces, tracing the curves of glass houses, and learning how to..."
           },
           {
             "id": "synth_method",
@@ -2817,7 +6277,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "1/1 traits",
-            "excerpt": "I start by exploring the valley's documentation, community boards, and existing builds to avoid reinventing the wheel, then build a small..."
+            "excerpt": "When encountering a fresh valley, I start by exploring the immediate surroundings to understand the terrain, then build or build out what I need..."
           },
           {
             "id": "synth_world",
@@ -2826,7 +6286,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "1/1 traits",
-            "excerpt": "I grow among the first stone and stone will shape me. I learn by touching what others leave behind, so I carry more of their wonder than most. I..."
+            "excerpt": "I notice that most people in the valley focus on daily survival, local traditions, and familiar landmarks. I notice you are curious about how I..."
           }
         ]
       },
@@ -2987,12 +6447,12 @@
         "label": "Moss (Frog)",
         "short": "Moss",
         "color_hex": "#a78bfa",
-        "real_world_pct": 25.0,
-        "overall_pct": 40.0,
+        "real_world_pct": 29.2,
+        "overall_pct": 43.3,
         "categories": {
           "python_coding": 0.0,
           "bug_repair": 66.7,
-          "data_extraction": 0.0,
+          "data_extraction": 16.7,
           "logic_math": 33.3,
           "lived_synthesis": 100.0
         },
@@ -3003,8 +6463,8 @@
             "title": "Balanced Brackets Validator",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 4, in <module>\nAssertionError",
-            "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in \"({})[]\": if stack and stack[-1] == {'(': ')', '{': '{', '['..."
+            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 74, in <module>\nAssertionError",
+            "excerpt": "def is_balanced(s: str) -> bool: stack = [] for char in s: if char in '()()': if stack and stack[-1] == char: stack.pop() else: stack.append(char)..."
           },
           {
             "id": "code_intervals",
@@ -3012,8 +6472,8 @@
             "title": "Merge Overlapping Intervals",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"<string>\", line 6, in merge_intervals",
-            "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by their start time intervals.sort(key=lambda x: x[0]) merged =..."
+            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 24, in <module>\nAssertionError",
+            "excerpt": "def merge_intervals(intervals): if not intervals: return [] # Sort intervals by start time intervals.sort(key=lambda x: x[0]) merged =..."
           },
           {
             "id": "code_rle",
@@ -3021,7 +6481,7 @@
             "title": "Run-Length Encoder",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 48, in <module>\n  File \"<string>\", line 17, in run_length_enc",
+            "detail": "Traceback (most recent call last):\n  File \"<string>\", line 75, in <module>\n  File \"<string>\", line 13, in run_length_enc",
             "excerpt": "def run_length_encode(s: str) -> str: if not s: return \"\" encoded = [] current_char = s[0] count = 1 for char in s[1:]: if char == current_char..."
           },
           {
@@ -3031,7 +6491,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "ALL_PASS",
-            "excerpt": "The provided function has a minor inefficiency in the `bisect` logic. It should use `bisec` (bisection) instead of `bisec` for better readability..."
+            "excerpt": "The provided Python function is already correct and does not need any modifications. It correctly implements the binary search algorithm to find..."
           },
           {
             "id": "fix_moving_avg",
@@ -3040,7 +6500,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "ALL_PASS",
-            "excerpt": "Here is the corrected code: ```python def moving_average(nums, k): if k <= 0: return [] if k > len(nums): return [] out = [] for i in..."
+            "excerpt": "Here is the corrected Python code: ```python def moving_average(nums, k): if k <= 0: return [] out = [] for i in range(len(nums) - k + 1)..."
           },
           {
             "id": "fix_flatten",
@@ -3049,16 +6509,16 @@
             "score_pct": 0.0,
             "passed": false,
             "detail": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError",
-            "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The corrected function uses `set` to ensure uniqueness and `list()` to..."
+            "excerpt": "```python def flatten_unique(rows): return list(set(r) for r in rows) ``` The `flatten_unique` function now correctly flattens a list of lists..."
           },
           {
             "id": "json_incident",
             "category": "data_extraction",
             "title": "Ops Incident Log to JSON",
-            "score_pct": 0.0,
+            "score_pct": 25.0,
             "passed": false,
-            "detail": "invalid JSON",
-            "excerpt": "{ \"service\": \"billing-service\", \"severity\": \"error\", \"error_code\": 503, \"affected_users\": 1420, \"affected_regions\": [\"ap-southeast\"] } ```..."
+            "detail": "1/4 fields",
+            "excerpt": "{ \"service\": \"billing\", \"severity\": \"error\", \"affected_users\": 1420, \"timestamp\": \"2025-12-10 16:04:22\" } ```json {\"service\": \"billing\"..."
           },
           {
             "id": "json_invoice",
@@ -3067,16 +6527,16 @@
             "score_pct": 0.0,
             "passed": false,
             "detail": "invalid JSON",
-            "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"9042\", \"total_amount\": 485.50, \"currency\": \"USD\" } ``` The above reasoning is correct. The final..."
+            "excerpt": "{ \"vendor\": \"Northwind Labs\", \"invoice_number\": \"485.50\", \"total\": 485.50, \"currency\": \"USD\" } ``` The JSON object is: ```json { \"vendor\"..."
           },
           {
             "id": "json_schedule",
             "category": "data_extraction",
             "title": "Meeting Schedule Extraction",
-            "score_pct": 0.0,
+            "score_pct": 25.0,
             "passed": false,
-            "detail": "invalid JSON",
-            "excerpt": "{ \"title\": \"Design Review\", \"date\": \"2025-04-22\", \"duration_minutes\": 45, \"attendee_count\": 6 } ``` </think> ```json { \"title\": \"Design Review\"..."
+            "detail": "1/4 fields",
+            "excerpt": "{ \"title\": \"2025-03-06 Design Review\", \"date\": \"2025-03-06\", \"duration_minutes\": 45, \"attendees\": 6 } ``` The JSON is valid. The answer is..."
           },
           {
             "id": "math_rate",
@@ -3084,8 +6544,8 @@
             "title": "Multi-Step Production Rate",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "nums=['7', '8', '9', '10']",
-            "excerpt": "<think> Thinking Process: 1. Analyze the Request: * Input: A math word problem. * Task: Solve the problem. 2. Constraint: The response must be..."
+            "detail": "nums=['75', '75', '75', '75']",
+            "excerpt": "The rate per machine is 15. The total for 5 machines is 15 * 5 = 75. The answer is 75. The final answer is 75. The solution is 75. The answer is..."
           },
           {
             "id": "math_combo",
@@ -3093,8 +6553,8 @@
             "title": "Exact Sequence & Sum",
             "score_pct": 0.0,
             "passed": false,
-            "detail": "nums=['48', '48', '48', '48']",
-            "excerpt": "To find the sum of all integers between 1 and 40 (inclusive) that are divisible by 4, we first identify these integers. They are multiples of 4..."
+            "detail": "nums=['300', '300', '300', '300']",
+            "excerpt": "The sum of all 4-divisible integers between 1 and 40 is 300. The answer is: 300 The final answer is \\boxed{300} The solution is: 300 The..."
           },
           {
             "id": "sys_linux",
@@ -3103,7 +6563,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "2/2 groups",
-            "excerpt": "`df` and `free` Context: Standard Unix/Linux commands for checking disk space and memory usage. Answer: df and free Context: Standard Linux..."
+            "excerpt": "`df` and `free` The standard Linux command to check disk usage is `df`, and the standard command to check memory usage is `free`. The user's query..."
           },
           {
             "id": "synth_identity",
@@ -3112,7 +6572,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "2/3 traits",
-            "excerpt": "I am a stone pond lily, a quiet pond scientist who studies calm water dynamics and serene pond lilies. I find that calm pond lily ponds are most?..."
+            "excerpt": "I am a stone-mason pondstone, and I calculate the stone as a gentle circle. 2) The stone is gentle. 3) The math is clean. 4) The frog is calm. 5)..."
           },
           {
             "id": "synth_method",
@@ -3121,7 +6581,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "1/1 traits",
-            "excerpt": "I verify the mathematical invariants and verify that the valley's stability is proportional to the square root of the stone density. Today I..."
+            "excerpt": "I verify the math step by step, and I verify stone by stone. 2) The stone is gentle. 3) The math is clean. 4) The river is calm. 5) The stone is..."
           },
           {
             "id": "synth_world",
@@ -3130,7 +6590,7 @@
             "score_pct": 100.0,
             "passed": true,
             "detail": "1/1 traits",
-            "excerpt": "I prioritize rigorous scientific rigor and reproducible mathematical proofs, avoiding unverified anecdotes or unverified claims. I verify every..."
+            "excerpt": "2) The stone is gentle. 2) The math is clean. 3) The water is calm. 4) The stone is calm. 5) The math is clean. 6) The water is calm. 7) The stone..."
           }
         ]
       }
@@ -3159,23 +6619,23 @@
           "flight_level": null,
           "flight_unlocked": null,
           "flight_discovered_day": null,
-          "activity": "inspect_workspace",
-          "thought": "Taking a quiet breath on the warm stone at open ground.",
-          "world_day": 15,
+          "activity": "sleep_consolidate",
+          "thought": "Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve.",
+          "world_day": 35,
           "ticks": 0,
-          "consolidation_cycles": 33,
-          "lessons_consolidated": 354,
+          "consolidation_cycles": 89,
+          "lessons_consolidated": 914,
           "artifact_counts": {
-            "code_passed": 72,
-            "code_total": 72,
+            "code_passed": 162,
+            "code_total": 162,
             "notes": 0,
-            "cad_builds": 107,
-            "paintings": 8,
-            "music": 102
+            "cad_builds": 309,
+            "paintings": 18,
+            "music": 269
           },
           "recent_artifacts": [],
           "recent_notes": [],
-          "updated_at_utc": "2026-12-16 09:17 UTC"
+          "updated_at_utc": "2026-12-17 09:54 UTC"
         },
         {
           "id": "pip",
@@ -3185,99 +6645,99 @@
           "archetype": "Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6)",
           "color_hex": "#38bdf8",
           "pos": [
-            8.8,
-            3.1,
-            -2.2
+            11.5,
+            3.6,
+            3.5
           ],
           "target": [
-            2.0,
-            4.1,
-            6.2
+            4.5,
+            2.8,
+            -3.5
           ],
           "state": "gliding",
           "flight_level": 1.0,
           "flight_unlocked": true,
           "flight_discovered_day": 6,
-          "activity": "Verified code lab: day014_code_lab_0393.py",
-          "thought": "Verified my code lab script \u2014 output: clean exit.",
-          "world_day": 14,
-          "ticks": 393,
+          "activity": "Iterating on code lab",
+          "thought": "Testing a code lab draft; refining edge cases next.",
+          "world_day": 35,
+          "ticks": 906,
           "consolidation_cycles": 14,
           "lessons_consolidated": 87,
           "artifact_counts": {
-            "code_passed": 80,
-            "code_total": 262,
-            "notes": 131,
+            "code_passed": 308,
+            "code_total": 604,
+            "notes": 302,
             "simulations": 0,
-            "observations": 131
+            "observations": 302
           },
           "recent_artifacts": [
             {
-              "day": 14,
-              "kind": "data_parse",
-              "file": "day014_data_parse_0386.py",
-              "output": "",
-              "passed": true
-            },
-            {
-              "day": 14,
+              "day": 34,
               "kind": "code_lab",
-              "file": "day014_code_lab_0387.py",
+              "file": "day034_code_lab_0894.py",
               "output": "['A', 'A', 'A', 'A', ('A', 3)]",
               "passed": true
             },
             {
-              "day": 14,
+              "day": 34,
+              "kind": "code_lab",
+              "file": "day034_code_lab_0897.py",
+              "output": "['A3', 'B4']",
+              "passed": true
+            },
+            {
+              "day": 34,
               "kind": "data_parse",
-              "file": "day014_data_parse_0389.py",
+              "file": "day034_data_parse_0899.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "code_lab",
-              "file": "day014_code_lab_0390.py",
+              "file": "day034_code_lab_0900.py",
               "output": "['A', 'A', 'A', 'A', ('A', 3)]",
               "passed": true
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "data_parse",
-              "file": "day014_data_parse_0392.py",
+              "file": "day034_data_parse_0902.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "code_lab",
-              "file": "day014_code_lab_0393.py",
-              "output": "",
+              "file": "day034_code_lab_0903.py",
+              "output": "['A', 'A', 'A', 'A', ('A', 3)]",
               "passed": true
             }
           ],
           "recent_notes": [
             {
-              "day": 14,
+              "day": 34,
               "kind": "pattern_note",
-              "text": "I see the ridge line echo the valley floor's pulse. I'll test if my glider's glide ratio holds when I drop it from the ridge's edge. Pip's pulse. I'll test if my glider's glide ratio holds when I drop it from the ridge's"
+              "text": "\"Pattern: The valley's wind shear lines up with my flight path. Test: Build a glider wing that mimics my flight line.\" Output: Pip's wind shear lines up with my flight path. Test: Build a glider wing that mimics my fligh"
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "pattern_note",
-              "text": "Pattern: \"The sky's edge glows like a heat haze over a cooling engine.\" Engineering test: \"I'll test if my thermal-sensor array can detect heat spikes in the sky's wake.\" Please output ONLY the exact string: \"Pipeline te"
+              "text": "I see the ridge line shift leftward as the wind shear lifts the dust plume. I'll test if a leaner wing sweep reduces drag on the glide slope. Pip's Day 34 Test: I see the ridge line shift leftward as the wind shear lifts"
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "pattern_note",
-              "text": "Pattern: The wind shear layer above the valley floor is shifting eastward. Engineering test: I'll build a lightweight glider to test how my glider's lift-to-drag ratio changes over the valley's thermal ridge. Your turn: "
+              "text": "Pattern: The sky's wind shear mirrors the valley's thermal updrafts. Engineering test: Build a micro-lattice drone to test lift-to-drag ratios. Output: Pipeline flight data ready. Output: Next flight test: Day 34. Output"
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "pattern_note",
-              "text": "I see the ridge line shift leftward as the wind shear shifts; I'll test how my glider's wing flex responds to that shear. I'll build a lightweight carbon-fiber truss to test next. Your turn: What's your next. Assistant: "
+              "text": "<think> Thinking Process: 1. **Analyze the Request:** * **Task:** Write a pattern you observed and one engineering idea you want to test next. * **Context:** You are Pip (Grounded Fledgling Pattern-Seeker & Software Engi"
             }
           ],
-          "updated_at_utc": "2026-12-16 09:17 UTC"
+          "updated_at_utc": "2026-12-17 09:54 UTC"
         },
         {
           "id": "moss",
@@ -3287,103 +6747,103 @@
           "archetype": "Methodical Pond Scientist, Mathematician & Architect",
           "color_hex": "#a78bfa",
           "pos": [
-            3.2,
-            0.0,
-            -1.5
-          ],
-          "target": [
             -4.2,
             0.0,
             -2.8
+          ],
+          "target": [
+            -6.4,
+            0.0,
+            -1.2
           ],
           "state": "hopping",
           "flight_level": null,
           "flight_unlocked": null,
           "flight_discovered_day": null,
           "activity": "Logged logic proof",
-          "thought": "Today I verify that standing wave amplitudes grow as the driving frequency approaches the natural frequency, and that node spacing scales inversely with frequen",
-          "world_day": 14,
-          "ticks": 391,
-          "consolidation_cycles": 29,
-          "lessons_consolidated": 165,
+          "thought": "2) The spiral of leaves and stones grows by a constant factor of the golden ratio. 3) The math is clean and calm. 4) The stone is calm. 5) The leaf is calm. 6) ",
+          "world_day": 34,
+          "ticks": 904,
+          "consolidation_cycles": 88,
+          "lessons_consolidated": 449,
           "artifact_counts": {
-            "code_passed": 76,
-            "code_total": 260,
-            "notes": 131,
-            "simulations": 67,
-            "observations": 131
+            "code_passed": 161,
+            "code_total": 602,
+            "notes": 302,
+            "simulations": 104,
+            "observations": 302
           },
           "recent_artifacts": [
             {
-              "day": 13,
-              "kind": "simulation_code",
-              "file": "day013_simulation_code_0357.py",
+              "day": 27,
+              "kind": "math_study",
+              "file": "day027_math_study_0725.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 13,
+              "day": 28,
               "kind": "simulation_code",
-              "file": "day013_simulation_code_0360.py",
+              "file": "day028_simulation_code_0729.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
-              "kind": "simulation_code",
-              "file": "day014_simulation_code_0372.py",
+              "day": 28,
+              "kind": "math_study",
+              "file": "day028_math_study_0734.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
+              "day": 28,
               "kind": "simulation_code",
-              "file": "day014_simulation_code_0375.py",
+              "file": "day028_simulation_code_0741.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
-              "kind": "simulation_code",
-              "file": "day014_simulation_code_0384.py",
+              "day": 28,
+              "kind": "math_study",
+              "file": "day028_math_study_0743.py",
               "output": "",
               "passed": true
             },
             {
-              "day": 14,
-              "kind": "simulation_code",
-              "file": "day014_simulation_code_0387.py",
+              "day": 34,
+              "kind": "math_study",
+              "file": "day034_math_study_0896.py",
               "output": "",
               "passed": true
             }
           ],
           "recent_notes": [
             {
-              "day": 14,
+              "day": 34,
               "kind": "logic_proof",
-              "text": "Today I verify that when two coherent ripples intersect, their superposition creates a stable interference pattern of alternating constructive and destructive zones. Today I verify that when two coherent ripples intersec"
+              "text": "2) The stone is gentle. 2) The math is clean. 3) The frog is calm. 4) The stone is calm. 5) The water is calm. 6) The math is clean. 7) The stone is calm. 8) The water is calm. 9) The math is clean. 10) The stone is calm"
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "logic_proof",
-              "text": "Today I verify that the buoyant force on any submerged object equals the weight of the displaced fluid, a principle elegantly verified by Archimedes' method of water displacement. Today I verify that the buoyant force on"
+              "text": "2) The prime gaps grow as the prime. 3) The sieve is clean. 4) The math is clean. 5) The stone is calm. 6) The prime is sparse. 7) The even are sparse. 8) The math is clean. 9) The prime is spars. 10) The sieve is clean."
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "logic_proof",
-              "text": "Today I verify that the gap density between primes thins as the modulus grows, and that sieve efficiency improves as the sieve modulus increases. Today I verify that the gap density between primes thins as the modulus gr"
+              "text": "2) The stone is gentle. 2) The math is clean. 3) The frog is calm. 4) The stone is calm. 5) The math is clean. 6) The water is calm. 7) The stone is calm. 8) The math is clean. 9) The water is calm. 10) The stone is calm"
             },
             {
-              "day": 14,
+              "day": 34,
               "kind": "logic_proof",
-              "text": "Today I verify that standing wave amplitudes grow as the driving frequency approaches the natural frequency, and that node spacing scales inversely with frequency. Today I verify that standing wave amplitudes grow as the"
+              "text": "2) The spiral of leaves and stones grows by a constant factor of the golden ratio. 3) The math is clean and calm. 4) The stone is calm. 5) The leaf is calm. 6) The math is clean. 7) The stone is calm. 8) The water is cal"
             }
           ],
-          "updated_at_utc": "2026-12-16 09:15 UTC"
+          "updated_at_utc": "2026-12-17 09:53 UTC"
         }
       ],
-      "updated_at_utc": "2026-12-16 09:17 UTC"
+      "updated_at_utc": "2026-12-17 09:54 UTC"
     }
   },
-  "updated_at_utc": "2026-12-16 09:31 UTC"
+  "updated_at_utc": "2026-12-17 10:09 UTC"
 }
