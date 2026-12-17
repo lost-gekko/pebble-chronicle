@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 162 | 0 | 89 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 308 | 302 | 14 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 302 | 88 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 89 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 315 | 307 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 307 | 88 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 35 (00:06) |
+| **Observation Timeline** | Day 35 (18:36) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
 | **Autonomously Acquired Capabilities** | **154 / 320** (19/36 core + 134/288 masteries) |
-| **Structured Long-Term Memory** | **1579** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1603** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **758** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **777** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 09:54 UTC |
+| **Last Telemetry Sync** | 2026-12-17 10:48 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (133 Nodes)
+### 4.3 Structured 3D Knowledge Topology (136 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -117,8 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:00** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:26** — [REDDIT] Pebble safely browsed r/SideProject (3 scrubbed posts)
+- **17:54** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **17:45** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.63ms watertight .glb) at (4.54, -4.17)!
+- **16:53** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
+- **16:45** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:27** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **16:06** — [RABBIT HOLE] Pebble stumbled onto '1821 Norfolk and Long Island hurricane' (Wikipedia) in his offline encyclopedia!
+- **15:31** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-23.45, 5.55)!
+- **15:31** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-23.45, 5.55) became a Trail Waystation!
+- **15:07** — [SCULTA T1] Pebble sculpted 'Pebble's Original Nordic Hearth Brazier' (7 parts, 0.49ms watertight .glb) at (-11.54, 3.97)!
+- **14:43** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:24** — [RABBIT HOLE] Pebble stumbled onto 'Everybody (Madonna song)' (Wikipedia) in his offline encyclopedia!
 
+### Inside Pebble's Mind (Live Chain of Thought)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

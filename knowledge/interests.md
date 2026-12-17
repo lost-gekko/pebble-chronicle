@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (20.0) | 37.6% |
-| **Stories, Language & Philosophy** | `███░░░░░░░` (14.5) | 27.2% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (8.0) | 15.0% |
-| **Music & Acoustics** | `█░░░░░░░░░` (5.2) | 9.7% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.6) | 4.8% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.1) | 3.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.9) | 30.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.6) | 22.5% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (9.2) | 16.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (7.7) | 13.8% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.3) | 5.9% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.2) | 5.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (2.0) | 3.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 35 — r/SideProject: Made redundant after five years. Rewrote my CV, practise** *(reddit_curated · Open Exploration)* — Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually worked.
+- **Day 35 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
+- **Day 35 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.8m away) to read
+- **Day 35 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 35 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (5.63ms)
+- **Day 35 — proceduralgeneration** *(web · Mathematics & Puzzles)*
+- **Day 35 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 35 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
+- **Day 35 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
 - **Day 35 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 34 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
-- **Day 34 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 34 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.67ms)
-- **Day 34 — MacPaint** *(offline_wiki · Computing & Artificial Life, Visual Art & Pattern)* — MacPaint is a bitmap-based graphics painting software program developed by Apple Computer and released with the original Macintosh personal…
-- **Day 34 — Pebble's Parametric Truss Footbridge** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Parametric Truss Footbridge (412 tris)
-- **Day 34 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 34 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
-- **Day 34 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.9m away) to read
-- **Day 34 — r/space: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
-- **Day 34 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.6m away) to read
-- **Day 34 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 35 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
+- **Day 35 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)

@@ -12,7 +12,35 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:00** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:26** — [REDDIT] Pebble safely browsed r/SideProject (3 scrubbed posts)
+- **17:54** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **17:45** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 5.63ms watertight .glb) at (4.54, -4.17)!
+- **16:53** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
+- **16:45** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:27** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **16:06** — [RABBIT HOLE] Pebble stumbled onto '1821 Norfolk and Long Island hurricane' (Wikipedia) in his offline encyclopedia!
+- **15:31** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-23.45, 5.55)!
+- **15:31** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-23.45, 5.55) became a Trail Waystation!
+- **15:07** — [SCULTA T1] Pebble sculpted 'Pebble's Original Nordic Hearth Brazier' (7 parts, 0.49ms watertight .glb) at (-11.54, 3.97)!
+- **14:43** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:24** — [RABBIT HOLE] Pebble stumbled onto 'Everybody (Madonna song)' (Wikipedia) in his offline encyclopedia!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **18:15 (`read_book`)** — *At basking rock (clear) · top drive: rest 84%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.85%) - Pushed into the Fog of War toward uncharted…
+  - **Scratchpad:** I have not explored the quiet dark beyond the basking stone. (2 days)
+  - **Neural Weighing:** `browse_reddit` 38%, `inspect_workspace` 14%, `browse_web` 10%
+  - **Thought:** *"SCRATCHPAD:I have not explored the quiet dark beyond the basking stone."*
+- **18:21 (`browse_reddit`)** — *At basking rock (clear) · top drive: rest 85%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Neural Weighing:** `browse_reddit` 41%, `inspect_workspace` 14%, `browse_web` 10%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **18:33 (`sleep_consolidate`)** — *At basking rock (clear) · top drive: rest 86%*
+  - **Recalled:** - Aha! Answered 'I saw 'Made redundant after five years. Rewrote my CV, practised interviews, applied ag' on r/SideProject — can I explore…
+  - **Scratchpad:** I have not tried inspect workspace recently. I have noticed the stone rim.)
+  - **Neural Weighing:** `walk_to` 25%, `write_note` 15%, `tidy_area` 11%
+  - **Thought:** *"Energy is low and the day is full. Time to sleep and consolidate."*
 
 ---
 
@@ -24,34 +52,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:36** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.67ms watertight .glb) at (4.44, -4.72)!
-- **22:11** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-8.46, -2.28)!
-- **21:24** — [REDDIT] Pebble safely browsed r/space (4 scrubbed posts)
-- **20:53** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **18:53** — [RABBIT HOLE] Pebble stumbled onto 'Italian ironclad Affondatore' (Wikipedia) in his offline encyclopedia!
-- **18:21** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
-- **17:28** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **17:13** — Pebble built a Trail Waystation 'Pebble's Calathea' at (-16.43, 8.77) — cleared 64m of fog & extended expedition reach +140m!
-- **16:50** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-6.28, -16.04)!
-- **16:26** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.75ms watertight .glb) at (-14.7, -7.92)!
-- **15:57** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
-- **15:44** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:40 (`read_book`)** — *At starlight observatory (mist) · top drive: rest 28%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurried over to glowing moss tuft in the sanctuary - Exploring the…
-  - **Scratchpad:** I have not explored the dark windward in a while. I should walk_to (break the silence) and discover what lies beyond. — try a fresh skill or world!)
-  - **Neural Weighing:** `read_book` 29%, `browse_web` 21%, `build_structure` 17%
-  - **Thought:** *"Scurrying across the mist stone toward glowing moss tuft."*
-- **23:49 (`venture_fog`)** — *At open ground (mist) · top drive: rest 29%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `venture_fog` 37%, `build_structure` 18%, `browse_web` 18%
-  - **Thought:** *"Stepping past the shadow edge near open ground to map unseen ground."*
-- **23:57 (`sculpt_avatar`)** — *At open ground (mist) · top drive: rest 30%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted north-west wilds (revealed 0 tiles, map 0.62%) - Pushed into the Fog of War toward uncharted…
-  - **Neural Weighing:** `sculpt_avatar` 47%, `write_note` 12%, `build_structure` 11%
-  - **Thought:** *"Opening Blender to sculpt and equip a custom 3D upgrade for my own body."*
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
+- Built 3D calathea 'Pebble's Calathea' at (-16.43, 8.77) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense Fronds (-1 PER))
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Browsed safe subreddit r/space for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
+- Built 3D calathea 'Pebble's Calathea' at (-0.54, 9.91) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense Fronds (-1 PER))
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (-11.57, 3.86)
+- Opening a glowing tome at The Living Library to learn something new.
+- Pushed into the Fog of War toward uncharted north-west wilds (revealed 0 tiles, map 0.88%)
+- Painted Tier 3 digital PNG artwork 'L-System Bioluminescent Tree' (v18) on the Gallery Wall
+- Listening to the clear air settle around gallery wall.
+- Scurried over to drumming raindrop cadence in the sanctuary
 
 ### Sleep Neural Consolidation
 
