@@ -1,6 +1,6 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (353 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (355 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (232 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (21 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (174 passing Python labs)

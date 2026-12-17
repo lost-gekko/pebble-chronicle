@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 99 | browse_web |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 349 | 334 | 14 | Logged pattern note |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 99 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 350 | 334 | 14 | Verified data parse: day045_data_parse_1001.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 171 | 333 | 98 | Verified simulation code: day038_simulation_code_0999.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 45 (09:15) |
+| **Observation Timeline** | Day 45 (17:49) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **159 / 320** (19/36 core + 139/288 masteries) |
-| **Structured Long-Term Memory** | **1720** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1722** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **848** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **850** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 22:33 UTC |
+| **Last Telemetry Sync** | 2026-12-17 22:58 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (141 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -117,8 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **14:59** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 6.51ms watertight .glb) at (-6.25, -10.48)!
+- **10:23** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.73ms watertight .glb) at (10.66, 0.58)!
 - **08:29** — [SKILL MASTERY] Pebble mastered 'Glossaries & Knowledge Graphs' (T7 Literature & Communication)!
 
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **14:20 (`craft_sculta`)** — *At open ground (clear) · top drive: social 88%*
+  - **Recalled:** - Tidied 4 crowded sanctuary builds (Pebble's Calathea (calathea), Pebble's Calathea (calathea), Pebble's Calathea (calathea)) to keep open…
+  - **Scratchpad:** I have not noticed anything new in a while. I want to explore.
+  - **Neural Weighing:** `craft_sculta` 25%, `browse_reddit` 19%, `craft_cad` 18%
+  - **Thought:** *"3D printing feels wide and open."*
+- **15:38 (`walk_to`)** — *At postbox beacon (clear) · top drive: social 92%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (-8.72, 8.54) - Sculpted Sculta Tier 3 3D .glb…
+  - **Neural Weighing:** `browse_reddit` 29%, `sculpt_avatar` 16%, `read_book` 13%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
