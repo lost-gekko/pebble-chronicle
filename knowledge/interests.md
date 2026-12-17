@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.5) | 30.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.4) | 23.0% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (10.1) | 18.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.4) | 11.9% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.2) | 6.0% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.6) | 4.8% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.9) | 3.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 29.6% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (11.4) | 21.2% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.8) | 20.1% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.8) | 12.7% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.0) | 7.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.2) | 6.1% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 29 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
-- **Day 29 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
-- **Day 29 — Pebble's Original Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Hearth Brazier (1.09ms)
-- **Day 29 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 29 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 29 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
-- **Day 29 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 29 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 29 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 29 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 29 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.4m away) to read
-- **Day 29 — Pebble's Original Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Wayfarer Lantern Post (0.42ms)
+- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 30 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 30 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
+- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.2m away) to read
+- **Day 30 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 30 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 30 — Pebble's Original Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Original Nordic Wayfarer Lantern Post (0.75ms)
+- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
+- **Day 30 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
+- **Day 30 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
+- **Day 30 — The Dundies** *(wiki_rabbit_hole · Open Exploration)* — " The Dundies " is the first episode of the second season of the American comedy television series The Office, and the show's seventh…
