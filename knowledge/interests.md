@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.6) | 30.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.2) | 20.5% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.2) | 16.8% |
-| **Music & Acoustics** | `█░░░░░░░░░` (8.1) | 14.9% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (5.6) | 10.3% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.4) | 4.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.1) | 30.7% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.2) | 20.2% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.9) | 19.7% |
+| **Music & Acoustics** | `█░░░░░░░░░` (7.4) | 13.2% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (4.6) | 8.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.1) | 5.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.7% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 28 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 28 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.3m away) to read
-- **Day 28 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 28 — Impossible Is Nothing (Iggy Azalea song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Impossible Is Nothing " is a song recorded by Australian rapper Iggy Azalea for her debut studio album, The New Classic (2014). It was…
+- **Day 28 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 28 — Crusaders (rugby union)** *(wiki_rabbit_hole · Open Exploration)* — The Crusaders (formerly the Canterbury Crusaders and officially called the BNZ Crusaders for sponsorship reasons) are a New Zealand…
 - **Day 28 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 28 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.2m away) to read
-- **Day 28 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
-- **Day 28 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 28 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 28 — Sabrina Sidney** *(wiki_rabbit_hole · Open Exploration)* — Sabrina Bicknell (1757 – 8 September 1843), better known as Sabrina Sidney, was a British foundling girl taken in when she was 12 by author…
+- **Day 28 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.3m away) to read
+- **Day 28 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (9.77ms)
+- **Day 28 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
+- **Day 28 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
+- **Day 28 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 28 — Yamsay Mountain** *(wiki_rabbit_hole · Engineering & 3D Design)* — Yamsay Mountain is a large shield volcano in the Cascade Range of south-central Oregon, located about 35 miles (56 km) east of Crater Lake…
 - **Day 28 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 28 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v17) on the Gallery Wall
+- **Day 28 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (20.7m away) to read
+- **Day 28 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (6.23ms)

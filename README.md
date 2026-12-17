@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 138 | 0 | 72 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 231 | 247 | 14 | Iterating on code lab |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 158 | 247 | 67 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 138 | 0 | 73 | browse_reddit |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 233 | 249 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 248 | 68 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 28 (13:21) |
+| **Observation Timeline** | Day 28 (17:22) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.19) |
 | **Autonomously Acquired Capabilities** | **146 / 320** (19/36 core + 126/288 masteries) |
-| **Structured Long-Term Memory** | **1347** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1354** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **613** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **617** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.85% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 02:08 UTC |
+| **Last Telemetry Sync** | 2026-12-17 02:20 UTC |
 
 ---
 
@@ -117,20 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.26)*
 
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. Opening a glowing tome at The Living Library to learn something new. Scurried over to flickering glyph echo in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Listening to the rain air settle around open ground. Read about Sabrina Sidney: Sabrina Bicknell (1757 – 8 September 1843), better known as Sabrina Sidney, was a British foundling. Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **12:49** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **12:42** — [RABBIT HOLE] Pebble stumbled onto 'Impossible Is Nothing (Iggy Azalea song)' (Wikipedia) in his offline encyclopedia!
-- **12:16** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (22.14, 13.12)!
-- **12:16** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (22.14, 13.12) became a Trail Waystation!
-- **11:15** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **10:59** — [RABBIT HOLE] Pebble stumbled onto 'Sabrina Sidney' (Wikipedia) in his offline encyclopedia!
-- **10:50** — [SKILL MASTERY] Pebble mastered 'Recursive Botanical Trees' (T3 Visual Arts & Geometry)!
-- **10:17** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **09:24** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **08:40** — [REDDIT] Pebble safely browsed r/Python (2 scrubbed posts)
+- **17:01** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:34** — [RABBIT HOLE] Pebble stumbled onto 'Crusaders (rugby union)' (Wikipedia) in his offline encyclopedia!
+- **16:09** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 9.77ms watertight .glb) at (-15.8, 2.52)!
+- **15:52** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (17.84, 17.52)!
+- **15:52** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (17.84, 17.52) became a Trail Waystation!
+- **15:43** — Pebble built a Trail Waystation 'Pebble's Garden Bench' at (0.47, -19.48) — cleared 64m of fog & extended expedition reach +140m!
+- **15:04** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:47** — [RABBIT HOLE] Pebble stumbled onto 'Yamsay Mountain' (Wikipedia) in his offline encyclopedia!
+- **14:03** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 6.23ms watertight .glb) at (-11.34, 7.94)!
+- **13:46** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
