@@ -3,8 +3,8 @@
 - **FreeCAD Engineering:** Tier 3 (290 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (189 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (17 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (156 passing Python labs)
-- **Music Synth Studio:** Tier 3 (251 WAV tracks)
+- **Coding Academy:** Tier 3 (157 passing Python labs)
+- **Music Synth Studio:** Tier 3 (252 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 

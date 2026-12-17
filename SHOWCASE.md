@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 32):** Phase *Master Architect* · **151** acquired capabilities · **1514** structured memories · **714** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 33):** Phase *Master Architect* · **151** acquired capabilities · **1517** structured memories · **716** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -24,13 +24,13 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 ## 2. Baseline vs. Current Longitudinal State
 
-| Capability Dimension | Day 1 Baseline | Day 32 Live |
+| Capability Dimension | Day 1 Baseline | Day 33 Live |
 |---|---|---|
 | **Developmental Phase** | Stage 0 — Hatchling | **Master Architect** (Lv.20) |
 | **Autonomously Acquired Skills** | 5 baseline interactions | **151 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **1514 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **714** (3D geometry, artwork, code, audio & video) |
-| **Verified Consolidation Cycles** | 0 | **26** (avg **+11.3%** lift · **100.0%** retention) |
+| **Structured Long-Term Memory** | Seed baseline | **1517 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **716** (3D geometry, artwork, code, audio & video) |
+| **Verified Consolidation Cycles** | 0 | **26** (avg **+11.0%** lift · **100.0%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **5 active domains · 287 consolidated lessons** |
 
 ## Controlled Learning Benchmark — Day 1 Untrained Baseline vs. Day 1 Live
@@ -64,7 +64,6 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 
 | Day | Stage & Rank | Skills | Memories | Creations | Learning Cycles | Retention | Highlight |
 |---:|---|---:|---:|---:|---:|---:|---|
-| **Day 18** | C-Rank Lv.15 (Master Architect) | 125 | 940 | 379 | 30 | 100.0% | Reached C-Rank Lv.15 (Master Architect) with 125 earned skills and 379 autonomous creation |
 | **Day 19** | C-Rank Lv.16 (Master Architect) | 126 | 983 | 402 | 30 | 100.0% | Reached C-Rank Lv.16 (Master Architect) with 126 earned skills and 402 autonomous creation |
 | **Day 20** | C-Rank Lv.16 (Master Architect) | 130 | 1020 | 424 | 30 | 100.0% | Reached C-Rank Lv.16 (Master Architect) with 130 earned skills and 424 autonomous creation |
 | **Day 21** | C-Rank Lv.17 (Master Architect) | 134 | 1085 | 451 | 30 | 100.0% | Reached C-Rank Lv.17 (Master Architect) with 134 earned skills and 451 autonomous creation |
@@ -79,7 +78,8 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 30** | C-Rank Lv.20 (Master Architect) | 150 | 1426 | 662 | 30 | 100.0% | Reached C-Rank Lv.20 (Master Architect) with 150 earned skills and 662 autonomous creation |
 | **Day 31** | C-Rank Lv.20 (Master Architect) | 150 | 1466 | 683 | 29 | 100.0% | Reached C-Rank Lv.20 (Master Architect) with 150 earned skills and 683 autonomous creation |
 | **Day 32** | C-Rank Lv.20 (Master Architect) | 151 | 1514 | 714 | 26 | 100.0% | Reached C-Rank Lv.20 (Master Architect) with 151 earned skills and 714 autonomous creation |
+| **Day 33** | C-Rank Lv.20 (Master Architect) | 151 | 1517 | 716 | 26 | 100.0% | Reached C-Rank Lv.20 (Master Architect) with 151 earned skills and 716 autonomous creation |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-17 07:22 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-17 07:28 UTC*
