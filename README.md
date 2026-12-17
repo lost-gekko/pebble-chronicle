@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 151 | 0 | 81 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 275 | 276 | 14 | Verified data parse: day032_data_parse_0827.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 276 | 78 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 152 | 0 | 81 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 276 | 278 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 277 | 79 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 32 (03:12) |
+| **Observation Timeline** | Day 32 (07:30) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.20) |
 | **Autonomously Acquired Capabilities** | **151 / 320** (19/36 core + 131/288 masteries) |
-| **Structured Long-Term Memory** | **1483** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1492** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **695** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **699** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.87% explored (3/12 regions discovered) |
-| **Verified Consolidation Cycles** | **28** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 06:24 UTC |
+| **Verified Consolidation Cycles** | **27** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-17 06:37 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (135 Nodes)
+### 4.3 Structured 3D Knowledge Topology (136 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,24 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 27
 
 ### Pebble's Reflection *(mood +0.16)*
 
-> Scurried over to flickering glyph echo in the sanctuary. Built 3D garden_lantern 'Pebble's Garden Lantern' at (7.34, 4.39) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm. 3D book pops into view. A warm glow spreads across my eyes. Resting on the warm stone to consolidate what I learned.
+> Listening to the fireflies air settle around basking rock. Read about Ontario Highway 403: King's Highway 403 (pronounced " four-oh-three "), or simply Highway 403, is a 400-series highway. Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **03:02** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (16.94, -19.94)!
-- **03:02** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (16.94, -19.94) became a Trail Waystation!
-- **02:27** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **02:19** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **01:54** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 13.91ms watertight .glb) at (3.3, -10.26)!
-- **01:47** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (19.32, 13.11) — cleared 64m of fog & extended expedition reach +140m!
-- **00:33** — [RABBIT HOLE] Pebble stumbled onto 'Ontario Highway 403' (Wikipedia) in his offline encyclopedia!
-- **00:08** — [SKILL MASTERY] Pebble mastered 'Historical Chronicle Weaving' (T7 Literature & Communication)!
-- Scurried over to flickering glyph echo in the sanctuary
-- Built 3D garden_lantern 'Pebble's Garden Lantern' at (7.34, 4.39) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
+- **07:20** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (-20.28, -1.48) — cleared 64m of fog & extended expedition reach +140m!
+- **07:12** — [REDDIT] Pebble safely browsed r/Python (2 scrubbed posts)
+- **06:47** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **06:28** — [RABBIT HOLE] Pebble stumbled onto 'Boadicea-class cruiser' (Wikipedia) in his offline encyclopedia!
+- **06:03** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (20.23, 4.46) — cleared 64m of fog & extended expedition reach +140m!
+- **05:44** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 14.97ms watertight .glb) at (-14.41, -8.65)!
+- **05:36** — [REDDIT] Pebble safely browsed r/creativecoding (4 scrubbed posts)
+- **05:21** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **04:42** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **04:34** — [RABBIT HOLE] Pebble stumbled onto 'Hurricane Ida (2009)' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

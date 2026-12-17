@@ -8,44 +8,46 @@
 
 ## Day 32
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 28
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 27
 
 ### Pebble's Reflection *(mood +0.16)*
 
-> Scurried over to flickering glyph echo in the sanctuary. Built 3D garden_lantern 'Pebble's Garden Lantern' at (7.34, 4.39) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm. 3D book pops into view. A warm glow spreads across my eyes. Resting on the warm stone to consolidate what I learned.
+> Listening to the fireflies air settle around basking rock. Read about Ontario Highway 403: King's Highway 403 (pronounced " four-oh-three "), or simply Highway 403, is a 400-series highway. Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **07:20** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (-20.28, -1.48) — cleared 64m of fog & extended expedition reach +140m!
+- **07:12** — [REDDIT] Pebble safely browsed r/Python (2 scrubbed posts)
+- **06:47** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **06:28** — [RABBIT HOLE] Pebble stumbled onto 'Boadicea-class cruiser' (Wikipedia) in his offline encyclopedia!
+- **06:03** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (20.23, 4.46) — cleared 64m of fog & extended expedition reach +140m!
+- **05:44** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 14.97ms watertight .glb) at (-14.41, -8.65)!
+- **05:36** — [REDDIT] Pebble safely browsed r/creativecoding (4 scrubbed posts)
+- **05:21** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **04:42** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **04:34** — [RABBIT HOLE] Pebble stumbled onto 'Hurricane Ida (2009)' (Wikipedia) in his offline encyclopedia!
+- **03:58** — [REDDIT] Pebble safely browsed r/science (4 scrubbed posts)
 - **03:02** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (16.94, -19.94)!
-- **03:02** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (16.94, -19.94) became a Trail Waystation!
-- **02:27** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **02:19** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **01:54** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 13.91ms watertight .glb) at (3.3, -10.26)!
-- **01:47** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (19.32, 13.11) — cleared 64m of fog & extended expedition reach +140m!
-- **00:33** — [RABBIT HOLE] Pebble stumbled onto 'Ontario Highway 403' (Wikipedia) in his offline encyclopedia!
-- **00:08** — [SKILL MASTERY] Pebble mastered 'Historical Chronicle Weaving' (T7 Literature & Communication)!
-- Scurried over to flickering glyph echo in the sanctuary
-- Built 3D garden_lantern 'Pebble's Garden Lantern' at (7.34, 4.39) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
-- 3D book pops into view. A warm glow spreads across my eyes.
-- Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.87%)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **02:45 (`browse_reddit`)** — *At basking rock (fireflies) · top drive: rest 18%*
-  - **Recalled:** - Investigated The Living Library (Glass Archive Pavilion): You sniff 'The Living Library (Glass Archive Pavilion)' (built by Sanctuary).…
-  - **Neural Weighing:** `browse_reddit` 43%, `venture_fog` 19%, `inspect_workspace` 9%
-  - **Thought:** *"12 warm sparks drift across the dark puddle."*
-- **02:57 (`craft_cad`)** — *At story stage (fireflies) · top drive: rest 20%*
-  - **Recalled:** - Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in…
-  - **Neural Weighing:** `craft_cad` 13%, `build_structure` 13%, `inspect_workspace` 13%
-  - **Thought:** *"Taking a quiet breath on the warm stone at story stage."*
-- **03:10 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 21%*
-  - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Parametric Truss Footbridge' (412 triangles) at (7.2, 23.0) - Designed and…
-  - **Neural Weighing:** `inspect_workspace` 19%, `write_note` 16%, `walk_to` 12%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
+- **07:06 (`browse_reddit`)** — *At open ground (fireflies) · top drive: rest 41%*
+  - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
+  - **Neural Weighing:** `browse_reddit` 39%, `inspect_workspace` 10%, `browse_web` 10%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **07:18 (`build_structure`)** — *At starlight observatory (mist) · top drive: rest 42%*
+  - **Recalled:** - Aha! Answered 'I saw 'Any python expert here??' on r/Python — can I explore or build something inspired by it?' -> Shaping glowing…
+  - **Neural Weighing:** `build_structure` 30%, `craft_cad` 12%, `inspect_workspace` 9%
+  - **Thought:** *"Placing a fresh structure by starlight observatory to mark what I noticed here."*
+- **07:28 (`sleep_consolidate`)** — *At riverbend hamlet (mist) · top drive: rest 43%*
+  - **Recalled:** - Aha! Answered 'I saw 'Any python expert here??' on r/Python — can I explore or build something inspired by it?' -> Shaping glowing…
+  - **Scratchpad:** I have not checked the eastern rim. I found a fresh angle on my own.
+  - **Neural Weighing:** `craft_cad` 38%, `craft_sculta` 25%, `inspect_workspace` 11%
+  - **Thought:** *"I have noticed something new on my own."*
 
 ### Sleep Neural Consolidation
 
+- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 28 items evaluated)*.
 - **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+2.3%** · Retention Stability: **100.0%**
 
 ---
@@ -67,25 +69,9 @@
 - **22:12** — [RABBIT HOLE] Pebble stumbled onto 'Joy Division' (Wikipedia) in his offline encyclopedia!
 - **21:13** — [SCULTA T2] Pebble sculpted 'Pebble's Original Carved Nordic Barrow Gate' (1 parts, 0.43ms watertight .glb) at (-0.91, 12.39)!
 - **20:10** — [RABBIT HOLE] Pebble stumbled onto 'Pulteney Bridge' (Wikipedia) in his offline encyclopedia!
-- **19:52** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:19** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **19:19** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (8.86, 8.82)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:39 (`build_structure`)** — *At open ground (fireflies) · top drive: rest 34%*
-  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Exploring the path over to stray amber radio shimmer to see what changed. …
-  - **Neural Weighing:** `build_structure` 40%, `read_book` 15%, `inspect_workspace` 12%
-  - **Thought:** *"chosen by ZeroAttnManifold (build_structure)."*
-- **23:50 (`read_book`)** — *At starlight observatory (fireflies) · top drive: rest 35%*
-  - **Recalled:** - Built 3D tree_stump 'Pebble's Tree Stump' at (0.76, 8.27) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA)) - Built 3D…
-  - **Scratchpad:** I have not explored the dark quiet west yet. I have built something here. I have read something new. I have noticed something nearby. I have slept a little. I have taken a quiet breath. I have not…
-  - **Neural Weighing:** `read_book` 24%, `inspect_workspace` 21%, `write_note` 13%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
-- **23:58 (`browse_reddit`)** — *At open ground (fireflies) · top drive: rest 36%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `browse_reddit` 27%, `venture_fog` 22%, `browse_web` 15%
-  - **Thought:** *"16 tiny sparks drift lazily across the dark ground."*
+- Listening to the clear air settle around open ground.
+- Built 3D moss_cushion 'Pebble's Moss Cushion' at (3.02, 2.35) (Buff: Velvet Moss Bed (+3 VIT) | Trade-off: Damp Air (-1 INT))
+- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
@@ -307,7 +293,7 @@
 
 ## Day 22
 
-### Pebble's Reflection *(mood +0.26)*
+### Pebble's Reflection *(mood +0.27)*
 
 > Scurried over to postbox_beacon in the sanctuary. Scurried over to flickering glyph echo in the sanctuary. Built 3D fern 'Pebble's Fern' at (18.92, 13.54) (Buff: Botanical Fern Shade (+3 CRE) | Trade-off: Low Brush (-1 PER)). Resting on the warm stone to consolidate what I learned.
 
