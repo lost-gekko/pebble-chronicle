@@ -10,13 +10,45 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.24)*
+
+> Taking a quiet breath on the warm stone at postbox beacon. Tracing the pages at The Living Library to absorb the next chapter. Read about Battle of Salamis (306 BC): The naval Battle of Salamis in 306 BC took place near Salamis, Cyprus between the fleets. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **06:06** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
+- **05:50** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (12.74, 18.25) — cleared 64m of fog & extended expedition reach +140m!
+- **05:14** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (0.7, 26.21)!
+- **05:14** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (0.7, 26.21) became a Trail Waystation!
+- **03:47** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **03:39** — Pebble built a Trail Waystation 'Pebble's Fern' at (1.66, 19.25) — cleared 64m of fog & extended expedition reach +140m!
+- **03:09** — [REDDIT] Pebble safely browsed r/creativecoding (4 scrubbed posts)
+- **02:54** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **02:22** — [RABBIT HOLE] Pebble stumbled onto 'The Girls of the Ghetto' (Wikipedia) in his offline encyclopedia!
+- **01:38** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (25.52, 0.89)!
+- **01:38** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (25.52, 0.89) became a Trail Waystation!
+- **01:30** — Pebble built a Trail Waystation 'Pebble's Moss Cushion' at (-20.16, 1.53) — cleared 64m of fog & extended expedition reach +140m!
+
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:02 (`sleep_consolidate`)** — *At waygate plaza (clear) · top drive: rest 14%*
-  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
-  - **Scratchpad:** I have 3D Design
-  - **Neural Weighing:** `inspect_workspace` 33%, `craft_sculta` 26%, `walk_to` 12%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:23 (`read_book`)** — *At studio hut (mist) · top drive: rest 29%*
+  - **Recalled:** - Scurrying across the clear stone toward drifting firefly cluster. - Learned new skill during sleep: Mark the Wall (paint_wall) at Stage…
+  - **Scratchpad:** I have not explored the dark stone (Fine mist condensed into a delica
+  - **Neural Weighing:** `read_book` 26%, `browse_web` 24%, `tidy_area` 12%
+  - **Thought:** *"3D book pops into view. It opens. A warm glow spreads across my fur."*
+- **06:29 (`venture_fog`)** — *At studio hut (mist) · top drive: rest 30%*
+  - **Recalled:** - Investigated The Living Library (Glass Archive Pavilion): You sniff 'The Living Library (Glass Archive Pavilion)' (built by Sanctuary).…
+  - **Neural Weighing:** `venture_fog` 32%, `browse_web` 16%, `tidy_area` 13%
+  - **Thought:** *"Pushing outward into the dark fog to uncover what lies beyond studio hut."*
+- **06:39 (`sleep_consolidate`)** — *At studio hut (mist) · top drive: rest 31%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.85%) - Pushed into the Fog of War toward uncharted…
+  - **Scratchpad:** I have not explored the dark stone (2.77m: Fine mist condensed into a delicate spiral line across the basalt.)
+  - **Neural Weighing:** `craft_sculta` 22%, `inspect_workspace` 17%, `build_structure` 11%
+  - **Thought:** *"SCRATCHPAD:I have not explored the dark stone (2.77m: Fine mist condensed into a delicate spiral line across the basalt."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Studied **21** verified memories · Daily Learning Gain: **+5.0%** · Retention Stability: **100.0%**
 
 ---
 
@@ -36,27 +68,10 @@
 - **21:38** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-23.57, -11.8) became a Trail Waystation!
 - **21:29** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **21:15** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 10.42ms watertight .glb) at (-12.39, -3.39)!
-- **18:53** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **18:08** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **17:47** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-8.89, 1.42)!
-- **16:37** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:42 (`check_email`)** — *At open ground (clear) · top drive: rest 12%*
-  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
-  - **Neural Weighing:** `inspect_workspace` 26%, `read_book` 14%, `craft_sculta` 12%
-  - **Thought:** *"Taking a quiet breath on the warm stone at open ground."*
-- **23:48 (`read_book`)** — *At open ground (clear) · top drive: rest 13%*
-  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
-  - **Scratchpad:** I have not explored the eastern edge.)
-  - **Neural Weighing:** `read_book` 22%, `inspect_workspace` 20%, `craft_sculta` 20%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
-- **23:57 (`venture_fog`)** — *At living library (clear) · top drive: rest 14%*
-  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
-  - **Scratchpad:** I have 3D Design
-  - **Neural Weighing:** `venture_fog` 52%, `inspect_workspace` 11%, `walk_to` 9%
-  - **Thought:** *"Pushing outward into the dark fog to uncover what lies beyond living library."*
+- Scurried over to redrock_sun_arch in the sanctuary
+- Scurried over to naturally balanced pebbles in the sanctuary
+- 3D book opens on warm stone. — 3D book): 3D book): 3D book.
+- Scurried over to flickering glyph echo in the sanctuary
 
 ### Sleep Neural Consolidation
 
@@ -278,7 +293,7 @@
 
 ## Day 23
 
-### Pebble's Reflection *(mood +0.20)*
+### Pebble's Reflection *(mood +0.18)*
 
 > Read about Master Juba: Master Juba (ca. 1825 – ca. 1852 or 1853) was an African-American dancer active in the 1840s. He was one. Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal). Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Stepped Stone Pedestal' (188 triangles) at (11.19, 1.6). Resting on the warm stone to consolidate what I learned.
 
@@ -295,7 +310,6 @@
 - Scurried over to stray amber radio shimmer in the sanctuary
 - chosen by ZeroAttnManifold (read_book).
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
