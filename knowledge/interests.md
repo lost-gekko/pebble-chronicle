@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (18.4) | 33.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.8) | 21.4% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (11.0) | 19.8% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.2) | 11.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.7) | 5.0% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.2) | 4.0% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.9) | 3.5% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (18.4) | 33.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.1) | 22.0% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.6) | 19.2% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.3) | 11.5% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.5) | 4.5% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.1) | 3.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.0) | 3.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.7% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 27 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.5m away) to read
+- **Day 27 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 27 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 27 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 27 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
+- **Day 27 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (10.27ms)
+- **Day 27 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 27 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 27 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 27 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 27 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
 - **Day 27 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.46ms)
-- **Day 27 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
-- **Day 27 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
-- **Day 27 — Megami Tensei Gaiden: Last Bible** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — Megami Tensei Gaiden: Last Bible (女神転生外伝 Last Bible, lit. " Goddess Reincarnation Side Story: Last Bible ") is a role-playing video game…
-- **Day 27 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 27 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 27 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.8m away) to read
-- **Day 27 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
