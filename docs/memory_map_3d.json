@@ -4637,7 +4637,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 699,
+        "activations": 706,
         "active": false
       },
       {
@@ -4659,7 +4659,7 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 1549,
+        "activations": 1550,
         "active": false
       },
       {
@@ -4681,15 +4681,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 2005,
+        "activations": 2016,
         "active": true
       }
     ],
     "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 6393,
-    "engaged_routes": 4644,
-    "base_mind_routes": 1749,
+    "total_routes": 6417,
+    "engaged_routes": 4663,
+    "base_mind_routes": 1754,
     "committed_sleeps": 26
   }
 }
