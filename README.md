@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 168 | 0 | 95 | tidy_area |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 332 | 318 | 14 | Verified data parse: day036_data_parse_0953.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 317 | 94 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 169 | 0 | 96 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 335 | 323 | 14 | Verified code lab: day037_code_lab_0969.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 163 | 323 | 95 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 37 (00:06) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
+| **Observation Timeline** | Day 37 (13:29) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **154 / 320** (19/36 core + 134/288 masteries) |
-| **Structured Long-Term Memory** | **1656** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1680** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **802** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **816** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 12:19 UTC |
+| **Last Telemetry Sync** | 2026-12-17 13:00 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (138 Nodes)
+### 4.3 Structured 3D Knowledge Topology (141 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,10 +112,25 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.21 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.31)*
+
+> Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-4.61, 9.66). 2D glowing pond pops into view. Scurried over to naturally balanced pebbles in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **12:54** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **12:18** — Pebble built a Trail Waystation 'Pebble's Fern' at (-25.46, -44.67) — cleared 64m of fog & extended expedition reach +140m!
+- **11:32** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.47ms watertight .glb) at (17.16, -9.56)!
+- **11:32** — Pebble's Sculta monument 'Pebble's Nordic Hearth Brazier' became a Trail Waystation!
+- **11:13** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **11:07** — [RABBIT HOLE] Pebble stumbled onto '2012 Chevrolet Detroit Belle Isle Grand Prix' (Wikipedia) in his offline encyclopedia!
+- **10:14** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **10:14** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (10.62, 6.74)!
+- **09:46** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **09:39** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 13.67ms watertight .glb) at (-0.8, -16.32)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
