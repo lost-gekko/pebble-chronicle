@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `████░░░░░░` (19.1) | 35.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 22.7% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.0) | 16.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.3) | 11.7% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.5) | 4.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.6) | 2.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Astronomy & Cosmos** | `████░░░░░░` (18.9) | 36.2% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.6) | 22.3% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (8.0) | 15.3% |
+| **Music & Acoustics** | `█░░░░░░░░░` (5.5) | 10.6% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.8) | 7.2% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.3) | 4.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.2m away) to read
-- **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 33 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
 - **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
-- **Day 33 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 33 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 33 — creativecod** *(web · Open Exploration)*
+- **Day 33 — r/LocalLLaMA: Tencent open-sourced Agent Memory and it runs 100% local** *(reddit_curated · Open Exploration)* — Tencent open-sourced Agent Memory and it runs 100% locally on SQLite
 - **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.3m away) to read
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.4m away) to read
-- **Day 33 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
-- **Day 33 — Ælfheah of Canterbury** *(wiki_rabbit_hole · Open Exploration)* — Ælfheah (Old English: Ælfhēah, " elf-high "; c. 953 – 19 April 1012), officially remembered as Saint Alphege within some churches, and also…
+- **Day 33 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
+- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 33 — r/astronomy: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
+- **Day 33 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 33 — Future Science Fiction and Science Fiction Stories** *(offline_wiki · Open Exploration)* — Future Science Fiction and Science Fiction Stories were two American science fiction magazines that were published under various names…
+- **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 33 — r/science: Scientists have discovered a tiny marine microbe with on** *(reddit_curated · Open Exploration)* — Scientists have discovered a tiny marine microbe with one of the smallest genomes on record, which lacks almost all metabolic pathways and f
+- **Day 33 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
+- **Day 33 — Marge Simpson in: " Screaming Yellow Honkers "** *(wiki_rabbit_hole · Computing & Artificial Life)* — " Marge Simpson in: " Screaming Yellow Honkers " " is the fifteenth episode of The Simpsons ' tenth season. It originally aired on the Fox…
