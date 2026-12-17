@@ -7,7 +7,7 @@
 | **Scribble Notes** (`write_note`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 5/4 sparks from: poke nearby at crystal shrine; investigated crystal shrine; poke nearby mentioned 'word'; walk… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Grandmaster | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: investigated open ground; poke nearby mentioned 'stone'; walk to mentioned 'stone'; poke nearby… |
-| **Find Your Voice** (`ask_for_help`) | Master | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
+| **Find Your Voice** (`ask_for_help`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 6/5 sparks from: poke nearby at crystal shrine; walk to at crystal shrine; poke nearby at basking rock; poke… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 6/4 sparks from: walk to at studio hut; poke nearby at living library; practiced writing… |
 | **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #3 (Day 2) after earning 5/3 sparks from: curiosity discovery mentioned 'clear'; walk to mentioned 'clear'; poke nearby at living library |
 | **Challenge Shadow Gates** (`enter_gate`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted south-west wilds; walk to… |
@@ -24,23 +24,24 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (153 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (154 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 299/305) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 306/350) |
 | **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 162/170) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 630/720) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 643/720) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
-| **Sound & Acoustics** | 23 / 30 | Microtonal Tuning Studies (Tier 8 · 262/295) |
+| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 18/22) |
+| **Sound & Acoustics** | 23 / 30 | Microtonal Tuning Studies (Tier 8 · 269/295) |
 | **Literature & Communication** | 6 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Acoustic Shell Paraboloids** — Tier 8 *Engineering & FreeCAD* (Day 34)
 - **Multi-Synergy Sanctuary Masterplan** — Tier 8 *Architecture & Worldcraft* (Day 33)
 - **Cinematic Gate Fanfare** — Tier 8 *Sound & Acoustics* (Day 33)
 - **Historical Chronicle Weaving** — Tier 7 *Literature & Communication* (Day 32)
@@ -50,7 +51,6 @@
 - **Biome Ambient Soundscapes** — Tier 8 *Sound & Acoustics* (Day 29)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 28)
 - **Clockwork Escapement Craft** — Tier 8 *Engineering & FreeCAD* (Day 27)
-- **Observatory Hilltop Siting** — Tier 8 *Architecture & Worldcraft* (Day 26)
 
 ## World Buildings Materialized
 
