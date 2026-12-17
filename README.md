@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 35) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 36) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 90 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 318 | 309 | 14 | Verified data parse: day035_data_parse_0926.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 308 | 89 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 91 | browse_web |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 319 | 310 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 309 | 90 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 35)
+## 3. Live Longitudinal Telemetry (Observation Day 36)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 35 (23:01) |
+| **Observation Timeline** | Day 36 (00:42) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
 | **Autonomously Acquired Capabilities** | **154 / 320** (19/36 core + 134/288 masteries) |
-| **Structured Long-Term Memory** | **1608** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1613** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **780** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **782** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 11:02 UTC |
+| **Last Telemetry Sync** | 2026-12-17 11:07 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (136 Nodes)
+### 4.3 Structured 3D Knowledge Topology (138 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.21 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.42)*
-
-> Today I 3D printed my new lab gear: WIP: mechanical scarab I’m preparing for resin printing) Scurrying across open ground to notice what caught my curiosity earlier. Scurried over to glowing moss to notice how it settled around open ground.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:53** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:33** — Pebble built a Trail Waystation 'Pebble's Moss Boulders' at (20.23, 4.46) — cleared 64m of fog & extended expedition reach +140m!
-- **21:42** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
-- **20:47** — Pebble built a Trail Waystation 'Pebble's Bookshelf' at (-11.64, -17.16) — cleared 64m of fog & extended expedition reach +140m!
-- **20:16** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **19:52** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **19:21** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-11.54, 20.55)!
-- **19:21** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-11.54, 20.55) became a Trail Waystation!
-- **19:11** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (-20.71, 6.93) — cleared 64m of fog & extended expedition reach +140m!
-- **19:04** — [RABBIT HOLE] Pebble stumbled onto 'Lexington-class aircraft carrier' (Wikipedia) in his offline encyclopedia!
+- **00:25** — Pebble built a Trail Waystation 'Pebble's Fern' at (-18.6, 10.17) — cleared 64m of fog & extended expedition reach +140m!
+- **00:00** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 20.2ms watertight .glb) at (7.94, 9.26)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:23 (`build_structure`)** — *At postbox beacon (fireflies) · top drive: rest 12%*
+  - **Recalled:** - Scurried over to naturally balanced pebbles in the sanctuary - Wandering toward naturally balanced pebbles to look around more closely. …
+  - **Scratchpad:** Wandering toward uncharted south-east wilds. — Wandering outward to explore what lies beyond. — Wandering across open ground to notice what else is nearby. — Wandering toward uncharted south-east…
+  - **Neural Weighing:** `build_structure` 24%, `browse_web` 21%, `venture_fog` 20%
+  - **Thought:** *"5 new notes sit open on the dark stone at open ground."*
+- **00:29 (`check_email`)** — *At open ground (fireflies) · top drive: rest 13%*
+  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (6.32, -3.97) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
+  - **Scratchpad:** Wandering toward uncharted south-west wilds to see what else changed.
+  - **Neural Weighing:** `check_email` 38%, `browse_web` 21%, `write_note` 11%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
