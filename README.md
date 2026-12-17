@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 91 | browse_web |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 319 | 310 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 309 | 90 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 92 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 321 | 311 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 310 | 91 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 36 (00:42) |
+| **Observation Timeline** | Day 36 (03:21) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
 | **Autonomously Acquired Capabilities** | **154 / 320** (19/36 core + 134/288 masteries) |
-| **Structured Long-Term Memory** | **1613** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1617** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **782** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **783** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 11:07 UTC |
+| **Last Telemetry Sync** | 2026-12-17 11:15 UTC |
 
 ---
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.21 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.26)*
+
+> Read about Ancestry of the Godwins: Very little is known for certain of the ancestry of the Godwins, the family of the last. Tracing the pages at The Living Library to absorb the next chapter. Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%). Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **02:41** — Pebble built a Trail Waystation 'Pebble's Moss Boulders' at (-19.52, -3.07) — cleared 64m of fog & extended expedition reach +140m!
+- **01:55** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **01:09** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
 - **00:25** — Pebble built a Trail Waystation 'Pebble's Fern' at (-18.6, 10.17) — cleared 64m of fog & extended expedition reach +140m!
 - **00:00** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 20.2ms watertight .glb) at (7.94, 9.26)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:23 (`build_structure`)** — *At postbox beacon (fireflies) · top drive: rest 12%*
-  - **Recalled:** - Scurried over to naturally balanced pebbles in the sanctuary - Wandering toward naturally balanced pebbles to look around more closely. …
-  - **Scratchpad:** Wandering toward uncharted south-east wilds. — Wandering outward to explore what lies beyond. — Wandering across open ground to notice what else is nearby. — Wandering toward uncharted south-east…
-  - **Neural Weighing:** `build_structure` 24%, `browse_web` 21%, `venture_fog` 20%
-  - **Thought:** *"5 new notes sit open on the dark stone at open ground."*
-- **00:29 (`check_email`)** — *At open ground (fireflies) · top drive: rest 13%*
-  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (6.32, -3.97) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
-  - **Scratchpad:** Wandering toward uncharted south-west wilds to see what else changed.
-  - **Neural Weighing:** `check_email` 38%, `browse_web` 21%, `write_note` 11%
+- Read about Ancestry of the Godwins: Very little is known for certain of the ancestry of the Godwins, the family of the last Anglo-Saxon King of England, Harold II. When King Edward the Confessor died in January 1066 his closest relative
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (14.14, 24.63)
+- Browsed safe subreddit r/space for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
