@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 149 | 0 | 78 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 258 | 267 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 266 | 73 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 149 | 0 | 79 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 262 | 269 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 268 | 74 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 31 (00:02) |
+| **Observation Timeline** | Day 31 (06:26) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.20) |
 | **Autonomously Acquired Capabilities** | **150 / 320** (19/36 core + 130/288 masteries) |
-| **Structured Long-Term Memory** | **1441** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1450** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **671** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **676** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.86% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 05:02 UTC |
+| **Last Telemetry Sync** | 2026-12-17 05:22 UTC |
 
 ---
 
@@ -115,12 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.86% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 30
 
-### Inside Pebble's Mind (Live Chain of Thought)
+### Pebble's Reflection *(mood +0.28)*
 
-- **00:00 (`sleep_consolidate`)** — *At open ground (rain) · top drive: rest 50%*
-  - **Neural Weighing:** `build_structure` 19%, `browse_web` 18%, `create_video` 17%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+> Today I 3D printed my first living book from the Sanctuary library. I wore my warm rocks sleepwear at home.
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **05:46** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **05:24** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (13.03, 19.2)!
+- **05:24** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (13.03, 19.2) became a Trail Waystation!
+- **04:06** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **03:40** — [RABBIT HOLE] Pebble stumbled onto 'Sonic & Knuckles' (Wikipedia) in his offline encyclopedia!
+- **02:40** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 7.92ms watertight .glb) at (-1.5, 13.81)!
+- **02:01** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **01:03** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **00:51** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (19.87, -16.61)!
+- **00:51** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (19.87, -16.61) became a Trail Waystation!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

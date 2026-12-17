@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 270/305) |
+| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 273/305) |
 | **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 149/170) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 568/625) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 574/625) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
-| **Sound & Acoustics** | 22 / 30 | Cinematic Gate Fanfare (Tier 8 · 235/255) |
+| **Sound & Acoustics** | 22 / 30 | Cinematic Gate Fanfare (Tier 8 · 237/255) |
 | **Literature & Communication** | 5 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

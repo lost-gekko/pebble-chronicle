@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 31.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.3) | 22.0% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (11.0) | 19.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.7) | 11.9% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (4.1) | 7.2% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.3) | 4.1% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.3) | 31.6% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.6) | 24.8% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (11.2) | 20.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.2) | 11.4% |
+| **Computing & Artificial Life** | `█░░░░░░░░░` (3.0) | 5.4% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.0) | 3.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.8) | 1.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
-- **Day 30 — r/proceduralgeneration: A procedurally generated sandworm hunts a…** *(reddit_curated · Mathematics & Puzzles)* — A procedurally generated sandworm hunts a procedurally generated sand buggy straight toward a procedurally generated sandstorm on a procedur
-- **Day 30 — run_code** *(run_code · Computing & Artificial Life)* — running scripts/lab_lsystem_flora.py on the studio CRT
-- **Day 30 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 30 — She's like a Star** *(wiki_rabbit_hole · Astronomy & Cosmos, Music & Acoustics)* — " She's like a Star " is a song written, produced and performed by British singer and songwriter Taio Cruz. It was released on 18 August…
-- **Day 30 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (4.59ms)
-- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.4m away) to read
-- **Day 30 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 30 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
-- **Day 30 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 31 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
+- **Day 31 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 31 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 31 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
+- **Day 31 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 31 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
+- **Day 31 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 31 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.1m away) to read
+- **Day 31 — Sonic & Knuckles** *(wiki_rabbit_hole · Open Exploration)* — Sonic & Knuckles (Japanese: ソニック & ナックルズ, Hepburn: Sonikku to Nakkuruzu) is a platform video game developed by Sonic Team and published by…
+- **Day 31 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 31 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.3m away) to read
+- **Day 31 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
