@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.6) | 30.7% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.0) | 24.0% |
+| **Astronomy & Cosmos** | `████░░░░░░` (19.1) | 35.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 22.7% |
 | **Engineering & 3D Design** | `██░░░░░░░░` (9.0) | 16.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.1) | 11.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (3.0) | 5.5% |
-| **Biology & Living Worlds** | `█░░░░░░░░░` (2.8) | 5.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.6) | 4.8% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.3) | 11.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (2.8) | 5.2% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.5) | 4.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 1.0% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.7m away) to read
-- **Day 33 — r/leopardgeckos: One of my all time favorite babies i produced** *(reddit_curated · Biology & Living Worlds)* — One of my all time favorite babies i produced
+- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.2m away) to read
 - **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.8m away) to read
-- **Day 33 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 33 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
-- **Day 33 — r/leopardgeckos: One of my all time favorite babies i produced** *(reddit_curated · Biology & Living Worlds)* — One of my all time favorite babies i produced
-- **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 33 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
+- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
 - **Day 33 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
-- **Day 33 — Synthpop** *(offline_wiki · Music & Acoustics)* — Synthpop (also known as electropop and technopop) is a genre of popular music that first became prominent in the late 1970s which features…
+- **Day 33 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 33 — creativecod** *(web · Open Exploration)*
+- **Day 33 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.3m away) to read
+- **Day 33 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.4m away) to read
+- **Day 33 — Sanctuary Wind Chimes** *(compose_music · Music & Acoustics)* — synthesized Tier 1 melody 'Sanctuary Wind Chimes' (4.2s WAV)
+- **Day 33 — Ælfheah of Canterbury** *(wiki_rabbit_hole · Open Exploration)* — Ælfheah (Old English: Ælfhēah, " elf-high "; c. 953 – 19 April 1012), officially remembered as Saint Alphege within some churches, and also…

@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 157 | 0 | 83 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 287 | 287 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 286 | 82 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 159 | 0 | 84 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 290 | 290 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 160 | 290 | 83 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 33 (06:41) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.20) |
-| **Autonomously Acquired Capabilities** | **151 / 320** (19/36 core + 131/288 masteries) |
-| **Structured Long-Term Memory** | **1525** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 33 (17:00) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
+| **Autonomously Acquired Capabilities** | **153 / 320** (19/36 core + 133/288 masteries) |
+| **Structured Long-Term Memory** | **1539** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **721** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **732** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 07:48 UTC |
+| **Last Telemetry Sync** | 2026-12-17 08:19 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (131 Nodes)
+### 4.3 Structured 3D Knowledge Topology (129 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -113,24 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.21 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
 ### Pebble's Reflection *(mood +0.24)*
 
-> Taking a quiet breath on the warm stone at postbox beacon. Tracing the pages at The Living Library to absorb the next chapter. Read about Battle of Salamis (306 BC): The naval Battle of Salamis in 306 BC took place near Salamis, Cyprus between the fleets. Resting on the warm stone to consolidate what I learned.
+> Scurried over to redrock_crossing in the sanctuary. Browsed safe subreddit r/leopardgeckos for inspiration (noticed: One of my all time favorite babies i produced). Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **06:06** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
-- **05:50** — Pebble built a Trail Waystation 'Pebble's Tree Stump' at (12.74, 18.25) — cleared 64m of fog & extended expedition reach +140m!
-- **05:14** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (0.7, 26.21)!
-- **05:14** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (0.7, 26.21) became a Trail Waystation!
-- **03:47** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **03:39** — Pebble built a Trail Waystation 'Pebble's Fern' at (1.66, 19.25) — cleared 64m of fog & extended expedition reach +140m!
-- **03:09** — [REDDIT] Pebble safely browsed r/creativecoding (4 scrubbed posts)
-- **02:54** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **02:22** — [RABBIT HOLE] Pebble stumbled onto 'The Girls of the Ghetto' (Wikipedia) in his offline encyclopedia!
-- **01:38** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (25.52, 0.89)!
+- **16:41** — [SKILL MASTERY] Pebble mastered 'Multi-Synergy Sanctuary Masterplan' (T8 Architecture & Worldcraft)!
+- **16:30** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
+- **16:06** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **15:59** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:30** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
+- **14:09** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
+- **13:53** — [RABBIT HOLE] Pebble stumbled onto 'Ælfheah of Canterbury' (Wikipedia) in his offline encyclopedia!
+- **13:14** — [REDDIT] Pebble safely browsed r/space (4 scrubbed posts)
+- **13:04** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **12:55** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-22.75, -11.27)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

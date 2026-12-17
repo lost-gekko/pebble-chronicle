@@ -24,23 +24,25 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (151 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (153 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 293/305) |
-| **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 157/170) |
+| **Engineering & FreeCAD** | 23 / 30 | Acoustic Shell Paraboloids (Tier 8 · 297/305) |
+| **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 159/170) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
-| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 616/625) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 625/720) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
-| **Sound & Acoustics** | 22 / 30 | Cinematic Gate Fanfare (Tier 8 · 254/255) |
+| **Sound & Acoustics** | 23 / 30 | Microtonal Tuning Studies (Tier 8 · 259/295) |
 | **Literature & Communication** | 6 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Multi-Synergy Sanctuary Masterplan** — Tier 8 *Architecture & Worldcraft* (Day 33)
+- **Cinematic Gate Fanfare** — Tier 8 *Sound & Acoustics* (Day 33)
 - **Historical Chronicle Weaving** — Tier 7 *Literature & Communication* (Day 32)
 - **Astrolabe Ring Precision** — Tier 8 *Engineering & FreeCAD* (Day 30)
 - **Constraint Satisfaction Solvers** — Tier 7 *Software & Algorithms* (Day 30)
@@ -49,8 +51,6 @@
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 28)
 - **Clockwork Escapement Craft** — Tier 8 *Engineering & FreeCAD* (Day 27)
 - **Observatory Hilltop Siting** — Tier 8 *Architecture & Worldcraft* (Day 26)
-- **Structured Markdown Notes** — Tier 1 *Literature & Communication* (Day 26)
-- **Three-Voice Choral Pads** — Tier 7 *Sound & Acoustics* (Day 26)
 
 ## World Buildings Materialized
 
