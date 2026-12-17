@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 245/265) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 247/265) |
 | **Software & Algorithms** | 19 / 29 | Constraint Satisfaction Solvers (Tier 7 · 138/145) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
-| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 516/540) |
+| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 522/540) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
-| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 217/220) |
+| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 218/220) |
 | **Literature & Communication** | 5 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
