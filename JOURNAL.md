@@ -12,43 +12,45 @@
 
 ### Pebble's Reflection *(mood +0.25)*
 
-> Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest. Scurried over to drumming raindrop cadence in the sanctuary. Listening to the mist air settle around open ground. Resting on the warm stone to consolidate what I learned.
+> Built 3D calathea 'Pebble's Calathea' at (-0.54, 9.91) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense. Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (-11.57, 3.86). Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **18:53** — [RABBIT HOLE] Pebble stumbled onto 'Italian ironclad Affondatore' (Wikipedia) in his offline encyclopedia!
+- **18:21** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
+- **17:42** — [REDDIT] Pebble safely browsed r/space (4 scrubbed posts)
+- **17:28** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:13** — Pebble built a Trail Waystation 'Pebble's Calathea' at (-16.43, 8.77) — cleared 64m of fog & extended expedition reach +140m!
+- **16:50** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-6.28, -16.04)!
 - **16:26** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.75ms watertight .glb) at (-14.7, -7.92)!
 - **15:57** — [REDDIT] Pebble safely browsed r/synthesizers (4 scrubbed posts)
 - **15:44** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
 - **15:23** — [RABBIT HOLE] Pebble stumbled onto '1981 Atlantic hurricane season' (Wikipedia) in his offline encyclopedia!
 - **14:49** — [SKILL MASTERY] Pebble mastered 'Acoustic Shell Paraboloids' (T8 Engineering & FreeCAD)!
 - **14:44** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.25ms watertight .glb) at (-11.57, 3.86)!
-- **14:22** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **14:05** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **13:33** — [RABBIT HOLE] Pebble stumbled onto 'Air raids on Japan' (Wikipedia) in his offline encyclopedia!
-- **12:12** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **12:02** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (-19.93, -1.49)!
-- **12:02** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (-19.93, -1.49) became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **16:08 (`venture_fog`)** — *At studio hut (clear) · top drive: rest 83%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** I have not explored the eastern edge.); naturally balanced pebbles (9.89)
-  - **Neural Weighing:** `venture_fog` 28%, `build_structure` 20%, `inspect_workspace` 20%
-  - **Thought:** *"Stepping past the shadow edge near studio hut to map unseen ground."*
-- **16:18 (`read_book`)** — *At gallery wall (clear) · top drive: rest 84%*
-  - **Recalled:** - Pushed into the Fog of War toward uncharted south-east wilds (revealed 2 tiles, map 0.85%) - Pushed into the Fog of War toward uncharted…
-  - **Neural Weighing:** `build_structure` 25%, `inspect_workspace` 20%, `craft_cad` 20%
-  - **Thought:** *"chosen by ZeroAttnManifold (read_book)."*
-- **16:23 (`craft_sculta`)** — *At basking rock (clear) · top drive: rest 85%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `craft_sculta` 42%, `craft_cad` 32%, `build_structure` 9%
-  - **Thought:** *"Listening to the clear air settle around basking rock."*
+- **18:59 (`walk_to`)** — *At basking rock (clear) · top drive: rest 18%*
+  - **Recalled:** - Aha! Answered 'What tiny program could I write once I understand the terminal?' -> Fireflies gather over damp ground at dusk and respond…
+  - **Scratchpad:** Curiosity note: 'Primer of Small Marks & Words' (Twilight Amphitheater) — P
+  - **Neural Weighing:** `craft_sculta` 26%, `build_structure` 25%, `check_email` 11%
+  - **Thought:** *"SCRATCHPAD:Curiosity note: 'Primer of Small Marks & Words' (Twilight Amphitheater) — P."*
+- **19:06 (`walk_to`)** — *At gallery wall (clear) · top drive: rest 18%*
+  - **Recalled:** - Aha! Answered 'What tiny program could I write once I understand the terminal?' -> Fireflies gather over damp ground at dusk and respond…
+  - **Scratchpad:** My curiosity is fading. I have not explored the dark mist beyond the Gate in a while. I should explore what lies beyond.
+  - **Neural Weighing:** `inspect_workspace` 24%, `build_structure` 23%, `craft_sculta` 14%
+  - **Thought:** *"My curiosity is fading."*
+- **19:16 (`sleep_consolidate`)** — *At glowing garden (clear) · top drive: rest 19%*
+  - **Recalled:** - Aha! Answered 'What tiny program could I write once I understand the terminal?' -> Fireflies gather over damp ground at dusk and respond…
+  - **Scratchpad:** I have not tried inspect workspace recently. I have discovered new on my own. I have explored nearby by Sanctuary), Pebble's Moss Boulders, sleep_consolidate
+  - **Neural Weighing:** `build_structure` 18%, `check_email` 17%, `inspect_workspace` 16%
+  - **Thought:** *"I have not tried inspect workspace recently."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+3.9%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **24** verified memories · Daily Learning Gain: **+6.4%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+12.2%** · Retention Stability: **100.0%**
 
 ---
 
@@ -270,7 +272,7 @@
 
 ## Day 25
 
-### Pebble's Reflection *(mood +0.13)*
+### Pebble's Reflection *(mood +0.27)*
 
 > Listening to the fireflies air settle around postbox beacon. Scurried over to prism glint in the puddle in the sanctuary. Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-13.94, -5.93). Resting on the warm stone to consolidate what I learned.
 
@@ -282,15 +284,10 @@
 - Read about Linois's expedition to the Indian Ocean: Linois's expedition to the Indian Ocean was a commerce raiding operation launched by the French Navy during the Napoleonic Wars. Contre-Admiral Charles-Alexandre Durand Linois was ordered…
 - chosen by ZeroAttnManifold (check_email).
 - Scurried over to drumming raindrop cadence in the sanctuary
-- 3D book pops into view.
-- Scurried over to stray amber radio shimmer in the sanctuary
-- Built 3D moss_rock 'Pebble's Moss Rock' at (9.02, -8.17) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI))
-- Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+10.4%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+5.0%** · Retention Stability: **100.0%**
 
 ---
 
