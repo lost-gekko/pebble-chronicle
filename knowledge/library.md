@@ -1,14 +1,14 @@
 # The Living Library — Readable Books & Reading Log
 
-- **Books Completed:** 1 / 167
-- **Total Chapters Studied:** 6
+- **Books Completed:** 2 / 167
+- **Total Chapters Studied:** 7
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
 
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Completed | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
-| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 4/5 | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
+| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Completed | Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts |
@@ -21,6 +21,7 @@
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 2: investigated the Glass Studio Terminal twice |
 | **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 2: researched a real page on the wider web |
 | **[📖 Emergence & Cellular Automata](books/bk_cellular_life.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 3: ran a passing Python script inside the VM |
+| **[📖 Chronicles in Light & Sound](books/bk_motion_sound.md)** | Art & Color | Ch. 0/1 | Earned on Day 26: completed 2 wall paintings and 2 Library books |
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 2: unlocked research or investigated the Studio PC to use the local offline… |
 | **[📖 The Art of Debugging & Self-Repair (by lost)](books/bk_debugging_craft.md)** | Code & Science | Ch. 0/2 | Earned on Day 3: ran a Python script inside the sandbox and unlocked debugging craft |
 | **[📖 Mechanics, Bridges & Structural Forces](books/bk_physics_mechanics.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: engineered 2 FreeCAD solids or reached Lv. 6 |

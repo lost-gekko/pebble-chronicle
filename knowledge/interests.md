@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (18.1) | 32.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 21.8% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.2) | 16.5% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.6) | 11.7% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (3.2) | 5.7% |
-| **Biology & Living Worlds** | `█░░░░░░░░░` (2.9) | 5.2% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (2.0) | 3.6% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (1.8) | 3.2% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (18.7) | 33.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.7) | 20.9% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (9.1) | 16.3% |
+| **Music & Acoustics** | `█░░░░░░░░░` (6.3) | 11.2% |
+| **Biology & Living Worlds** | `█░░░░░░░░░` (3.2) | 5.7% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.7) | 4.8% |
+| **Visual Art & Pattern** | `░░░░░░░░░░` (2.7) | 4.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.7) | 3.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 26 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
-- **Day 26 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 26 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
-- **Day 26 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 26 — James White (author)** *(wiki_rabbit_hole · Open Exploration)* — James White (7 April 1928 – 23 August 1999) was a Northern Irish author of science fiction novellas, short stories and novels. He was born…
-- **Day 26 — Pebble's Original Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Original Dwemer Celestial Astrolabe (1.19ms)
-- **Day 26 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
-- **Day 26 — Astral Polyrhythm Shimmer** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Astral Polyrhythm Shimmer' (5.4s WAV)
-- **Day 26 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 26 — Lavanify** *(wiki_rabbit_hole · Biology & Living Worlds)* — Lavanify is a mammalian genus from the late Cretaceous (probably Maastrichtian, about 71 to 66 million years ago) of Madagascar. The only…
+- **Day 26 — The Art of Tidying & Intentional Building (by lost)** *(read_book · Visual Art & Pattern)* — reading 'The Art of Tidying & Intentional Building (by lost)' at The Living Library — Ch.5: The Deep Sanctuary Sweep
 - **Day 26 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 26 — Pebble's Stepped Stone Pedestal** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Stepped Stone Pedestal (188 tris)
+- **Day 26 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
+- **Day 26 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
+- **Day 26 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 26 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
+- **Day 26 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (6.06ms)
+- **Day 26 — leopardgecko** *(web · Biology & Living Worlds)*
+- **Day 26 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.7m away) to read
+- **Day 26 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 26 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
+- **Day 26 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read

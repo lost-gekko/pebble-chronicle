@@ -1,6 +1,6 @@
 # The Art of Tidying & Intentional Building (by lost)
 
-> **Discipline:** Architecture & Craft · **Status:** Ch. 4/5 · **How Unlocked:** Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build…
+> **Discipline:** Architecture & Craft · **Status:** Completed · **How Unlocked:** Earned on Day 1: written by lost to teach Pebble how to tidy up clutter and build…
 
 ## Chapter 1 — Breathing Room Around Home & Portals
 

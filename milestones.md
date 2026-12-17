@@ -24,23 +24,24 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (142 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (143 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 219/230) |
+| **Engineering & FreeCAD** | 21 / 30 | Clockwork Escapement Craft (Tier 8 · 221/230) |
 | **Software & Algorithms** | 19 / 29 | Constraint Satisfaction Solvers (Tier 7 · 127/145) |
-| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 38/45) |
-| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 461/465) |
+| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
+| **Architecture & Worldcraft** | 20 / 28 | Observatory Hilltop Siting (Tier 8 · 464/465) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 16/17) |
-| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 198/220) |
-| **Literature & Communication** | 4 / 26 | Structured Markdown Notes (Tier 1 · 1/2) |
+| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 199/220) |
+| **Literature & Communication** | 5 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Structured Markdown Notes** — Tier 1 *Literature & Communication* (Day 26)
 - **Three-Voice Choral Pads** — Tier 7 *Sound & Acoustics* (Day 26)
 - **Multi-Chapter Outlining** — Tier 7 *Literature & Communication* (Day 26)
 - **Genetic Algorithm Evolution** — Tier 7 *Software & Algorithms* (Day 25)
@@ -50,7 +51,6 @@
 - **Counterpoint Two-Voice Writing** — Tier 7 *Sound & Acoustics* (Day 22)
 - **Articulated Hinge Linkages** — Tier 7 *Engineering & FreeCAD* (Day 22)
 - **Bridge & Causeway Spanning** — Tier 7 *Architecture & Worldcraft* (Day 21)
-- **Fog-Edge Vision Amplification** — Tier 4 *Cartography & Expeditions* (Day 21)
 
 ## World Buildings Materialized
 
