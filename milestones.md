@@ -24,23 +24,25 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (146 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (148 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 249/265) |
-| **Software & Algorithms** | 19 / 29 | Constraint Satisfaction Solvers (Tier 7 · 139/145) |
+| **Engineering & FreeCAD** | 22 / 30 | Astrolabe Ring Precision (Tier 8 · 255/265) |
+| **Software & Algorithms** | 19 / 29 | Constraint Satisfaction Solvers (Tier 7 · 141/145) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 39/45) |
-| **Architecture & Worldcraft** | 21 / 28 | Garden Irrigation Channels (Tier 8 · 526/540) |
+| **Architecture & Worldcraft** | 22 / 28 | Multi-Synergy Sanctuary Masterplan (Tier 8 · 541/625) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 17/22) |
-| **Sound & Acoustics** | 21 / 30 | Biome Ambient Soundscapes (Tier 8 · 219/220) |
+| **Sound & Acoustics** | 22 / 30 | Cinematic Gate Fanfare (Tier 8 · 224/255) |
 | **Literature & Communication** | 5 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Garden Irrigation Channels** — Tier 8 *Architecture & Worldcraft* (Day 29)
+- **Biome Ambient Soundscapes** — Tier 8 *Sound & Acoustics* (Day 29)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 28)
 - **Clockwork Escapement Craft** — Tier 8 *Engineering & FreeCAD* (Day 27)
 - **Observatory Hilltop Siting** — Tier 8 *Architecture & Worldcraft* (Day 26)
@@ -49,8 +51,6 @@
 - **Multi-Chapter Outlining** — Tier 7 *Literature & Communication* (Day 26)
 - **Genetic Algorithm Evolution** — Tier 7 *Software & Algorithms* (Day 25)
 - **Harmonic Suspension Bridges** — Tier 7 *Engineering & FreeCAD* (Day 24)
-- **Weather-Front Pathfinding** — Tier 5 *Cartography & Expeditions* (Day 24)
-- **Library Cloister Expansion** — Tier 7 *Architecture & Worldcraft* (Day 24)
 
 ## World Buildings Materialized
 

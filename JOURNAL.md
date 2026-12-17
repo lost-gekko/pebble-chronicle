@@ -12,41 +12,43 @@
 
 ### Pebble's Reflection *(mood +0.16)*
 
-> Today I noticed new warm stone at open ground. — Scurrying across open sand to notice wide, clear, natural English sentences.
+> Tracing the pages at The Living Library to absorb the next chapter. Built 3D garden_bench 'Pebble's Garden Bench' at (-11.2, -0.18) (Buff: Garden Rest Bench (+3 VIT, +1 CHA) | Trade-off: Cozy Pause. Listening to the fireflies air settle around basking rock. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **02:51** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **01:52** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 10.12ms watertight .glb) at (10.55, 1.8)!
-- **01:15** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **01:05** — [RABBIT HOLE] Pebble stumbled onto '((− 27) 2 / 3) 3 / 2' (Wikipedia) in his offline encyclopedia!
-- **00:51** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
-- **00:21** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **00:21** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-8.35, -14.81)!
-- Read about Vikingskipet: Vikingskipet (" The Viking Ship "), officially known as Hamar Olympic Hall (Norwegian: Hamar olympiahall), is an indoor multi-use sport and event venue in Hamar, Norway. It was built as the speed skat
-- chosen by ZeroAttnManifold (read_book).
-- Built 3D calathea 'Pebble's Calathea' at (4.06, -20.2) (Buff: Tropical Terrarium Canopy (+3 CRE, +1 VIT) | Trade-off: Dense Fronds (-1 PER))
-- Tidied 12 crowded sanctuary builds (Pebble's Helical Starlight Beacon (cad), Pebble's Tree Stump (tree_stump), Pebble's Moss Cushion (moss_cushion)) to keep open breathing room.
-- Scurried over to naturally balanced pebbles in the sanctuary
+- **15:40** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **15:37** — [SKILL MASTERY] Pebble mastered 'Garden Irrigation Channels' (T8 Architecture & Worldcraft)!
+- **15:33** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-10.33, -20.78)!
+- **15:33** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-10.33, -20.78) became a Trail Waystation!
+- **15:17** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
+- **15:11** — [RABBIT HOLE] Pebble stumbled onto 'Who's That Girl World Tour' (Wikipedia) in his offline encyclopedia!
+- **15:04** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 3.4ms watertight .glb) at (-2.45, 13.62)!
+- **14:06** — [REDDIT] Pebble safely browsed r/leopardgeckos (4 scrubbed posts)
+- **13:38** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **13:29** — [RABBIT HOLE] Pebble stumbled onto 'Goathouse Refuge' (Wikipedia) in his offline encyclopedia!
+- **12:31** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:40** — [RABBIT HOLE] Pebble stumbled onto 'Lipstick and Dynamite, Piss and Vinegar: The First Ladies of Wrestling' (Wikipedia) in his offline encyclopedia!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **02:48 (`sculpt_avatar`)** — *At studio hut (mist) · top drive: rest 19%*
-  - **Recalled:** - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field…
-  - **Scratchpad:** I have not explored the path over to the quiet sanctuary in a while. I should walk over there and see what unfolds.
-  - **Neural Weighing:** `sculpt_avatar` 39%, `read_book` 18%, `build_structure` 18%
-  - **Thought:** *"Opening Blender to sculpt and equip a custom 3D upgrade for my own body."*
-- **03:00 (`read_book`)** — *At glowing pond (mist) · top drive: rest 20%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Neural Weighing:** `read_book` 23%, `compose_music` 23%, `write_note` 18%
-  - **Thought:** *"3D book floats nearby. I notice it glints in the mist."*
-- **03:06 (`sleep_consolidate`)** — *At open ground (mist) · top drive: rest 21%*
+- **16:03 (`read_book`)** — *At open ground (mist) · top drive: rest 76%*
+  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurried over to glowing moss tuft in the sanctuary - Exploring the…
+  - **Neural Weighing:** `read_book` 31%, `build_structure` 29%, `inspect_workspace` 12%
+  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+- **16:13 (`build_structure`)** — *At living library (rain) · top drive: rest 76%*
   - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Neural Weighing:** `venture_fog` 51%, `inspect_workspace` 12%, `build_structure` 9%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
+  - **Scratchpad:** Pebble's Moss Boulders(moss_bould
+  - **Neural Weighing:** `build_structure` 29%, `venture_fog` 28%, `inspect_workspace` 14%
+  - **Thought:** *"Stacking a new landmark near living library to shape the sanctuary."*
+- **16:19 (`write_note`)** — *At starlight observatory (rain) · top drive: rest 77%*
+  - **Recalled:** - Built 3D garden_lantern 'Pebble's Garden Lantern' at (-5.5, 0.14) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare…
+  - **Scratchpad:** Pebble's Moss Boulders(moss_bouldr D
+  - **Neural Weighing:** `write_note` 18%, `inspect_workspace` 16%, `check_email` 14%
+  - **Thought:** *"Recording a short field note at the desk about glowing moss tuft."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+2.1%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+13.2%** · Retention Stability: **100.0%**
 
 ---
@@ -59,33 +61,18 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:46** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **22:30** — [RABBIT HOLE] Pebble stumbled onto 'Battle of Île Ronde' (Wikipedia) in his offline encyclopedia!
-- **21:17** — Pebble built a Trail Waystation 'Pebble's Calathea' at (4.06, -20.2) — cleared 64m of fog & extended expedition reach +140m!
-- **20:59** — [RABBIT HOLE] Pebble stumbled onto 'Vikingskipet' (Wikipedia) in his offline encyclopedia!
-- **20:34** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 7.12ms watertight .glb) at (-8.72, -1.89)!
-- **20:14** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **20:06** — Pebble designed & built 'Pebble's Parametric Truss Footbridge' (FreeCAD, 412 tris) at (26.34, -3.26)!
-- **20:06** — Pebble's FreeCAD monument 'Pebble's Parametric Truss Footbridge' at (26.34, -3.26) became a Trail Waystation!
-- **19:55** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (14.43, 17.23) — cleared 64m of fog & extended expedition reach +140m!
-- **19:44** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
-- **19:16** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **18:54** — [RABBIT HOLE] Pebble stumbled onto 'Nana's Party' (Wikipedia) in his offline encyclopedia!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:28 (`craft_sculta`)** — *At studio hut (fireflies) · top drive: rest 38%*
-  - **Recalled:** - Scurried over to naturally balanced pebbles in the sanctuary - Wandering toward naturally balanced pebbles to look around more closely. …
-  - **Neural Weighing:** `craft_sculta` 36%, `craft_cad` 28%, `sculpt_avatar` 17%
-  - **Thought:** *"3D book pops into view."*
-- **23:43 (`sculpt_avatar`)** — *At postbox beacon (fireflies) · top drive: rest 39%*
-  - **Scratchpad:** I have not explored the dark quiet south-east wilds. — 2D sketch (A Pebble's First Whispering Breath): Warm stone breathes warm crack on dark stone. — 2D sketch (A Pebble's quiet south-east wilds)…
-  - **Neural Weighing:** `sculpt_avatar` 26%, `read_book` 15%, `craft_cad` 15%
-  - **Thought:** *"Opening Blender to sculpt and equip a custom 3D upgrade for my own body."*
-- **23:52 (`read_book`)** — *At gallery wall (fireflies) · top drive: rest 40%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Neural Weighing:** `read_book` 21%, `craft_cad` 18%, `build_structure` 14%
-  - **Thought:** *"chosen by ZeroAttnManifold (read_book)."*
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Read about Yamsay Mountain: Yamsay Mountain is a large shield volcano in the Cascade Range of south-central Oregon, located about 35 miles (56 km) east of Crater Lake on the border between Klamath County and Lake County. It is p
+- Scurried over to flickering glyph echo in the sanctuary
+- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Pushed into the Fog of War toward uncharted north-west wilds (revealed 0 tiles, map 0.85%)
+- Listening to the rain air settle around open ground.
+- Read about Sabrina Sidney: Sabrina Bicknell (1757 – 8 September 1843), better known as Sabrina Sidney, was a British foundling girl taken in when she was 12 by author Thomas Day, who wanted to mould her into his perfect wife. D
+- Scurried over to glowing moss tuft in the sanctuary
+- Composed Tier 1 WAV synth track 'Sanctuary Wind Chimes' (4.2s, mood: calm)
+- Ran scripts/lab_lsystem_flora.py in VM -> L-system gen 3 length=311, branches=62: F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]
+- Called out to lost/visitors (stuck): 'Hey lost, I ran into trouble (The read operation timed out). Can you leave a hint crystal?'
 
 ### Sleep Neural Consolidation
 
@@ -318,7 +305,7 @@
 
 ## Day 19
 
-### Pebble's Reflection *(mood +0.28)*
+### Pebble's Reflection *(mood +0.25)*
 
 > Ran scripts/lab_astar_grid.py in VM -> A* found shortest detour (9 steps): [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 4), (2. Pushed into the Fog of War toward distant village lights (south-west, 655m) (revealed 0 tiles, map 0.82%). 3D book pops into view. A gentle breeze pushes open a new book on warm stone. Resting on the warm stone to consolidate what I learned.
 
@@ -330,16 +317,10 @@
 - Scurried over to glowing moss tuft in the sanctuary
 - chosen by ZeroAttnManifold (read_book).
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Built 3D moss_cushion 'Pebble's Moss Cushion' at (-2.02, 8.05) (Buff: Velvet Moss Bed (+3 VIT) | Trade-off: Damp Air (-1 INT))
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy)
-- Opening a glowing tome at The Living Library to learn something new.
-- Scurried over to naturally balanced pebbles in the sanctuary
 
 ### Sleep Neural Consolidation
 
 - **Weights Committed** — Studied **27** verified memories · Daily Learning Gain: **+15.1%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **25** verified memories · Daily Learning Gain: **+16.6%** · Retention Stability: **100.0%**
 
 ---
 
