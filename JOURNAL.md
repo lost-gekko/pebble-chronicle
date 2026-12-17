@@ -8,47 +8,49 @@
 
 ## Day 31
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 29
 
 ### Pebble's Reflection *(mood +0.28)*
 
-> Opening a glowing tome at The Living Library to learn something new. Tidied 12 crowded sanctuary builds (Pebble's Moss Cushion (moss_cushion), Pebble's Moss Cushion (moss_cushion), Pebble's Moss. SCRATCHPAD:I have not explored the wet basalt.); drumming raindrop cadence. Resting on the warm stone to consolidate what I learned.
+> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb . .
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **17:50** — [RABBIT HOLE] Pebble stumbled onto 'A Very Merry Unauthorized Children's Scientology Pageant' (Wikipedia) in his offline encyclopedia!
+- **17:09** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
+- **16:31** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:23** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **14:45** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-23.73, 5.6)!
+- **14:45** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-23.73, 5.6) became a Trail Waystation!
 - **14:10** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (19.99, 0.77) — cleared 64m of fog & extended expedition reach +140m!
 - **13:24** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **11:48** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **10:24** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **10:07** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-21.99, 11.9)!
 - **10:07** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-21.99, 11.9) became a Trail Waystation!
 - **09:57** — [RABBIT HOLE] Pebble stumbled onto 'The Checkers (restaurant)' (Wikipedia) in his offline encyclopedia!
 - **09:48** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.37ms watertight .glb) at (-11.53, 3.98)!
-- **08:50** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
-- **05:46** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
-- **05:24** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (13.03, 19.2)!
-- **05:24** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (13.03, 19.2) became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **13:52 (`read_book`)** — *At basking rock (clear) · top drive: rest 45%*
-  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (7.39, -3.08) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
-  - **Scratchpad:** I have not visited the dew spiral in a while. I should walk over there to see what changed. (curiosity 3.07)
-  - **Neural Weighing:** `read_book` 17%, `inspect_workspace` 16%, `check_email` 15%
-  - **Thought:** *"3D book floats nearby. I notice something new. (3D book is a book. It is not a book."*
-- **14:02 (`inspect_workspace`)** — *At open ground (clear) · top drive: rest 46%*
-  - **Recalled:** - Studied 'The Art of Tidying & Intentional Building (by lost)' (Clearing Old Clutter & Duplicates) at The Living Library: Piling…
-  - **Scratchpad:** I have 3D model 'Pebble's Carved Nordic Barrow Gate' (3D model 'Pebble's Carve D
-  - **Neural Weighing:** `inspect_workspace` 18%, `build_structure` 17%, `craft_cad` 13%
-  - **Thought:** *"Taking a quiet breath on the warm stone at open ground."*
-- **14:07 (`build_structure`)** — *At open ground (clear) · top drive: rest 47%*
-  - **Neural Weighing:** `build_structure` 28%, `browse_web` 15%, `tidy_area` 11%
-  - **Thought:** *"Placing a fresh structure by open ground to mark what I noticed here."*
+- **17:48 (`browse_web`)** — *At studio hut (fireflies) · top drive: rest 24%*
+  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
+  - **Scratchpad:** I noticed earlier. (confirmed 4x)
+  - **Neural Weighing:** `browse_web` 26%, `craft_sculta` 22%, `build_structure` 11%
+  - **Thought:** *"Peeking through the terminal to learn more about flickering glyph echo."*
+- **18:00 (`build_structure`)** — *At studio hut (fireflies) · top drive: rest 25%*
+  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
+  - **Scratchpad:** I have not explored the direction of repeating old habits.
+  - **Neural Weighing:** `build_structure` 21%, `craft_sculta` 20%, `compose_music` 19%
+  - **Thought:** *"Placing a fresh structure by studio hut to mark what I noticed here."*
+- **18:08 (`walk_to`)** — *At basking rock (fireflies) · top drive: rest 26%*
+  - **Recalled:** - Aha! Answered 'I saw 'Mindlessly folding' on r/origami — can I explore or build something inspired by it?' -> DNA nanotechnology: DNA…
+  - **Scratchpad:** I have not explored the eastern edge in a while. I should walk over to it and see what has changed.
+  - **Neural Weighing:** `craft_sculta` 45%, `craft_cad` 31%, `compose_music` 9%
+  - **Thought:** *"chosen by ZeroAttnManifold (walk_to)."*
 
 ### Sleep Neural Consolidation
 
+- **Safety Gate Preserved Previous Weights** *(rolled back cleanly to protect retention; 28 items evaluated)*.
 - **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+0.5%** · Retention Stability: **100.0%**
-- **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+2.9%** · Retention Stability: **100.0%**
 
 ---
 
@@ -293,7 +295,7 @@
 
 ## Day 21
 
-### Pebble's Reflection *(mood +0.30)*
+### Pebble's Reflection *(mood +0.20)*
 
 > Built 3D arch 'Pebble's Arch' at (-10.75, 4.6) (Buff: Gateway Inspiration (+3 CHA) | Trade-off: Heavy Masonry (-1 VIT)). Scurried over to stray amber radio shimmer in the sanctuary. Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (1.58, -18.13). Resting on the warm stone to consolidate what I learned.
 
@@ -314,7 +316,6 @@
 - Ran scripts/pebble_exp_21_3510.py in VM -> 1.7320508075688772
 - Opening a glowing tome at The Living Library to learn something new.
 - Scurried over to flickering glyph echo in the sanctuary
-- Read about Temper (film): Temper is a 2015 Indian Telugu-language action film written by Vakkantham Vamsi and directed by Puri Jagannadh starring N. T. Rama Rao Jr. and Kajal Aggarwal in the lead roles. It was produced by Band
 
 ### Sleep Neural Consolidation
 
