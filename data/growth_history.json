@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:48 UTC",
+  "updated_at": "2026-12-17 11:02 UTC",
   "current_day": 35,
   "baseline": {
     "day": 1,
@@ -37,17 +37,17 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 777,
+    "creations_total": 780,
     "towns_found": 3,
     "fog_pct": 0.88,
-    "memory_nodes": 1603,
+    "memory_nodes": 1608,
     "learning_cycles": 26,
-    "avg_learning_gain_pct": 13.5,
+    "avg_learning_gain_pct": 24.8,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.21 (Master Architect) with 154 earned skills and 777 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.21 (Master Architect) with 154 earned skills and 780 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-17 10:48 UTC"
+    "recorded_at": "2026-12-17 11:02 UTC"
   },
   "summary": {
     "world_day": 35,
@@ -60,10 +60,10 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 777,
-    "memory_nodes": 1603,
+    "creations_total": 780,
+    "memory_nodes": 1608,
     "learning_cycles": 26,
-    "avg_learning_gain_pct": 10.4,
+    "avg_learning_gain_pct": 10.0,
     "avg_retention_pct": 100.0,
     "active_modules": 5,
     "module_experiences": 287
@@ -897,162 +897,162 @@
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 777,
+      "creations_total": 780,
       "towns_found": 3,
       "fog_pct": 0.88,
-      "memory_nodes": 1603,
+      "memory_nodes": 1608,
       "learning_cycles": 26,
-      "avg_learning_gain_pct": 13.5,
+      "avg_learning_gain_pct": 24.8,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.21 (Master Architect) with 154 earned skills and 777 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.21 (Master Architect) with 154 earned skills and 780 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-17 10:48 UTC"
+      "recorded_at": "2026-12-17 11:02 UTC"
     }
   ],
   "cycles": [
     {
       "cycle": 1,
       "day": 34,
-      "learning_gain_pct": 6.4,
+      "learning_gain_pct": 3.9,
       "retention_pct": 100.0
     },
     {
       "cycle": 2,
       "day": 34,
-      "learning_gain_pct": 12.2,
+      "learning_gain_pct": 6.4,
       "retention_pct": 100.0
     },
     {
       "cycle": 3,
-      "day": 33,
-      "learning_gain_pct": 20.2,
+      "day": 34,
+      "learning_gain_pct": 12.2,
       "retention_pct": 100.0
     },
     {
       "cycle": 4,
       "day": 33,
-      "learning_gain_pct": 1.8,
+      "learning_gain_pct": 20.2,
       "retention_pct": 100.0
     },
     {
       "cycle": 5,
       "day": 33,
-      "learning_gain_pct": 5.0,
+      "learning_gain_pct": 1.8,
       "retention_pct": 100.0
     },
     {
       "cycle": 6,
-      "day": 32,
-      "learning_gain_pct": 22.2,
+      "day": 33,
+      "learning_gain_pct": 5.0,
       "retention_pct": 100.0
     },
     {
       "cycle": 7,
       "day": 32,
-      "learning_gain_pct": 2.3,
+      "learning_gain_pct": 22.2,
       "retention_pct": 100.0
     },
     {
       "cycle": 8,
-      "day": 31,
-      "learning_gain_pct": 0.5,
+      "day": 32,
+      "learning_gain_pct": 2.3,
       "retention_pct": 100.0
     },
     {
       "cycle": 9,
       "day": 31,
-      "learning_gain_pct": 2.9,
+      "learning_gain_pct": 0.5,
       "retention_pct": 100.0
     },
     {
       "cycle": 10,
+      "day": 31,
+      "learning_gain_pct": 2.9,
+      "retention_pct": 100.0
+    },
+    {
+      "cycle": 11,
       "day": 30,
       "learning_gain_pct": 1.8,
       "retention_pct": 100.0
     },
     {
-      "cycle": 11,
+      "cycle": 12,
       "day": 29,
       "learning_gain_pct": 10.8,
       "retention_pct": 100.0
     },
     {
-      "cycle": 12,
+      "cycle": 13,
       "day": 29,
       "learning_gain_pct": 2.1,
       "retention_pct": 100.0
     },
     {
-      "cycle": 13,
+      "cycle": 14,
       "day": 29,
       "learning_gain_pct": 13.2,
       "retention_pct": 100.0
     },
     {
-      "cycle": 14,
+      "cycle": 15,
       "day": 28,
       "learning_gain_pct": 1.4,
       "retention_pct": 100.0
     },
     {
-      "cycle": 15,
+      "cycle": 16,
       "day": 28,
       "learning_gain_pct": 11.0,
       "retention_pct": 100.0
     },
     {
-      "cycle": 16,
+      "cycle": 17,
       "day": 28,
       "learning_gain_pct": 15.7,
       "retention_pct": 100.0
     },
     {
-      "cycle": 17,
+      "cycle": 18,
       "day": 27,
       "learning_gain_pct": 24.5,
       "retention_pct": 100.0
     },
     {
-      "cycle": 18,
+      "cycle": 19,
       "day": 27,
       "learning_gain_pct": 6.1,
       "retention_pct": 100.0
     },
     {
-      "cycle": 19,
+      "cycle": 20,
       "day": 27,
       "learning_gain_pct": 6.2,
       "retention_pct": 100.0
     },
     {
-      "cycle": 20,
+      "cycle": 21,
       "day": 27,
       "learning_gain_pct": 19.9,
       "retention_pct": 100.0
     },
     {
-      "cycle": 21,
+      "cycle": 22,
       "day": 26,
       "learning_gain_pct": 30.6,
       "retention_pct": 100.0
     },
     {
-      "cycle": 22,
+      "cycle": 23,
       "day": 26,
       "learning_gain_pct": 11.0,
       "retention_pct": 100.0
     },
     {
-      "cycle": 23,
-      "day": 26,
-      "learning_gain_pct": 9.3,
-      "retention_pct": 100.0
-    },
-    {
       "cycle": 24,
       "day": 26,
-      "learning_gain_pct": 13.3,
+      "learning_gain_pct": 9.3,
       "retention_pct": 100.0
     }
   ],
@@ -1066,7 +1066,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 806,
+        "activations": 815,
         "active": false
       },
       {
@@ -1077,7 +1077,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 388,
+        "activations": 393,
         "active": false
       },
       {
@@ -1088,8 +1088,8 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 1701,
-        "active": false
+        "activations": 1716,
+        "active": true
       },
       {
         "id": "code_vm",
@@ -1110,15 +1110,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 2117,
-        "active": true
+        "activations": 2131,
+        "active": false
       }
     ],
-    "active_label": "Social & Wonders",
+    "active_label": "Art & Media",
     "total_experiences": 287,
-    "total_routes": 6968,
-    "engaged_routes": 5043,
-    "base_mind_routes": 1925,
+    "total_routes": 7033,
+    "engaged_routes": 5086,
+    "base_mind_routes": 1947,
     "committed_sleeps": 26
   }
 }
