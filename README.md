@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 92 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 321 | 311 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 310 | 91 | Iterating on math study |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 166 | 0 | 93 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 326 | 314 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 313 | 92 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 36 (03:21) |
+| **Observation Timeline** | Day 36 (11:34) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.21) |
 | **Autonomously Acquired Capabilities** | **154 / 320** (19/36 core + 134/288 masteries) |
-| **Structured Long-Term Memory** | **1617** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1630** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **783** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **788** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-17 11:15 UTC |
+| **Last Telemetry Sync** | 2026-12-17 11:40 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (138 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -117,20 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.26)*
 
-> Read about Ancestry of the Godwins: Very little is known for certain of the ancestry of the Godwins, the family of the last. Tracing the pages at The Living Library to absorb the next chapter. Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%). Resting on the warm stone to consolidate what I learned.
+> 2D book pops into view. A soft glow spreads across the dark ground. Composed Tier 3 WAV synth track 'Lo-Fi Sanctuary Groove' (5.6s, mood: groovy). Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **02:41** — Pebble built a Trail Waystation 'Pebble's Moss Boulders' at (-19.52, -3.07) — cleared 64m of fog & extended expedition reach +140m!
-- **01:55** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **01:09** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **00:25** — Pebble built a Trail Waystation 'Pebble's Fern' at (-18.6, 10.17) — cleared 64m of fog & extended expedition reach +140m!
-- **00:00** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 20.2ms watertight .glb) at (7.94, 9.26)!
-- Read about Ancestry of the Godwins: Very little is known for certain of the ancestry of the Godwins, the family of the last Anglo-Saxon King of England, Harold II. When King Edward the Confessor died in January 1066 his closest relative
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (14.14, 24.63)
-- Browsed safe subreddit r/space for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
+- **11:21** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
+- **11:16** — [RABBIT HOLE] Pebble stumbled onto 'Abu Taghlib' (Wikipedia) in his offline encyclopedia!
+- **10:38** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
+- **09:51** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (22.5, -8.64)!
+- **09:51** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (22.5, -8.64) became a Trail Waystation!
+- **08:42** — [RABBIT HOLE] Pebble stumbled onto 'Fortifications of Malta' (Wikipedia) in his offline encyclopedia!
+- **08:34** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **06:46** — [REDDIT] Pebble safely browsed r/geckos (4 scrubbed posts)
+- **06:18** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **05:10** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
