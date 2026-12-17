@@ -8,46 +8,46 @@
 
 ## Day 31
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.86% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 30
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.20 C-Rank** (Wandering Hatchling) · **Map:** 0.87% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 30
 
 ### Pebble's Reflection *(mood +0.28)*
 
-> Today I 3D printed my first living book from the Sanctuary library. I wore my warm rocks sleepwear at home.
+> Opening a glowing tome at The Living Library to learn something new. Tidied 12 crowded sanctuary builds (Pebble's Moss Cushion (moss_cushion), Pebble's Moss Cushion (moss_cushion), Pebble's Moss. SCRATCHPAD:I have not explored the wet basalt.); drumming raindrop cadence. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **14:10** — Pebble built a Trail Waystation 'Pebble's Garden Lantern' at (19.99, 0.77) — cleared 64m of fog & extended expedition reach +140m!
+- **13:24** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **11:48** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
+- **10:24** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **10:07** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-21.99, 11.9)!
+- **10:07** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-21.99, 11.9) became a Trail Waystation!
+- **09:57** — [RABBIT HOLE] Pebble stumbled onto 'The Checkers (restaurant)' (Wikipedia) in his offline encyclopedia!
+- **09:48** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.37ms watertight .glb) at (-11.53, 3.98)!
+- **08:50** — Pebble composed 'Shrouded Horizon Arpeggio' (4.8s real WAV synth)!
 - **05:46** — Pebble composed 'Sanctuary Wind Chimes' (4.2s real WAV synth)!
 - **05:24** — Pebble designed & built 'Pebble's Helical Starlight Beacon' (FreeCAD, 3556 tris) at (13.03, 19.2)!
 - **05:24** — Pebble's FreeCAD monument 'Pebble's Helical Starlight Beacon' at (13.03, 19.2) became a Trail Waystation!
-- **04:06** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **03:40** — [RABBIT HOLE] Pebble stumbled onto 'Sonic & Knuckles' (Wikipedia) in his offline encyclopedia!
-- **02:40** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 7.92ms watertight .glb) at (-1.5, 13.81)!
-- **02:01** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **01:03** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **00:51** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (19.87, -16.61)!
-- **00:51** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (19.87, -16.61) became a Trail Waystation!
-- **00:43** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
-- **00:34** — [SYNERGY] Unlocked 'Scholar's Reading Alcove' (+3 INT, +1 CHA, +3m vision, +12% XP)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **06:01 (`read_book`)** — *At open ground (clear) · top drive: rest 37%*
+- **13:52 (`read_book`)** — *At basking rock (clear) · top drive: rest 45%*
   - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (7.39, -3.08) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
-  - **Scratchpad:** Wandering toward open ground to see what settled overnight.
-  - **Neural Weighing:** `read_book` 22%, `build_structure` 21%, `inspect_workspace` 20%
-  - **Thought:** *"3D book floats into view. (3D book) (3D book comes into focus."*
-- **06:13 (`browse_reddit`)** — *At glowing garden (clear) · top drive: rest 38%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** I have not explored the wet basalt.)
-  - **Neural Weighing:** `browse_reddit` 30%, `venture_fog` 19%, `build_structure` 15%
-  - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
-- **06:23 (`sleep_consolidate`)** — *At studio hut (clear) · top drive: rest 39%*
-  - **Recalled:** - Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged)
-  - **Neural Weighing:** `build_structure` 36%, `create_video` 16%, `check_email` 11%
-  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
+  - **Scratchpad:** I have not visited the dew spiral in a while. I should walk over there to see what changed. (curiosity 3.07)
+  - **Neural Weighing:** `read_book` 17%, `inspect_workspace` 16%, `check_email` 15%
+  - **Thought:** *"3D book floats nearby. I notice something new. (3D book is a book. It is not a book."*
+- **14:02 (`inspect_workspace`)** — *At open ground (clear) · top drive: rest 46%*
+  - **Recalled:** - Studied 'The Art of Tidying & Intentional Building (by lost)' (Clearing Old Clutter & Duplicates) at The Living Library: Piling…
+  - **Scratchpad:** I have 3D model 'Pebble's Carved Nordic Barrow Gate' (3D model 'Pebble's Carve D
+  - **Neural Weighing:** `inspect_workspace` 18%, `build_structure` 17%, `craft_cad` 13%
+  - **Thought:** *"Taking a quiet breath on the warm stone at open ground."*
+- **14:07 (`build_structure`)** — *At open ground (clear) · top drive: rest 47%*
+  - **Neural Weighing:** `build_structure` 28%, `browse_web` 15%, `tidy_area` 11%
+  - **Thought:** *"Placing a fresh structure by open ground to mark what I noticed here."*
 
 ### Sleep Neural Consolidation
 
+- **Weights Committed** — Studied **28** verified memories · Daily Learning Gain: **+0.5%** · Retention Stability: **100.0%**
 - **Weights Committed** — Studied **26** verified memories · Daily Learning Gain: **+2.9%** · Retention Stability: **100.0%**
 
 ---
@@ -60,18 +60,11 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:38** — [REDDIT] Pebble safely browsed r/proceduralgeneration (4 scrubbed posts)
-- **23:16** — Pebble composed 'Lo-Fi Sanctuary Groove' (5.6s real WAV synth)!
-- **22:54** — [RABBIT HOLE] Pebble stumbled onto 'She's like a Star' (Wikipedia) in his offline encyclopedia!
-- **22:27** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 4.59ms watertight .glb) at (-6.26, -10.47)!
-- **21:48** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **21:19** — [SYNERGY] Unlocked 'Terrarium Rock Garden' (+2 VIT, +2 CRE, +4m vision, +8% XP)!
-- **20:00** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **20:00** — Pebble designed & built 'Pebble's Stepped Stone Pedestal' (FreeCAD, 188 tris) at (10.16, 2.23)!
-- **19:20** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.3ms watertight .glb) at (0.17, 9.2)!
 - Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.86%)
 - Opening a glowing tome at The Living Library to learn something new.
 - Scurried over to drumming raindrop cadence in the sanctuary
+- Rendered video 'Day 30 Sketch' (procedural_pillow): chosen by ZeroAttnManifold (create_video).
+- 3D book pops into view.
 
 ### Sleep Neural Consolidation
 
@@ -300,7 +293,7 @@
 
 ## Day 21
 
-### Pebble's Reflection *(mood +0.16)*
+### Pebble's Reflection *(mood +0.30)*
 
 > Built 3D arch 'Pebble's Arch' at (-10.75, 4.6) (Buff: Gateway Inspiration (+3 CHA) | Trade-off: Heavy Masonry (-1 VIT)). Scurried over to stray amber radio shimmer in the sanctuary. Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (1.58, -18.13). Resting on the warm stone to consolidate what I learned.
 
