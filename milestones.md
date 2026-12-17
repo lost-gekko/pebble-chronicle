@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 327/350) |
-| **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 166/170) |
+| **Engineering & FreeCAD** | 24 / 30 | Telescopic Tower Mechanisms (Tier 9 · 329/350) |
+| **Software & Algorithms** | 20 / 29 | Recursive Descent Parsing (Tier 7 · 168/170) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 40/45) |
-| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 685/720) |
+| **Architecture & Worldcraft** | 23 / 28 | Frontier Village Urbanism (Tier 9 · 688/720) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 19/22) |
-| **Sound & Acoustics** | 23 / 30 | Microtonal Tuning Studies (Tier 8 · 283/295) |
+| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 20/22) |
+| **Sound & Acoustics** | 23 / 30 | Microtonal Tuning Studies (Tier 8 · 285/295) |
 | **Literature & Communication** | 6 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
