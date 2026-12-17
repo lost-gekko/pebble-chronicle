@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (18.5) | 33.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (13.3) | 24.4% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (9.8) | 17.8% |
-| **Music & Acoustics** | `█░░░░░░░░░` (6.0) | 11.0% |
-| **Visual Art & Pattern** | `░░░░░░░░░░` (2.6) | 4.7% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.9) | 3.6% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.5) | 2.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.3) | 31.4% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (14.0) | 25.3% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (10.0) | 18.2% |
+| **Music & Acoustics** | `█░░░░░░░░░` (7.0) | 12.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (3.9) | 7.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.3) | 2.3% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 1.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 36 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
-- **Day 36 — Abu Taghlib** *(wiki_rabbit_hole · Open Exploration)* — Fadl Allah Abu Taghlib al-Ghadanfar ʿUddat al-Dawla (Arabic: فضل الله أبو تغلب الغضنفر عدة الدولة), usually known simply by his kunya as…
-- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.8m away) to read
-- **Day 36 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
-- **Day 36 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
-- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (17.1m away) to read
+- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.5m away) to read
 - **Day 36 — Pebble's Helical Starlight Beacon** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Helical Starlight Beacon (3556 tris)
-- **Day 36 — Fortifications of Malta** *(wiki_rabbit_hole · Mathematics & Puzzles, Engineering & 3D Design)* — The fortifications of Malta consist of a number of walled cities, citadels, forts, towers, batteries, redoubts, entrenchments and…
-- **Day 36 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.6m away) to read
+- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.6m away) to read
+- **Day 36 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.2m away) to read
+- **Day 36 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
+- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.8m away) to read
+- **Day 36 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
+- **Day 36 — Pebble's Original Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Original Dwemer Forged Gear Orrery (0.78ms)
+- **Day 36 — Shrouded Horizon Arpeggio** *(compose_music · Music & Acoustics)* — synthesized Tier 2 melody 'Shrouded Horizon Arpeggio' (4.8s WAV)
+- **Day 36 — Walls of Dubrovnik** *(wiki_rabbit_hole · Open Exploration)* — The Walls of Dubrovnik (Croatian: Dubrovačke gradske zidine) are a series of defensive stone walls that have surrounded and protected the…
 - **Day 36 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
