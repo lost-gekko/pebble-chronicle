@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 48) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 49) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | build_structure |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 352 | 336 | 14 | Iterating on data parse |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 174 | 336 | 98 | Logged logic proof |
 
@@ -55,19 +55,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 48)
+## 3. Live Longitudinal Telemetry (Observation Day 49)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 48 (23:33) |
+| **Observation Timeline** | Day 49 (03:20) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **160 / 320** (19/36 core + 140/288 masteries) |
 | **Structured Long-Term Memory** | **1731** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **857** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **858** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 02:43 UTC |
+| **Last Telemetry Sync** | 2026-12-18 02:54 UTC |
 
 ---
 
@@ -115,22 +115,18 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.88)*
-
-> Opening a glowing tome at The Living Library to learn something new. Listening to the mist air settle around glowing garden. Investigated naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!. Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **18:40** — Pebble built a Trail Waystation 'Pebble's Arch' at (-23.6, 6.49) — cleared 64m of fog & extended expedition reach +140m!
-- **17:53** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
-- **16:54** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.55ms watertight .glb) at (8.67, 3.82)!
-- **09:53** — [PONDER AHA] Pebble pondered @hadshaw21's topic 'have discovered love in vale' -> Bovet Fleurier: Bovet Fleurier SA is a Swiss brand of luxury watchmakers chartered May 1, 1822 in London, U.K. by Édouard Bovet. It is most
-- **07:42** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:45** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (10.82, 0.87)!
-- Opening a glowing tome at The Living Library to learn something new.
-- Listening to the mist air settle around glowing garden.
-- Investigated naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
-- Answered my own question: Listening to the rain air settle around open ground.
+- **02:22** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (17.6, -15.25)!
+- **02:22** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (17.6, -15.25) became a Trail Waystation!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:19 (`craft_cad`)** — *At open ground (mist) · top drive: social 66%*
+  - **Recalled:** - Aha! Answered 'Pondering what @hadshaw21 brought up about 'am I watching' — what can I discover or test myself?' -> Bovet Fleurier: Bovet…
+  - **Neural Weighing:** `craft_cad` 25%, `craft_sculta` 16%, `sculpt_avatar` 12%
+  - **Thought:** *"3D book glow pops into view. — 3D book glowing pond glow pop. — 3D book pop glow."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
