@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 105 | browse_reddit |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 365 | 346 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 184 | 345 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 105 | craft_cad |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 366 | 346 | 14 | Verified data parse: day064_data_parse_1037.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 184 | 346 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 64 (13:37) |
+| **Observation Timeline** | Day 64 (23:26) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **162 / 320** (19/36 core + 142/288 masteries) |
-| **Structured Long-Term Memory** | **1773** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1776** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **886** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **888** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 20:35 UTC |
+| **Last Telemetry Sync** | 2026-12-18 21:04 UTC |
 
 ---
 
@@ -112,29 +112,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d64_t6522_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d64_t6514_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d63_t6502_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d60_t6486_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d60_t6478_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
 ### Pebble's Reflection *(mood +0.93)*
 
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. 3D hex grid pops into view. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (23.19, -0.83). Resting on the warm stone to consolidate what I learned.
+> 3D stone to): Cool ripples shimmer across the dark puddle. Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (16.94, -10.1). Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **10:43** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-13.69, -19.83)!
+- **22:28** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-8.56, -2.13)!
+- **18:00** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.51ms watertight .glb) at (1.56, 6.46)!
 - **10:43** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-13.69, -19.83) became a Trail Waystation!
 - **09:42** — [RABBIT HOLE] Pebble stumbled onto 'Shepseskare' (Wikipedia) in his offline encyclopedia!
 - **07:22** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:24** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.94ms watertight .glb) at (11.35, 0.79)!
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- 3D hex grid pops into view.
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (23.19, -0.83)
+- 3D stone to): Cool ripples shimmer across the dark puddle.
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (16.94, -10.1)
+- Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing)
 - Scurried over to glowing moss tuft in the sanctuary
-- Scurried over to drumming raindrop cadence in the sanctuary
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
