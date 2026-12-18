@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (16.4) | 30.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 28.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.5) | 19.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.4) | 9.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.5) | 4.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.5% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.2) | 2.3% |
+| **Engineering & 3D Design** | `███░░░░░░░` (16.4) | 29.8% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 29.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.8) | 19.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 10.1% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.4) | 4.4% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.3) | 4.2% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.2) | 2.1% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 54 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 54 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.5m away) to read
+- **Day 54 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
 - **Day 53 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (8.87ms)
 - **Day 53 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 53 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
@@ -28,6 +31,3 @@
 - **Day 52 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 52 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 52 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
-- **Day 52 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 52 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (12.7ms)
-- **Day 51 — r/geckos: Finally finished planting my new micro gecko vivarium!** *(reddit_curated · Biology & Living Worlds)* — Finally finished planting my new micro gecko vivarium!

@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 357 | 340 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 178 | 339 | 98 | Verified math study: day053_math_study_1016.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | sculpt_avatar |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 358 | 340 | 14 | Verified data parse: day054_data_parse_1019.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 178 | 339 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 54 (04:05) |
+| **Observation Timeline** | Day 54 (16:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **161 / 320** (19/36 core + 141/288 masteries) |
-| **Structured Long-Term Memory** | **1746** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1747** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **868** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **869** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 08:43 UTC |
+| **Last Telemetry Sync** | 2026-12-18 09:18 UTC |
 
 ---
 
@@ -112,10 +112,10 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d54_t6406_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d52_t6388_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d51_t6378_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d50_t6362_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d50_t6356_observatory_orrery.stl) — Tier 3 (8742 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
@@ -125,6 +125,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **15:12** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **09:15** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (11.35, 1.24)!
 - Browsed safe subreddit r/geckos for inspiration (noticed: Finally finished planting my new micro gecko vivarium!)
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-9.14, 8.46)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
@@ -133,8 +135,6 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - 3D shapes pop into view.
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:29 (`sleep_consolidate`)** — *At starlight observatory (rain) · top drive: expression 34%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

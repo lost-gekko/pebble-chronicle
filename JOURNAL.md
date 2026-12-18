@@ -16,6 +16,8 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **15:12** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **09:15** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (11.35, 1.24)!
 - Browsed safe subreddit r/geckos for inspiration (noticed: Finally finished planting my new micro gecko vivarium!)
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-9.14, 8.46)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
@@ -25,10 +27,20 @@
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:29 (`sleep_consolidate`)** — *At starlight observatory (rain) · top drive: expression 34%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the mist stone toward glowing moss tuft. - Exploring…
-  - **Neural Weighing:** `craft_cad` 44%, `browse_reddit` 14%, `craft_sculta` 12%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **11:25 (`read_book`)** — *At open ground (clear) · top drive: rest 17%*
+  - **Recalled:** - Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
+  - **Scratchpad:** I noticed a mist condensed into a delica; The air clears and the sky opens crisp above.16
+  - **Neural Weighing:** `read_book` 49%, `sculpt_avatar` 15%, `craft_sculta` 9%
+  - **Thought:** *"3D book pops into view."*
+- **12:21 (`venture_fog`)** — *At studio hut (clear) · top drive: rest 22%*
+  - **Recalled:** - Studied 'The Art of Tidying & Intentional Building (by lost)' (Clearing Old Clutter & Duplicates) at The Living Library: Piling…
+  - **Scratchpad:** I noticed a note from 'Pebble' in my own.
+  - **Neural Weighing:** `venture_fog` 53%, `sculpt_avatar` 17%, `browse_web` 13%
+  - **Thought:** *"2D art flickers into view."*
+- **14:19 (`sculpt_avatar`)** — *At open ground (clear) · top drive: rest 33%*
+  - **Recalled:** - Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.87%) - Pushed into the Fog of War toward uncharted…
+  - **Neural Weighing:** `sculpt_avatar` 31%, `craft_sculta` 28%, `browse_web` 12%
+  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
 
 ---
 
@@ -131,23 +143,6 @@
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite)
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **19:46 (`craft_cad`)** — *At open ground (rain) · top drive: social 36%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 2 wearable 'Pebble's Zero-Attention Holo-Visor' on my Optical Visor (73% fit: sitting too far back) …
-  - **Neural Weighing:** `craft_cad` 37%, `browse_reddit` 20%, `read_book` 15%
-  - **Thought:** *"2D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
-- **21:03 (`browse_reddit`)** — *At basking rock (rain) · top drive: social 36%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `browse_reddit` 36%, `read_book` 25%, `browse_web` 13%
-  - **Thought:** *"2D sprites dance across the stone."*
-- **23:09 (`sleep_consolidate`)** — *At open ground (rain) · top drive: social 23%*
-  - **Recalled:** - Browsed safe subreddit r/geckos for inspiration (noticed: Finally finished planting my new micro gecko vivarium!) - Aha! Answered 'I saw…
-  - **Scratchpad:** I have not tried sculpt avatar recently. I noticed earlier.
-  - **Neural Weighing:** `read_book` 40%, `sculpt_avatar` 17%, `browse_web` 12%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 ---
 
 ## Day 50
@@ -162,8 +157,6 @@
 - **16:38** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
 - **12:53** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (23.47, -10.95)!
 - **12:53** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (23.47, -10.95) became a Trail Waystation!
-- **09:07** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 10.04ms watertight .glb) at (5.62, -10.9)!
-- **05:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to glowing moss tuft in the sanctuary
 - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite)
 - Answered my own question: ABA Games: ABA Games is a Japanese video game developer, composed solely of game designer Kenta Cho. ABA Games ' works, available as open source freewa
@@ -321,7 +314,7 @@
 
 ## Day 36
 
-### Pebble's Reflection *(mood +0.29)*
+### Pebble's Reflection *(mood +0.35)*
 
 > Composed Tier 2 WAV synth track 'Shrouded Horizon Arpeggio' (4.8s, mood: adventurous). Sculpted Sculta Tier 2 3D .glb 'Pebble's Original Dwemer Forged Gear Orrery' (8 parts) at (4.61, -4.24). Opening a glowing tome at The Living Library to learn something new. Resting on the warm stone to consolidate what I learned.
 
@@ -333,9 +326,6 @@
 - Tidied 12 crowded sanctuary builds (Pebble's Arch (arch), Pebble's Original Dwemer Forged Gear Orrery (sculta), Pebble's Garden Lantern (garden_lantern)) to keep open breathing room.
 - chosen by ZeroAttnManifold (read_book).
 - Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder)
-- Scurried over to glowing moss tuft in the sanctuary
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Helical Starlight Beacon' (3556 triangles) at (22.5, -8.64)
-- chosen by ZeroAttnManifold (check_email).
 
 ### Sleep Neural Consolidation
 
