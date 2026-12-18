@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:53 UTC",
+  "updated_at": "2026-12-18 18:43 UTC",
   "current_day": 62,
   "baseline": {
     "day": 1,
@@ -47,7 +47,7 @@
     "module_experiences": 287,
     "highlight": "Reached C-Rank Lv.22 (Master Architect) with 162 earned skills and 883 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-18 17:53 UTC"
+    "recorded_at": "2026-12-18 18:43 UTC"
   },
   "summary": {
     "world_day": 62,
@@ -1411,7 +1411,7 @@
       "module_experiences": 287,
       "highlight": "Reached C-Rank Lv.22 (Master Architect) with 162 earned skills and 883 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-18 17:53 UTC"
+      "recorded_at": "2026-12-18 18:43 UTC"
     }
   ],
   "cycles": [
@@ -1570,8 +1570,8 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 59,
-        "active": true
+        "activations": 68,
+        "active": false
       },
       {
         "id": "world_craft",
@@ -1581,7 +1581,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 222,
+        "activations": 223,
         "active": false
       },
       {
@@ -1614,15 +1614,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 168,
-        "active": false
+        "activations": 173,
+        "active": true
       }
     ],
-    "active_label": "Books & Lore",
+    "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 579,
-    "engaged_routes": 472,
-    "base_mind_routes": 107,
+    "total_routes": 606,
+    "engaged_routes": 487,
+    "base_mind_routes": 119,
     "committed_sleeps": 26
   }
 }
