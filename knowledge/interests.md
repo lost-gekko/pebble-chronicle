@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.2) | 36.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.6) | 31.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.5) | 17.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.2) | 9.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.4% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.3) | 2.3% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.6) | 36.7% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.8) | 31.6% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.4) | 16.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.2) | 9.2% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.3% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.2% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.6) | 1.1% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.3% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 63 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
 - **Day 61 — We 've Come for You All** *(wiki_rabbit_hole · Open Exploration)* — We 've Come for You All is the ninth studio album by American thrash metal band Anthrax. It was released on May 6, 2003 through Nuclear…
 - **Day 61 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 61 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
@@ -30,4 +31,3 @@
 - **Day 60 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (2.4ms)
 - **Day 60 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
 - **Day 59 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
-- **Day 59 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)

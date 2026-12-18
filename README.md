@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 62) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 63) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 105 | sleep_consolidate |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 105 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 364 | 345 | 14 | Iterating on data parse |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 183 | 344 | 98 | Iterating on simulation code |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 183 | 345 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 62)
+## 3. Live Longitudinal Telemetry (Observation Day 63)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 62 (23:16) |
+| **Observation Timeline** | Day 63 (03:27) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **162 / 320** (19/36 core + 142/288 masteries) |
 | **Structured Long-Term Memory** | **1769** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **883** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **884** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 18:43 UTC |
+| **Last Telemetry Sync** | 2026-12-18 18:55 UTC |
 
 ---
 
@@ -112,29 +112,25 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d63_t6502_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d60_t6486_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d60_t6478_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d59_t6464_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d58_t6448_twin_cairn.stl) — Tier 1 (934 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.99)*
-
-> Today I 3D printed a glowing moss tuft glow pop into my sanctuary — warm rocks glow softly. I 3D printed a glowing glass prism to catch drifting fireflies.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **02:29** — [SKILL MASTERY] Pebble mastered 'Philosophical Maxim Crafting' (T9 Literature & Communication)!
-- Scurried over to glowing moss tuft in the sanctuary
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (6.77, -15.16)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- 3D hex grid pops into view.
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (23.19, -0.83)
+- **01:58** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (4.41, 24.13)!
+- **01:58** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (4.41, 24.13) became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **02:29 (`sleep_consolidate`)** — *At glowing garden (fireflies) · top drive: social 14%*
+- **00:56 (`craft_cad`)** — *At glowing garden (fireflies) · top drive: social 14%*
+  - **Recalled:** - Ran scripts/lab_lsystem_flora.py in VM -> L-system gen 3 length=311, branches=62: F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]
+  - **Neural Weighing:** `craft_cad` 29%, `craft_sculta` 19%, `sculpt_avatar` 10%
+  - **Thought:** *"2D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
