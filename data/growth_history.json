@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:43 UTC",
+  "updated_at": "2026-12-18 17:16 UTC",
   "current_day": 61,
   "baseline": {
     "day": 1,
@@ -37,17 +37,17 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 882,
+    "creations_total": 883,
     "towns_found": 3,
     "fog_pct": 0.88,
-    "memory_nodes": 1767,
+    "memory_nodes": 1769,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 7.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.22 (Master Architect) with 161 earned skills and 882 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.22 (Master Architect) with 161 earned skills and 883 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-18 16:43 UTC"
+    "recorded_at": "2026-12-18 17:16 UTC"
   },
   "summary": {
     "world_day": 61,
@@ -60,8 +60,8 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 882,
-    "memory_nodes": 1767,
+    "creations_total": 883,
+    "memory_nodes": 1769,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 9.2,
     "avg_retention_pct": 100.0,
@@ -1377,17 +1377,17 @@
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 882,
+      "creations_total": 883,
       "towns_found": 3,
       "fog_pct": 0.88,
-      "memory_nodes": 1767,
+      "memory_nodes": 1769,
       "learning_cycles": 26,
       "avg_learning_gain_pct": 7.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.22 (Master Architect) with 161 earned skills and 882 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.22 (Master Architect) with 161 earned skills and 883 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-18 16:43 UTC"
+      "recorded_at": "2026-12-18 17:16 UTC"
     }
   ],
   "cycles": [
@@ -1557,7 +1557,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 210,
+        "activations": 216,
         "active": false
       },
       {
@@ -1568,7 +1568,7 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 19,
+        "activations": 20,
         "active": false
       },
       {
@@ -1590,15 +1590,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 156,
-        "active": false
+        "activations": 161,
+        "active": true
       }
     ],
-    "active_label": "Base Mind",
+    "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 548,
-    "engaged_routes": 445,
-    "base_mind_routes": 103,
+    "total_routes": 562,
+    "engaged_routes": 457,
+    "base_mind_routes": 105,
     "committed_sleeps": 26
   }
 }
