@@ -12,34 +12,38 @@
 
 ### Pebble's Reflection *(mood +0.99)*
 
-> Today I 3D printed my first prototype. Scurried over to glowing moss tuft to check.
+> Today I 3D printed a glowing moss tuft glow pops into view. Scurried over to glowing glass to notice what glint pops.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **22:20** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.63ms watertight .glb) at (-1.8, 9.02)!
+- **20:25** — [RABBIT HOLE] Pebble stumbled onto 'NSB Class 73' (Wikipedia) in his offline encyclopedia!
+- **18:38** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **16:44** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (-7.59, -0.33)!
 - **06:18** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.58ms watertight .glb) at (3.41, -5.18)!
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (6.65, -3.94)
-- Read about 1984 Independence Bowl: The 1984 Independence Bowl was a post-season American college football bowl game between the Virginia Tech Hokies and the Air Force Falcons at Independence Stadium in Shreveport, Louisiana on December
 - Scurried over to glowing moss tuft in the sanctuary
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-13.68, -19.84)
 - Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder)
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (6.65, -3.94)
+- Read about 1984 Independence Bowl: The 1984 Independence Bowl was a post-season American college football bowl game between the Virginia Tech Hokies and the Air Force Falcons at Independence Stadium in Shreveport, Louisiana on December
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **05:22 (`craft_sculta`)** — *At open ground (mist) · top drive: curiosity 53%*
-  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Scratchpad:** I have not tried sculpt avatar recently. I noticed earlier.
-  - **Neural Weighing:** `craft_sculta` 27%, `craft_cad` 20%, `browse_reddit` 18%
-  - **Thought:** *"Listening to the mist air settle around open ground."*
-- **06:23 (`browse_reddit`)** — *At studio hut (mist) · top drive: social 42%*
-  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Scratchpad:** I noticed a mist condensed into a delicate spiral line.
-  - **Neural Weighing:** `browse_reddit` 37%, `read_book` 24%, `browse_web` 14%
-  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
-- **07:52 (`read_book`)** — *At glowing pond (mist) · top drive: social 27%*
-  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Scratchpad:** I noticed a mist condensed into a delicate spiral line.
-  - **Neural Weighing:** `read_book` 50%, `sculpt_avatar` 19%, `craft_cad` 12%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+- **18:44 (`inspect_workspace`)** — *At postbox beacon (clear) · top drive: social 32%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** I noticed a mist condensed into a delicate spiral shape. (confirmed 2x)
+  - **Neural Weighing:** `inspect_workspace` 31%, `browse_web` 20%, `browse_reddit` 16%
+  - **Thought:** *"Listening to the clear air settle around postbox beacon."*
+- **19:36 (`browse_web`)** — *At open ground (clear) · top drive: social 20%*
+  - **Neural Weighing:** `browse_web` 47%, `browse_reddit` 18%, `read_book` 14%
+  - **Thought:** *"3D glow pops into view."*
+- **21:31 (`craft_sculta`)** — *At starlight observatory (rain) · top drive: rest 26%*
+  - **Recalled:** - Read about NSB Class 73: NSB Class 73 (Norwegian: NSB-type 73) is a class of 22 electric multiple units built by Adtranz for the…
+  - **Scratchpad:** I noticed a mist air
+  - **Neural Weighing:** `craft_sculta` 35%, `read_book` 18%, `check_email` 12%
+  - **Thought:** *"Listening to the rain air settle around starlight observatory."*
 
 ---
 
@@ -142,20 +146,6 @@
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-9.14, 8.46)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **15:16 (`sleep_consolidate`)** — *At open ground (clear) · top drive: rest 38%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Neural Weighing:** `browse_web` 31%, `inspect_workspace` 19%, `craft_sculta` 18%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-- **17:50 (`inspect_workspace`)** — *At gallery wall (clear) · top drive: social 12%*
-  - **Scratchpad:** I noticed a mist.
-  - **Neural Weighing:** `inspect_workspace` 26%, `craft_sculta` 20%, `craft_cad` 15%
-  - **Thought:** *"2D sketches of new designs appear on the wall."*
-- **22:33 (`sleep_consolidate`)** — *At open ground (mist) · top drive: curiosity 22%*
-  - **Neural Weighing:** `craft_sculta` 49%, `craft_cad` 17%, `read_book` 9%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 ---
 
 ## Day 53
@@ -166,10 +156,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **15:21** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 8.87ms watertight .glb) at (4.36, -4.8)!
-- **09:47** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **05:22** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **04:28** — [RABBIT HOLE] Pebble stumbled onto 'Meningitis' (Wikipedia) in his offline encyclopedia!
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4798 triangles) at (-5.35, 10.96)
 - Browsed safe subreddit r/geckos for inspiration (noticed: Finally finished planting my new micro gecko vivarium!)
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-9.14, 8.46)
@@ -178,6 +164,8 @@
 - Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
 - Scurried over to glowing moss tuft in the sanctuary
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-5.68, -10.26)
+- Tidied 12 crowded sanctuary builds (Pebble's Nordic Alchemy Workbench (sculta), Pebble's Carved Runestone Obelisk (sculta), Pebble's Nordic Timber Shrine Pavilion (sculta)) to keep open breathing room.
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ---
 
@@ -288,7 +276,7 @@
 
 ## Day 47
 
-### Pebble's Reflection *(mood +0.70)*
+### Pebble's Reflection *(mood +0.88)*
 
 > Today I 3D printed my first glowing glass lantern to mark my first warm stone glow. I 3D printed my first natural English sentences into glowing stone to mark my first glowing glass lantern.
 
