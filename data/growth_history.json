@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:54 UTC",
+  "updated_at": "2026-12-18 03:25 UTC",
   "current_day": 49,
   "baseline": {
     "day": 1,
@@ -40,14 +40,14 @@
     "creations_total": 858,
     "towns_found": 3,
     "fog_pct": 0.88,
-    "memory_nodes": 1731,
+    "memory_nodes": 1732,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 7.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
     "highlight": "Reached C-Rank Lv.22 (Master Architect) with 160 earned skills and 858 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-18 02:54 UTC"
+    "recorded_at": "2026-12-18 03:25 UTC"
   },
   "summary": {
     "world_day": 49,
@@ -61,7 +61,7 @@
     "concepts_count": 48,
     "wonders_resolved": 10,
     "creations_total": 858,
-    "memory_nodes": 1731,
+    "memory_nodes": 1732,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 9.2,
     "avg_retention_pct": 100.0,
@@ -1092,14 +1092,14 @@
       "creations_total": 858,
       "towns_found": 3,
       "fog_pct": 0.88,
-      "memory_nodes": 1731,
+      "memory_nodes": 1732,
       "learning_cycles": 26,
       "avg_learning_gain_pct": 7.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
       "highlight": "Reached C-Rank Lv.22 (Master Architect) with 160 earned skills and 858 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-18 02:54 UTC"
+      "recorded_at": "2026-12-18 03:25 UTC"
     }
   ],
   "cycles": [
@@ -1258,8 +1258,8 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 13,
-        "active": true
+        "activations": 15,
+        "active": false
       },
       {
         "id": "world_craft",
@@ -1269,7 +1269,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 34,
+        "activations": 40,
         "active": false
       },
       {
@@ -1302,15 +1302,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 28,
+        "activations": 32,
         "active": false
       }
     ],
-    "active_label": "Books & Lore",
+    "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 122,
-    "engaged_routes": 93,
-    "base_mind_routes": 29,
+    "total_routes": 141,
+    "engaged_routes": 105,
+    "base_mind_routes": 36,
     "committed_sleeps": 26
   }
 }
