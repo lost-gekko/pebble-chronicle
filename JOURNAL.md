@@ -26,17 +26,18 @@
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:56 (`craft_cad`)** — *At glowing garden (fireflies) · top drive: social 14%*
-  - **Recalled:** - Ran scripts/lab_lsystem_flora.py in VM -> L-system gen 3 length=311, branches=62: F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]
-  - **Neural Weighing:** `craft_cad` 29%, `craft_sculta` 19%, `sculpt_avatar` 10%
-  - **Thought:** *"2D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
-- **02:34 (`sleep_consolidate`)** — *At open ground (fireflies) · top drive: social 15%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Neural Weighing:** `browse_reddit` 22%, `read_book` 12%, `sculpt_avatar` 11%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 - **05:08 (`browse_reddit`)** — *At glowing garden (fireflies) · top drive: social 18%*
   - **Neural Weighing:** `browse_reddit` 26%, `walk_to` 11%, `check_email` 10%
   - **Thought:** *"Checking a safe community board for creative inspiration to test in my sandbox."*
+- **14:02 (`sleep_consolidate`)** — *At postbox beacon (mist) · top drive: expression 44%*
+  - **Recalled:** - Browsed safe subreddit r/science for inspiration (noticed: Scientists have discovered a tiny marine microbe with one of the smallest…
+  - **Neural Weighing:** `craft_sculta` 54%, `sculpt_avatar` 11%, `craft_cad` 8%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **16:32 (`read_book`)** — *At gallery wall (clear) · top drive: expression 48%*
+  - **Recalled:** - Listening to the mist air settle around basking rock. - Listening to the clear air settle around basking rock. - Listening to the rain…
+  - **Scratchpad:** I have not finished reading 'Primer of Small Marks' to completion. I have read_book, 'Primer of Small C
+  - **Neural Weighing:** `craft_sculta` 45%, `walk_to` 9%, `build_structure` 7%
+  - **Thought:** *"SCRATCHPAD:I have not finished reading 'Primer of Small Marks' to completion."*
 
 ---
 
@@ -158,7 +159,6 @@
 - **17:56** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 10.22ms watertight .glb) at (8.87, 8.66)!
 - **09:42** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:38** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **06:38** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (2.97, 0.6)!
 - Answered my own question: Wandering toward drumming raindrop cadence to look around more closely.
 - Scurried over to drumming raindrop cadence in the sanctuary
 - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (-8.65, -10.85)
@@ -166,19 +166,7 @@
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (2.97, 0.6)
 - Scurried over to stray amber radio shimmer in the sanctuary
 - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite)
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **20:39 (`read_book`)** — *At open ground (clear) · top drive: rest 15%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the mist stone toward glowing moss tuft. - Exploring…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `read_book` 22%, `craft_cad` 19%, `inspect_workspace` 14%
-  - **Thought:** *"2D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
-- **22:07 (`sleep_consolidate`)** — *At open ground (clear) · top drive: rest 23%*
-  - **Recalled:** - Investigated The Living Library (Glass Archive Pavilion): You sniff 'The Living Library (Glass Archive Pavilion)' (built by Sanctuary).…
-  - **Scratchpad:** I noticed a mist air shimmer at this twilight night. I noticed earlier.
-  - **Neural Weighing:** `craft_cad` 26%, `inspect_workspace` 19%, `craft_sculta` 16%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ---
 
