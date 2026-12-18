@@ -8,17 +8,22 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.9) | 37.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.7) | 31.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.3) | 16.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.6) | 10.0% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (21.6) | 37.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.8) | 29.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.3) | 16.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.7) | 10.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.9) | 3.3% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.0) | 1.7% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 65 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 65 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
+- **Day 65 — DNA nanotechnology** *(offline_wiki · Biology & Living Worlds, Visual Art & Pattern)* — DNA nanotechnology is the design and manufacture of artificial nucleic acid structures for technological uses. In this field, nucleic acids…
+- **Day 65 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
+- **Day 65 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (21.96ms)
 - **Day 65 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
 - **Day 65 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 64 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
@@ -26,8 +31,3 @@
 - **Day 64 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (2.51ms)
 - **Day 64 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
 - **Day 64 — Shepseskare** *(wiki_rabbit_hole · Open Exploration)* — Shepseskare or Shepseskara (Egyptian for " Noble is the Soul of Ra ") was an Ancient Egyptian pharaoh, the fourth or fifth ruler of the…
-- **Day 64 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 64 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 64 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.94ms)
-- **Day 63 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
-- **Day 63 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
