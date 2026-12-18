@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (17.2) | 31.0% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (17.1) | 30.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.2) | 18.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.7) | 10.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.1) | 3.8% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.0) | 3.7% |
+| **Engineering & 3D Design** | `███░░░░░░░` (17.4) | 31.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.6) | 30.0% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.6) | 19.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 10.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.1) | 3.7% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.0) | 3.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 1.8% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 57 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.3m away) to read
+- **Day 57 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.58ms)
 - **Day 56 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 55 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 55 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
@@ -29,5 +31,3 @@
 - **Day 55 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (12.51ms)
 - **Day 54 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 54 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 54 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.5m away) to read
-- **Day 54 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
