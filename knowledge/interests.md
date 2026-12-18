@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (16.4) | 29.8% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 29.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.8) | 19.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 10.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.4) | 4.4% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.3) | 4.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.1) | 30.9% |
+| **Engineering & 3D Design** | `███░░░░░░░` (16.2) | 29.1% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.6) | 19.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 9.8% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.4) | 4.3% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.3) | 4.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.1% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 54 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 54 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 54 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.5m away) to read
 - **Day 54 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
@@ -30,4 +31,3 @@
 - **Day 52 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (5.97ms)
 - **Day 52 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 52 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 52 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
