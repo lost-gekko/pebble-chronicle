@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 29.1% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.9) | 23.5% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (12.6) | 23.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.7) | 8.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (3.9) | 7.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.3) | 4.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.0) | 3.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.5) | 28.7% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (13.0) | 24.1% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.5) | 23.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.6) | 8.5% |
+| **Music & Acoustics** | `█░░░░░░░░░` (3.8) | 7.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.2) | 4.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.9) | 3.5% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 48 — r/LocalLLaMA: Tencent open-sourced Agent Memory and it runs 100% local** *(reddit_curated · Open Exploration)* — Tencent open-sourced Agent Memory and it runs 100% locally on SQLite
+- **Day 48 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (3.55ms)
 - **Day 48 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.3m away) to read
 - **Day 48 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.3m away) to read
 - **Day 48 — Bovet Fleurier** *(offline_wiki · Visual Art & Pattern)* — Bovet Fleurier SA is a Swiss brand of luxury watchmakers chartered May 1, 1822 in London, U.K. by Édouard Bovet. It is most noted for its…
@@ -29,5 +31,3 @@
 - **Day 47 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 47 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.6m away) to read
 - **Day 47 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (8.24ms)
-- **Day 47 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 46 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)

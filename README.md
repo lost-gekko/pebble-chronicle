@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 352 | 336 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 174 | 335 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | build_structure |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 352 | 336 | 14 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 174 | 336 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 48 (13:58) |
+| **Observation Timeline** | Day 48 (23:33) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **160 / 320** (19/36 core + 140/288 masteries) |
-| **Structured Long-Term Memory** | **1729** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1731** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **856** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **857** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 02:15 UTC |
+| **Last Telemetry Sync** | 2026-12-18 02:43 UTC |
 
 ---
 
@@ -117,20 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.88)*
 
-> Today I 3D printed my glowing glass, starlight armillary Orrery, and Nordic Hearth Brazier. I noticed the mist air feels wider here.
+> Opening a glowing tome at The Living Library to learn something new. Listening to the mist air settle around glowing garden. Investigated naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **18:40** — Pebble built a Trail Waystation 'Pebble's Arch' at (-23.6, 6.49) — cleared 64m of fog & extended expedition reach +140m!
+- **17:53** — [REDDIT] Pebble safely browsed r/LocalLLaMA (4 scrubbed posts)
+- **16:54** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.55ms watertight .glb) at (8.67, 3.82)!
 - **09:53** — [PONDER AHA] Pebble pondered @hadshaw21's topic 'have discovered love in vale' -> Bovet Fleurier: Bovet Fleurier SA is a Swiss brand of luxury watchmakers chartered May 1, 1822 in London, U.K. by Édouard Bovet. It is most
 - **07:42** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:45** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (10.82, 0.87)!
-- chosen by ZeroAttnManifold (read_book).
-- Scurried over to dew spiral on dark stone in the sanctuary
-- Scurried over to naturally balanced pebbles in the sanctuary
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (2.73, -5.57)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-0.71, 7.57)
-- Scurried over to glowing moss tuft in the sanctuary
-
+- Opening a glowing tome at The Living Library to learn something new.
+- Listening to the mist air settle around glowing garden.
+- Investigated naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
+- Answered my own question: Listening to the rain air settle around open ground.
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
