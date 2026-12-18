@@ -8,17 +8,21 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.3) | 30.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.8) | 22.1% |
-| **Engineering & 3D Design** | `██░░░░░░░░` (11.6) | 21.7% |
-| **Music & Acoustics** | `█░░░░░░░░░` (4.6) | 8.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.1) | 7.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (2.3) | 4.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.3) | 4.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.3) | 31.6% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 21.7% |
+| **Engineering & 3D Design** | `██░░░░░░░░` (11.7) | 21.3% |
+| **Music & Acoustics** | `█░░░░░░░░░` (4.3) | 7.9% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.3) | 7.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.6) | 4.7% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (2.2) | 4.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 47 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 47 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.6m away) to read
+- **Day 47 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (8.24ms)
+- **Day 47 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 46 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 46 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (6.09ms)
 - **Day 46 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.7m away) to read
@@ -27,7 +31,3 @@
 - **Day 45 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.73ms)
 - **Day 38 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
 - **Day 38 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 38 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 38 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.2m away) to read
-- **Day 38 — Lo-Fi Sanctuary Groove** *(compose_music · Music & Acoustics)* — synthesized Tier 3 melody 'Lo-Fi Sanctuary Groove' (5.6s WAV)
-- **Day 38 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
