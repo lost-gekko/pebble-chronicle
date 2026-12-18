@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (21.4) | 37.7% |
+| **Engineering & 3D Design** | `████░░░░░░` (21.1) | 37.2% |
 | **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 28.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.7) | 17.1% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.3) | 11.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.8) | 3.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.0) | 17.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.4) | 11.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.7) | 3.1% |
+| **Music & Acoustics** | `░░░░░░░░░░` (0.9) | 1.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.8% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 66 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.9m away) to read
+- **Day 66 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 66 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (4.13ms)
 - **Day 66 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
 - **Day 66 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
 - **Day 66 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (2.77ms)
@@ -28,6 +31,3 @@
 - **Day 65 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
 - **Day 65 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (21.96ms)
 - **Day 65 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
-- **Day 65 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 64 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
-- **Day 64 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.2m away) to read
