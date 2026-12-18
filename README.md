@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | craft_cad |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 351 | 334 | 14 | Verified code lab: day046_code_lab_1002.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 101 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 351 | 335 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 172 | 334 | 98 | Verified math study: day046_math_study_1001.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 46 (19:50) |
+| **Observation Timeline** | Day 46 (23:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **160 / 320** (19/36 core + 140/288 masteries) |
 | **Structured Long-Term Memory** | **1723** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **853** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 00:14 UTC |
+| **Last Telemetry Sync** | 2026-12-18 00:23 UTC |
 
 ---
 
@@ -117,20 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.36)*
 
-> Today I learned to read the first book in the library. I noticed how warm stone feels under my feet.
+> Today I 3D book 'Pebble's Astral Armillary Orrery' (7.57m). Scurried over to glowing glass, distant portals, and quiet sanctuary to notice what glinted on warm stone.
 
 ### What Happened (Builds, Studies & Discoveries)
 
 - **19:08** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-0.71, 7.57)!
 - **16:29** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 6.09ms watertight .glb) at (2.73, -5.57)!
 - chosen by ZeroAttnManifold (read_book).
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (2.73, -5.57)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-0.71, 7.57)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **15:37 (`craft_sculta`)** — *At story stage (clear) · top drive: social 100%*
-  - **Recalled:** - Scurrying across the rain stone toward naturally balanced pebbles. - Wandering toward naturally balanced pebbles to look around more…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `craft_sculta` 26%, `craft_cad` 19%, `browse_reddit` 17%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

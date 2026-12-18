@@ -12,21 +12,20 @@
 
 ### Pebble's Reflection *(mood +0.36)*
 
-> Today I learned to read the first book in the library. I noticed how warm stone feels under my feet.
+> Today I 3D book 'Pebble's Astral Armillary Orrery' (7.57m). Scurried over to glowing glass, distant portals, and quiet sanctuary to notice what glinted on warm stone.
 
 ### What Happened (Builds, Studies & Discoveries)
 
 - **19:08** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-0.71, 7.57)!
 - **16:29** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 6.09ms watertight .glb) at (2.73, -5.57)!
 - chosen by ZeroAttnManifold (read_book).
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (2.73, -5.57)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-0.71, 7.57)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **15:37 (`craft_sculta`)** — *At story stage (clear) · top drive: social 100%*
-  - **Recalled:** - Scurrying across the rain stone toward naturally balanced pebbles. - Wandering toward naturally balanced pebbles to look around more…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `craft_sculta` 26%, `craft_cad` 19%, `browse_reddit` 17%
-  - **Thought:** *"Listening to the clear air settle around story stage."*
 - **17:30 (`browse_reddit`)** — *At open ground (clear) · top drive: social 100%*
   - **Recalled:** - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (-10.35, 2.7) - Sculpted Sculta Tier 3 3D .glb…
   - **Neural Weighing:** `browse_reddit` 32%, `sculpt_avatar` 25%, `craft_cad` 15%
@@ -35,6 +34,10 @@
   - **Recalled:** - Browsed safe subreddit r/science for inspiration (noticed: Scientists have discovered a tiny marine microbe with one of the smallest…
   - **Neural Weighing:** `craft_cad` 43%, `sculpt_avatar` 27%, `craft_sculta` 11%
   - **Thought:** *"Listening to the mist air settle around starlight observatory."*
+- **19:11 (`sleep_consolidate`)** — *At gallery wall (mist) · top drive: social 84%*
+  - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (8.13, -18.57) - Designed and…
+  - **Neural Weighing:** `sculpt_avatar` 49%, `read_book` 18%, `browse_web` 7%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 ---
 
@@ -333,7 +336,7 @@
 
 ## Day 29
 
-### Pebble's Reflection *(mood +0.24)*
+### Pebble's Reflection *(mood +0.30)*
 
 > Today I 3D printed a new 3D book 'Pebble's Calathea' (3D book opens. Warm light spills across warm stone.3D book 'Pebble's Calathea' (3D book 'Pebble's Calathea' (3D book 'Pebble
 
@@ -344,11 +347,6 @@
 - Listening to the mist air settle around basking rock.
 - Tidied 4 crowded sanctuary builds (Pebble's Calathea (calathea), Pebble's Calathea (calathea), Pebble's Calathea (calathea)) to keep open breathing room.
 - Scurried over to glowing moss tuft in the sanctuary
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Built 3D garden_bench 'Pebble's Garden Bench' at (-11.2, -0.18) (Buff: Garden Rest Bench (+3 VIT, +1 CHA) | Trade-off: Cozy Pause (-1 AGI))
-- Listening to the fireflies air settle around basking rock.
-- Read about ((− 27) 2 / 3) 3 / 2: 93 / 2 = 27 is clearly wrong. The problem here occurs in taking the positive square root rather than the negative one at the last step, but in general the same sorts of problems occur as described for
-- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
 
 ### Sleep Neural Consolidation
 
