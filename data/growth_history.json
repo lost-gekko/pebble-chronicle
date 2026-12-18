@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 21:13 UTC",
+  "updated_at": "2026-12-18 21:45 UTC",
   "current_day": 65,
   "baseline": {
     "day": 1,
@@ -47,7 +47,7 @@
     "module_experiences": 287,
     "highlight": "Reached C-Rank Lv.22 (Master Architect) with 162 earned skills and 888 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-18 21:13 UTC"
+    "recorded_at": "2026-12-18 21:45 UTC"
   },
   "summary": {
     "world_day": 65,
@@ -1483,7 +1483,7 @@
       "module_experiences": 287,
       "highlight": "Reached C-Rank Lv.22 (Master Architect) with 162 earned skills and 888 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-18 21:13 UTC"
+      "recorded_at": "2026-12-18 21:45 UTC"
     }
   ],
   "cycles": [
@@ -1642,7 +1642,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 82,
+        "activations": 83,
         "active": false
       },
       {
@@ -1653,7 +1653,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 224,
+        "activations": 231,
         "active": false
       },
       {
@@ -1686,15 +1686,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 180,
-        "active": true
+        "activations": 184,
+        "active": false
       }
     ],
-    "active_label": "Social & Wonders",
+    "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 684,
-    "engaged_routes": 509,
-    "base_mind_routes": 175,
+    "total_routes": 700,
+    "engaged_routes": 521,
+    "base_mind_routes": 179,
     "committed_sleeps": 26
   }
 }

@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (21.2) | 37.7% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (18.0) | 31.9% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.4) | 16.7% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.8) | 8.6% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.9) | 37.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (17.7) | 31.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.3) | 16.5% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.6) | 10.0% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 65 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
 - **Day 65 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 64 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
 - **Day 64 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.2m away) to read
@@ -30,4 +31,3 @@
 - **Day 64 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.94ms)
 - **Day 63 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
 - **Day 63 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
-- **Day 61 — We 've Come for You All** *(wiki_rabbit_hole · Open Exploration)* — We 've Come for You All is the ninth studio album by American thrash metal band Anthrax. It was released on May 6, 2003 through Nuclear…
