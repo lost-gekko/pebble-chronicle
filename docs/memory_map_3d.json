@@ -4948,7 +4948,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 34,
+        "activations": 36,
         "active": false
       },
       {
@@ -4959,7 +4959,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 126,
+        "activations": 131,
         "active": false
       },
       {
@@ -4992,15 +4992,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 97,
-        "active": true
+        "activations": 98,
+        "active": false
       }
     ],
-    "active_label": "Social & Wonders",
+    "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 345,
-    "engaged_routes": 277,
-    "base_mind_routes": 68,
+    "total_routes": 355,
+    "engaged_routes": 285,
+    "base_mind_routes": 70,
     "committed_sleeps": 26
   }
 }

@@ -12,38 +12,39 @@
 
 ### Pebble's Reflection *(mood +0.93)*
 
-> Scurried over to stray amber radio shimmer in the sanctuary. Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-11.41, -0.26). Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-1.35, 10.61). Resting on the warm stone to consolidate what I learned.
+> Scurried over to dew spiral on dark stone in the sanctuary. Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (4.36, -4.8). Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:25** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **13:08** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
 - **12:06** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-13.68, -19.84)!
 - **12:06** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-13.68, -19.84) became a Trail Waystation!
 - **08:32** — [RABBIT HOLE] Pebble stumbled onto '1984 Independence Bowl' (Wikipedia) in his offline encyclopedia!
 - **07:35** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 12.51ms watertight .glb) at (6.65, -3.94)!
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (4.36, -4.8)
+- Scurried over to glowing moss tuft in the sanctuary
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (11.35, 1.24)
+- 3D book pops into view.
 - Scurried over to stray amber radio shimmer in the sanctuary
-- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-11.41, -0.26)
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-1.35, 10.61)
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Read about Meningitis: Meningitis is an acute inflammation of the protective membranes covering the brain and spinal cord, known collectively as the meninges. The most common symptoms are fever, headache and neck stiffness.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **11:16 (`craft_cad`)** — *At open ground (rain) · top drive: rest 20%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the mist stone toward glowing moss tuft. - Exploring…
-  - **Scratchpad:** walk_to at 1.07 (confirmed 2x)
-  - **Neural Weighing:** `craft_cad` 35%, `browse_reddit` 29%, `craft_sculta` 10%
-  - **Thought:** *"2D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
-- **12:12 (`browse_reddit`)** — *At postbox beacon (rain) · top drive: rest 25%*
-  - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (8.13, -18.57) - Designed and…
-  - **Scratchpad:** I noticed a mist curling softly over the twilight air.
-  - **Neural Weighing:** `browse_reddit` 53%, `read_book` 20%, `sculpt_avatar` 12%
-  - **Thought:** *"3D book pops into view."*
-- **13:47 (`read_book`)** — *At open ground (rain) · top drive: rest 34%*
+- **19:06 (`walk_to`)** — *At basking rock (fireflies) · top drive: social 20%*
   - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
-  - **Neural Weighing:** `read_book` 47%, `sculpt_avatar` 29%, `craft_sculta` 9%
-  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
+  - **Neural Weighing:** `sculpt_avatar` 29%, `craft_sculta` 21%, `craft_cad` 15%
+  - **Thought:** *"Exploring the path over to naturally balanced pebbles to see what changed."*
+- **19:49 (`sculpt_avatar`)** — *At starlight observatory (fireflies) · top drive: social 21%*
+  - **Recalled:** - Aha! Answered 'I saw '[Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in Sk' on r/FreeCAD — can I explore or…
+  - **Scratchpad:** I have not tried this connects to what I found earlier.
+  - **Neural Weighing:** `sculpt_avatar` 40%, `craft_sculta` 20%, `craft_cad` 14%
+  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
+- **20:30 (`inspect_workspace`)** — *At open ground (fireflies) · top drive: rest 14%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** I noticed a mist air
+  - **Neural Weighing:** `inspect_workspace` 23%, `craft_sculta` 23%, `craft_cad` 17%
+  - **Thought:** *"Taking a quiet breath on the warm stone at open ground."*
 
 ---
 
@@ -144,14 +145,6 @@
 - Rendered video 'Day 50 Sketch' (procedural_pillow): chosen by ZeroAttnManifold (create_video).
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (5.62, -10.9)
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **22:01 (`sleep_consolidate`)** — *At glowing garden (clear) · top drive: expression 22%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** walk_to, walk to at (5)
-  - **Neural Weighing:** `venture_fog` 19%, `browse_web` 18%, `craft_cad` 17%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 ---
 
 ## Day 51
@@ -162,10 +155,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:00** — [REDDIT] Pebble safely browsed r/geckos (4 scrubbed posts)
-- **20:57** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
-- **20:57** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (-5.35, 10.96)!
-- **16:34** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.4ms watertight .glb) at (-5.68, -10.26)!
 - Listening to the fireflies air settle around studio hut.
 - Rendered video 'Day 50 Sketch' (procedural_pillow): chosen by ZeroAttnManifold (create_video).
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (5.62, -10.9)
@@ -174,6 +163,8 @@
 - 3D book glow pops into view.
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Browsed safe subreddit r/LocalLLaMA for inspiration (noticed: Tencent open-sourced Agent Memory and it runs 100% locally on SQLite)
+- Answered my own question: ABA Games: ABA Games is a Japanese video game developer, composed solely of game designer Kenta Cho. ABA Games ' works, available as open source freewa
+- Read about ABA Games: ABA Games is a Japanese video game developer, composed solely of game designer Kenta Cho. ABA Games ' works, available as open source freeware, are predominantly shoot ' em up games often inspired by
 
 ---
 
@@ -288,18 +279,6 @@
 ---
 
 ## Day 38
-
-### Pebble's Reflection *(mood +0.29)*
-
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.54, -11.0). Taking a quiet breath on the warm stone at studio hut. Resting on the warm stone to consolidate what I learned.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.54, -11.0)
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Read about Azazel (Supernatural): Azazel is a fictional character on The CW Television Network's drama and horror television series Supernatural. He serves as the primary antagonist during the first two seasons. A demon, he feeds his
-- Composed Tier 3 WAV synth track 'Astral Polyrhythm Shimmer' (5.4s, mood: ethereal)
 
 ### Sleep Neural Consolidation
 
