@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 106 | sculpt_avatar |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 106 | sleep_consolidate |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 368 | 347 | 14 | Verified data parse: day065_data_parse_1040.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 186 | 346 | 98 | Verified simulation code: day065_simulation_code_1038.py |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 66 (00:26) |
+| **Observation Timeline** | Day 66 (04:50) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **162 / 320** (19/36 core + 142/288 masteries) |
 | **Structured Long-Term Memory** | **1777** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **890** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 22:16 UTC |
+| **Last Telemetry Sync** | 2026-12-18 22:28 UTC |
 
 ---
 
