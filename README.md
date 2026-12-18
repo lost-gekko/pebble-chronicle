@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 102 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 358 | 340 | 14 | Verified data parse: day054_data_parse_1019.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 178 | 340 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 102 | read_book |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 359 | 341 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 179 | 340 | 98 | Verified math study: day055_math_study_1019.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 55 (04:35) |
+| **Observation Timeline** | Day 55 (15:19) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.22) |
 | **Autonomously Acquired Capabilities** | **161 / 320** (19/36 core + 141/288 masteries) |
-| **Structured Long-Term Memory** | **1748** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1750** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **869** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **871** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-18 09:53 UTC |
+| **Last Telemetry Sync** | 2026-12-18 10:24 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (141 Nodes)
+### 4.3 Structured 3D Knowledge Topology (142 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,10 +112,10 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d55_t6420_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d54_t6406_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d52_t6388_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d51_t6378_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d50_t6362_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.22 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
@@ -125,16 +125,16 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **13:08** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
+- **12:06** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-13.68, -19.84)!
+- **12:06** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-13.68, -19.84) became a Trail Waystation!
+- **08:32** — [RABBIT HOLE] Pebble stumbled onto '1984 Independence Bowl' (Wikipedia) in his offline encyclopedia!
+- **07:35** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 12.51ms watertight .glb) at (6.65, -3.94)!
 - Scurried over to stray amber radio shimmer in the sanctuary
 - Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-11.41, -0.26)
 - Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-1.35, 10.61)
 - Tracing the pages at The Living Library to absorb the next chapter.
 - Read about Meningitis: Meningitis is an acute inflammation of the protective membranes covering the brain and spinal cord, known collectively as the meninges. The most common symptoms are fever, headache and neck stiffness.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:09 (`sleep_consolidate`)** — *At open ground (clear) · top drive: curiosity 25%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
