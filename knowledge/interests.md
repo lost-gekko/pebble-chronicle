@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (16.2) | 30.0% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 29.4% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.7) | 19.8% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.7) | 8.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.6) | 4.8% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.5) | 4.6% |
+| **Engineering & 3D Design** | `███░░░░░░░` (16.4) | 30.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 28.8% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.5) | 19.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.4) | 9.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.5) | 4.7% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.5% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.2) | 2.3% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 53 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (8.87ms)
 - **Day 53 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 53 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 53 — Meningitis** *(wiki_rabbit_hole · Open Exploration)* — Meningitis is an acute inflammation of the protective membranes covering the brain and spinal cord, known collectively as the meninges. The…
@@ -30,4 +31,3 @@
 - **Day 52 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 52 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (12.7ms)
 - **Day 51 — r/geckos: Finally finished planting my new micro gecko vivarium!** *(reddit_curated · Biology & Living Worlds)* — Finally finished planting my new micro gecko vivarium!
-- **Day 51 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
