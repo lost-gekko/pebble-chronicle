@@ -8,17 +8,21 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.0) | 39.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.4) | 25.7% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.9) | 17.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.4) | 11.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.7% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.6% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.8) | 1.4% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.7% |
+| **Engineering & 3D Design** | `████░░░░░░` (21.1) | 36.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.5) | 27.1% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.1) | 17.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.1) | 12.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.5% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.5% |
+| **Music & Acoustics** | `░░░░░░░░░░` (0.7) | 1.3% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 69 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
+- **Day 69 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (11.68ms)
+- **Day 69 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 69 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 69 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (4.41ms)
 - **Day 68 — r/LocalLLaMA: Tencent open-sourced Agent Memory and it runs 100% local** *(reddit_curated · Open Exploration)* — Tencent open-sourced Agent Memory and it runs 100% locally on SQLite
 - **Day 68 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
@@ -27,7 +31,3 @@
 - **Day 67 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (19.66ms)
 - **Day 67 — SY Aurora's drift** *(offline_wiki · Mathematics & Puzzles, Stories, Language & Philosophy)* — The drift of the Antarctic exploration vessel SY Aurora was an ordeal which lasted 312 days, during the Ross Sea chapter of Sir Ernest…
 - **Day 67 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
-- **Day 67 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 66 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.9m away) to read
-- **Day 66 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 66 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (4.13ms)
