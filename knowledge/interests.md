@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (21.3) | 37.7% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 28.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.6) | 20.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.7) | 8.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.8) | 1.3% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Engineering & 3D Design** | `████░░░░░░` (21.4) | 37.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 28.0% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.4) | 20.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.4) | 9.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Music & Acoustics** | `░░░░░░░░░░` (0.7) | 1.3% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 82 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (13.88ms)
 - **Day 81 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 81 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 81 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
@@ -30,4 +31,3 @@
 - **Day 81 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 80 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 80 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
-- **Day 80 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (19.9m away) to read
