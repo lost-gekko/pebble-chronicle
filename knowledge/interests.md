@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.3) | 35.6% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.6) | 27.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.3) | 21.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.3) | 9.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.4% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.9) | 36.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.1) | 28.2% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.8) | 20.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.1) | 8.8% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.3% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 77 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 77 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (6.27ms)
+- **Day 77 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 76 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.4m away) to read
 - **Day 76 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
 - **Day 76 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (13.4ms)
@@ -28,6 +31,3 @@
 - **Day 75 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 75 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (11.4ms)
 - **Day 75 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 75 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 75 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
-- **Day 75 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.2m away) to read
