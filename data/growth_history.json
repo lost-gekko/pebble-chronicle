@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:05 UTC",
+  "updated_at": "2026-12-19 00:34 UTC",
   "current_day": 67,
   "baseline": {
     "day": 1,
@@ -37,17 +37,17 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 893,
+    "creations_total": 894,
     "towns_found": 3,
     "fog_pct": 0.88,
-    "memory_nodes": 1781,
+    "memory_nodes": 1782,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 7.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.23 (Master Architect) with 162 earned skills and 893 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.23 (Master Architect) with 162 earned skills and 894 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-19 00:05 UTC"
+    "recorded_at": "2026-12-19 00:34 UTC"
   },
   "summary": {
     "world_day": 67,
@@ -60,8 +60,8 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 893,
-    "memory_nodes": 1781,
+    "creations_total": 894,
+    "memory_nodes": 1782,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 9.2,
     "avg_retention_pct": 100.0,
@@ -1521,17 +1521,17 @@
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 893,
+      "creations_total": 894,
       "towns_found": 3,
       "fog_pct": 0.88,
-      "memory_nodes": 1781,
+      "memory_nodes": 1782,
       "learning_cycles": 26,
       "avg_learning_gain_pct": 7.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.23 (Master Architect) with 162 earned skills and 893 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.23 (Master Architect) with 162 earned skills and 894 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-19 00:05 UTC"
+      "recorded_at": "2026-12-19 00:34 UTC"
     }
   ],
   "cycles": [
@@ -1690,8 +1690,8 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 94,
-        "active": true
+        "activations": 96,
+        "active": false
       },
       {
         "id": "world_craft",
@@ -1701,7 +1701,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 260,
+        "activations": 267,
         "active": false
       },
       {
@@ -1734,15 +1734,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 197,
-        "active": false
+        "activations": 201,
+        "active": true
       }
     ],
-    "active_label": "Books & Lore",
+    "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 770,
-    "engaged_routes": 578,
-    "base_mind_routes": 192,
+    "total_routes": 785,
+    "engaged_routes": 591,
+    "base_mind_routes": 194,
     "committed_sleeps": 26
   }
 }

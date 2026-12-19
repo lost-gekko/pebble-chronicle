@@ -12,36 +12,39 @@
 
 ### Pebble's Reflection *(mood +0.77)*
 
-> Scurried over to drumming raindrop cadence in the sanctuary. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-7.68, 9.7). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Resting on the warm stone to consolidate what I learned.
+> Today I 3D printed a glowing moss tuft glow popper glow pops into my sanctuary — warm rocks glow nearby. What else can I build?
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **18:45** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:11** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 19.66ms watertight .glb) at (10.63, 10.86)!
 - **09:46** — Pebble discovered drifting firefly cluster: Three tiny fireflies orbit your nose before scattering into golden arcs!
 - **06:56** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
 - **02:24** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (2.95, -5.1)!
+- Browsed safe subreddit r/origami for inspiration (noticed: Mindlessly folding)
+- Scurried over to glowing moss tuft in the sanctuary
+- Scurrying across the clear stone toward glowing moss tuft.
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (11.06, 1.0)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to drumming raindrop cadence in the sanctuary
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-7.68, 9.7)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (5.69, -10.79)
-- Scurried over to stray amber radio shimmer in the sanctuary
-- Scurried over to drifting firefly cluster in the sanctuary
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **09:11 (`poke_nearby`)** — *At open ground (clear) · top drive: rest 13%*
-  - **Recalled:** - Scurrying across the clear stone toward drifting firefly cluster. - Learned new skill during sleep: Mark the Wall (paint_wall) at Stage…
-  - **Scratchpad:** I noticed a note in my own.
-  - **Neural Weighing:** `craft_sculta` 34%, `browse_web` 16%, `sculpt_avatar` 10%
-  - **Thought:** *"I noticed a note in my own."*
-- **11:49 (`walk_to`)** — *At glowing pond (clear) · top drive: rest 27%*
-  - **Recalled:** - Aha! Answered 'Why do fireflies blink in slow rhythms near the puddle?' -> Ran code and observed: Wrote 213 chars to…
-  - **Scratchpad:** I have not tried this path yet. I have walked here before. (confirmed 2x)
-  - **Neural Weighing:** `craft_sculta` 28%, `craft_cad` 20%, `sculpt_avatar` 16%
-  - **Thought:** *"SCRATCHPAD:I have not tried this path yet. I have walked here before."*
-- **12:30 (`browse_web`)** — *At glowing pond (clear) · top drive: rest 31%*
-  - **Recalled:** - Aha! Answered 'Why do fireflies blink in slow rhythms near the puddle?' -> Ran code and observed: Wrote 213 chars to…
-  - **Neural Weighing:** `browse_web` 31%, `craft_sculta` 16%, `sculpt_avatar` 14%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to prism glint in the puddle."*
+- **17:57 (`sculpt_avatar`)** — *At open ground (clear) · top drive: quiet 8%*
+  - **Recalled:** - 18 new sparks gather around open ground. - 2 new notes arrive at open ground. - 23 new notes arrive at open ground. 3 arrive at open dark.
+  - **Scratchpad:** I have not noticed any new caught your eye.0.00
+  - **Neural Weighing:** `sculpt_avatar` 38%, `browse_reddit` 29%, `craft_cad` 7%
+  - **Thought:** *"3D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
+- **19:48 (`walk_to`)** — *At studio hut (rain) · top drive: rest 14%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Neural Weighing:** `inspect_workspace` 35%, `craft_cad` 24%, `craft_sculta` 13%
+  - **Thought:** *"Exploring the path over to stray amber radio shimmer to see what changed."*
+- **20:33 (`read_book`)** — *At open ground (rain) · top drive: rest 18%*
+  - **Recalled:** - Scurried over to stray amber radio shimmer in the sanctuary - Exploring the path over to stray amber radio shimmer to see what changed. …
+  - **Scratchpad:** I noticed a mist air
+  - **Neural Weighing:** `read_book` 23%, `inspect_workspace` 23%, `craft_cad` 20%
+  - **Thought:** *"Tracing the pages at The Living Library to absorb the next chapter."*
 
 ---
 
@@ -107,11 +110,6 @@
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **20:48 (`craft_cad`)** — *At gallery wall (rain) · top drive: rest 21%*
-  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (7.39, -3.08) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `craft_cad` 27%, `craft_sculta` 18%, `sculpt_avatar` 13%
-  - **Thought:** *"2D stone tiles shift into a new mosaic."*
 - **21:50 (`sculpt_avatar`)** — *At riverbend bridge (clear) · top drive: rest 26%*
   - **Recalled:** - Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-12.14, 1.19) - Sculpted Sculta Tier 3 3D .glb…
   - **Neural Weighing:** `sculpt_avatar` 29%, `browse_reddit` 22%, `read_book` 10%
@@ -136,14 +134,14 @@
 - **18:00** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.51ms watertight .glb) at (1.56, 6.46)!
 - **10:43** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-13.69, -19.83) became a Trail Waystation!
 - **09:42** — [RABBIT HOLE] Pebble stumbled onto 'Shepseskare' (Wikipedia) in his offline encyclopedia!
-- **07:22** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:24** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.94ms watertight .glb) at (11.35, 0.79)!
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Read about We 've Come for You All: We 've Come for You All is the ninth studio album by American thrash metal band Anthrax. It was released on May 6, 2003 through Nuclear Blast in Europe and Sanctuary Records in North America. This was
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4846 triangles) at (4.41, 24.13)
 - SCRATCHPAD:I have not finished reading 'Primer of Small Marks' to completion.
 - Scurried over to glowing moss tuft in the sanctuary
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (11.35, 0.79)
+- 3D stone to): Cool ripples shimmer across the dark puddle.
+- Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing)
 
 ---
 
@@ -294,7 +292,7 @@
 
 ## Day 56
 
-### Pebble's Reflection *(mood +0.91)*
+### Pebble's Reflection *(mood +0.95)*
 
 > 2D sketches of new designs appear on the wall. Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (6.65, -3.94). Read about 1984 Independence Bowl: The 1984 Independence Bowl was a post-season American college football bowl game between the. Resting on the warm stone to consolidate what I learned.
 
@@ -305,7 +303,6 @@
 - Read about 1984 Independence Bowl: The 1984 Independence Bowl was a post-season American college football bowl game between the Virginia Tech Hokies and the Air Force Falcons at Independence Stadium in Shreveport, Louisiana on December
 - Scurried over to glowing moss tuft in the sanctuary
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-13.68, -19.84)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ---
 
