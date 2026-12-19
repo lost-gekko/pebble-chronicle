@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | browse_reddit |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 380 | 355 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 199 | 354 | 98 | Iterating on simulation code |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 77 (00:42) |
+| **Observation Timeline** | Day 77 (04:35) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1800** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **909** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 10:52 UTC |
+| **Last Telemetry Sync** | 2026-12-19 11:03 UTC |
 
 ---
 
@@ -118,7 +118,13 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **02:28 (`browse_reddit`)** — *At open ground (fireflies) · top drive: social 45%*
+  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
+  - **Scratchpad:** I noticed a mist air
+  - **Neural Weighing:** `browse_reddit` 22%, `sculpt_avatar` 21%, `craft_sculta` 16%
+  - **Thought:** *"3D fireflies drift over damp stone to look like drifting firework sparks."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
