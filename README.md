@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 114 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 376 | 352 | 14 | Verified code lab: day073_code_lab_1056.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 195 | 352 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 115 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 376 | 353 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 197 | 352 | 98 | Verified simulation code: day074_simulation_code_1056.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 74 (04:26) |
+| **Observation Timeline** | Day 74 (14:43) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **163 / 320** (19/36 core + 143/288 masteries) |
-| **Structured Long-Term Memory** | **1794** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1795** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **902** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **903** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 07:34 UTC |
+| **Last Telemetry Sync** | 2026-12-19 08:05 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (143 Nodes)
+### 4.3 Structured 3D Knowledge Topology (144 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,13 +112,28 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d74_t6636_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d70_t6598_geodesic_pavilion.stl) — Tier 3 (4798 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d70_t6586_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d68_t6570_geodesic_pavilion.stl) — Tier 3 (4728 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +1.00)*
+
+> Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-1.28, -17.78). Scurried over to glowing moss tuft in the sanctuary. chosen by ZeroAttnManifold (walk_to). Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **12:22** — [RABBIT HOLE] Pebble stumbled onto 'And the Mountains Echoed' (Wikipedia) in his offline encyclopedia!
+- **09:40** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **09:40** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-14.26, 5.73)!
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-1.28, -17.78)
+- Scurried over to glowing moss tuft in the sanctuary
+- chosen by ZeroAttnManifold (walk_to).
+- Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged)
+
+### Inside Pebble's Mind (Live Chain of Thought)
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
