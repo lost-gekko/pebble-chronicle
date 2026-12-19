@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:20 UTC",
+  "updated_at": "2026-12-19 14:30 UTC",
   "current_day": 80,
   "baseline": {
     "day": 1,
@@ -47,7 +47,7 @@
     "module_experiences": 287,
     "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 914 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-19 14:20 UTC"
+    "recorded_at": "2026-12-19 14:30 UTC"
   },
   "summary": {
     "world_day": 80,
@@ -1843,7 +1843,7 @@
       "module_experiences": 287,
       "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 914 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-19 14:20 UTC"
+      "recorded_at": "2026-12-19 14:30 UTC"
     }
   ],
   "cycles": [
@@ -2013,8 +2013,8 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 419,
-        "active": false
+        "activations": 421,
+        "active": true
       },
       {
         "id": "art_media",
@@ -2046,14 +2046,14 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 312,
+        "activations": 314,
         "active": false
       }
     ],
-    "active_label": "Base Mind",
+    "active_label": "World Craft",
     "total_experiences": 287,
-    "total_routes": 1202,
-    "engaged_routes": 896,
+    "total_routes": 1206,
+    "engaged_routes": 900,
     "base_mind_routes": 306,
     "committed_sleeps": 26
   }
