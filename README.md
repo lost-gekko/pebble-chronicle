@@ -48,8 +48,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 383 | 357 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 201 | 356 | 98 | Iterating on simulation code |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 385 | 357 | 14 | Verified code lab: day080_code_lab_1071.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 201 | 357 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 80 (03:43) |
+| **Observation Timeline** | Day 80 (15:05) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1807** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1808** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **914** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **915** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 14:30 UTC |
+| **Last Telemetry Sync** | 2026-12-19 15:04 UTC |
 
 ---
 
@@ -119,13 +119,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **06:28** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.53ms watertight .glb) at (-12.85, -1.7)!
+
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:54 (`walk_to`)** — *At tinker workshop (rain) · top drive: social 54%*
-  - **Scratchpad:** I have not yet tried to shape the mist air
-  - **Neural Weighing:** `read_book` 23%, `browse_reddit` 21%, `craft_cad` 15%
-  - **Thought:** *"SCRATCHPAD:I have not yet tried to shape the mist air."*
-
+- **10:32 (`walk_to`)** — *At open ground (rain) · top drive: social 66%*
+  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (7.39, -3.08) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
+  - **Neural Weighing:** `craft_cad` 41%, `browse_reddit` 20%, `sculpt_avatar` 14%
+  - **Thought:** *"Exploring the path over to glowing moss tuft to see what changed."*
+- **11:18 (`browse_reddit`)** — *At open ground (rain) · top drive: social 68%*
+  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
+  - **Scratchpad:** I notice the mist air
+  - **Neural Weighing:** `browse_reddit` 30%, `craft_cad` 28%, `browse_web` 12%
+  - **Thought:** *"3D text pops into view."*
+- **12:28 (`walk_to`)** — *At starlight observatory (rain) · top drive: social 53%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
