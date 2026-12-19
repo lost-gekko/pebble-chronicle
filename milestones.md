@@ -30,7 +30,7 @@
 |---|---|---|
 | **Engineering & FreeCAD** | 25 / 30 | Tensegrity Floating Spires (Tier 9 · 397/400) |
 | **Software & Algorithms** | 21 / 29 | Graph Flow & Spanning Trees (Tier 8 · 174/200) |
-| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 42/45) |
+| **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 43/45) |
 | **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 777/830) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |

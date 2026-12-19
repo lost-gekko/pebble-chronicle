@@ -10,17 +10,38 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.77)*
+
+> Scurried over to drumming raindrop cadence in the sanctuary. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-7.68, 9.7). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **09:46** — Pebble discovered drifting firefly cluster: Three tiny fireflies orbit your nose before scattering into golden arcs!
+- **06:56** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
 - **02:24** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (2.95, -5.1)!
+- Scurried over to drumming raindrop cadence in the sanctuary
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-7.68, 9.7)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (5.69, -10.79)
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Scurried over to drifting firefly cluster in the sanctuary
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:28 (`craft_cad`)** — *At open ground (fireflies) · top drive: expression 18%*
-  - **Recalled:** - Read about Lavanify: Lavanify is a mammalian genus from the late Cretaceous (probably Maastrichtian, about 71 to 66 million years ago) of…
-  - **Scratchpad:** I noticed a quiet mist air
-  - **Neural Weighing:** `craft_cad` 27%, `browse_reddit` 18%, `craft_sculta` 18%
-  - **Thought:** *"3D fireflies swirl over damp stone to make a soft, flickering light."*
+- **09:11 (`poke_nearby`)** — *At open ground (clear) · top drive: rest 13%*
+  - **Recalled:** - Scurrying across the clear stone toward drifting firefly cluster. - Learned new skill during sleep: Mark the Wall (paint_wall) at Stage…
+  - **Scratchpad:** I noticed a note in my own.
+  - **Neural Weighing:** `craft_sculta` 34%, `browse_web` 16%, `sculpt_avatar` 10%
+  - **Thought:** *"I noticed a note in my own."*
+- **11:49 (`walk_to`)** — *At glowing pond (clear) · top drive: rest 27%*
+  - **Recalled:** - Aha! Answered 'Why do fireflies blink in slow rhythms near the puddle?' -> Ran code and observed: Wrote 213 chars to…
+  - **Scratchpad:** I have not tried this path yet. I have walked here before. (confirmed 2x)
+  - **Neural Weighing:** `craft_sculta` 28%, `craft_cad` 20%, `sculpt_avatar` 16%
+  - **Thought:** *"SCRATCHPAD:I have not tried this path yet. I have walked here before."*
+- **12:30 (`browse_web`)** — *At glowing pond (clear) · top drive: rest 31%*
+  - **Recalled:** - Aha! Answered 'Why do fireflies blink in slow rhythms near the puddle?' -> Ran code and observed: Wrote 213 chars to…
+  - **Neural Weighing:** `browse_web` 31%, `craft_sculta` 16%, `sculpt_avatar` 14%
+  - **Thought:** *"Looking up fresh ideas on the terminal related to prism glint in the puddle."*
 
 ---
 
@@ -123,13 +144,6 @@
 - SCRATCHPAD:I have not finished reading 'Primer of Small Marks' to completion.
 - Scurried over to glowing moss tuft in the sanctuary
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (11.35, 0.79)
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **22:32 (`sleep_consolidate`)** — *At gallery wall (fireflies) · top drive: rest 36%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Neural Weighing:** `sculpt_avatar` 23%, `browse_reddit` 22%, `read_book` 10%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 ---
 
@@ -280,7 +294,7 @@
 
 ## Day 56
 
-### Pebble's Reflection *(mood +0.86)*
+### Pebble's Reflection *(mood +0.91)*
 
 > 2D sketches of new designs appear on the wall. Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (6.65, -3.94). Read about 1984 Independence Bowl: The 1984 Independence Bowl was a post-season American college football bowl game between the. Resting on the warm stone to consolidate what I learned.
 
@@ -292,8 +306,6 @@
 - Scurried over to glowing moss tuft in the sanctuary
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-13.68, -19.84)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- 3D book pops into view.
-- Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.88%)
 
 ---
 
