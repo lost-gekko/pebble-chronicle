@@ -4969,8 +4969,8 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 112,
-        "active": false
+        "activations": 113,
+        "active": true
       },
       {
         "id": "world_craft",
@@ -4980,7 +4980,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 306,
+        "activations": 307,
         "active": false
       },
       {
@@ -5017,10 +5017,10 @@
         "active": false
       }
     ],
-    "active_label": "Base Mind",
+    "active_label": "Books & Lore",
     "total_experiences": 287,
-    "total_routes": 927,
-    "engaged_routes": 681,
+    "total_routes": 929,
+    "engaged_routes": 683,
     "base_mind_routes": 246,
     "committed_sleeps": 26
   }
