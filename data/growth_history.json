@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:07 UTC",
+  "updated_at": "2026-12-19 16:36 UTC",
   "current_day": 81,
   "baseline": {
     "day": 1,
@@ -37,17 +37,17 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 917,
+    "creations_total": 918,
     "towns_found": 3,
     "fog_pct": 0.88,
-    "memory_nodes": 1809,
+    "memory_nodes": 1811,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 7.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 287,
-    "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 917 autonomous creations.",
+    "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 918 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-19 16:07 UTC"
+    "recorded_at": "2026-12-19 16:36 UTC"
   },
   "summary": {
     "world_day": 81,
@@ -60,8 +60,8 @@
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
-    "creations_total": 917,
-    "memory_nodes": 1809,
+    "creations_total": 918,
+    "memory_nodes": 1811,
     "learning_cycles": 26,
     "avg_learning_gain_pct": 9.2,
     "avg_retention_pct": 100.0,
@@ -1857,17 +1857,17 @@
       "books_total": 167,
       "concepts_count": 48,
       "wonders_resolved": 10,
-      "creations_total": 917,
+      "creations_total": 918,
       "towns_found": 3,
       "fog_pct": 0.88,
-      "memory_nodes": 1809,
+      "memory_nodes": 1811,
       "learning_cycles": 26,
       "avg_learning_gain_pct": 7.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 287,
-      "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 917 autonomous creations.",
+      "highlight": "Reached C-Rank Lv.23 (Master Architect) with 164 earned skills and 918 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-19 16:07 UTC"
+      "recorded_at": "2026-12-19 16:36 UTC"
     }
   ],
   "cycles": [
@@ -2026,7 +2026,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 129,
+        "activations": 130,
         "active": false
       },
       {
@@ -2037,8 +2037,8 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 440,
-        "active": false
+        "activations": 447,
+        "active": true
       },
       {
         "id": "art_media",
@@ -2070,15 +2070,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 328,
+        "activations": 334,
         "active": false
       }
     ],
-    "active_label": "Base Mind",
+    "active_label": "World Craft",
     "total_experiences": 287,
-    "total_routes": 1254,
-    "engaged_routes": 940,
-    "base_mind_routes": 314,
+    "total_routes": 1270,
+    "engaged_routes": 954,
+    "base_mind_routes": 316,
     "committed_sleeps": 26
   }
 }
