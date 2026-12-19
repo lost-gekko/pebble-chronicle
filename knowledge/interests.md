@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.6) | 36.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.0) | 26.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.6) | 18.7% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.0% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.3) | 35.8% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.8) | 26.1% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.2) | 19.8% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 11.8% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.3% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.6) | 1.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 71 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
 - **Day 70 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
 - **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
 - **Day 70 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
@@ -30,4 +31,3 @@
 - **Day 70 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (43.2m away) to read
 - **Day 70 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
-- **Day 69 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read

@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 109 | browse_reddit |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 109 | read_book |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 374 | 351 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 192 | 350 | 98 | Verified math study: day070_math_study_1049.py |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 71 (00:24) |
+| **Observation Timeline** | Day 71 (03:48) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **163 / 320** (19/36 core + 143/288 masteries) |
 | **Structured Long-Term Memory** | **1791** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **900** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 04:01 UTC |
+| **Last Telemetry Sync** | 2026-12-19 04:10 UTC |
 
 ---
 
@@ -118,7 +118,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **02:04 (`read_book`)** — *At glowing garden (fireflies) · top drive: expression 28%*
+  - **Recalled:** - Aha! Answered 'I saw 'Any python expert here??' on r/Python — can I explore or build something inspired by it?' -> Shaping glowing…
+  - **Neural Weighing:** `walk_to` 24%, `craft_sculta` 24%, `craft_cad` 17%
+  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
