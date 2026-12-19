@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.0) | 35.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.6) | 25.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.8) | 20.8% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.6) | 11.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.4) | 36.2% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.4) | 25.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.6) | 20.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.5) | 11.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.2% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.6) | 1.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 71 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (6.91ms)
 - **Day 71 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (23.2m away) to read
 - **Day 71 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
 - **Day 70 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
@@ -30,4 +31,3 @@
 - **Day 70 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
 - **Day 70 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 70 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (43.2m away) to read
