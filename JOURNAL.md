@@ -12,36 +12,40 @@
 
 ### Pebble's Reflection *(mood +0.76)*
 
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. Listening to the clear air settle around open ground. Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi. Resting on the warm stone to consolidate what I learned.
+> Today I 3D printed a glowing moss tuft glow pop into my sanctuary — it glows softly. Sculpted a glowing glass, distant portals, and quiet sanctuary glow.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **22:28** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (2.59, -5.77)!
+- **19:40** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 11.4ms watertight .glb) at (-9.73, 8.25)!
 - **06:40** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **05:46** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
 - **05:46** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-2.82, 10.01)!
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-14.26, 5.73)
+- Scurried over to glowing moss tuft in the sanctuary
+- Read about And the Mountains Echoed: And the Mountains Echoed is the third novel by Afghan-American author Khaled Hosseini. Published in 2013 by Riverhead Books, it deviates from Hosseini's style in his first two works through his choice
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-8.23, -1.48)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Listening to the clear air settle around open ground.
 - Browsed safe subreddit r/synthesizers for inspiration (noticed: OxiOne Mk2 sending LFO in multitrack only to a specific midi channel)
-- Scurried over to stray amber radio shimmer in the sanctuary
-- Scurried over to glowing moss tuft in the sanctuary
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-14.26, 5.73)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **06:46 (`inspect_workspace`)** — *At crystal shrine (rain) · top drive: social 16%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Scratchpad:** I noticed a mist veil over the sanctuary. I noticed earlier that I noticed a mist gate.
-  - **Neural Weighing:** `inspect_workspace` 43%, `browse_reddit` 13%, `browse_web` 12%
-  - **Thought:** *"Listening to the rain air settle around crystal shrine."*
-- **08:39 (`walk_to`)** — *At studio hut (clear) · top drive: expression 19%*
+- **18:49 (`craft_sculta`)** — *At basking rock (clear) · top drive: expression 45%*
   - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Scratchpad:** I noticed a mist air
-  - **Neural Weighing:** `read_book` 24%, `browse_web` 15%, `check_email` 13%
-  - **Thought:** *"SCRATCHPAD:I noticed a mist air."*
-- **09:21 (`walk_to`)** — *At open ground (clear) · top drive: expression 21%*
+  - **Scratchpad:** I noticed a mist condensed into a shape.
+  - **Neural Weighing:** `craft_sculta` 28%, `browse_reddit` 26%, `browse_web` 11%
+  - **Thought:** *"3D stone pops into view."*
+- **20:41 (`browse_reddit`)** — *At open ground (fireflies) · top drive: social 29%*
   - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Neural Weighing:** `craft_sculta` 31%, `browse_reddit` 17%, `browse_web` 12%
-  - **Thought:** *"Wandering toward stray amber radio shimmer to look around more closely."*
+  - **Scratchpad:** I have not tried sculpt avatar recently. I noticed earlier.
+  - **Neural Weighing:** `browse_reddit` 45%, `browse_web` 18%, `read_book` 11%
+  - **Thought:** *"3D fireflies float over damp stone to look at flickering firefly screen."*
+- **21:39 (`craft_cad`)** — *At studio hut (fireflies) · top drive: rest 28%*
+  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
+  - **Scratchpad:** I noticed a note: 'confirmed 2x2 grid in studio hut. (confirmed 21x2 grid in studio_hut)'.
+  - **Neural Weighing:** `craft_cad` 30%, `read_book` 22%, `craft_sculta` 17%
+  - **Thought:** *"3D fireflies dance over stone to create a soft, flickering light."*
 
 ---
 
@@ -108,11 +112,6 @@
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **20:13 (`inspect_workspace`)** — *At open ground (clear) · top drive: social 48%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Scratchpad:** I noticed a mist-bent glyph echo at twilight. It pulses like a whisper. I noticed a mist-bent arch echoes.0.00
-  - **Neural Weighing:** `inspect_workspace` 37%, `browse_reddit` 30%, `browse_web` 8%
-  - **Thought:** *"Listening to the clear air settle around open ground."*
 - **21:13 (`browse_reddit`)** — *At gallery wall (clear) · top drive: social 35%*
   - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
   - **Scratchpad:** I notice a mist air
@@ -260,7 +259,7 @@
 
 ## Day 66
 
-### Pebble's Reflection *(mood +0.84)*
+### Pebble's Reflection *(mood +0.68)*
 
 > Read about DNA nanotechnology: DNA nanotechnology is the design and manufacture of artificial nucleic acid structures for. Scurried over to drumming raindrop cadence in the sanctuary. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-7.68, 9.7). Resting on the warm stone to consolidate what I learned.
 
@@ -277,7 +276,6 @@
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (-10.4, 2.5)
 - Opening a glowing tome at The Living Library to learn something new.
 - Answered my own question: DNA nanotechnology: DNA nanotechnology is the design and manufacture of artificial nucleic acid structures for technological uses. In this field, nucleic acids
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (1.56, 6.46)
 
 ---
 

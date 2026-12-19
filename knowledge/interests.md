@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (19.8) | 34.2% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.3) | 28.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 21.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 9.6% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.7) | 35.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.8) | 27.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 20.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.4) | 9.3% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.2% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.5% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 75 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
+- **Day 75 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (11.4ms)
 - **Day 75 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 75 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 75 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
@@ -29,5 +31,3 @@
 - **Day 74 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 73 — r/synthesizers: OxiOne Mk2 sending LFO in multitrack only to a specific** *(reddit_curated · Music & Acoustics)* — OxiOne Mk2 sending LFO in multitrack only to a specific midi channel
 - **Day 73 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 73 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 73 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (5.72ms)
