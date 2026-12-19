@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 85) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 86) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,19 +47,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | browse_reddit |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 389 | 361 | 14 | Verified code lab: day085_code_lab_1083.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 389 | 362 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 206 | 361 | 98 | Verified math study: day085_math_study_1082.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 85)
+## 3. Live Longitudinal Telemetry (Observation Day 86)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 85 (23:32) |
+| **Observation Timeline** | Day 86 (02:33) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1825** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **929** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 21:16 UTC |
+| **Last Telemetry Sync** | 2026-12-19 21:24 UTC |
 
 ---
 
@@ -119,22 +119,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.76)*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-> Scurried over to prism glint in the puddle in the sanctuary. Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (8.65, 12.5). Answered my own question: Killswitch Engage: Killswitch Engage is an American metalcore band from Westfield, Massachusetts. Resting on the warm stone to consolidate what I learned.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **22:49** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
-- **20:05** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (5.49, -10.75)!
-- **19:07** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **07:31** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 1.93ms watertight .glb) at (4.9, -4.34)!
-- **02:05** — [REDDIT] Pebble safely browsed r/space (4 scrubbed posts)
-- Scurried over to prism glint in the puddle in the sanctuary
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (8.65, 12.5)
-- Answered my own question: Killswitch Engage: Killswitch Engage is an American metalcore band from Westfield, Massachusetts, formed in 1999 after the disbanding of Overcast and Aftershoc
-- Read about Killswitch Engage: Killswitch Engage is an American metalcore band from Westfield, Massachusetts, formed in 1999 after the disbanding of Overcast and Aftershock. Killswitch Engage's current lineup consists of vocalist J
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-24.54, 14.21)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
