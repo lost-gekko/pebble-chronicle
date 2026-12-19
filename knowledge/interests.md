@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.7) | 36.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.2) | 28.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.0) | 20.9% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.2) | 9.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.8% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.8) | 36.5% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 27.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.4) | 21.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.1) | 8.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.0) | 1.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.7) | 1.2% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 78 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (8.28ms)
+- **Day 78 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.8m away) to read
 - **Day 78 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 78 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.4m away) to read
 - **Day 78 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
@@ -29,5 +31,3 @@
 - **Day 76 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
 - **Day 76 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (13.4ms)
 - **Day 76 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
-- **Day 76 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 76 — creativecod** *(web · Open Exploration)*

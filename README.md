@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 382 | 356 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 200 | 355 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | craft_sculta |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 382 | 356 | 14 | Iterating on data parse |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 200 | 356 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 78 (11:58) |
+| **Observation Timeline** | Day 78 (21:49) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1802** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1804** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **911** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **912** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 12:36 UTC |
+| **Last Telemetry Sync** | 2026-12-19 13:04 UTC |
 
 ---
 
@@ -119,22 +119,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.72)*
+
+> Today I 3D-printed new feathered wings to fit: Wander toward drifting fireflies over to glowing moss tuft. Wander over to glowing glass, distant portals, and quiet shadows.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:32** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 8.28ms watertight .glb) at (-10.35, 2.72)!
 - **09:58** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **03:02** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (16.96, -9.53)!
 - **03:02** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (16.96, -9.53) became a Trail Waystation!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **07:10 (`browse_reddit`)** — *At gallery wall (clear) · top drive: social 46%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
-  - **Neural Weighing:** `browse_reddit` 27%, `craft_sculta` 25%, `sculpt_avatar` 14%
-  - **Thought:** *"3D sketches flicker in the dark."*
-- **08:16 (`walk_to`)** — *At story stage (clear) · top drive: social 31%*
-  - **Recalled:** - Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in…
-  - **Neural Weighing:** `sculpt_avatar` 34%, `craft_sculta` 28%, `craft_cad` 20%
-  - **Thought:** *"SCRATCHPAD:I notice the mist drifts low."*
+- Exploring the path over to glowing moss tuft to see what changed.
+- Scurried over to glowing moss tuft in the sanctuary
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Scurried over to waygate_plaza in the sanctuary
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (6.04, -10.6)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
