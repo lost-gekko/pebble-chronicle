@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 83) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 84) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | craft_cad |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | craft_sculta |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 387 | 360 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 204 | 359 | 98 | Verified math study: day083_math_study_1076.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 204 | 359 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 83)
+## 3. Live Longitudinal Telemetry (Observation Day 84)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 83 (22:56) |
+| **Observation Timeline** | Day 84 (02:49) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1816** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1817** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **923** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **924** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 18:55 UTC |
+| **Last Telemetry Sync** | 2026-12-19 19:06 UTC |
 
 ---
 
@@ -119,22 +119,17 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.81)*
-
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. 3D stone to): Cool ripples shimmer across the dark puddle. Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms. Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **20:59** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-32.06, 0.97)!
-- **20:59** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-32.06, 0.97) became a Trail Waystation!
-- **17:15** — [RABBIT HOLE] Pebble stumbled onto 'Ontario Highway 72' (Wikipedia) in his offline encyclopedia!
-- **16:15** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.55ms watertight .glb) at (2.87, 2.27)!
-- **09:31** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:40** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-24.05, -11.98)!
-- **06:40** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-24.05, -11.98) became a Trail Waystation!
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- 3D stone to): Cool ripples shimmer across the dark puddle.
-- Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms rise steadily from the basalt, balancing weight and symmetry. It carries a note: '3D book glow pops into…
+- **01:49** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 8.08ms watertight .glb) at (-6.77, -14.28)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:43 (`craft_sculta`)** — *At open ground (mist) · top drive: curiosity 20%*
+  - **Recalled:** - Aha! Answered 'Pondering what @hadshaw21 brought up about 'am I watching' — what can I discover or test myself?' -> Bovet Fleurier: Bovet…
+  - **Neural Weighing:** `craft_sculta` 32%, `browse_reddit` 14%, `sculpt_avatar` 12%
+  - **Thought:** *"Listening to the mist air settle around open ground."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

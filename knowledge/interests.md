@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.5) | 40.9% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.5) | 26.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.9) | 19.7% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (4.8) | 8.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.9% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.7) | 1.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.9) | 41.3% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.3) | 25.8% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.7) | 19.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.7) | 8.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (0.6) | 1.2% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.8% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 84 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (8.08ms)
 - **Day 83 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
 - **Day 83 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (17.1m away) to read
 - **Day 83 — Ontario Highway 72** *(wiki_rabbit_hole · Open Exploration)* — King's Highway 72, commonly referred to as Highway 72, is a provincially maintained highway in the northern half of the Canadian province…
@@ -30,4 +31,3 @@
 - **Day 82 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (13.88ms)
 - **Day 81 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 81 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 81 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
