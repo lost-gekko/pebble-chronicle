@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 79) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 80) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -48,26 +48,26 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 383 | 356 | 14 | Verified code lab: day079_code_lab_1068.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 200 | 356 | 98 | Logged logic proof |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 383 | 357 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 201 | 356 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 79)
+## 3. Live Longitudinal Telemetry (Observation Day 80)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 79 (12:48) |
+| **Observation Timeline** | Day 80 (00:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1804** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1807** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **912** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **914** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 13:47 UTC |
+| **Last Telemetry Sync** | 2026-12-19 14:20 UTC |
 
 ---
 
@@ -112,24 +112,14 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d79_t6706_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d78_t6688_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d76_t6670_geodesic_pavilion.stl) — Tier 3 (4728 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d75_t6660_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d75_t6650_geodesic_pavilion.stl) — Tier 3 (4728 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **04:30 (`walk_to`)** — *At studio hut (rain) · top drive: social 43%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 6 wearable 'Pebble's Sovereign Manifold Halo' on my Manifold Halo (78% fit: sitting too far back) - Read…
-  - **Neural Weighing:** `craft_cad` 38%, `sculpt_avatar` 12%, `browse_reddit` 11%
-  - **Thought:** *"chosen by ZeroAttnManifold (walk_to)."*
-- **06:13 (`walk_to`)** — *At open ground (clear) · top drive: social 46%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
-  - **Scratchpad:** I noticed a mist glow here. I want to walk_to
-  - **Neural Weighing:** `craft_cad` 35%, `browse_reddit` 11%, `craft_sculta` 11%
-  - **Thought:** *"I noticed a mist glow here."*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
