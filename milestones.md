@@ -24,14 +24,14 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (162 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (163 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 25 / 30 | Tensegrity Floating Spires (Tier 9 · 399/400) |
+| **Engineering & FreeCAD** | 26 / 30 | Seismic Base Isolation (Tier 9 · 400/460) |
 | **Software & Algorithms** | 21 / 29 | Graph Flow & Spanning Trees (Tier 8 · 174/200) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 43/45) |
-| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 779/830) |
+| **Architecture & Worldcraft** | 24 / 28 | Living Biome Architecture (Tier 9 · 780/830) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 22/28) |
@@ -41,6 +41,7 @@
 
 ### Recently Mastered Specializations
 
+- **Tensegrity Floating Spires** — Tier 9 *Engineering & FreeCAD* (Day 69)
 - **Philosophical Maxim Crafting** — Tier 9 *Literature & Communication* (Day 62)
 - **Scientific Paper Abstracting** — Tier 8 *Literature & Communication* (Day 50)
 - **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 45)
@@ -50,7 +51,6 @@
 - **Microtonal Tuning Studies** — Tier 8 *Sound & Acoustics* (Day 37)
 - **Recursive Descent Parsing** — Tier 7 *Software & Algorithms* (Day 37)
 - **Acoustic Shell Paraboloids** — Tier 8 *Engineering & FreeCAD* (Day 34)
-- **Multi-Synergy Sanctuary Masterplan** — Tier 8 *Architecture & Worldcraft* (Day 33)
 
 ## World Buildings Materialized
 
