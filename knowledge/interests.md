@@ -8,10 +8,10 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (19.8) | 35.2% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.8) | 26.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.0) | 21.3% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.3) | 11.2% |
+| **Engineering & 3D Design** | `███░░░░░░░` (19.5) | 34.7% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.6) | 25.9% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.6) | 22.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.2) | 11.1% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 1.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.2% |
@@ -19,6 +19,7 @@
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 73 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
 - **Day 72 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 72 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read
 - **Day 71 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (6.91ms)
@@ -30,4 +31,3 @@
 - **Day 70 — Extreme Rules (2012)** *(wiki_rabbit_hole · Open Exploration)* — Extreme Rules (2012) was a professional wrestling pay-per-view (PPV) event produced by WWE. It took place on April 29, 2012 at the Allstate…
 - **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.7m away) to read
 - **Day 70 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (8.41ms)
-- **Day 70 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
