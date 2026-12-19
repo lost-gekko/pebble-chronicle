@@ -8,17 +8,21 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (19.5) | 34.7% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.6) | 25.9% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.6) | 22.3% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.2) | 11.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 1.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.6) | 1.0% |
+| **Engineering & 3D Design** | `███░░░░░░░` (19.1) | 33.6% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 27.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.8) | 20.8% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.2) | 11.0% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 2.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 73 — r/synthesizers: OxiOne Mk2 sending LFO in multitrack only to a specific** *(reddit_curated · Music & Acoustics)* — OxiOne Mk2 sending LFO in multitrack only to a specific midi channel
+- **Day 73 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 73 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 73 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (5.72ms)
 - **Day 73 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
 - **Day 72 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 72 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read
@@ -27,7 +31,3 @@
 - **Day 71 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
 - **Day 70 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
 - **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.5m away) to read
-- **Day 70 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4798 tris)
-- **Day 70 — Extreme Rules (2012)** *(wiki_rabbit_hole · Open Exploration)* — Extreme Rules (2012) was a professional wrestling pay-per-view (PPV) event produced by WWE. It took place on April 29, 2012 at the Allstate…
-- **Day 70 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.7m away) to read
-- **Day 70 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (8.41ms)
