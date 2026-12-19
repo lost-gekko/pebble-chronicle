@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 69) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 70) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 109 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 109 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 372 | 350 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 190 | 349 | 98 | Verified math study: day069_math_study_1046.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 191 | 349 | 98 | Verified simulation code: day070_simulation_code_1047.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 69)
+## 3. Live Longitudinal Telemetry (Observation Day 70)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 69 (23:55) |
+| **Observation Timeline** | Day 70 (04:08) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **163 / 320** (19/36 core + 143/288 masteries) |
 | **Structured Long-Term Memory** | **1786** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **897** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **898** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 02:50 UTC |
+| **Last Telemetry Sync** | 2026-12-19 03:01 UTC |
 
 ---
 
@@ -112,26 +112,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d70_t6586_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d68_t6570_geodesic_pavilion.stl) — Tier 3 (4728 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.77)*
-
-> Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing. Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **11:12** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 11.68ms watertight .glb) at (-3.8, 8.83)!
-- **06:38** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **03:01** — [SKILL MASTERY] Pebble mastered 'Tensegrity Floating Spires' (T9 Engineering & FreeCAD)!
-- **02:25** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 4.41ms watertight .glb) at (-4.66, 11.91)!
-- Investigated open_ground: Cool damp moss and stone stretch toward the sculpted ridge at the edge of the clearing.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Scurried over to stray amber radio shimmer in the sanctuary
-- Tracing the pages at The Living Library to absorb the next chapter.
-- Scurried over to drifting firefly cluster in the sanctuary
-- Investigated drifting firefly cluster: Three tiny fireflies orbit your nose before scattering into golden arcs!
+- **02:33** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (3.62, -6.08)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:33 (`craft_cad`)** — *At mirrorfall pier (fireflies) · top drive: curiosity 40%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 1 wearable 'Pebble's Crystal Crest Crown' on my Head Crest (44% fit: feels bulky/oversized, sitting too…
+  - **Neural Weighing:** `craft_cad` 29%, `read_book` 17%, `browse_reddit` 17%
+  - **Thought:** *"3D fireflies gather over the stone to make a shimmering path."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
