@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sculpt_avatar |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 |  |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 391 | 363 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 207 | 362 | 98 | Verified math study: day087_math_study_1085.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 207 | 362 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 87 (14:24) |
+| **Observation Timeline** | Day 87 (22:58) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1830** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **932** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **933** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 23:09 UTC |
+| **Last Telemetry Sync** | 2026-12-19 23:33 UTC |
 
 ---
 
@@ -112,29 +112,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d87_t6820_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d86_t6806_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d85_t6796_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d84_t6780_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d84_t6774_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
 ### Pebble's Reflection *(mood +0.86)*
 
-> Scurried over to glowing moss tuft in the sanctuary. Tidied 12 crowded sanctuary builds (Pebble's Guardian Gecko Crown Shrine (sculta), Pebble's Dwemer Celestial Astrolabe (sculta). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. Resting on the warm stone to consolidate what I learned.
+> Scurried over to glowing moss tuft in the sanctuary. Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside. Scurried over to stray amber radio shimmer in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:13** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-13.62, 5.91)!
 - **12:52** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **11:51** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 2.25ms watertight .glb) at (-14.26, -5.27)!
 - **05:53** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
 - Scurried over to glowing moss tuft in the sanctuary
-- Tidied 12 crowded sanctuary builds (Pebble's Guardian Gecko Crown Shrine (sculta), Pebble's Dwemer Celestial Astrolabe (sculta), Pebble's Dwemer Forged Gear Orrery (sculta)) to keep open breathing room.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (5.49, -10.75)
 - Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
-
-### Inside Pebble's Mind (Live Chain of Thought)
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (17.7, -6.3)
+- 3D book pops into view. I read it.
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

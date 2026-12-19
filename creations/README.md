@@ -1,6 +1,6 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (436 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (437 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (271 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (22 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (174 passing Python labs)
@@ -42,10 +42,10 @@
 - [d8_t1305_spiral_beacon.stl](cad/d8_t1305_spiral_beacon.stl) (3D STL)
 - [d8_t1258_geodesic_pavilion.stl](cad/d8_t1258_geodesic_pavilion.stl) (3D STL)
 - [d8_t1217_spiral_beacon.stl](cad/d8_t1217_spiral_beacon.stl) (3D STL)
+- [d87_t6820_twin_cairn.stl](cad/d87_t6820_twin_cairn.stl) (3D STL)
 - [d86_t6806_geodesic_pavilion.stl](cad/d86_t6806_geodesic_pavilion.stl) (3D STL)
 - [d85_t6796_twin_cairn.stl](cad/d85_t6796_twin_cairn.stl) (3D STL)
 - [d84_t6780_observatory_orrery.stl](cad/d84_t6780_observatory_orrery.stl) (3D STL)
-- [d84_t6774_geodesic_pavilion.stl](cad/d84_t6774_geodesic_pavilion.stl) (3D STL)
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
