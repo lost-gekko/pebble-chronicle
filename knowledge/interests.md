@@ -8,17 +8,21 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.3) | 40.1% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.0) | 26.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.8) | 19.3% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.1) | 9.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.5) | 40.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.5) | 26.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (10.9) | 19.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (4.8) | 8.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.9% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.7) | 1.2% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 83 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
+- **Day 83 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (17.1m away) to read
+- **Day 83 — Ontario Highway 72** *(wiki_rabbit_hole · Open Exploration)* — King's Highway 72, commonly referred to as Highway 72, is a provincially maintained highway in the northern half of the Canadian province…
+- **Day 83 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.55ms)
 - **Day 83 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 83 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 82 — 2010 Lamar Hunt U.S. Open Cup Final** *(offline_wiki · Open Exploration)* — The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle…
@@ -27,7 +31,3 @@
 - **Day 81 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 81 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 81 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
-- **Day 81 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
-- **Day 81 — Aether (video game)** *(wiki_rabbit_hole · Open Exploration)* — Aether is a video game designed by Edmund McMillen and Tyler Glaiel and published by Armor Games, released on September 3, 2008. Players…
-- **Day 81 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 81 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (8.12ms)

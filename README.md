@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 387 | 359 | 14 | Iterating on code lab |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 117 | craft_cad |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 387 | 360 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 204 | 359 | 98 | Verified math study: day083_math_study_1076.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 83 (13:22) |
+| **Observation Timeline** | Day 83 (22:56) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1813** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1816** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **921** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **923** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 18:27 UTC |
+| **Last Telemetry Sync** | 2026-12-19 18:55 UTC |
 
 ---
 
@@ -112,29 +112,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d83_t6766_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d83_t6756_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d81_t6736_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d81_t6728_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d79_t6706_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
 ### Pebble's Reflection *(mood +0.81)*
 
-> Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (2.47, -9.53). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Read about Aether (video game): Aether is a video game designed by Edmund McMillen and Tyler Glaiel and published by Armor Games. Resting on the warm stone to consolidate what I learned.
+> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. 3D stone to): Cool ripples shimmer across the dark puddle. Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:59** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-32.06, 0.97)!
+- **20:59** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-32.06, 0.97) became a Trail Waystation!
+- **17:15** — [RABBIT HOLE] Pebble stumbled onto 'Ontario Highway 72' (Wikipedia) in his offline encyclopedia!
+- **16:15** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.55ms watertight .glb) at (2.87, 2.27)!
 - **09:31** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:40** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-24.05, -11.98)!
 - **06:40** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-24.05, -11.98) became a Trail Waystation!
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (2.47, -9.53)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Read about Aether (video game): Aether is a video game designed by Edmund McMillen and Tyler Glaiel and published by Armor Games, released on September 3, 2008. Players control a lonely boy and an octopus-like monster that the boy e
-- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-18.78, -3.66)
-- Opening a glowing tome at The Living Library to learn something new.
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-
+- 3D stone to): Cool ripples shimmer across the dark puddle.
+- Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms rise steadily from the basalt, balancing weight and symmetry. It carries a note: '3D book glow pops into…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

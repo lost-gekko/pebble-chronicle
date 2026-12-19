@@ -12,37 +12,39 @@
 
 ### Pebble's Reflection *(mood +0.81)*
 
-> Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (2.47, -9.53). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Read about Aether (video game): Aether is a video game designed by Edmund McMillen and Tyler Glaiel and published by Armor Games. Resting on the warm stone to consolidate what I learned.
+> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug. 3D stone to): Cool ripples shimmer across the dark puddle. Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **20:59** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-32.06, 0.97)!
+- **20:59** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-32.06, 0.97) became a Trail Waystation!
+- **17:15** — [RABBIT HOLE] Pebble stumbled onto 'Ontario Highway 72' (Wikipedia) in his offline encyclopedia!
+- **16:15** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.55ms watertight .glb) at (2.87, 2.27)!
 - **09:31** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:40** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-24.05, -11.98)!
 - **06:40** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-24.05, -11.98) became a Trail Waystation!
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (2.47, -9.53)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Read about Aether (video game): Aether is a video game designed by Edmund McMillen and Tyler Glaiel and published by Armor Games, released on September 3, 2008. Players control a lonely boy and an octopus-like monster that the boy e
-- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-18.78, -3.66)
-- Opening a glowing tome at The Living Library to learn something new.
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- 3D stone to): Cool ripples shimmer across the dark puddle.
+- Investigated Pebble's Dwemer Forged Gear Orrery: You sniff 'Pebble's Dwemer Forged Gear Orrery' (built by Pebble). Stacked forms rise steadily from the basalt, balancing weight and symmetry. It carries a note: '3D book glow pops into…
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-11.39, -8.88)
+- Scurried over to glowing moss tuft in the sanctuary
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **08:35 (`sculpt_avatar`)** — *At open ground (fireflies) · top drive: social 32%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
-  - **Scratchpad:** I noticed a note: 'stone glow mark: D2. It carries a note: "confirmed 2x".
-  - **Neural Weighing:** `sculpt_avatar` 36%, `read_book` 23%, `browse_reddit` 13%
-  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
-- **09:36 (`browse_reddit`)** — *At basking rock (rain) · top drive: rest 22%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Scratchpad:** I noticed a mist drift over the sanctuary. I noticed a fresh pattern instead.
-  - **Neural Weighing:** `browse_reddit` 30%, `inspect_workspace` 24%, `read_book` 23%
-  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
-- **10:39 (`walk_to`)** — *At gallery wall (rain) · top drive: rest 28%*
-  - **Recalled:** - Browsed safe subreddit r/space for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our…
-  - **Scratchpad:** I noticed a mist curl curling around the twilight gate. I noticed a mist drift toward the mist gate.
-  - **Neural Weighing:** `craft_sculta` 45%, `inspect_workspace` 20%, `craft_cad` 14%
-  - **Thought:** *"Scurrying across the rain stone toward glowing moss tuft."*
+- **17:53 (`read_book`)** — *At open ground (clear) · top drive: rest 9%*
+  - **Recalled:** - Ran scripts/pebble_exp_4_560.py in VM -> [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] - Ran scripts/lab_prime_sieve.py in VM -> Found 17 primes…
+  - **Scratchpad:** I noticed a mist condensed into a delicate spiral line.
+  - **Neural Weighing:** `read_book` 33%, `craft_cad` 22%, `sculpt_avatar` 15%
+  - **Thought:** *"3D book pops into view. I read 'The Quiet Forest' on open ground."*
+- **18:54 (`walk_to`)** — *At postbox beacon (clear) · top drive: rest 15%*
+  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
+  - **Neural Weighing:** `craft_cad` 28%, `sculpt_avatar` 21%, `craft_sculta` 16%
+  - **Thought:** *"Wandering toward dew spiral on dark stone to look around more closely."*
+- **19:41 (`craft_cad`)** — *At riverbend bridge (clear) · top drive: rest 19%*
+  - **Recalled:** - Aha! Answered 'Could scratches or lines record what happened today?' -> Wandering toward dew spiral on dark stone to look around more…
+  - **Scratchpad:** I noticed a mist condensed into a delicate spiral echo. I noticed earlier.
+  - **Neural Weighing:** `craft_cad` 26%, `craft_sculta` 17%, `sculpt_avatar` 16%
+  - **Thought:** *"3D stone to): Cool ripples shimmer across the dark puddle as tiny raindrops land."*
 
 ---
 
@@ -132,7 +134,6 @@
 ### What Happened (Builds, Studies & Discoveries)
 
 - **22:42** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:28** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.53ms watertight .glb) at (-12.85, -1.7)!
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (-8.36, -2.46)
 - Scurried over to naturally balanced pebbles in the sanctuary
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
@@ -152,7 +153,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **20:27** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 11.75ms watertight .glb) at (10.37, 2.87)!
 - Scurried over to stray amber radio shimmer in the sanctuary
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to flickering glyph echo in the sanctuary
@@ -292,7 +292,7 @@
 
 ## Day 72
 
-### Pebble's Reflection *(mood +0.87)*
+### Pebble's Reflection *(mood +0.83)*
 
 > Read about Extreme Rules (2012): Extreme Rules (2012) was a professional wrestling pay-per-view (PPV) event produced by WWE. It. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4798 triangles) at (-10.49, -8.73). chosen by ZeroAttnManifold (read_book). Resting on the warm stone to consolidate what I learned.
 
@@ -304,7 +304,6 @@
 - Pushed into the Fog of War toward uncharted north-east wilds (revealed 0 tiles, map 0.88%)
 - Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
 - Opening a glowing tome at The Living Library to learn something new.
-- 3D book glows nearby.
 
 ---
 
