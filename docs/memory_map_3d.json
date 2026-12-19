@@ -4970,7 +4970,7 @@
         "last_day": 5,
         "recall_gain_pct": 92.3,
         "activations": 113,
-        "active": true
+        "active": false
       },
       {
         "id": "world_craft",
@@ -4980,7 +4980,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 307,
+        "activations": 315,
         "active": false
       },
       {
@@ -5002,7 +5002,7 @@
         "experiences": 23,
         "last_day": 5,
         "recall_gain_pct": 85.6,
-        "activations": 4,
+        "activations": 5,
         "active": false
       },
       {
@@ -5013,15 +5013,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 231,
-        "active": false
+        "activations": 235,
+        "active": true
       }
     ],
-    "active_label": "Books & Lore",
+    "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 929,
-    "engaged_routes": 683,
-    "base_mind_routes": 246,
+    "total_routes": 945,
+    "engaged_routes": 696,
+    "base_mind_routes": 249,
     "committed_sleeps": 26
   }
 }
