@@ -4980,7 +4980,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 320,
+        "activations": 321,
         "active": false
       },
       {
@@ -5013,14 +5013,14 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 241,
+        "activations": 242,
         "active": true
       }
     ],
     "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 958,
-    "engaged_routes": 707,
+    "total_routes": 960,
+    "engaged_routes": 709,
     "base_mind_routes": 251,
     "committed_sleeps": 26
   }
