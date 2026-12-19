@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `███░░░░░░░` (19.1) | 33.4% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.4) | 26.8% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.8) | 22.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.8) | 10.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.4% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.3) | 2.3% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Engineering & 3D Design** | `███░░░░░░░` (19.8) | 34.2% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (16.3) | 28.2% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (12.2) | 21.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 9.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.2% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.5% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.0% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 75 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 75 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 75 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
 - **Day 75 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.2m away) to read
 - **Day 74 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 74 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (13.04ms)
@@ -28,6 +31,3 @@
 - **Day 73 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 73 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 73 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (5.72ms)
-- **Day 73 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
-- **Day 72 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
-- **Day 72 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read
