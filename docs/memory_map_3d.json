@@ -8,14 +8,14 @@
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 86 \u00b7 141 Memories \u00b7 7 Cognitive Lobes",
+      "subtitle": "Day 86 \u00b7 142 Memories \u00b7 7 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
         0.0,
         0.0
       ],
-      "count": 141
+      "count": 142
     },
     {
       "id": "hub_dom_identity",
@@ -27,8 +27,8 @@
       "color": "#fde047",
       "coord_3d": [
         0.0232,
-        0.3716,
-        0.0929
+        0.3723,
+        0.093
       ],
       "count": 2
     },
@@ -38,14 +38,14 @@
       "domain": "knowledge",
       "parent_hub": "hub_core",
       "label": "Books & Encyclopedia",
-      "subtitle": "36 memories",
+      "subtitle": "37 memories",
       "color": "#38bdf8",
       "coord_3d": [
-        0.4802,
-        0.2192,
-        0.1462
+        0.482,
+        0.2201,
+        0.1467
       ],
-      "count": 36
+      "count": 37
     },
     {
       "id": "hub_dom_skills",
@@ -56,9 +56,9 @@
       "subtitle": "3 memories",
       "color": "#34d399",
       "coord_3d": [
-        -0.4407,
-        0.2108,
-        0.1437
+        -0.4416,
+        0.2112,
+        0.144
       ],
       "count": 3
     },
@@ -71,9 +71,9 @@
       "subtitle": "34 memories",
       "color": "#c084fc",
       "coord_3d": [
-        0.3475,
-        0.1329,
-        -0.3987
+        0.3482,
+        0.1331,
+        -0.3994
       ],
       "count": 34
     },
@@ -86,9 +86,9 @@
       "subtitle": "5 memories",
       "color": "#fb923c",
       "coord_3d": [
-        -0.2723,
-        -0.3014,
-        -0.3112
+        -0.2728,
+        -0.3019,
+        -0.3117
       ],
       "count": 5
     },
@@ -101,9 +101,9 @@
       "subtitle": "60 memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.3025,
-        -0.4105,
-        0.2269
+        0.3031,
+        -0.4112,
+        0.2273
       ],
       "count": 60
     },
@@ -116,9 +116,9 @@
       "subtitle": "1 memories",
       "color": "#f472b6",
       "coord_3d": [
-        -0.404,
-        -0.2212,
-        0.2117
+        -0.4048,
+        -0.2216,
+        0.212
       ],
       "count": 1
     },
@@ -128,14 +128,14 @@
       "domain": "knowledge",
       "parent_hub": "hub_dom_knowledge",
       "label": "Encyclopedia & Concepts",
-      "subtitle": "28 connected memories",
+      "subtitle": "29 connected memories",
       "color": "#38bdf8",
       "coord_3d": [
-        0.6909,
-        0.3632,
-        0.0219
+        0.6932,
+        0.3644,
+        0.0223
       ],
-      "count": 28
+      "count": 29
     },
     {
       "id": "hub_top_knowledge_1",
@@ -146,9 +146,9 @@
       "subtitle": "7 connected memories",
       "color": "#38bdf8",
       "coord_3d": [
-        0.667,
-        0.2567,
-        0.3914
+        0.6691,
+        0.2576,
+        0.3924
       ],
       "count": 7
     },
@@ -161,9 +161,9 @@
       "subtitle": "2 connected memories",
       "color": "#34d399",
       "coord_3d": [
-        -0.5921,
-        0.3192,
-        0.2621
+        -0.5932,
+        0.3198,
+        0.2625
       ],
       "count": 2
     },
@@ -176,9 +176,9 @@
       "subtitle": "16 connected memories",
       "color": "#c084fc",
       "coord_3d": [
-        0.3345,
-        0.2477,
-        -0.6581
+        0.3351,
+        0.2481,
+        -0.6593
       ],
       "count": 16
     },
@@ -191,9 +191,9 @@
       "subtitle": "15 connected memories",
       "color": "#c084fc",
       "coord_3d": [
-        0.5943,
-        0.3119,
-        -0.4579
+        0.5954,
+        0.3124,
+        -0.4588
       ],
       "count": 15
     },
@@ -206,9 +206,9 @@
       "subtitle": "3 connected memories",
       "color": "#c084fc",
       "coord_3d": [
-        0.5362,
+        0.5371,
         0.0006,
-        -0.5646
+        -0.5656
       ],
       "count": 3
     },
@@ -221,9 +221,9 @@
       "subtitle": "5 connected memories",
       "color": "#fb923c",
       "coord_3d": [
-        -0.4422,
-        -0.4053,
-        -0.4059
+        -0.443,
+        -0.4061,
+        -0.4066
       ],
       "count": 5
     },
@@ -236,9 +236,9 @@
       "subtitle": "30 connected memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.5627,
-        -0.5199,
-        0.1968
+        0.5638,
+        -0.5209,
+        0.1972
       ],
       "count": 30
     },
@@ -251,9 +251,9 @@
       "subtitle": "18 connected memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.419,
-        -0.5067,
-        0.4981
+        0.4198,
+        -0.5076,
+        0.499
       ],
       "count": 18
     },
@@ -266,9 +266,9 @@
       "subtitle": "12 connected memories",
       "color": "#2dd4bf",
       "coord_3d": [
-        0.2848,
-        -0.6925,
-        0.2551
+        0.2853,
+        -0.6938,
+        0.2555
       ],
       "count": 12
     }
@@ -395,11 +395,11 @@
         "investigated"
       ],
       "coord_3d": [
-        -0.2874,
-        0.1044,
-        0.165
+        -0.2203,
+        0.1342,
+        0.2041
       ],
-      "radius": 0.3475,
+      "radius": 0.3289,
       "degree": 3,
       "parent_hub": "hub_top_skills_0"
     },
@@ -420,11 +420,11 @@
         "against"
       ],
       "coord_3d": [
-        -0.3197,
-        -0.0232,
-        0.4587
+        -0.3757,
+        -0.0322,
+        0.4363
       ],
-      "radius": 0.5596,
+      "radius": 0.5767,
       "degree": 4,
       "parent_hub": "hub_top_skills_0"
     },
@@ -439,11 +439,11 @@
         "quest"
       ],
       "coord_3d": [
-        -0.4328,
-        0.2732,
-        -0.0835
+        -0.4218,
+        0.128,
+        -0.0612
       ],
-      "radius": 0.5186,
+      "radius": 0.445,
       "degree": 1,
       "parent_hub": "hub_dom_skills"
     },
@@ -460,11 +460,11 @@
         "beacon"
       ],
       "coord_3d": [
-        -0.1446,
-        -0.1912,
-        0.1476
+        -0.3007,
+        -0.3372,
+        0.3377
       ],
-      "radius": 0.2815,
+      "radius": 0.564,
       "degree": 2,
       "parent_hub": "hub_dom_bonds"
     },
@@ -485,11 +485,11 @@
         "carry"
       ],
       "coord_3d": [
-        -0.0451,
-        0.3312,
-        0.2183
+        0.0143,
+        0.3619,
+        0.2217
       ],
-      "radius": 0.3992,
+      "radius": 0.4246,
       "degree": 2,
       "parent_hub": "hub_dom_identity"
     },
@@ -510,40 +510,16 @@
         "sunlit"
       ],
       "coord_3d": [
-        0.0575,
-        0.1401,
-        -0.0161
+        0.0763,
+        0.1749,
+        -0.0336
       ],
-      "radius": 0.1523,
+      "radius": 0.1937,
       "degree": 4,
       "parent_hub": "hub_dom_identity"
     },
     {
       "id": 6,
-      "domain": "creations",
-      "topic": "Botanical & Stone Builds",
-      "tier": "atomic",
-      "text": "Built 3D moss_boulders 'Pebble's Moss Boulders' at (10.97, 1.01) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow Passage (-1 AGI))",
-      "terms": [
-        "moss",
-        "boulders",
-        "terrarium",
-        "stone",
-        "ridge",
-        "narrow",
-        "passage"
-      ],
-      "coord_3d": [
-        0.6421,
-        0.2868,
-        -0.1248
-      ],
-      "radius": 0.7142,
-      "degree": 2,
-      "parent_hub": "hub_top_creations_1"
-    },
-    {
-      "id": 7,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -559,16 +535,16 @@
         "extensive"
       ],
       "coord_3d": [
-        0.617,
-        0.3929,
-        0.1683
+        0.6518,
+        0.2398,
+        0.1233
       ],
-      "radius": 0.7506,
+      "radius": 0.7053,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
     {
-      "id": 8,
+      "id": 7,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -582,16 +558,16 @@
         "fronds"
       ],
       "coord_3d": [
-        0.4994,
-        0.6914,
-        -0.4122
+        0.6402,
+        0.6436,
+        -0.4329
       ],
-      "radius": 0.9473,
+      "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 9,
+      "id": 8,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -605,16 +581,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.5576,
-        0.5033,
-        -0.6701
+        0.471,
+        0.5757,
+        -0.6537
       ],
       "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 10,
+      "id": 9,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -630,16 +606,16 @@
         "until"
       ],
       "coord_3d": [
-        0.527,
-        0.5283,
-        -0.0288
+        0.5435,
+        0.5104,
+        -0.0152
       ],
-      "radius": 0.7468,
+      "radius": 0.7457,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
     {
-      "id": 11,
+      "id": 10,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -654,16 +630,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.2923,
-        0.4096,
-        -0.3814
+        0.6145,
+        0.2718,
+        -0.6773
       ],
-      "radius": 0.6314,
+      "radius": 0.9541,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 12,
+      "id": 11,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -679,16 +655,16 @@
         "navy"
       ],
       "coord_3d": [
-        0.766,
-        0.676,
-        0.1057
+        0.7463,
+        0.5863,
+        0.0043
       ],
-      "radius": 0.99,
+      "radius": 0.949,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
     {
-      "id": 13,
+      "id": 12,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -703,16 +679,16 @@
         "footing"
       ],
       "coord_3d": [
-        0.3112,
-        0.0013,
-        -0.1496
+        0.3047,
+        0.0105,
+        -0.1351
       ],
-      "radius": 0.3453,
+      "radius": 0.3335,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 14,
+      "id": 13,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -724,16 +700,16 @@
         "stillness"
       ],
       "coord_3d": [
-        0.4907,
-        0.4816,
-        -0.3462
+        0.7575,
+        0.4381,
+        -0.5657
       ],
-      "radius": 0.7698,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 15,
+      "id": 14,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -748,16 +724,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.2552,
-        0.6228,
-        -0.6232
+        0.3834,
+        0.2614,
+        -0.9037
       ],
-      "radius": 0.9173,
+      "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 16,
+      "id": 15,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -769,16 +745,16 @@
         "brush"
       ],
       "coord_3d": [
-        0.7469,
-        0.5178,
-        -0.5296
+        0.3149,
+        0.6092,
+        -0.3704
       ],
-      "radius": 0.99,
+      "radius": 0.7794,
       "degree": 1,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 17,
+      "id": 16,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -792,16 +768,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.0528,
-        0.4844,
-        -0.6951
+        0.0915,
+        0.2968,
+        -0.722
       ],
-      "radius": 0.8489,
+      "radius": 0.786,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 18,
+      "id": 17,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -814,16 +790,16 @@
         "masonry"
       ],
       "coord_3d": [
-        0.0501,
-        0.4118,
-        -0.4454
+        0.0462,
+        0.4811,
+        -0.5035
       ],
-      "radius": 0.6086,
+      "radius": 0.698,
       "degree": 1,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 19,
+      "id": 18,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -837,16 +813,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.5758,
-        0.2565,
-        -0.8131
+        0.5156,
+        0.4119,
+        -0.7924
       ],
       "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 20,
+      "id": 19,
       "domain": "knowledge",
       "topic": "Culture, Music & Stories",
       "tier": "atomic",
@@ -862,16 +838,16 @@
         "singer"
       ],
       "coord_3d": [
-        0.6976,
-        0.4174,
-        0.5785
+        0.6473,
+        0.4652,
+        0.5499
       ],
-      "radius": 0.99,
+      "radius": 0.9685,
       "degree": 4,
       "parent_hub": "hub_top_knowledge_1"
     },
     {
-      "id": 21,
+      "id": 20,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -885,16 +861,16 @@
         "glare"
       ],
       "coord_3d": [
-        0.0471,
-        -0.091,
-        -0.6506
+        0.3642,
+        0.2151,
+        -0.3684
       ],
-      "radius": 0.6586,
+      "radius": 0.561,
       "degree": 3,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 22,
+      "id": 21,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -910,16 +886,16 @@
         "german"
       ],
       "coord_3d": [
-        0.5877,
-        0.7726,
-        -0.1052
+        0.7251,
+        0.7415,
+        0.1024
       ],
-      "radius": 0.9764,
+      "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
     {
-      "id": 23,
+      "id": 22,
       "domain": "knowledge",
       "topic": "Culture, Music & Stories",
       "tier": "atomic",
@@ -935,16 +911,16 @@
         "eponymous"
       ],
       "coord_3d": [
-        0.8887,
-        0.1773,
-        0.4928
+        0.8692,
+        0.2316,
+        0.5014
       ],
       "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_1"
     },
     {
-      "id": 24,
+      "id": 23,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -958,16 +934,16 @@
         "parts"
       ],
       "coord_3d": [
-        0.1548,
-        0.3234,
-        -0.7484
+        0.2256,
+        0.5648,
+        -0.7443
       ],
-      "radius": 0.8298,
+      "radius": 0.9612,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 25,
+      "id": 24,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -979,16 +955,16 @@
         "damp"
       ],
       "coord_3d": [
-        0.7092,
-        0.0491,
-        -0.3267
+        0.8228,
+        0.1285,
+        -0.6245
       ],
-      "radius": 0.7823,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 26,
+      "id": 25,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -1004,16 +980,16 @@
         "cyclones"
       ],
       "coord_3d": [
-        0.8104,
-        0.5535,
-        -0.0404
+        0.9082,
+        0.5027,
+        -0.0264
       ],
-      "radius": 0.9823,
+      "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
     {
-      "id": 27,
+      "id": 26,
       "domain": "knowledge",
       "topic": "Encyclopedia & Concepts",
       "tier": "atomic",
@@ -1029,13 +1005,37 @@
         "united"
       ],
       "coord_3d": [
-        0.4645,
-        0.7322,
-        0.1892
+        0.4043,
+        0.7605,
+        0.1369
       ],
-      "radius": 0.8875,
+      "radius": 0.8721,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
+    },
+    {
+      "id": 27,
+      "domain": "creations",
+      "topic": "Botanical & Stone Builds",
+      "tier": "atomic",
+      "text": "Built 3D moss_boulders 'Pebble's Moss Boulders' at (20.23, 4.46) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow Passage (-1 AGI))",
+      "terms": [
+        "moss",
+        "boulders",
+        "terrarium",
+        "stone",
+        "ridge",
+        "narrow",
+        "passage"
+      ],
+      "coord_3d": [
+        0.4985,
+        -0.0019,
+        -0.2343
+      ],
+      "radius": 0.5508,
+      "degree": 2,
+      "parent_hub": "hub_top_creations_1"
     },
     {
       "id": 28,
@@ -1054,9 +1054,9 @@
         "saxon"
       ],
       "coord_3d": [
-        0.9106,
-        0.3705,
-        -0.2894
+        0.773,
+        0.6447,
+        -0.2059
       ],
       "radius": 0.99,
       "degree": 1,
@@ -1078,11 +1078,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.6963,
-        0.0217,
-        -0.6254
+        0.7883,
+        -0.026,
+        -0.3653
       ],
-      "radius": 0.9362,
+      "radius": 0.8693,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1103,11 +1103,11 @@
         "retired"
       ],
       "coord_3d": [
-        0.6848,
-        0.6222,
-        0.3293
+        0.6387,
+        0.6835,
+        0.3192
       ],
-      "radius": 0.9821,
+      "radius": 0.9884,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1128,11 +1128,11 @@
         "forts"
       ],
       "coord_3d": [
-        0.7532,
-        0.6297,
-        -0.2217
+        0.5209,
+        0.7478,
+        -0.1474
       ],
-      "radius": 0.99,
+      "radius": 0.9232,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1153,9 +1153,9 @@
         "usually"
       ],
       "coord_3d": [
-        0.8435,
-        0.4263,
-        0.295
+        0.856,
+        0.511,
+        0.2995
       ],
       "radius": 0.99,
       "degree": 1,
@@ -1175,11 +1175,11 @@
         "pause"
       ],
       "coord_3d": [
-        0.4328,
-        -0.0646,
-        -0.618
+        0.2091,
+        0.0233,
+        -0.9015
       ],
-      "radius": 0.7573,
+      "radius": 0.9257,
       "degree": 2,
       "parent_hub": "hub_top_creations_0"
     },
@@ -1200,11 +1200,11 @@
         "defensive"
       ],
       "coord_3d": [
-        0.3425,
-        0.6305,
-        -0.1016
+        0.2742,
+        0.5554,
+        -0.0517
       ],
-      "radius": 0.7247,
+      "radius": 0.6216,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1224,11 +1224,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.7672,
-        0.2617,
-        -0.5679
+        0.5501,
+        0.0653,
+        -0.5471
       ],
-      "radius": 0.9897,
+      "radius": 0.7786,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1249,11 +1249,11 @@
         "comedy"
       ],
       "coord_3d": [
-        0.6615,
-        0.1952,
-        0.1154
+        0.3485,
+        0.281,
+        0.1191
       ],
-      "radius": 0.6993,
+      "radius": 0.4633,
       "degree": 3,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1273,11 +1273,11 @@
         "bark"
       ],
       "coord_3d": [
-        0.4988,
-        0.1544,
-        -0.3837
+        0.5235,
+        0.484,
+        -0.3444
       ],
-      "radius": 0.6479,
+      "radius": 0.7918,
       "degree": 1,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1298,11 +1298,11 @@
         "edition"
       ],
       "coord_3d": [
-        0.4456,
-        0.4738,
-        0.243
+        0.5338,
+        0.5202,
+        0.247
       ],
-      "radius": 0.6943,
+      "radius": 0.7852,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1323,11 +1323,11 @@
         "pacific"
       ],
       "coord_3d": [
-        0.9236,
-        0.423,
-        -0.0245
+        0.8389,
+        0.4232,
+        -0.2905
       ],
-      "radius": 0.99,
+      "radius": 0.9835,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1346,11 +1346,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.4514,
-        0.2635,
-        -0.6253
+        0.3341,
+        0.1925,
+        -0.6548
       ],
-      "radius": 0.815,
+      "radius": 0.7599,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1370,11 +1370,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.3789,
-        0.4582,
-        -0.6544
+        0.3357,
+        0.3542,
+        -0.5718
       ],
-      "radius": 0.8842,
+      "radius": 0.7517,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1395,11 +1395,11 @@
         "released"
       ],
       "coord_3d": [
-        0.3721,
-        0.4618,
-        0.5499
+        0.3588,
+        0.3942,
+        0.5522
       ],
-      "radius": 0.8088,
+      "radius": 0.7675,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_1"
     },
@@ -1419,11 +1419,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.8205,
-        0.1091,
-        -0.454
+        0.6782,
+        0.167,
+        -0.4077
       ],
-      "radius": 0.9441,
+      "radius": 0.8087,
       "degree": 3,
       "parent_hub": "hub_top_creations_1"
     },
@@ -1444,11 +1444,11 @@
         "shopautoweek"
       ],
       "coord_3d": [
-        0.7439,
-        0.1099,
-        0.2699
+        0.7354,
+        0.3819,
+        0.2453
       ],
-      "radius": 0.7989,
+      "radius": 0.8642,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1469,11 +1469,11 @@
         "entertainment"
       ],
       "coord_3d": [
-        0.269,
-        0.3573,
-        -0.1336
+        0.3776,
+        0.374,
+        -0.0742
       ],
-      "radius": 0.4668,
+      "radius": 0.5366,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1494,9 +1494,9 @@
         "located"
       ],
       "coord_3d": [
-        0.9457,
-        0.3406,
-        0.1684
+        0.9433,
+        0.3212,
+        0.0012
       ],
       "radius": 0.99,
       "degree": 1,
@@ -1518,11 +1518,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.3162,
-        0.4285,
-        -0.8737
+        0.2005,
+        0.3583,
+        -0.8977
       ],
-      "radius": 0.99,
+      "radius": 0.9871,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
@@ -1543,11 +1543,11 @@
         "american"
       ],
       "coord_3d": [
-        0.5676,
-        0.2861,
-        0.377
+        0.3578,
+        0.4523,
+        0.2472
       ],
-      "radius": 0.739,
+      "radius": 0.6275,
       "degree": 3,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1566,11 +1566,11 @@
         "parts"
       ],
       "coord_3d": [
-        0.5461,
-        0.0244,
-        -0.8246
+        0.5615,
+        0.0896,
+        -0.8204
       ],
-      "radius": 0.9894,
+      "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
@@ -1591,11 +1591,11 @@
         "metal"
       ],
       "coord_3d": [
-        0.5669,
-        0.2856,
-        0.724
+        0.6119,
+        0.2716,
+        0.7034
       ],
-      "radius": 0.9629,
+      "radius": 0.9711,
       "degree": 4,
       "parent_hub": "hub_top_knowledge_1"
     },
@@ -1616,11 +1616,11 @@
         "horror"
       ],
       "coord_3d": [
-        0.3699,
-        0.1332,
-        0.5852
+        0.4205,
+        0.0872,
+        0.5973
       ],
-      "radius": 0.705,
+      "radius": 0.7356,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_1"
     },
@@ -1641,11 +1641,11 @@
         "open"
       ],
       "coord_3d": [
-        -0.3001,
-        -0.4146,
-        -0.0359
+        -0.31,
+        -0.3778,
+        -0.0374
       ],
-      "radius": 0.5131,
+      "radius": 0.4902,
       "degree": 4,
       "parent_hub": "hub_top_reflections_0"
     },
@@ -1666,11 +1666,11 @@
         "myself"
       ],
       "coord_3d": [
-        -0.1891,
-        -0.1666,
-        -0.4398
+        -0.1749,
+        -0.1591,
+        -0.4762
       ],
-      "radius": 0.5069,
+      "radius": 0.5316,
       "degree": 4,
       "parent_hub": "hub_top_reflections_0"
     },
@@ -1691,11 +1691,11 @@
         "london"
       ],
       "coord_3d": [
-        0.4733,
-        0.103,
-        -0.1586
+        0.5007,
+        0.2274,
+        -0.1671
       ],
-      "radius": 0.5097,
+      "radius": 0.5748,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1716,11 +1716,11 @@
         "discover"
       ],
       "coord_3d": [
-        0.2107,
-        -0.1752,
-        -0.4033
+        0.2259,
+        -0.2616,
+        -0.4645
       ],
-      "radius": 0.4876,
+      "radius": 0.579,
       "degree": 4,
       "parent_hub": "hub_top_creations_2"
     },
@@ -1741,11 +1741,11 @@
         "designer"
       ],
       "coord_3d": [
-        0.4278,
-        0.3,
-        -0.0827
+        0.3736,
+        0.0812,
+        0.057
       ],
-      "radius": 0.529,
+      "radius": 0.3865,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1766,11 +1766,11 @@
         "spinal"
       ],
       "coord_3d": [
-        0.9492,
-        0.1965,
-        -0.1679
+        0.9554,
+        0.2335,
+        -0.2434
       ],
-      "radius": 0.9837,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1791,11 +1791,11 @@
         "game"
       ],
       "coord_3d": [
-        0.9232,
-        0.0153,
-        0.2131
+        0.9737,
+        0.2868,
+        0.2022
       ],
-      "radius": 0.9476,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1816,11 +1816,11 @@
         "state"
       ],
       "coord_3d": [
-        0.692,
-        0.373,
-        -0.2668
+        0.6817,
+        0.3289,
+        -0.1859
       ],
-      "radius": 0.8302,
+      "radius": 0.7794,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1841,11 +1841,11 @@
         "toward"
       ],
       "coord_3d": [
-        -0.2963,
-        -0.6423,
-        -0.2619
+        -0.296,
+        -0.6476,
+        -0.2162
       ],
-      "radius": 0.7543,
+      "radius": 0.7442,
       "degree": 3,
       "parent_hub": "hub_top_reflections_0"
     },
@@ -1866,11 +1866,11 @@
         "foundry"
       ],
       "coord_3d": [
-        -0.0534,
-        -0.457,
-        -0.3739
+        -0.0578,
+        -0.2328,
+        -0.1892
       ],
-      "radius": 0.5929,
+      "radius": 0.3055,
       "degree": 3,
       "parent_hub": "hub_top_reflections_0"
     },
@@ -1891,11 +1891,11 @@
         "poem"
       ],
       "coord_3d": [
-        0.6019,
-        0.0313,
-        -0.0169
+        0.5903,
+        0.0732,
+        -0.0013
       ],
-      "radius": 0.6029,
+      "radius": 0.5948,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1916,11 +1916,11 @@
         "band"
       ],
       "coord_3d": [
-        0.6907,
-        0.0853,
-        0.6078
+        0.7465,
+        0.0547,
+        0.5775
       ],
-      "radius": 0.924,
+      "radius": 0.9454,
       "degree": 3,
       "parent_hub": "hub_top_knowledge_1"
     },
@@ -1941,11 +1941,11 @@
         "fourth"
       ],
       "coord_3d": [
-        0.3748,
-        0.18,
-        0.1263
+        0.9313,
+        0.0657,
+        0.1985
       ],
-      "radius": 0.4345,
+      "radius": 0.9545,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1966,11 +1966,11 @@
         "took"
       ],
       "coord_3d": [
-        0.98,
-        0.144,
-        0.047
+        0.97,
+        0.0607,
+        -0.0302
       ],
-      "radius": 0.99,
+      "radius": 0.9724,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -1991,11 +1991,11 @@
         "khaled"
       ],
       "coord_3d": [
-        0.2398,
-        0.1886,
-        0.3
+        0.228,
+        0.1716,
+        0.3459
       ],
-      "radius": 0.428,
+      "radius": 0.4484,
       "degree": 2,
       "parent_hub": "hub_dom_knowledge"
     },
@@ -2016,11 +2016,11 @@
         "glaiel"
       ],
       "coord_3d": [
-        0.2631,
-        0.4772,
-        0.1559
+        0.5686,
+        0.2367,
+        0.3606
       ],
-      "radius": 0.5668,
+      "radius": 0.7137,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -2041,11 +2041,11 @@
         "northern"
       ],
       "coord_3d": [
-        0.8339,
-        0.0075,
-        -0.0928
+        0.7757,
+        0.0523,
+        -0.0862
       ],
-      "radius": 0.839,
+      "radius": 0.7823,
       "degree": 1,
       "parent_hub": "hub_top_knowledge_0"
     },
@@ -2066,11 +2066,11 @@
         "myself"
       ],
       "coord_3d": [
-        -0.1014,
-        -0.202,
-        -0.1798
+        -0.1025,
+        -0.4192,
+        -0.3512
       ],
-      "radius": 0.2888,
+      "radius": 0.5564,
       "degree": 4,
       "parent_hub": "hub_top_reflections_0"
     },
@@ -2091,16 +2091,41 @@
         "formed"
       ],
       "coord_3d": [
-        0.5115,
-        0.0167,
-        0.3204
+        0.4264,
+        0.0169,
+        0.2751
       ],
-      "radius": 0.6037,
+      "radius": 0.5077,
       "degree": 2,
       "parent_hub": "hub_top_knowledge_1"
     },
     {
       "id": 71,
+      "domain": "knowledge",
+      "topic": "Encyclopedia & Concepts",
+      "tier": "atomic",
+      "text": "Read about Arizona State Route 347: State Route 347 (SR 347), also known as John Wayne Parkway, is a 28.69 miles (46.17 km) long, north \u2013 south state highway in central Arizona. The route begins at SR 84 and heads north.",
+      "terms": [
+        "arizona",
+        "state",
+        "route",
+        "known",
+        "john",
+        "wayne",
+        "parkway",
+        "miles"
+      ],
+      "coord_3d": [
+        0.7443,
+        0.0757,
+        0.2414
+      ],
+      "radius": 0.7861,
+      "degree": 1,
+      "parent_hub": "hub_top_knowledge_0"
+    },
+    {
+      "id": 72,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -2116,16 +2141,16 @@
         "orrery"
       ],
       "coord_3d": [
-        0.4541,
-        -0.0764,
-        -0.4257
+        0.4706,
+        -0.0867,
+        -0.4255
       ],
-      "radius": 0.6271,
+      "radius": 0.6404,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 72,
+      "id": 73,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "root",
@@ -2135,16 +2160,16 @@
         "mist"
       ],
       "coord_3d": [
-        -0.1297,
-        -0.6453,
-        0.2409
+        -0.0532,
+        -0.4474,
+        0.1586
       ],
-      "radius": 0.7009,
+      "radius": 0.4777,
       "degree": 1,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 73,
+      "id": 74,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "subtopic",
@@ -2157,16 +2182,16 @@
         "fades"
       ],
       "coord_3d": [
-        0.5773,
-        -0.299,
-        0.2813
+        0.2237,
+        -0.4215,
+        0.3193
       ],
-      "radius": 0.7083,
+      "radius": 0.5741,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 74,
+      "id": 75,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "atomic",
@@ -2182,16 +2207,16 @@
         "written"
       ],
       "coord_3d": [
-        0.0595,
-        -0.4828,
-        0.0354
+        0.09,
+        -0.5422,
+        0.0334
       ],
-      "radius": 0.4877,
+      "radius": 0.5507,
       "degree": 4,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 75,
+      "id": 76,
       "domain": "creations",
       "topic": "Art, Sketching & Media",
       "tier": "atomic",
@@ -2207,16 +2232,16 @@
         "wall"
       ],
       "coord_3d": [
-        0.7913,
-        -0.2187,
-        -0.4925
+        0.7342,
+        -0.1978,
+        -0.5895
       ],
-      "radius": 0.9574,
+      "radius": 0.9621,
       "degree": 3,
       "parent_hub": "hub_top_creations_2"
     },
     {
-      "id": 76,
+      "id": 77,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2228,16 +2253,16 @@
         "nearby"
       ],
       "coord_3d": [
-        0.4167,
-        -0.3422,
-        0.0642
+        0.564,
+        -0.1765,
+        0.0531
       ],
-      "radius": 0.543,
+      "radius": 0.5934,
       "degree": 3,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 77,
+      "id": 78,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2250,16 +2275,16 @@
         "book"
       ],
       "coord_3d": [
-        0.7719,
-        -0.1776,
-        0.431
+        0.5604,
+        -0.1401,
+        0.4026
       ],
-      "radius": 0.9017,
+      "radius": 0.7041,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 78,
+      "id": 79,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2274,16 +2299,16 @@
         "tiles"
       ],
       "coord_3d": [
-        0.6896,
-        -0.5507,
-        0.1067
+        0.6602,
+        -0.4897,
+        0.0098
       ],
-      "radius": 0.8889,
+      "radius": 0.8221,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 79,
+      "id": 80,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2294,16 +2319,16 @@
         "waiting"
       ],
       "coord_3d": [
-        0.9031,
-        -0.305,
-        0.2374
+        0.861,
+        -0.4098,
+        0.4154
       ],
-      "radius": 0.9824,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 80,
+      "id": 81,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2315,16 +2340,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.0276,
-        -0.3371,
-        0.7059
+        0.0201,
+        -0.5377,
+        0.6916
       ],
-      "radius": 0.7828,
+      "radius": 0.8763,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 81,
+      "id": 82,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2336,16 +2361,16 @@
         "view"
       ],
       "coord_3d": [
-        0.4845,
-        -0.1764,
-        0.5796
+        0.5743,
+        -0.295,
+        0.5218
       ],
-      "radius": 0.7757,
+      "radius": 0.8302,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 82,
+      "id": 83,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2361,16 +2386,16 @@
         "boulders"
       ],
       "coord_3d": [
-        0.2044,
-        -0.103,
-        0.1407
+        0.1565,
+        -0.2215,
+        0.065
       ],
-      "radius": 0.2687,
+      "radius": 0.2789,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 83,
+      "id": 84,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2382,16 +2407,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.2044,
-        -0.3608,
-        0.5865
+        -0.0118,
+        -0.328,
+        0.6271
       ],
-      "radius": 0.7183,
+      "radius": 0.7078,
       "degree": 3,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 84,
+      "id": 85,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2407,16 +2432,16 @@
         "time"
       ],
       "coord_3d": [
-        0.5023,
-        -0.1143,
-        0.0928
+        0.8542,
+        -0.1987,
+        0.376
       ],
-      "radius": 0.5234,
+      "radius": 0.9542,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 85,
+      "id": 86,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -2432,16 +2457,16 @@
         "carved"
       ],
       "coord_3d": [
-        -0.0174,
-        0.1537,
-        -0.4791
+        -0.0137,
+        0.1642,
+        -0.4452
       ],
-      "radius": 0.5035,
+      "radius": 0.4748,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 86,
+      "id": 87,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2452,16 +2477,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.3182,
-        -0.3746,
-        0.8481
+        0.2331,
+        -0.3591,
+        0.8451
       ],
-      "radius": 0.9803,
+      "radius": 0.9473,
       "degree": 3,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 87,
+      "id": 88,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2473,16 +2498,16 @@
         "stone"
       ],
       "coord_3d": [
-        0.1245,
-        -0.158,
-        0.4544
+        0.0246,
+        -0.3143,
+        0.3439
       ],
-      "radius": 0.4969,
+      "radius": 0.4666,
       "degree": 3,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 88,
+      "id": 89,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "root",
@@ -2494,16 +2519,16 @@
         "none"
       ],
       "coord_3d": [
-        0.7962,
-        -0.4942,
-        0.4916
+        0.8756,
+        -0.5002,
+        0.258
       ],
       "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 89,
+      "id": 90,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2514,16 +2539,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.3003,
-        -0.1511,
-        0.7273
+        0.4335,
+        -0.1712,
+        0.806
       ],
-      "radius": 0.8012,
+      "radius": 0.9311,
       "degree": 2,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 90,
+      "id": 91,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2539,16 +2564,16 @@
         "manifold"
       ],
       "coord_3d": [
-        0.3834,
-        -0.5535,
-        -0.0092
+        0.4811,
+        -0.549,
+        -0.019
       ],
-      "radius": 0.6734,
+      "radius": 0.7302,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 91,
+      "id": 92,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2564,16 +2589,16 @@
         "tiles"
       ],
       "coord_3d": [
-        0.891,
-        -0.3767,
-        -0.0554
+        0.8574,
+        -0.4924,
+        0.0763
       ],
-      "radius": 0.9689,
+      "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 92,
+      "id": 93,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2588,16 +2613,16 @@
         "appear"
       ],
       "coord_3d": [
-        0.4782,
-        -0.5562,
-        0.4541
+        0.4541,
+        -0.6527,
+        0.3843
       ],
-      "radius": 0.8627,
+      "radius": 0.8831,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 93,
+      "id": 94,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2612,16 +2637,16 @@
         "share"
       ],
       "coord_3d": [
-        0.4139,
-        -0.6789,
-        -0.2438
+        0.3478,
+        -0.6135,
+        -0.1834
       ],
-      "radius": 0.8317,
+      "radius": 0.7287,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 94,
+      "id": 95,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2633,16 +2658,16 @@
         "stone"
       ],
       "coord_3d": [
-        -0.0703,
-        -0.3711,
-        0.4166
+        0.1239,
+        -0.138,
+        0.4335
       ],
-      "radius": 0.5623,
+      "radius": 0.4715,
       "degree": 3,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 95,
+      "id": 96,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -2653,16 +2678,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.6288,
-        -0.3807,
-        0.7527
+        0.7113,
+        -0.2614,
+        0.6648
       ],
       "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 96,
+      "id": 97,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2675,16 +2700,16 @@
         "manifold"
       ],
       "coord_3d": [
-        0.6817,
-        -0.736,
-        0.3338
+        0.61,
+        -0.561,
+        0.3108
       ],
-      "radius": 0.99,
+      "radius": 0.8851,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 97,
+      "id": 98,
       "domain": "creations",
       "topic": "Art, Sketching & Media",
       "tier": "atomic",
@@ -2700,16 +2725,16 @@
         "wall"
       ],
       "coord_3d": [
-        0.5723,
-        -0.3479,
-        -0.5659
+        0.5055,
+        -0.3532,
+        -0.6061
       ],
-      "radius": 0.8768,
+      "radius": 0.8646,
       "degree": 3,
       "parent_hub": "hub_top_creations_2"
     },
     {
-      "id": 98,
+      "id": 99,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2721,16 +2746,16 @@
         "dark"
       ],
       "coord_3d": [
-        0.7335,
-        -0.2297,
-        0.118
+        0.4097,
+        -0.2575,
+        0.0213
       ],
-      "radius": 0.7776,
+      "radius": 0.4844,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 99,
+      "id": 100,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -2746,16 +2771,16 @@
         "sculta"
       ],
       "coord_3d": [
-        0.1667,
-        0.1104,
-        -0.3208
+        0.1629,
+        -0.0134,
+        -0.3211
       ],
-      "radius": 0.378,
+      "radius": 0.3603,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 100,
+      "id": 101,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "subtopic",
@@ -2767,16 +2792,16 @@
         "garden"
       ],
       "coord_3d": [
-        0.1845,
-        -0.5382,
-        -0.1615
+        0.1581,
+        -0.4788,
+        -0.1426
       ],
-      "radius": 0.5915,
+      "radius": 0.524,
       "degree": 4,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 101,
+      "id": 102,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "subtopic",
@@ -2790,16 +2815,16 @@
         "gate"
       ],
       "coord_3d": [
-        0.0876,
-        -0.7429,
-        0.2273
+        0.0049,
+        -0.7438,
+        0.276
       ],
-      "radius": 0.7818,
+      "radius": 0.7934,
       "degree": 2,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 102,
+      "id": 103,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -2815,16 +2840,16 @@
         "sculta"
       ],
       "coord_3d": [
-        0.2904,
-        0.1002,
-        -0.8583
+        0.207,
+        0.0624,
+        -0.5195
       ],
-      "radius": 0.9116,
+      "radius": 0.5627,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 103,
+      "id": 104,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2836,16 +2861,16 @@
         "earlier"
       ],
       "coord_3d": [
-        0.6356,
-        -0.4222,
-        0.4256
+        0.3714,
+        -0.3517,
+        0.2795
       ],
-      "radius": 0.8737,
+      "radius": 0.5829,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 104,
+      "id": 105,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2856,16 +2881,16 @@
         "view"
       ],
       "coord_3d": [
-        0.3831,
-        -0.3222,
-        0.3066
+        0.6739,
+        -0.2444,
+        0.2141
       ],
-      "radius": 0.587,
+      "radius": 0.7481,
       "degree": 3,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 105,
+      "id": 106,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "subtopic",
@@ -2876,16 +2901,16 @@
         "studio"
       ],
       "coord_3d": [
-        0.2268,
-        -0.8423,
-        -0.0513
+        0.3067,
+        -0.9015,
+        -0.0382
       ],
-      "radius": 0.8738,
+      "radius": 0.953,
       "degree": 2,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 106,
+      "id": 107,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -2901,16 +2926,16 @@
         "carved"
       ],
       "coord_3d": [
-        0.3315,
-        -0.1931,
-        -0.7295
+        0.2696,
+        -0.1125,
+        -0.6826
       ],
-      "radius": 0.8243,
+      "radius": 0.7425,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 107,
+      "id": 108,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "atomic",
@@ -2923,16 +2948,16 @@
         "book"
       ],
       "coord_3d": [
-        -0.065,
-        -0.7066,
-        -0.04
+        -0.1642,
+        -0.7218,
+        0.0861
       ],
-      "radius": 0.7107,
+      "radius": 0.7452,
       "degree": 3,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 108,
+      "id": 109,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2942,16 +2967,16 @@
         "view"
       ],
       "coord_3d": [
-        0.8823,
-        -0.5463,
-        0.0055
+        0.8894,
+        -0.2454,
+        0.0588
       ],
-      "radius": 0.99,
+      "radius": 0.9245,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 109,
+      "id": 110,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2967,16 +2992,16 @@
         "tiles"
       ],
       "coord_3d": [
-        0.6174,
-        -0.5528,
-        -0.0753
+        0.6958,
+        -0.7773,
+        0.0797
       ],
-      "radius": 0.8322,
+      "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 110,
+      "id": 111,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -2988,16 +3013,16 @@
         "wall"
       ],
       "coord_3d": [
-        0.7098,
-        -0.5419,
-        -0.267
+        0.8407,
+        -0.4034,
+        -0.2198
       ],
-      "radius": 0.9321,
+      "radius": 0.9581,
       "degree": 3,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 111,
+      "id": 112,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3013,16 +3038,16 @@
         "rise"
       ],
       "coord_3d": [
-        0.6196,
-        -0.3298,
-        -0.0387
+        0.758,
+        -0.634,
+        -0.1542
       ],
-      "radius": 0.703,
+      "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 112,
+      "id": 113,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -3038,16 +3063,16 @@
         "brazier"
       ],
       "coord_3d": [
-        -0.0179,
-        0.1876,
-        -0.8036
+        -0.011,
+        0.0685,
+        -0.7521
       ],
-      "radius": 0.8254,
+      "radius": 0.7553,
       "degree": 2,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 113,
+      "id": 114,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3058,16 +3083,16 @@
         "hums"
       ],
       "coord_3d": [
-        0.2298,
-        -0.2683,
-        0.0198
+        0.391,
+        -0.4292,
+        0.0821
       ],
-      "radius": 0.3538,
+      "radius": 0.5864,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 114,
+      "id": 115,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "subtopic",
@@ -3081,16 +3106,16 @@
         "line"
       ],
       "coord_3d": [
-        0.0601,
-        -0.9587,
-        0.111
+        0.1251,
+        -0.7855,
+        -0.0223
       ],
-      "radius": 0.967,
+      "radius": 0.7958,
       "degree": 1,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 115,
+      "id": 116,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "atomic",
@@ -3106,16 +3131,16 @@
         "raindrops"
       ],
       "coord_3d": [
-        0.3883,
-        -0.7575,
-        0.4764
+        0.3564,
+        -0.5357,
+        0.5212
       ],
-      "radius": 0.9754,
+      "radius": 0.8281,
       "degree": 4,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 116,
+      "id": 117,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3126,16 +3151,16 @@
         "view"
       ],
       "coord_3d": [
-        0.855,
-        -0.4701,
-        0.3007
+        0.6892,
+        -0.5522,
+        0.5265
       ],
       "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 117,
+      "id": 118,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3150,16 +3175,16 @@
         "puddle"
       ],
       "coord_3d": [
-        0.3707,
-        -0.5895,
-        0.7579
+        0.5238,
+        -0.4718,
+        0.7934
       ],
       "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 118,
+      "id": 119,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "subtopic",
@@ -3172,16 +3197,16 @@
         "completion"
       ],
       "coord_3d": [
-        0.4873,
-        -0.8132,
-        0.0812
+        0.4752,
+        -0.7438,
+        0.0856
       ],
-      "radius": 0.9515,
+      "radius": 0.8867,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 119,
+      "id": 120,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "atomic",
@@ -3197,16 +3222,16 @@
         "drifts"
       ],
       "coord_3d": [
-        0.2988,
-        -0.4887,
-        0.4849
+        0.1506,
+        -0.7335,
+        0.4661
       ],
-      "radius": 0.7505,
+      "radius": 0.882,
       "degree": 4,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 120,
+      "id": 121,
       "domain": "creations",
       "topic": "Sanctuary Architecture",
       "tier": "atomic",
@@ -3222,16 +3247,16 @@
         "nordic"
       ],
       "coord_3d": [
-        0.2226,
-        0.0291,
-        -0.6319
+        0.476,
+        -0.0845,
+        -0.7535
       ],
-      "radius": 0.6706,
+      "radius": 0.8952,
       "degree": 4,
       "parent_hub": "hub_top_creations_0"
     },
     {
-      "id": 121,
+      "id": 122,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3247,16 +3272,16 @@
         "revealed"
       ],
       "coord_3d": [
-        0.7779,
-        -0.7211,
-        0.1015
+        0.7508,
+        -0.6935,
+        0.2504
       ],
       "radius": 0.99,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 122,
+      "id": 123,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3272,16 +3297,16 @@
         "tuft"
       ],
       "coord_3d": [
-        0.3673,
-        -0.1624,
-        0.3843
+        0.3024,
+        -0.165,
+        0.2584
       ],
-      "radius": 0.5559,
+      "radius": 0.4306,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 123,
+      "id": 124,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3297,16 +3322,16 @@
         "marks"
       ],
       "coord_3d": [
-        0.214,
-        -0.4353,
-        0.2637
+        0.2341,
+        -0.534,
+        0.1708
       ],
-      "radius": 0.5521,
+      "radius": 0.6076,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 124,
+      "id": 125,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3322,16 +3347,16 @@
         "open"
       ],
       "coord_3d": [
-        0.3321,
-        -0.2466,
-        -0.1781
+        0.3477,
+        -0.2895,
+        -0.1929
       ],
-      "radius": 0.4504,
+      "radius": 0.4919,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 125,
+      "id": 126,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "root",
@@ -3340,16 +3365,16 @@
         "explore"
       ],
       "coord_3d": [
-        0.5981,
-        -0.7939,
-        -0.0917
+        0.5587,
+        -0.7668,
+        -0.1946
       ],
-      "radius": 0.99,
+      "radius": 0.9685,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 126,
+      "id": 127,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3361,16 +3386,16 @@
         "view"
       ],
       "coord_3d": [
-        0.5291,
-        -0.3478,
-        0.6002
+        0.4188,
+        -0.3862,
+        0.5979
       ],
-      "radius": 0.8724,
+      "radius": 0.8259,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 127,
+      "id": 128,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3381,16 +3406,16 @@
         "nearby"
       ],
       "coord_3d": [
-        0.2175,
-        -0.6063,
-        0.2642
+        0.558,
+        -0.3538,
+        0.3041
       ],
-      "radius": 0.6962,
+      "radius": 0.7274,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 128,
+      "id": 129,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "subtopic",
@@ -3403,16 +3428,16 @@
         "rhythm"
       ],
       "coord_3d": [
-        0.2377,
-        -0.9331,
-        0.2492
+        0.2458,
+        -0.9412,
+        0.2304
       ],
       "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 129,
+      "id": 130,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "root",
@@ -3423,16 +3448,16 @@
         "rock"
       ],
       "coord_3d": [
-        0.0884,
-        -0.314,
-        0.3065
+        0.2798,
+        -0.2075,
+        0.5584
       ],
-      "radius": 0.4476,
+      "radius": 0.6581,
       "degree": 2,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 130,
+      "id": 131,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3446,16 +3471,16 @@
         "lines"
       ],
       "coord_3d": [
-        0.5649,
-        -0.6732,
-        0.6277
+        0.2421,
+        -0.6184,
+        0.7617
       ],
       "radius": 0.99,
       "degree": 2,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 131,
+      "id": 132,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "root",
@@ -3465,16 +3490,16 @@
         "mist"
       ],
       "coord_3d": [
-        -0.0211,
-        -0.8888,
-        0.4247
+        0.0133,
+        -0.9609,
+        0.2246
       ],
-      "radius": 0.9853,
+      "radius": 0.9869,
       "degree": 1,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 132,
+      "id": 133,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3490,16 +3515,16 @@
         "forms"
       ],
       "coord_3d": [
-        0.4414,
-        -0.3613,
-        -0.2654
+        0.5738,
+        -0.3989,
+        -0.2928
       ],
-      "radius": 0.6292,
+      "radius": 0.7577,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 133,
+      "id": 134,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3510,16 +3535,16 @@
         "dark"
       ],
       "coord_3d": [
-        0.5192,
-        -0.8485,
-        0.305
+        0.5309,
+        -0.855,
+        0.3508
       ],
       "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 134,
+      "id": 135,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3535,16 +3560,16 @@
         "forms"
       ],
       "coord_3d": [
-        0.6468,
-        -0.2305,
-        -0.2041
+        0.6724,
+        -0.2446,
+        -0.1543
       ],
-      "radius": 0.7163,
+      "radius": 0.732,
       "degree": 4,
       "parent_hub": "hub_top_world_0"
     },
     {
-      "id": 135,
+      "id": 136,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3558,16 +3583,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.5411,
-        -0.5562,
-        0.2718
+        0.1654,
+        -0.5316,
+        0.4588
       ],
-      "radius": 0.8222,
+      "radius": 0.7214,
       "degree": 4,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 136,
+      "id": 137,
       "domain": "world",
       "topic": "Sky, Rain & Atmosphere",
       "tier": "atomic",
@@ -3580,16 +3605,16 @@
         "ground"
       ],
       "coord_3d": [
-        -0.0177,
-        -0.5676,
-        0.4838
+        -0.1329,
+        -0.5806,
+        0.4431
       ],
-      "radius": 0.746,
+      "radius": 0.7424,
       "degree": 4,
       "parent_hub": "hub_top_world_2"
     },
     {
-      "id": 137,
+      "id": 138,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3600,16 +3625,16 @@
         "check"
       ],
       "coord_3d": [
-        0.2185,
-        -0.7827,
-        0.5443
+        0.513,
+        -0.7044,
+        0.6381
       ],
-      "radius": 0.9781,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 138,
+      "id": 139,
       "domain": "world",
       "topic": "Sanctuary & Biomes",
       "tier": "atomic",
@@ -3621,16 +3646,16 @@
         "ground"
       ],
       "coord_3d": [
-        0.148,
-        -0.632,
-        0.7374
+        0.2704,
+        -0.8427,
+        0.5425
       ],
-      "radius": 0.9824,
+      "radius": 0.99,
       "degree": 1,
       "parent_hub": "hub_top_world_1"
     },
     {
-      "id": 139,
+      "id": 140,
       "domain": "creations",
       "topic": "Botanical & Stone Builds",
       "tier": "atomic",
@@ -3646,16 +3671,16 @@
         "sculta"
       ],
       "coord_3d": [
-        0.3014,
-        0.205,
-        -0.4817
+        0.2134,
+        0.3087,
+        -0.2999
       ],
-      "radius": 0.6041,
+      "radius": 0.4804,
       "degree": 4,
       "parent_hub": "hub_top_creations_1"
     },
     {
-      "id": 140,
+      "id": 141,
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
@@ -3666,11 +3691,11 @@
         "view"
       ],
       "coord_3d": [
-        0.3984,
-        -0.6608,
-        0.1593
+        0.3249,
+        -0.7102,
+        0.2223
       ],
-      "radius": 0.7879,
+      "radius": 0.812,
       "degree": 2,
       "parent_hub": "hub_top_world_0"
     }
@@ -3732,8 +3757,8 @@
       "cross_domain": true
     },
     {
-      "src": 115,
-      "dst": 117,
+      "src": 116,
+      "dst": 118,
       "weight": 1.0,
       "terms": [
         "puddle",
@@ -3755,7 +3780,7 @@
     },
     {
       "src": 29,
-      "dst": 134,
+      "dst": 135,
       "weight": 1.0,
       "terms": [
         "gear",
@@ -3766,7 +3791,7 @@
     },
     {
       "src": 35,
-      "dst": 134,
+      "dst": 135,
       "weight": 1.0,
       "terms": [
         "gear",
@@ -3776,8 +3801,8 @@
       "cross_domain": true
     },
     {
-      "src": 71,
-      "dst": 134,
+      "src": 72,
+      "dst": 135,
       "weight": 1.0,
       "terms": [
         "gear",
@@ -3787,8 +3812,8 @@
       "cross_domain": true
     },
     {
-      "src": 11,
-      "dst": 132,
+      "src": 10,
+      "dst": 133,
       "weight": 1.0,
       "terms": [
         "barrow",
@@ -3799,7 +3824,7 @@
     },
     {
       "src": 41,
-      "dst": 102,
+      "dst": 103,
       "weight": 1.0,
       "terms": [
         "timber",
@@ -3809,8 +3834,8 @@
       "cross_domain": false
     },
     {
-      "src": 102,
-      "dst": 124,
+      "src": 103,
+      "dst": 125,
       "weight": 1.0,
       "terms": [
         "pavilion",
@@ -3820,8 +3845,8 @@
       "cross_domain": true
     },
     {
-      "src": 71,
-      "dst": 82,
+      "src": 72,
+      "dst": 83,
       "weight": 1.0,
       "terms": [
         "orrery",
@@ -3831,19 +3856,8 @@
       "cross_domain": true
     },
     {
-      "src": 91,
-      "dst": 109,
-      "weight": 1.0,
-      "terms": [
-        "north",
-        "wilds",
-        "uncharted"
-      ],
-      "cross_domain": false
-    },
-    {
-      "src": 78,
-      "dst": 91,
+      "src": 79,
+      "dst": 92,
       "weight": 1.0,
       "terms": [
         "wilds",
@@ -3853,8 +3867,19 @@
       "cross_domain": false
     },
     {
-      "src": 102,
-      "dst": 139,
+      "src": 92,
+      "dst": 110,
+      "weight": 1.0,
+      "terms": [
+        "north",
+        "wilds",
+        "uncharted"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 103,
+      "dst": 140,
       "weight": 1.0,
       "terms": [
         "shrine",
@@ -3865,7 +3890,7 @@
     },
     {
       "src": 29,
-      "dst": 71,
+      "dst": 72,
       "weight": 1.0,
       "terms": [
         "gear",
@@ -3887,7 +3912,7 @@
     },
     {
       "src": 40,
-      "dst": 120,
+      "dst": 121,
       "weight": 1.0,
       "terms": [
         "runestone",
@@ -3908,8 +3933,8 @@
       "cross_domain": false
     },
     {
-      "src": 78,
-      "dst": 109,
+      "src": 79,
+      "dst": 110,
       "weight": 1.0,
       "terms": [
         "wilds",
@@ -3919,7 +3944,7 @@
       "cross_domain": false
     },
     {
-      "src": 15,
+      "src": 14,
       "dst": 47,
       "weight": 1.0,
       "terms": [
@@ -3930,8 +3955,8 @@
       "cross_domain": false
     },
     {
-      "src": 111,
-      "dst": 132,
+      "src": 112,
+      "dst": 133,
       "weight": 1.0,
       "terms": [
         "balancing",
@@ -3943,7 +3968,7 @@
     },
     {
       "src": 1,
-      "dst": 136,
+      "dst": 137,
       "weight": 1.0,
       "terms": [
         "walk",
@@ -3953,8 +3978,8 @@
       "cross_domain": true
     },
     {
-      "src": 75,
-      "dst": 97,
+      "src": 76,
+      "dst": 98,
       "weight": 1.0,
       "terms": [
         "gallery",
@@ -3964,8 +3989,8 @@
       "cross_domain": false
     },
     {
-      "src": 92,
-      "dst": 135,
+      "src": 93,
+      "dst": 136,
       "weight": 1.0,
       "terms": [
         "book",
@@ -3975,8 +4000,8 @@
       "cross_domain": false
     },
     {
-      "src": 85,
-      "dst": 139,
+      "src": 86,
+      "dst": 140,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -3986,8 +4011,8 @@
       "cross_domain": false
     },
     {
-      "src": 99,
-      "dst": 139,
+      "src": 100,
+      "dst": 140,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -3997,8 +4022,8 @@
       "cross_domain": false
     },
     {
-      "src": 85,
-      "dst": 112,
+      "src": 86,
+      "dst": 113,
       "weight": 1.0,
       "terms": [
         "brazier",
@@ -4008,8 +4033,8 @@
       "cross_domain": false
     },
     {
-      "src": 82,
-      "dst": 85,
+      "src": 83,
+      "dst": 86,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -4019,8 +4044,8 @@
       "cross_domain": true
     },
     {
-      "src": 82,
-      "dst": 99,
+      "src": 83,
+      "dst": 100,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -4030,8 +4055,8 @@
       "cross_domain": true
     },
     {
-      "src": 99,
-      "dst": 124,
+      "src": 100,
+      "dst": 125,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -4041,8 +4066,8 @@
       "cross_domain": true
     },
     {
-      "src": 106,
-      "dst": 124,
+      "src": 107,
+      "dst": 125,
       "weight": 1.0,
       "terms": [
         "crowded",
@@ -4063,8 +4088,8 @@
       "cross_domain": false
     },
     {
-      "src": 109,
-      "dst": 121,
+      "src": 110,
+      "dst": 122,
       "weight": 1.0,
       "terms": [
         "east",
@@ -4074,7 +4099,7 @@
       "cross_domain": false
     },
     {
-      "src": 19,
+      "src": 18,
       "dst": 49,
       "weight": 1.0,
       "terms": [
@@ -4085,8 +4110,8 @@
       "cross_domain": false
     },
     {
-      "src": 118,
-      "dst": 123,
+      "src": 119,
+      "dst": 124,
       "weight": 1.0,
       "terms": [
         "primer",
@@ -4096,8 +4121,8 @@
       "cross_domain": false
     },
     {
-      "src": 17,
-      "dst": 24,
+      "src": 16,
+      "dst": 23,
       "weight": 1.0,
       "terms": [
         "brazier",
@@ -4107,8 +4132,8 @@
       "cross_domain": false
     },
     {
-      "src": 11,
-      "dst": 15,
+      "src": 10,
+      "dst": 14,
       "weight": 1.0,
       "terms": [
         "parts",
@@ -4118,8 +4143,8 @@
       "cross_domain": false
     },
     {
-      "src": 11,
-      "dst": 17,
+      "src": 10,
+      "dst": 16,
       "weight": 1.0,
       "terms": [
         "parts",
@@ -4129,7 +4154,7 @@
       "cross_domain": false
     },
     {
-      "src": 15,
+      "src": 14,
       "dst": 41,
       "weight": 1.0,
       "terms": [
@@ -4140,7 +4165,7 @@
       "cross_domain": false
     },
     {
-      "src": 17,
+      "src": 16,
       "dst": 41,
       "weight": 1.0,
       "terms": [
@@ -4151,8 +4176,8 @@
       "cross_domain": false
     },
     {
-      "src": 106,
-      "dst": 120,
+      "src": 107,
+      "dst": 121,
       "weight": 1.0,
       "terms": [
         "carved",
@@ -4162,8 +4187,8 @@
       "cross_domain": false
     },
     {
-      "src": 13,
-      "dst": 129,
+      "src": 12,
+      "dst": 130,
       "weight": 1.0,
       "terms": [
         "rock",
@@ -4172,8 +4197,8 @@
       "cross_domain": true
     },
     {
-      "src": 74,
-      "dst": 123,
+      "src": 75,
+      "dst": 124,
       "weight": 1.0,
       "terms": [
         "basking",
@@ -4183,8 +4208,8 @@
       "cross_domain": false
     },
     {
-      "src": 103,
-      "dst": 135,
+      "src": 104,
+      "dst": 136,
       "weight": 1.0,
       "terms": [
         "book",
@@ -4194,8 +4219,8 @@
       "cross_domain": false
     },
     {
-      "src": 135,
-      "dst": 140,
+      "src": 136,
+      "dst": 141,
       "weight": 1.0,
       "terms": [
         "book",
@@ -4205,8 +4230,8 @@
       "cross_domain": false
     },
     {
-      "src": 91,
-      "dst": 121,
+      "src": 92,
+      "dst": 122,
       "weight": 1.0,
       "terms": [
         "north",
@@ -4216,8 +4241,8 @@
       "cross_domain": false
     },
     {
-      "src": 74,
-      "dst": 101,
+      "src": 75,
+      "dst": 102,
       "weight": 1.0,
       "terms": [
         "explored",
@@ -4227,8 +4252,8 @@
       "cross_domain": false
     },
     {
-      "src": 119,
-      "dst": 126,
+      "src": 120,
+      "dst": 127,
       "weight": 1.0,
       "terms": [
         "pops",
@@ -4239,7 +4264,7 @@
     },
     {
       "src": 52,
-      "dst": 107,
+      "dst": 108,
       "weight": 1.0,
       "terms": [
         "rain",
@@ -4249,7 +4274,7 @@
     },
     {
       "src": 5,
-      "dst": 123,
+      "dst": 124,
       "weight": 1.0,
       "terms": [
         "warm",
@@ -4258,8 +4283,8 @@
       "cross_domain": true
     },
     {
-      "src": 9,
-      "dst": 19,
+      "src": 8,
+      "dst": 18,
       "weight": 1.0,
       "terms": [
         "parts",
@@ -4269,8 +4294,8 @@
       "cross_domain": false
     },
     {
-      "src": 9,
-      "dst": 24,
+      "src": 8,
+      "dst": 23,
       "weight": 1.0,
       "terms": [
         "parts",
@@ -4280,7 +4305,7 @@
       "cross_domain": false
     },
     {
-      "src": 9,
+      "src": 8,
       "dst": 47,
       "weight": 1.0,
       "terms": [
@@ -4291,7 +4316,7 @@
       "cross_domain": false
     },
     {
-      "src": 19,
+      "src": 18,
       "dst": 35,
       "weight": 1.0,
       "terms": [
@@ -4302,7 +4327,7 @@
       "cross_domain": false
     },
     {
-      "src": 24,
+      "src": 23,
       "dst": 40,
       "weight": 1.0,
       "terms": [
@@ -4335,8 +4360,8 @@
       "cross_domain": false
     },
     {
-      "src": 13,
-      "dst": 74,
+      "src": 12,
+      "dst": 75,
       "weight": 1.0,
       "terms": [
         "basking",
@@ -4346,7 +4371,7 @@
     },
     {
       "src": 49,
-      "dst": 106,
+      "dst": 107,
       "weight": 1.0,
       "terms": [
         "workbench",
@@ -4356,8 +4381,8 @@
       "cross_domain": false
     },
     {
-      "src": 6,
-      "dst": 122,
+      "src": 12,
+      "dst": 123,
       "weight": 1.0,
       "terms": [
         "moss",
@@ -4366,8 +4391,8 @@
       "cross_domain": true
     },
     {
-      "src": 13,
-      "dst": 122,
+      "src": 27,
+      "dst": 123,
       "weight": 1.0,
       "terms": [
         "moss",
@@ -4376,8 +4401,8 @@
       "cross_domain": true
     },
     {
-      "src": 120,
-      "dst": 132,
+      "src": 121,
+      "dst": 133,
       "weight": 1.0,
       "terms": [
         "carved",
@@ -4387,7 +4412,7 @@
     },
     {
       "src": 1,
-      "dst": 80,
+      "dst": 81,
       "weight": 1.0,
       "terms": [
         "ground",
@@ -4397,7 +4422,7 @@
     },
     {
       "src": 1,
-      "dst": 83,
+      "dst": 84,
       "weight": 1.0,
       "terms": [
         "ground",
@@ -4406,8 +4431,8 @@
       "cross_domain": true
     },
     {
-      "src": 87,
-      "dst": 94,
+      "src": 88,
+      "dst": 95,
       "weight": 1.0,
       "terms": [
         "dark",
@@ -4417,7 +4442,7 @@
       "cross_domain": false
     },
     {
-      "src": 20,
+      "src": 19,
       "dst": 48,
       "weight": 1.0,
       "terms": [
@@ -4438,7 +4463,7 @@
     },
     {
       "src": 52,
-      "dst": 87,
+      "dst": 88,
       "weight": 1.0,
       "terms": [
         "open",
@@ -4448,7 +4473,7 @@
     },
     {
       "src": 52,
-      "dst": 94,
+      "dst": 95,
       "weight": 1.0,
       "terms": [
         "open",
@@ -4457,8 +4482,8 @@
       "cross_domain": true
     },
     {
-      "src": 76,
-      "dst": 98,
+      "src": 77,
+      "dst": 99,
       "weight": 1.0,
       "terms": [
         "d vector",
@@ -4468,9 +4493,9 @@
       "cross_domain": false
     },
     {
-      "src": 115,
-      "dst": 130,
-      "weight": 0.991,
+      "src": 116,
+      "dst": 131,
+      "weight": 0.992,
       "terms": [
         "shimmer",
         "stone"
@@ -4478,9 +4503,9 @@
       "cross_domain": false
     },
     {
-      "src": 115,
-      "dst": 122,
-      "weight": 0.991,
+      "src": 116,
+      "dst": 123,
+      "weight": 0.992,
       "terms": [
         "across",
         "stone"
@@ -4490,7 +4515,7 @@
     {
       "src": 36,
       "dst": 48,
-      "weight": 0.986,
+      "weight": 0.987,
       "terms": [
         "episode",
         "season",
@@ -4499,9 +4524,9 @@
       "cross_domain": false
     },
     {
-      "src": 78,
-      "dst": 121,
-      "weight": 0.974,
+      "src": 79,
+      "dst": 122,
+      "weight": 0.975,
       "terms": [
         "revealed",
         "pushed",
@@ -4510,9 +4535,9 @@
       "cross_domain": false
     },
     {
-      "src": 20,
+      "src": 19,
       "dst": 50,
-      "weight": 0.96,
+      "weight": 0.962,
       "terms": [
         "studio",
         "album",
@@ -4521,9 +4546,9 @@
       "cross_domain": false
     },
     {
-      "src": 20,
+      "src": 19,
       "dst": 63,
-      "weight": 0.96,
+      "weight": 0.962,
       "terms": [
         "studio",
         "album",
@@ -4532,9 +4557,9 @@
       "cross_domain": false
     },
     {
-      "src": 81,
-      "dst": 92,
-      "weight": 0.91,
+      "src": 82,
+      "dst": 93,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4542,19 +4567,9 @@
       "cross_domain": false
     },
     {
-      "src": 81,
-      "dst": 103,
-      "weight": 0.91,
-      "terms": [
-        "pops",
-        "view"
-      ],
-      "cross_domain": false
-    },
-    {
-      "src": 81,
+      "src": 82,
       "dst": 104,
-      "weight": 0.91,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4562,9 +4577,9 @@
       "cross_domain": false
     },
     {
-      "src": 92,
-      "dst": 119,
-      "weight": 0.91,
+      "src": 82,
+      "dst": 105,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4572,9 +4587,9 @@
       "cross_domain": false
     },
     {
-      "src": 103,
-      "dst": 119,
-      "weight": 0.91,
+      "src": 93,
+      "dst": 120,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4583,8 +4598,8 @@
     },
     {
       "src": 104,
-      "dst": 126,
-      "weight": 0.91,
+      "dst": 120,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4592,9 +4607,9 @@
       "cross_domain": false
     },
     {
-      "src": 116,
-      "dst": 126,
-      "weight": 0.91,
+      "src": 105,
+      "dst": 127,
+      "weight": 0.912,
       "terms": [
         "pops",
         "view"
@@ -4602,9 +4617,19 @@
       "cross_domain": false
     },
     {
-      "src": 80,
-      "dst": 136,
-      "weight": 0.874,
+      "src": 117,
+      "dst": 127,
+      "weight": 0.912,
+      "terms": [
+        "pops",
+        "view"
+      ],
+      "cross_domain": false
+    },
+    {
+      "src": 81,
+      "dst": 137,
+      "weight": 0.875,
       "terms": [
         "ground",
         "open"
@@ -4612,9 +4637,9 @@
       "cross_domain": false
     },
     {
-      "src": 83,
-      "dst": 136,
-      "weight": 0.874,
+      "src": 84,
+      "dst": 137,
+      "weight": 0.875,
       "terms": [
         "ground",
         "open"
@@ -4631,9 +4656,9 @@
       "cross_domain": false
     },
     {
-      "src": 80,
-      "dst": 86,
-      "weight": 0.824,
+      "src": 81,
+      "dst": 87,
+      "weight": 0.826,
       "terms": [
         "notes",
         "ground",
@@ -4642,9 +4667,9 @@
       "cross_domain": false
     },
     {
-      "src": 86,
-      "dst": 89,
-      "weight": 0.824,
+      "src": 87,
+      "dst": 90,
+      "weight": 0.826,
       "terms": [
         "notes",
         "ground",
@@ -4654,26 +4679,26 @@
     },
     {
       "src": 3,
-      "dst": 73,
-      "weight": 0.783,
+      "dst": 74,
+      "weight": 0.784,
       "terms": [
         "beacon"
       ],
       "cross_domain": true
     },
     {
-      "src": 7,
-      "dst": 84,
-      "weight": 0.783,
+      "src": 6,
+      "dst": 85,
+      "weight": 0.784,
       "terms": [
         "many"
       ],
       "cross_domain": true
     },
     {
-      "src": 8,
-      "dst": 26,
-      "weight": 0.783,
+      "src": 7,
+      "dst": 25,
+      "weight": 0.784,
       "terms": [
         "tropical"
       ],
@@ -4681,8 +4706,8 @@
     },
     {
       "src": 60,
-      "dst": 128,
-      "weight": 0.783,
+      "dst": 129,
+      "weight": 0.784,
       "terms": [
         "rhythm"
       ],
@@ -4690,17 +4715,17 @@
     },
     {
       "src": 61,
-      "dst": 93,
-      "weight": 0.783,
+      "dst": 94,
+      "weight": 0.784,
       "terms": [
         "build"
       ],
       "cross_domain": true
     },
     {
-      "src": 10,
+      "src": 9,
       "dst": 38,
-      "weight": 0.756,
+      "weight": 0.757,
       "terms": [
         "june",
         "began"
@@ -4708,9 +4733,9 @@
       "cross_domain": false
     },
     {
-      "src": 12,
-      "dst": 22,
-      "weight": 0.756,
+      "src": 11,
+      "dst": 21,
+      "weight": 0.757,
       "terms": [
         "royal",
         "navy"
@@ -4718,9 +4743,9 @@
       "cross_domain": false
     },
     {
-      "src": 90,
-      "dst": 96,
-      "weight": 0.756,
+      "src": 91,
+      "dst": 97,
+      "weight": 0.757,
       "terms": [
         "manifold",
         "redacted"
@@ -4729,8 +4754,8 @@
     },
     {
       "src": 0,
-      "dst": 76,
-      "weight": 0.736,
+      "dst": 77,
+      "weight": 0.737,
       "terms": [
         "nearby"
       ],
@@ -4738,8 +4763,8 @@
     },
     {
       "src": 0,
-      "dst": 127,
-      "weight": 0.736,
+      "dst": 128,
+      "weight": 0.737,
       "terms": [
         "nearby"
       ],
@@ -4747,8 +4772,8 @@
     },
     {
       "src": 4,
-      "dst": 113,
-      "weight": 0.736,
+      "dst": 114,
+      "weight": 0.737,
       "terms": [
         "hums"
       ],
@@ -4757,7 +4782,7 @@
     {
       "src": 5,
       "dst": 43,
-      "weight": 0.736,
+      "weight": 0.737,
       "terms": [
         "gecko"
       ],
@@ -4765,17 +4790,17 @@
     },
     {
       "src": 5,
-      "dst": 21,
-      "weight": 0.736,
+      "dst": 20,
+      "weight": 0.737,
       "terms": [
         "warm"
       ],
       "cross_domain": true
     },
     {
-      "src": 21,
-      "dst": 100,
-      "weight": 0.736,
+      "src": 20,
+      "dst": 101,
+      "weight": 0.737,
       "terms": [
         "garden"
       ],
@@ -4783,8 +4808,8 @@
     },
     {
       "src": 33,
-      "dst": 100,
-      "weight": 0.736,
+      "dst": 101,
+      "weight": 0.737,
       "terms": [
         "garden"
       ],
@@ -4792,35 +4817,35 @@
     },
     {
       "src": 60,
-      "dst": 107,
-      "weight": 0.736,
+      "dst": 108,
+      "weight": 0.737,
       "terms": [
         "rain"
       ],
       "cross_domain": true
     },
     {
-      "src": 75,
-      "dst": 110,
-      "weight": 0.736,
+      "src": 76,
+      "dst": 111,
+      "weight": 0.737,
       "terms": [
         "wall"
       ],
       "cross_domain": true
     },
     {
-      "src": 97,
-      "dst": 110,
-      "weight": 0.736,
+      "src": 98,
+      "dst": 111,
+      "weight": 0.737,
       "terms": [
         "wall"
       ],
       "cross_domain": true
     },
     {
-      "src": 100,
-      "dst": 105,
-      "weight": 0.733,
+      "src": 101,
+      "dst": 106,
+      "weight": 0.734,
       "terms": [
         "fireflies",
         "listening"
@@ -4832,8 +4857,8 @@
     "skills": 3,
     "bonds": 1,
     "identity": 2,
+    "knowledge": 37,
     "creations": 34,
-    "knowledge": 36,
     "reflections": 5,
     "world": 60
   },
@@ -4856,9 +4881,9 @@
     "bonds": "#f472b6"
   },
   "summary": {
-    "num_nodes": 141,
+    "num_nodes": 142,
     "num_hubs": 18,
-    "num_tree_edges": 158,
+    "num_tree_edges": 159,
     "num_hyperedges": 110,
     "num_domains": 7
   },
@@ -4883,7 +4908,7 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 510,
+        "activations": 516,
         "active": false
       },
       {
@@ -4916,15 +4941,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 383,
-        "active": false
+        "activations": 389,
+        "active": true
       }
     ],
-    "active_label": "Base Mind",
+    "active_label": "Social & Wonders",
     "total_experiences": 287,
-    "total_routes": 1432,
-    "engaged_routes": 1088,
-    "base_mind_routes": 344,
+    "total_routes": 1446,
+    "engaged_routes": 1100,
+    "base_mind_routes": 346,
     "committed_sleeps": 26
   }
 }
