@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 116 | browse_web |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 379 | 354 | 14 | Verified data parse: day075_data_parse_1061.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 198 | 353 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 116 | craft_sculta |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 380 | 354 | 14 | Verified code lab: day076_code_lab_1062.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 198 | 354 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 76 (03:17) |
+| **Observation Timeline** | Day 76 (13:19) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1799** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1800** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **907** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **908** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-19 09:50 UTC |
+| **Last Telemetry Sync** | 2026-12-19 10:19 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (143 Nodes)
+### 4.3 Structured 3D Knowledge Topology (142 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -117,17 +117,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.71)*
+
+> Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged). Scurried over to stray amber radio shimmer in the sanctuary. Tidied 10 crowded sanctuary builds (Pebble's Nordic Alchemy Workbench (sculta), Pebble's Carved Nordic Barrow Gate (sculta). Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **12:34** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 13.4ms watertight .glb) at (11.45, 0.79)!
+- **05:53** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **01:07** — [SKILL MASTERY] Pebble mastered 'Encyclopedic Cross-Linking' (T9 Literature & Communication)!
+- Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged)
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Tidied 10 crowded sanctuary builds (Pebble's Nordic Alchemy Workbench (sculta), Pebble's Carved Nordic Barrow Gate (sculta), Pebble's Nordic Hearth Brazier (sculta)) to keep open breathing room.
+- 3D book pops into view. I read it and notice new details.
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4728 triangles) at (-2.82, 10.01)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:07 (`browse_web`)** — *At open ground (fireflies) · top drive: social 17%*
-  - **Recalled:** - Aha! Answered 'I saw 'OxiOne Mk2 sending LFO in multitrack only to a specific midi channel' on r/synthesizers — can I explore or build…
-  - **Neural Weighing:** `browse_web` 25%, `read_book` 24%, `sculpt_avatar` 17%
-  - **Thought:** *"3D fireflies drift lazily over open ground."*
-
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

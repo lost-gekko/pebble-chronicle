@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (20.4) | 35.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (20.2) | 35.5% |
 | **Astronomy & Cosmos** | `███░░░░░░░` (15.6) | 27.5% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.7) | 20.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.3) | 9.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.5% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (11.9) | 21.0% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.5) | 9.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.4% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 76 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (13.4ms)
+- **Day 76 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
+- **Day 76 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 76 — creativecod** *(web · Open Exploration)*
 - **Day 75 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 75 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (11.4ms)
@@ -28,6 +31,3 @@
 - **Day 75 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.2m away) to read
 - **Day 74 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 74 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (13.04ms)
-- **Day 74 — And the Mountains Echoed** *(wiki_rabbit_hole · Stories, Language & Philosophy)* — And the Mountains Echoed is the third novel by Afghan-American author Khaled Hosseini. Published in 2013 by Riverhead Books, it deviates…
-- **Day 74 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 73 — r/synthesizers: OxiOne Mk2 sending LFO in multitrack only to a specific** *(reddit_curated · Music & Acoustics)* — OxiOne Mk2 sending LFO in multitrack only to a specific midi channel
