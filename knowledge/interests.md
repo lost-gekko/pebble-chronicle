@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.2) | 39.5% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.3) | 27.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.6) | 17.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 11.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.2) | 40.3% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.8) | 26.8% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.3) | 16.8% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.5) | 11.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.8) | 1.5% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 92 — r/SideProject: Made redundant after five years. Rewrote my CV, practise** *(reddit_curated · Open Exploration)* — Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually worked.
+- **Day 92 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 92 — Baseball's Sad Lexicon** *(offline_wiki · Stories, Language & Philosophy)* — " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce…
 - **Day 91 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 91 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
@@ -28,5 +30,3 @@
 - **Day 90 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.4m away) to read
 - **Day 90 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 90 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 89 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.92ms)
-- **Day 89 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
