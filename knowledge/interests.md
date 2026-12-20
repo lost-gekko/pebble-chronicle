@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (24.7) | 45.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.0) | 24.1% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.3) | 13.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.9) | 10.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 2.5% |
+| **Engineering & 3D Design** | `█████░░░░░` (24.8) | 45.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.8) | 23.5% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.2) | 13.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.6) | 12.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.3) | 2.4% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.1% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 102 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (10.13ms)
 - **Day 102 — Potcake dog** *(offline_wiki · Open Exploration)* — The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the congealed rice and pea mixture that…
 - **Day 101 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
 - **Day 101 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
@@ -30,4 +31,3 @@
 - **Day 99 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (9.82ms)
 - **Day 99 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 99 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
-- **Day 99 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (7.09ms)

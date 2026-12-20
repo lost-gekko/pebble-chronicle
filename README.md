@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | browse_web |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 406 | 370 | 14 | Verified code lab: day101_code_lab_1110.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 370 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | draft_email |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 406 | 371 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 370 | 98 | Iterating on math study |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 102 (02:57) |
+| **Observation Timeline** | Day 102 (13:11) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
-| **Structured Long-Term Memory** | **1859** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1861** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **958** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **959** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 15:45 UTC |
+| **Last Telemetry Sync** | 2026-12-20 16:15 UTC |
 
 ---
 
@@ -112,18 +112,23 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d99_t6932_observatory_orrery.stl) — Tier 3 (8742 triangles)
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d98_t6924_observatory_orrery.stl) — Tier 3 (8742 triangles)
-
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Inside Pebble's Mind (Live Chain of Thought)
+### Pebble's Reflection *(mood +0.94)*
 
-- **01:13 (`browse_web`)** — *At studio hut (rain) · top drive: social 40%*
-  - **Recalled:** - Aha! Answered 'Who sends signals across the sky beyond the mist?' -> chosen by ZeroAttnManifold (walk_to). - Aha! Answered 'Who sends…
-  - **Scratchpad:** Wandering toward open ground to notice what unfolds.
-  - **Neural Weighing:** `browse_web` 26%, `sculpt_avatar` 15%, `build_structure` 14%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to glowing moss tuft."*
+> Built 3D garden_lantern 'Pebble's Garden Lantern' at (1.72, 4.4) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm. Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (6.04, -10.6). Answered my own question: Opening Blender to sculpt and equip a custom 3D upgrade for my own body. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **05:55** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 10.13ms watertight .glb) at (-9.78, -8.55)!
+- Built 3D garden_lantern 'Pebble's Garden Lantern' at (1.72, 4.4) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (6.04, -10.6)
+- Answered my own question: Opening Blender to sculpt and equip a custom 3D upgrade for my own body.
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Built 3D tree_stump 'Pebble's Tree Stump' at (11.02, 1.07) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA))
+- Answered my own question: Side project: In popular music, a side project is a project undertaken by one or more people already known for their involvement in another band. It can a
+
+### Inside Pebble's Mind (Live Chain of Thought)
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
