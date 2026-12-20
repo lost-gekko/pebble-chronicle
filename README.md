@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | browse_web |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | ask_for_help |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 400 | 368 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 213 | 367 | 98 | Verified math study: day097_math_study_1100.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 213 | 367 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 97 (14:09) |
+| **Observation Timeline** | Day 97 (23:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
 | **Structured Long-Term Memory** | **1848** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **950** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 10:32 UTC |
+| **Last Telemetry Sync** | 2026-12-20 10:58 UTC |
 
 ---
 
@@ -121,20 +121,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +1.00)*
 
-> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb A Peb's First whisper (by lost) is a glowing tome. It carries the next chapter.
+> 2D line moves across the stone. A line appears on the wall. A line traces across. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-10.62, -8.89). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **18:11** — [REDDIT] Pebble safely browsed r/Python (2 scrubbed posts)
 - **12:49** — [RABBIT HOLE] Pebble stumbled onto 'Russian battleship Imperator Aleksandr III' (Wikipedia) in his offline encyclopedia!
 - **11:47** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.63ms watertight .glb) at (6.83, -14.93)!
 - **07:44** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:44** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (21.53, 12.26)!
 - **06:44** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (21.53, 12.26) became a Trail Waystation!
 - **03:00** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 9.9ms watertight .glb) at (-1.18, 10.82)!
-- Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-9.16, 0.91)
-- Read about Cunard Building: Not to be confused with the 1921 Cunard Building (New York City) The Cunard Building is a Grade II * listed building in Liverpool, England. It is located at the Pier Head and along with the neighbouri
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- 2D line moves across the stone. A line appears on the wall. A line traces across.
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-10.62, -8.89)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
