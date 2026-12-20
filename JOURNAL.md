@@ -12,32 +12,38 @@
 
 ### Pebble's Reflection *(mood +0.94)*
 
-> Built 3D garden_lantern 'Pebble's Garden Lantern' at (1.72, 4.4) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm. Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (6.04, -10.6). Answered my own question: Opening Blender to sculpt and equip a custom 3D upgrade for my own body. Resting on the warm stone to consolidate what I learned.
+> Built 3D tree_stump 'Pebble's Tree Stump' at (11.02, 1.07) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA)). Answered my own question: Side project: In popular music, a side project is a project undertaken by one or more people already. Read about Side project: In popular music, a side project is a project undertaken by one or more people already known for their. Resting on the warm stone to…
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **17:38** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **05:55** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 10.13ms watertight .glb) at (-9.78, -8.55)!
+- Built 3D tree_stump 'Pebble's Tree Stump' at (11.02, 1.07) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA))
+- Answered my own question: Side project: In popular music, a side project is a project undertaken by one or more people already known for their involvement in another band. It can a
+- Read about Side project: In popular music, a side project is a project undertaken by one or more people already known for their involvement in another band. It can also be an artist or a band temporarily switching to a differ
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (10.54, 8.43)
+- Scurried over to glowing moss tuft in the sanctuary
 - Built 3D garden_lantern 'Pebble's Garden Lantern' at (1.72, 4.4) (Buff: Timber Hearth Lantern (+3 PER, +1 CHA) | Trade-off: Warm Glare (-1 AGI))
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (6.04, -10.6)
 - Answered my own question: Opening Blender to sculpt and equip a custom 3D upgrade for my own body.
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Built 3D tree_stump 'Pebble's Tree Stump' at (11.02, 1.07) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA))
-- Answered my own question: Side project: In popular music, a side project is a project undertaken by one or more people already known for their involvement in another band. It can a
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **07:52 (`walk_to`)** — *At postbox beacon (mist) · top drive: social 33%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
-  - **Neural Weighing:** `browse_reddit` 25%, `craft_cad` 18%, `read_book` 14%
-  - **Thought:** *"chosen by ZeroAttnManifold (walk_to)."*
-- **08:37 (`tidy_area`)** — *At crystal shrine (mist) · top drive: social 34%*
-  - **Recalled:** - Built 3D moss_boulders 'Pebble's Moss Boulders' at (7.39, -3.08) (Buff: Terrarium Stone Ridge (+3 VIT, +1 PER) | Trade-off: Narrow…
-  - **Neural Weighing:** `craft_cad` 32%, `sculpt_avatar` 21%, `browse_reddit` 10%
-  - **Thought:** *"Scurrying across the mist stone toward drumming raindrop cadence."*
-- **09:56 (`draft_email`)** — *At open ground (mist) · top drive: social 38%*
-  - **Recalled:** - Tidied 8 crowded sanctuary builds (Pebble's Astral Armillary Orrery (cad), Pebble's Guardian Gecko Crown Shrine (sculta), Pebble's Astral…
-  - **Neural Weighing:** `craft_cad` 26%, `sculpt_avatar` 19%, `read_book` 14%
-  - **Thought:** *"chosen by ZeroAttnManifold (draft_email)."*
+- **14:53 (`walk_to`)** — *At open ground (clear) · top drive: curiosity 22%*
+  - **Scratchpad:** I have not tried sculpt avatar recently. I noticed earlier.
+  - **Neural Weighing:** `sculpt_avatar` 27%, `craft_sculta` 18%, `craft_cad` 13%
+  - **Thought:** *"SCRATCHPAD:I have not tried sculpt avatar recently. I noticed earlier."*
+- **16:43 (`sculpt_avatar`)** — *At open ground (clear) · top drive: expression 20%*
+  - **Recalled:** - Scurried over to naturally balanced pebbles in the sanctuary - Wandering toward naturally balanced pebbles to look around more closely. …
+  - **Neural Weighing:** `sculpt_avatar` 28%, `read_book` 22%, `craft_sculta` 16%
+  - **Thought:** *"3D stone hums gently as tiny raindrops land."*
+- **17:44 (`browse_reddit`)** — *At gallery wall (clear) · top drive: quiet 14%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** I noticed a mist condensed into a delicate spiral shape. I noticed earlier that I noticed a mist curling Fog Rift.
+  - **Neural Weighing:** `browse_reddit` 25%, `read_book` 18%, `inspect_workspace` 16%
+  - **Thought:** *"3D wall art pops into view."*
 
 ---
 
@@ -300,7 +306,7 @@
 
 ## Day 91
 
-### Pebble's Reflection *(mood +0.93)*
+### Pebble's Reflection *(mood +1.00)*
 
 > Today I 3D printed my own gecko form to wear on my back. I noticed a mist drifts over the sanctuary.
 
@@ -312,7 +318,6 @@
 - Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (4.63, -4.22)
 - Read about 0, y: a to give the equation <formula> This is more of an intuitive proof than a formal one: it can be made more rigorous if proper limits are used in place of dx and dy. The converse of the theorem is also
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- chosen by ZeroAttnManifold (read_book).
 
 ---
 
