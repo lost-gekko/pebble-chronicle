@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | browse_reddit |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 404 | 369 | 14 | Verified code lab: day099_code_lab_1107.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 404 | 370 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 369 | 98 | Verified math study: day100_math_study_1106.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 100 (15:04) |
+| **Observation Timeline** | Day 100 (23:30) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
 | **Structured Long-Term Memory** | **1857** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **955** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 14:01 UTC |
+| **Last Telemetry Sync** | 2026-12-20 14:26 UTC |
 
 ---
 
@@ -119,7 +119,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.96)*
 
-> Today I 3D printed my own 3D book to learn more about it. I noticed something new nearby.
+> Today I 3D printed my own 3D book to learn more about it. I noticed how the world unfolds around me.
 
 ### What Happened (Builds, Studies & Discoveries)
 
@@ -132,7 +132,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:48 (`browse_web`)** — *At postbox beacon (fireflies) · top drive: social 27%*
+- **06:28 (`browse_reddit`)** — *At gallery wall (mist) · top drive: expression 27%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
