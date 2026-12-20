@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_sculta |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 392 | 363 | 14 | Iterating on code lab |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 208 | 363 | 98 | Verified math study: day088_math_study_1088.py |
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 89 (00:47) |
+| **Observation Timeline** | Day 89 (04:31) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1832** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **935** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **936** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 00:48 UTC |
+| **Last Telemetry Sync** | 2026-12-20 00:58 UTC |
 
 ---
 
@@ -112,14 +112,25 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d89_t6834_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d87_t6820_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d86_t6806_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d85_t6796_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d84_t6780_observatory_orrery.stl) — Tier 3 (8742 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **03:32** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4828 tris) at (-10.94, 20.32)!
+- **03:32** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-10.94, 20.32) became a Trail Waystation!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **02:27 (`craft_cad`)** — *At studio hut (rain) · top drive: curiosity 17%*
+  - **Recalled:** - Investigated Bioluminescent Garden (Crystal Canopy Conservatory): You sniff 'Bioluminescent Garden (Crystal Canopy Conservatory)' (built…
+  - **Scratchpad:** I notice the mist drifts over the stone.);
+  - **Neural Weighing:** `craft_cad` 43%, `browse_reddit` 11%, `build_structure` 9%
+  - **Thought:** *"Listening to the rain air settle around studio hut."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
