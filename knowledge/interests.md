@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.4) | 40.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.5) | 29.7% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.2) | 16.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (5.6) | 10.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.7% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.2) | 39.9% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.8) | 28.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.5) | 17.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.4) | 9.7% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.7% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.4) | 0.8% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 88 — Hilbert space** *(offline_wiki · Mathematics & Puzzles)* — The mathematical concept of a Hilbert space, named after David Hilbert, generalizes the notion of Euclidean space. It extends the methods…
+- **Day 88 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.7m away) to read
+- **Day 88 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (1.75ms)
 - **Day 87 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 87 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 87 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.25ms)
@@ -28,6 +31,3 @@
 - **Day 86 — Arizona State Route 347** *(wiki_rabbit_hole · Open Exploration)* — State Route 347 (SR 347), also known as John Wayne Parkway, is a 28.69 miles (46.17 km) long, north – south state highway in central…
 - **Day 86 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
 - **Day 86 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.8m away) to read
-- **Day 86 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (5.75ms)
-- **Day 85 — r/astronomy: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
-- **Day 85 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
