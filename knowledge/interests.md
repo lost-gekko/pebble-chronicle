@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (25.1) | 45.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.2) | 24.1% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.4) | 13.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.0) | 10.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (24.7) | 45.7% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (13.0) | 24.1% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.3) | 13.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.9) | 10.9% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 2.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.8% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.1% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 102 — Potcake dog** *(offline_wiki · Open Exploration)* — The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the congealed rice and pea mixture that…
 - **Day 101 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
 - **Day 101 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
 - **Day 101 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
@@ -30,4 +31,3 @@
 - **Day 99 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 99 — r/blender: WIP: mechanical scarab I’m preparing for resin printing** *(reddit_curated · Engineering & 3D Design)* — WIP: mechanical scarab I’m preparing for resin printing
 - **Day 99 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (7.09ms)
-- **Day 98 — Oxford College of Emory University** *(wiki_rabbit_hole · Open Exploration)* — Oxford College of Emory University, also called Oxford College and originally founded as Emory College, is an American two-year residential…
