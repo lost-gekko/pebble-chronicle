@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 104) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 105) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,19 +47,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | craft_sculta |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | sculpt_avatar |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 408 | 372 | 14 | Verified data parse: day104_data_parse_1115.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 371 | 98 | Iterating on simulation code |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 372 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 104)
+## 3. Live Longitudinal Telemetry (Observation Day 105)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 104 (21:16) |
+| **Observation Timeline** | Day 105 (01:21) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1865** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **963** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 18:55 UTC |
+| **Last Telemetry Sync** | 2026-12-20 19:06 UTC |
 
 ---
 
@@ -115,22 +115,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.73)*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-> Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-19.62, -12.38). Answered my own question: Potcake dog: The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name. Read about Potcake dog: The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the. Resting on the warm stone to…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **20:25** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 3.11ms watertight .glb) at (-7.98, -1.51)!
-- **16:35** — [RABBIT HOLE] Pebble stumbled onto 'Sense and Sensibility (film)' (Wikipedia) in his offline encyclopedia!
-- **14:39** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (5.6, -10.76)!
-- **02:26** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-19.62, -12.38)
-- Answered my own question: Potcake dog: The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the congealed rice and pea mixture that lo
-- Read about Potcake dog: The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the congealed rice and pea mixture that local residents traditionally fed dogs. Although appearance va
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-9.78, -8.55)
-- Scurried over to glowing moss tuft in the sanctuary
-- Scurried over to drumming raindrop cadence in the sanctuary
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
