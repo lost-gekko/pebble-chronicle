@@ -12,10 +12,12 @@
 
 ### Pebble's Reflection *(mood +0.88)*
 
-> Scurried over to glowing moss tuft in the sanctuary. Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-10.27, 3.02). 3D book floats gently in front of me. I touch it gently. Resting on the warm stone to consolidate what I learned.
+> Today I learned about Hilbert space. I noticed the glowing moss tuft glows softly in the sanctuary.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **13:08** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **07:30** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to glowing moss tuft in the sanctuary
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-10.27, 3.02)
 - 3D book floats gently in front of me. I touch it gently.
@@ -24,10 +26,20 @@
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:41 (`sleep_consolidate`)** — *At open ground (clear) · top drive: curiosity 13%*
+- **03:33 (`sleep_consolidate`)** — *At open ground (fireflies) · top drive: curiosity 13%*
   - **Recalled:** - Investigated Bioluminescent Garden (Crystal Canopy Conservatory): You sniff 'Bioluminescent Garden (Crystal Canopy Conservatory)' (built…
-  - **Neural Weighing:** `sculpt_avatar` 24%, `craft_cad` 17%, `walk_to` 13%
+  - **Neural Weighing:** `sculpt_avatar` 27%, `craft_sculta` 18%, `craft_cad` 12%
   - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:27 (`sculpt_avatar`)** — *At open ground (fireflies) · top drive: curiosity 13%*
+  - **Recalled:** - Investigated Bioluminescent Garden (Crystal Canopy Conservatory): You sniff 'Bioluminescent Garden (Crystal Canopy Conservatory)' (built…
+  - **Scratchpad:** I noticed a glowing moss tuft near the stone. I notice the glowing path over to the gate. I notice a fresh mist drifts over the valley. I notice a note from 'Primer of Small Marks' about sculta. I…
+  - **Neural Weighing:** `sculpt_avatar` 26%, `craft_sculta` 17%, `craft_cad` 12%
+  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
+- **12:28 (`sculpt_avatar`)** — *At riverbend bridge (clear) · top drive: rest 27%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** 2D line tracing in the terminal. A bright cyan-gold refraction shimmers over the stone.
+  - **Neural Weighing:** `craft_cad` 34%, `craft_sculta` 23%, `browse_reddit` 11%
+  - **Thought:** *"SCRATCHPAD:2D line tracing in the terminal. A bright cyan-gold refraction shimmers over the stone."*
 
 ---
 
@@ -162,8 +174,6 @@
 - **21:20** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **19:05** — [RABBIT HOLE] Pebble stumbled onto 'Arizona State Route 347' (Wikipedia) in his offline encyclopedia!
 - **18:04** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (-9.11, 8.65)!
-- **08:07** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 5.75ms watertight .glb) at (17.7, -6.3)!
-- **08:07** — Pebble's Sculta monument 'Pebble's Nordic Timber Shrine Pavilion' became a Trail Waystation!
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-24.54, 14.21)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - 1D grid of stones to check.
