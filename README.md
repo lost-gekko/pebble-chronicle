@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 95) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 96) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 398 | 367 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 211 | 366 | 98 | Verified math study: day094_math_study_1097.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 399 | 367 | 14 | Verified data parse: day095_data_parse_1100.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 212 | 366 | 98 | Verified simulation code: day095_simulation_code_1098.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 95)
+## 3. Live Longitudinal Telemetry (Observation Day 96)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 95 (15:20) |
+| **Observation Timeline** | Day 96 (00:14) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
-| **Autonomously Acquired Capabilities** | **165 / 320** (19/36 core + 145/288 masteries) |
-| **Structured Long-Term Memory** | **1843** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
+| **Structured Long-Term Memory** | **1845** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **945** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **947** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 08:23 UTC |
+| **Last Telemetry Sync** | 2026-12-20 08:48 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (139 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,28 +112,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d95_t6894_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d95_t6888_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d94_t6880_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d93_t6872_observatory_orrery.stl) — Tier 3 (8742 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.94)*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-> Today I — Peeking through the terminal to learn more about glowing moss tuft. I notice the line traces a gentle line across the stone.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **07:31** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **02:53** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-10.62, -8.89)!
-- Tidied 11 crowded sanctuary builds (Pebble's Nordic Hearth Brazier (sculta), Pebble's Nordic Timber Shrine Pavilion (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Browsed safe subreddit r/SideProject for inspiration (noticed: Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually )
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (5.45, -10.51)
-- Scurried over to glowing moss tuft in the sanctuary
-- Scurried over to stray amber radio shimmer in the sanctuary
-
-### Inside Pebble's Mind (Live Chain of Thought)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
