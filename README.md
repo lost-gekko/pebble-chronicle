@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 94) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 95) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 397 | 366 | 14 | Verified data parse: day093_data_parse_1097.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 210 | 366 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | read_book |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 398 | 366 | 14 | Verified code lab: day094_code_lab_1098.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 211 | 366 | 98 | Verified math study: day094_math_study_1097.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 94)
+## 3. Live Longitudinal Telemetry (Observation Day 95)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 94 (15:16) |
+| **Observation Timeline** | Day 95 (00:12) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **165 / 320** (19/36 core + 145/288 masteries) |
-| **Structured Long-Term Memory** | **1841** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1843** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **943** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **944** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 07:13 UTC |
+| **Last Telemetry Sync** | 2026-12-20 07:39 UTC |
 
 ---
 
@@ -117,21 +117,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.98)*
-
-> Today I learned about the stone. I noticed the mist settles over the open ground.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **03:04** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (3.58, -3.8)!
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-6.2, -10.61)
-- Answered my own question: Baseball's Sad Lexicon: " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce Adams.
-- Read about Baseball's Sad Lexicon: " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce Adams. The poem is presented as a single, rueful stanza from the p
-- Tidied 11 crowded sanctuary builds (Pebble's Nordic Hearth Brazier (sculta), Pebble's Nordic Timber Shrine Pavilion (sculta), Pebble's Nordic Wayfarer Lantern Post (sculta)) to keep open breathing room.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-
-### Inside Pebble's Mind (Live Chain of Thought)
+- Quiet day basking on the warm stone and observing the sanctuary.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

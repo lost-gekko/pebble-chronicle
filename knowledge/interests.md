@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.6) | 40.8% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.9) | 26.9% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.3) | 15.1% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.9) | 12.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.4% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.6) | 41.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.4) | 26.2% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.8) | 16.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 12.2% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.3% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.7) | 1.3% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.3) | 0.5% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 94 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.5m away) to read
+- **Day 94 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (14.06ms)
 - **Day 94 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 93 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 93 — Cunard Building** *(wiki_rabbit_hole · Open Exploration)* — Not to be confused with the 1921 Cunard Building (New York City) The Cunard Building is a Grade II * listed building in Liverpool, England.…
@@ -29,5 +31,3 @@
 - **Day 92 — r/SideProject: Made redundant after five years. Rewrote my CV, practise** *(reddit_curated · Open Exploration)* — Made redundant after five years. Rewrote my CV, practised interviews, applied again — got nothing. Here's what actually worked.
 - **Day 92 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 92 — Baseball's Sad Lexicon** *(offline_wiki · Stories, Language & Philosophy)* — " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce…
-- **Day 91 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 91 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
