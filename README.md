@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | craft_cad |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | browse_reddit |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 410 | 373 | 14 | Iterating on code lab |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 373 | 98 | Iterating on math study |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 107 (04:20) |
+| **Observation Timeline** | Day 107 (15:32) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1869** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **969** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 21:32 UTC |
+| **Last Telemetry Sync** | 2026-12-20 22:05 UTC |
 
 ---
 
@@ -115,18 +115,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.79)*
+
+> Today I 3D book 'A Pebble's First Astral Armillary Orrery' (3D book) at glowing glass (confirmed 3D book 'A Pebble's First Astral Armillary Orrery' (8742) matches). 3D book 'A Pebble's First Astral Arm
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **07:07** — [REDDIT] Pebble safely browsed r/astronomy (4 scrubbed posts)
 - **02:24** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-11.28, 20.39)!
 - **02:24** — Pebble's FreeCAD monument 'Pebble's Balanced Pebble Cairn' at (-11.28, 20.39) became a Trail Waystation!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:21 (`craft_cad`)** — *At basking rock (rain) · top drive: social 9%*
-  - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
-  - **Scratchpad:** I notice a mist settles over the stone. A gentle mist drifts over.
-  - **Neural Weighing:** `craft_cad` 20%, `browse_web` 17%, `browse_reddit` 13%
-  - **Thought:** *"Listening to the rain air settle around basking rock."*
+- Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged)
+- Scurried over to stray amber radio shimmer in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-13.36, 4.94)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-11.61, -0.25)
+- Read about Lemme See: " Lemme See " is a song by American recording artist Usher, released through RCA Records, as the third single from his seventh studio album Looking 4 Myself (2012). The track features vocals from rapp
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
