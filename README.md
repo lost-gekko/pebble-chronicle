@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 90) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 91) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sculpt_avatar |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | read_book |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 394 | 364 | 14 | Verified code lab: day090_code_lab_1092.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 208 | 364 | 98 | Logged logic proof |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 209 | 364 | 98 | Verified math study: day090_math_study_1091.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 90)
+## 3. Live Longitudinal Telemetry (Observation Day 91)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 90 (15:08) |
+| **Observation Timeline** | Day 91 (00:10) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
-| **Structured Long-Term Memory** | **1834** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1836** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **937** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 02:37 UTC |
+| **Last Telemetry Sync** | 2026-12-20 03:03 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (141 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,25 +115,10 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d89_t6834_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d87_t6820_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d86_t6806_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
-- **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d85_t6796_twin_cairn.stl) — Tier 1 (934 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.88)*
-
-> Today I learned about Hilbert space. I noticed the glowing moss tuft glows softly in the sanctuary.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **13:08** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **07:30** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- Scurried over to glowing moss tuft in the sanctuary
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-10.27, 3.02)
-- 3D book floats gently in front of me. I touch it gently.
-- Answered my own question: Hilbert space: The mathematical concept of a Hilbert space, named after David Hilbert, generalizes the notion of Euclidean space. It extends the methods of
-- Read about Hilbert space: The mathematical concept of a Hilbert space, named after David Hilbert, generalizes the notion of Euclidean space. It extends the methods of vector algebra and calculus from the two-dimensional Euclid
-
-### Inside Pebble's Mind (Live Chain of Thought)
+- Quiet day basking on the warm stone and observing the sanctuary.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
