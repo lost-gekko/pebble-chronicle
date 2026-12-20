@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.8) | 40.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (16.0) | 28.3% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.9) | 15.8% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.2) | 11.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.8% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.5% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.1) | 39.7% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.9) | 28.4% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.1) | 16.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.8) | 10.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.2% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.0) | 1.7% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.4) | 0.7% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 89 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.92ms)
+- **Day 89 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
+- **Day 89 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
 - **Day 89 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
 - **Day 88 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (7.16ms)
 - **Day 88 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
@@ -27,7 +30,3 @@
 - **Day 88 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.7m away) to read
 - **Day 88 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (1.75ms)
 - **Day 87 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
-- **Day 87 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 87 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (2.25ms)
-- **Day 87 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
-- **Day 86 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
