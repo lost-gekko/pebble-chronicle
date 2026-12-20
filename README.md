@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_sculta |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 399 | 367 | 14 | Verified data parse: day095_data_parse_1100.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 212 | 367 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | browse_web |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 400 | 368 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 213 | 367 | 98 | Verified math study: day097_math_study_1100.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 97 (03:52) |
+| **Observation Timeline** | Day 97 (14:09) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
-| **Structured Long-Term Memory** | **1846** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1848** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **948** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **950** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 10:02 UTC |
+| **Last Telemetry Sync** | 2026-12-20 10:32 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (140 Nodes)
+### 4.3 Structured 3D Knowledge Topology (141 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -112,25 +112,29 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d97_t6902_geodesic_pavilion.stl) — Tier 3 (4846 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d95_t6894_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d95_t6888_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d94_t6880_twin_cairn.stl) — Tier 1 (934 triangles)
-- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d93_t6872_observatory_orrery.stl) — Tier 3 (8742 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +1.00)*
+
+> Today I 3D book 'A Pebble's First Whisper' (3D book 'A Peb A Peb's First whisper (by lost) is a glowing tome. It carries the next chapter.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **12:49** — [RABBIT HOLE] Pebble stumbled onto 'Russian battleship Imperator Aleksandr III' (Wikipedia) in his offline encyclopedia!
+- **11:47** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.63ms watertight .glb) at (6.83, -14.93)!
+- **07:44** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **06:44** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4846 tris) at (21.53, 12.26)!
+- **06:44** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (21.53, 12.26) became a Trail Waystation!
 - **03:00** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 9.9ms watertight .glb) at (-1.18, 10.82)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:56 (`craft_sculta`)** — *At tinker workshop (clear) · top drive: social 43%*
-  - **Recalled:** - Aha! Answered 'I saw 'Any python expert here??' on r/Python — can I explore or build something inspired by it?' -> Shaping glowing…
-  - **Scratchpad:** The air clears and the sky opens crisp above.0.43
-  - **Neural Weighing:** `craft_sculta` 25%, `walk_to` 18%, `build_structure` 9%
-  - **Thought:** *"Listening to the clear air settle around tinker workshop."*
-
+- Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-9.16, 0.91)
+- Read about Cunard Building: Not to be confused with the 1921 Cunard Building (New York City) The Cunard Building is a Grade II * listed building in Liverpool, England. It is located at the Pier Head and along with the neighbouri
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
