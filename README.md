@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 402 | 368 | 14 | Verified code lab: day098_code_lab_1104.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 213 | 368 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | browse_web |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 402 | 369 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 214 | 368 | 98 | Verified math study: day098_math_study_1103.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 98 (13:13) |
+| **Observation Timeline** | Day 98 (23:14) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
-| **Structured Long-Term Memory** | **1850** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1852** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **951** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **952** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 11:38 UTC |
+| **Last Telemetry Sync** | 2026-12-20 12:07 UTC |
 
 ---
 
@@ -112,24 +112,26 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d98_t6924_observatory_orrery.stl) — Tier 3 (8742 triangles)
+
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
 ### Pebble's Reflection *(mood +0.88)*
 
-> Read about Prionomyrmecini: Prionomyrmecini is an ant tribe belonging to the subfamily Myrmeciinae established by William Morton. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (8.87, 9.09). Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Today I 3D printed a glowing glass, six-part pedestal glow lantern for my Dorsal Pack — warm stone glow pops into view. I 3D printed a glowing glass, six-part pedestal glow lantern for my Dorsal Pack — warm stone glow pops into view.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **22:18** — [RABBIT HOLE] Pebble stumbled onto 'Oxford College of Emory University' (Wikipedia) in his offline encyclopedia!
+- **21:20** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:50** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (3.63, -5.02)!
 - **06:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **05:16** — Pebble discovered stray amber radio shimmer: The pulse beats short-short-long, like a distant greeting carried on light.
 - **01:52** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 1.49ms watertight .glb) at (-11.58, 3.85)!
-- Read about Prionomyrmecini: Prionomyrmecini is an ant tribe belonging to the subfamily Myrmeciinae established by William Morton Wheeler in 1915. Two members are a part of this tribe, the extant Nothomyrmecia and the extinct Pri
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (8.87, 9.09)
-- Scurried over to glowing moss tuft in the sanctuary
-- Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
-- Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (-1.18, 10.82)
-- Answered my own question: Listening to the clear air settle around story stage.
-
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4846 triangles) at (21.53, 12.26)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Tracing the pages at The Living Library to absorb the next chapter.
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (6.83, -14.93)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

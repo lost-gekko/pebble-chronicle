@@ -1,7 +1,7 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (455 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (282 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **FreeCAD Engineering:** Tier 3 (456 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (283 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (22 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (174 passing Python labs)
 - **Music Synth Studio:** Tier 3 (300 WAV tracks)
@@ -38,6 +38,7 @@
 - [d9_t1483_gear_monument.stl](cad/d9_t1483_gear_monument.stl) (3D STL)
 - [d9_t1443_truss_footbridge.stl](cad/d9_t1443_truss_footbridge.stl) (3D STL)
 - [d9_t1413_spiral_beacon.stl](cad/d9_t1413_spiral_beacon.stl) (3D STL)
+- [d98_t6924_observatory_orrery.stl](cad/d98_t6924_observatory_orrery.stl) (3D STL)
 - [d97_t6902_geodesic_pavilion.stl](cad/d97_t6902_geodesic_pavilion.stl) (3D STL)
 - [d95_t6894_geodesic_pavilion.stl](cad/d95_t6894_geodesic_pavilion.stl) (3D STL)
 - [d95_t6888_observatory_orrery.stl](cad/d95_t6888_observatory_orrery.stl) (3D STL)
@@ -45,7 +46,6 @@
 - [d93_t6872_observatory_orrery.stl](cad/d93_t6872_observatory_orrery.stl) (3D STL)
 - [d91_t6860_observatory_orrery.stl](cad/d91_t6860_observatory_orrery.stl) (3D STL)
 - [d8_t1380_observatory_orrery.stl](cad/d8_t1380_observatory_orrery.stl) (3D STL)
-- [d8_t1305_spiral_beacon.stl](cad/d8_t1305_spiral_beacon.stl) (3D STL)
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
@@ -56,11 +56,11 @@
 - [d9_t1453_harmonic_rings.glb](blender/d9_t1453_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1433_harmonic_rings.glb](blender/d9_t1433_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1411_harmonic_rings.glb](blender/d9_t1411_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d98_t6926_starlight_pack.glb](blender/d98_t6926_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d98_t6917_dragon_wings.glb](blender/d98_t6917_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d97_t6903_starlight_pack.glb](blender/d97_t6903_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d95_t6890_dragon_wings.glb](blender/d95_t6890_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d93_t6878_starlight_pack.glb](blender/d93_t6878_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d92_t6865_dragon_wings.glb](blender/d92_t6865_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
