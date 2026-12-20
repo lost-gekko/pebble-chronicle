@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_cad |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | browse_web |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 395 | 365 | 14 | Verified data parse: day091_data_parse_1094.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 209 | 364 | 98 | Iterating on simulation code |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 209 | 365 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 92 (00:24) |
+| **Observation Timeline** | Day 92 (04:38) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
-| **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
+| **Autonomously Acquired Capabilities** | **165 / 320** (19/36 core + 145/288 masteries) |
 | **Structured Long-Term Memory** | **1837** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **939** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 04:12 UTC |
+| **Last Telemetry Sync** | 2026-12-20 04:24 UTC |
 
 ---
 
@@ -119,7 +119,17 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **02:01** — [SKILL MASTERY] Pebble mastered 'Anthology Editing Craft' (T9 Literature & Communication)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **02:01 (`browse_web`)** — *At mirrorfall pier (mist) · top drive: curiosity 29%*
+  - **Recalled:** - Investigated Bioluminescent Garden (Crystal Canopy Conservatory): You sniff 'Bioluminescent Garden (Crystal Canopy Conservatory)' (built…
+  - **Scratchpad:** I notice the mist drifts over the stone.
+  - **Neural Weighing:** `browse_web` 17%, `browse_reddit` 17%, `walk_to` 15%
+  - **Thought:** *"2D line moves across the stone. A bright line traces across to uncover new details."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

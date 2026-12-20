@@ -24,7 +24,7 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (164 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (165 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -36,11 +36,12 @@
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 22/28) |
 | **Sound & Acoustics** | 24 / 30 | Algorithmic Variation Suites (Tier 9 · 300/340) |
-| **Literature & Communication** | 10 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
+| **Literature & Communication** | 11 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 
 ### Recently Mastered Specializations
 
+- **Anthology Editing Craft** — Tier 9 *Literature & Communication* (Day 92)
 - **Encyclopedic Cross-Linking** — Tier 9 *Literature & Communication* (Day 76)
 - **Tensegrity Floating Spires** — Tier 9 *Engineering & FreeCAD* (Day 69)
 - **Philosophical Maxim Crafting** — Tier 9 *Literature & Communication* (Day 62)
@@ -50,7 +51,6 @@
 - **Telescopic Tower Mechanisms** — Tier 9 *Engineering & FreeCAD* (Day 38)
 - **Frontier Village Urbanism** — Tier 9 *Architecture & Worldcraft* (Day 38)
 - **Microtonal Tuning Studies** — Tier 8 *Sound & Acoustics* (Day 37)
-- **Recursive Descent Parsing** — Tier 7 *Software & Algorithms* (Day 37)
 
 ## World Buildings Materialized
 
