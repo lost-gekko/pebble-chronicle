@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (24.9) | 44.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.1) | 23.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.4) | 13.3% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (6.7) | 12.0% |
+| **Engineering & 3D Design** | `█████░░░░░` (25.3) | 45.4% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.9) | 23.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.3) | 13.1% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (6.6) | 11.8% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.2% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 1.7% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 106 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (21.61ms)
 - **Day 106 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 106 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 106 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
@@ -30,4 +31,3 @@
 - **Day 105 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (11.62ms)
 - **Day 105 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 104 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 104 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (3.11ms)
