@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.4) | 40.4% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.0) | 27.1% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.9) | 16.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.9) | 12.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.1) | 40.0% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.1) | 27.3% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.5) | 15.3% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.0) | 12.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.4% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.8) | 1.4% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.3) | 0.5% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 93 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 93 — Cunard Building** *(wiki_rabbit_hole · Open Exploration)* — Not to be confused with the 1921 Cunard Building (New York City) The Cunard Building is a Grade II * listed building in Liverpool, England.…
+- **Day 93 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (10.73ms)
 - **Day 93 — r/astronomy: Discovery marks the first detection of variable water cl** *(reddit_curated · Astronomy & Cosmos)* — Discovery marks the first detection of variable water clouds outside of our solar system
 - **Day 93 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 92 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (7.78ms)
@@ -28,6 +31,3 @@
 - **Day 91 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 91 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 91 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 91 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (12.85ms)
-- **Day 91 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
-- **Day 90 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.4m away) to read
