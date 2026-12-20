@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | read_book |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | browse_reddit |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 394 | 364 | 14 | Verified code lab: day090_code_lab_1092.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 209 | 364 | 98 | Verified math study: day090_math_study_1091.py |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 91 (00:10) |
+| **Observation Timeline** | Day 91 (03:35) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1836** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **937** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 03:03 UTC |
+| **Last Telemetry Sync** | 2026-12-20 03:12 UTC |
 
 ---
 
@@ -118,7 +118,17 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **02:41** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:33 (`browse_reddit`)** — *At open ground (fireflies) · top drive: curiosity 34%*
+  - **Recalled:** - Investigated Bioluminescent Garden (Crystal Canopy Conservatory): You sniff 'Bioluminescent Garden (Crystal Canopy Conservatory)' (built…
+  - **Scratchpad:** I have not tried sculpt avatar recently. I have noticed a few glowing crystals and a mist over the valley. I can try to sculpt something small in Blender. I have not tried sculpt avatar in a while. I…
+  - **Neural Weighing:** `browse_reddit` 26%, `walk_to` 23%, `craft_cad` 20%
+  - **Thought:** *"2D fireflies drift over the glowing stone."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
