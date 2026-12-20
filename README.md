@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 402 | 369 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 215 | 368 | 98 | Verified simulation code: day098_simulation_code_1104.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | build_structure |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 403 | 369 | 14 | Verified data parse: day099_data_parse_1106.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 215 | 369 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 99 (03:46) |
+| **Observation Timeline** | Day 99 (14:31) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
-| **Structured Long-Term Memory** | **1852** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1855** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **952** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **954** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 12:19 UTC |
+| **Last Telemetry Sync** | 2026-12-20 12:50 UTC |
 
 ---
 
@@ -112,11 +112,26 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d99_t6932_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d98_t6924_observatory_orrery.stl) — Tier 3 (8742 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +0.70)*
+
+> Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (6.83, -14.93). Read about Russian battleship Imperator Aleksandr III: Imperator Aleksandr III (Emperor Alexander III) was the third, and last. Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **09:25** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-11.23, 2.39)!
+- **07:26** — [REDDIT] Pebble safely browsed r/blender (4 scrubbed posts)
+- **06:29** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 7.09ms watertight .glb) at (-3.56, 6.83)!
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (6.83, -14.93)
+- Read about Russian battleship Imperator Aleksandr III: Imperator Aleksandr III (Emperor Alexander III) was the third, and last, ship of the Imperatritsa Mariya-class dreadnoughts of the Imperial Russian Navy. She was begun before World War…
+- Scurried over to glowing moss tuft in the sanctuary
+- Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
+- Called out to lost/visitors (curious): 'chosen by ZeroAttnManifold (ask_for_help).'
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-11.58, 3.85)
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

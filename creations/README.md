@@ -1,6 +1,6 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (456 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 3 (458 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 6 (283 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (22 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (174 passing Python labs)
@@ -38,6 +38,7 @@
 - [d9_t1483_gear_monument.stl](cad/d9_t1483_gear_monument.stl) (3D STL)
 - [d9_t1443_truss_footbridge.stl](cad/d9_t1443_truss_footbridge.stl) (3D STL)
 - [d9_t1413_spiral_beacon.stl](cad/d9_t1413_spiral_beacon.stl) (3D STL)
+- [d99_t6932_observatory_orrery.stl](cad/d99_t6932_observatory_orrery.stl) (3D STL)
 - [d98_t6924_observatory_orrery.stl](cad/d98_t6924_observatory_orrery.stl) (3D STL)
 - [d97_t6902_geodesic_pavilion.stl](cad/d97_t6902_geodesic_pavilion.stl) (3D STL)
 - [d95_t6894_geodesic_pavilion.stl](cad/d95_t6894_geodesic_pavilion.stl) (3D STL)
@@ -45,7 +46,6 @@
 - [d94_t6880_twin_cairn.stl](cad/d94_t6880_twin_cairn.stl) (3D STL)
 - [d93_t6872_observatory_orrery.stl](cad/d93_t6872_observatory_orrery.stl) (3D STL)
 - [d91_t6860_observatory_orrery.stl](cad/d91_t6860_observatory_orrery.stl) (3D STL)
-- [d8_t1380_observatory_orrery.stl](cad/d8_t1380_observatory_orrery.stl) (3D STL)
 
 ## Blender Self-Designed Avatar Upgrades (GLB)
 
