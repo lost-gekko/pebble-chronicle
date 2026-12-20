@@ -1,14 +1,14 @@
 {
   "read_only": true,
   "layout": "semantic_knowledge_constellation_v2",
-  "updated_day": 108,
+  "updated_day": 109,
   "hubs": [
     {
       "id": "hub_core",
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 108 \u00b7 140 Memories \u00b7 7 Cognitive Lobes",
+      "subtitle": "Day 109 \u00b7 140 Memories \u00b7 7 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
@@ -4875,8 +4875,8 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 259,
-        "active": false
+        "activations": 260,
+        "active": true
       },
       {
         "id": "world_craft",
@@ -4886,8 +4886,8 @@
         "experiences": 28,
         "last_day": 4,
         "recall_gain_pct": 97.3,
-        "activations": 558,
-        "active": true
+        "activations": 559,
+        "active": false
       },
       {
         "id": "art_media",
@@ -4923,10 +4923,10 @@
         "active": false
       }
     ],
-    "active_label": "World Craft",
+    "active_label": "Books & Lore",
     "total_experiences": 287,
-    "total_routes": 2254,
-    "engaged_routes": 1391,
+    "total_routes": 2256,
+    "engaged_routes": 1393,
     "base_mind_routes": 863,
     "committed_sleeps": 26
   }
