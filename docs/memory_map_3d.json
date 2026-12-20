@@ -1,14 +1,14 @@
 {
   "read_only": true,
   "layout": "semantic_knowledge_constellation_v2",
-  "updated_day": 89,
+  "updated_day": 90,
   "hubs": [
     {
       "id": "hub_core",
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 89 \u00b7 141 Memories \u00b7 7 Cognitive Lobes",
+      "subtitle": "Day 90 \u00b7 141 Memories \u00b7 7 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
@@ -4919,14 +4919,14 @@
         "last_day": 5,
         "recall_gain_pct": 95.0,
         "activations": 404,
-        "active": true
+        "active": false
       }
     ],
-    "active_label": "Social & Wonders",
+    "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 1553,
+    "total_routes": 1555,
     "engaged_routes": 1148,
-    "base_mind_routes": 405,
+    "base_mind_routes": 407,
     "committed_sleeps": 26
   }
 }
