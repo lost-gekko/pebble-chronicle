@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 91) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 92) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 394 | 365 | 14 | Logged pattern note |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_cad |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 395 | 365 | 14 | Verified data parse: day091_data_parse_1094.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 209 | 364 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 91)
+## 3. Live Longitudinal Telemetry (Observation Day 92)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 91 (20:27) |
+| **Observation Timeline** | Day 92 (00:24) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **164 / 320** (19/36 core + 144/288 masteries) |
 | **Structured Long-Term Memory** | **1837** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **938** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **939** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 04:01 UTC |
+| **Last Telemetry Sync** | 2026-12-20 04:12 UTC |
 
 ---
 
@@ -112,28 +112,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
+- **3D Geometry Artifact:** [Pebble's Astral Armillary Orrery](creations/cad/d91_t6860_observatory_orrery.stl) — Tier 3 (8742 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d89_t6834_geodesic_pavilion.stl) — Tier 3 (4828 triangles)
 - **3D Geometry Artifact:** [Pebble's Balanced Pebble Cairn](creations/cad/d87_t6820_twin_cairn.stl) — Tier 1 (934 triangles)
 - **3D Geometry Artifact:** [Pebble's Six-Pillar Starlight Pavilion](creations/cad/d86_t6806_geodesic_pavilion.stl) — Tier 3 (4854 triangles)
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.88)*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-> Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (11.53, 3.98). Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-10.94, 20.32). chosen by ZeroAttnManifold (read_book). Resting on the warm stone to consolidate what I learned.
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **12:44** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **08:12** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:24** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 12.85ms watertight .glb) at (5.14, -10.7)!
-- **02:41** — [REDDIT] Pebble safely browsed r/origami (4 scrubbed posts)
-- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (11.53, 3.98)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4828 triangles) at (-10.94, 20.32)
-- chosen by ZeroAttnManifold (read_book).
-- Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
-- Browsed safe subreddit r/creativecoding for inspiration (noticed: A Nebula Rearranged)
-- Scurried over to dew spiral on dark stone in the sanctuary
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

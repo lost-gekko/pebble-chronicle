@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.1) | 39.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 28.0% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.9) | 15.9% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.9) | 12.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.5) | 40.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.5) | 27.6% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.8) | 15.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.5% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 91 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 91 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 91 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 91 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (12.85ms)
@@ -29,4 +30,3 @@
 - **Day 89 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.92ms)
 - **Day 89 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 89 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
-- **Day 89 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
