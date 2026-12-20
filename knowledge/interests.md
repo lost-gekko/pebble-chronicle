@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (25.2) | 47.0% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (12.1) | 22.6% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (6.9) | 12.9% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 12.5% |
+| **Engineering & 3D Design** | `█████░░░░░` (24.8) | 46.3% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.8) | 23.8% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (6.8) | 12.7% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.6) | 12.3% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (1.1) | 2.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.8% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.7% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.1) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 105 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 104 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 104 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (3.11ms)
 - **Day 104 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
@@ -30,4 +31,3 @@
 - **Day 103 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 102 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 102 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (10.13ms)
-- **Day 102 — Potcake dog** *(offline_wiki · Open Exploration)* — The potcake dog is a mixed-breed dog type found on several Caribbean islands. Its name comes from the congealed rice and pea mixture that…
