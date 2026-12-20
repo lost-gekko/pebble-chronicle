@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.9) | 41.3% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (14.3) | 25.8% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.9) | 14.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.8) | 3.2% |
+| **Engineering & 3D Design** | `████░░░░░░` (23.3) | 42.1% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (14.1) | 25.4% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.8) | 14.0% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 12.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.7) | 3.1% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.0% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 98 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (1.49ms)
 - **Day 97 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
 - **Day 97 — Russian battleship Imperator Aleksandr III** *(wiki_rabbit_hole · Open Exploration)* — Imperator Aleksandr III (Emperor Alexander III) was the third, and last, ship of the Imperatritsa Mariya-class dreadnoughts of the Imperial…
 - **Day 97 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.63ms)
@@ -30,4 +31,3 @@
 - **Day 96 — r/Python: Any python expert here??** *(reddit_curated · Computing & Artificial Life)* — Any python expert here??
 - **Day 95 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
 - **Day 95 — Prionomyrmecini** *(wiki_rabbit_hole · Visual Art & Pattern)* — Prionomyrmecini is an ant tribe belonging to the subfamily Myrmeciinae established by William Morton Wheeler in 1915. Two members are a…
-- **Day 95 — Pebble's Nordic Timber Shrine Pavilion** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Nordic Timber Shrine Pavilion (12.39ms)
