@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `████░░░░░░` (22.4) | 40.2% |
-| **Astronomy & Cosmos** | `███░░░░░░░` (15.2) | 27.2% |
-| **Stories, Language & Philosophy** | `██░░░░░░░░` (9.1) | 16.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.5) | 11.7% |
+| **Engineering & 3D Design** | `████░░░░░░` (22.1) | 39.3% |
+| **Astronomy & Cosmos** | `███░░░░░░░` (15.7) | 28.0% |
+| **Stories, Language & Philosophy** | `██░░░░░░░░` (8.9) | 15.9% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.9) | 12.2% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.5% |
 | **Music & Acoustics** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 91 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 91 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 91 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (12.85ms)
 - **Day 91 — r/origami: Mindlessly folding** *(reddit_curated · Visual Art & Pattern)* — Mindlessly folding
@@ -29,4 +30,3 @@
 - **Day 89 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 89 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
 - **Day 89 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4828 tris)
-- **Day 88 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (7.16ms)
