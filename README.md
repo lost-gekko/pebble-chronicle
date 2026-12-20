@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 | craft_cad |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 407 | 371 | 14 | Verified data parse: day102_data_parse_1112.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 370 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 120 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 407 | 371 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 371 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 103 (02:28) |
+| **Observation Timeline** | Day 103 (15:18) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1861** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **960** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 16:53 UTC |
+| **Last Telemetry Sync** | 2026-12-20 17:31 UTC |
 
 ---
 
@@ -115,16 +115,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.87)*
+
+> Scurried over to dew spiral on dark stone in the sanctuary. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (10.54, 8.43). Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
 - **01:27** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-7.11, 9.58)!
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (10.54, 8.43)
+- Scurried over to glowing moss tuft in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-4.53, 11.95)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- 3D book unfolds. A line appears. Then another. A third. A fourth. A fifth. A second.
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:40 (`craft_cad`)** — *At riverbend hamlet (mist) · top drive: curiosity 25%*
-  - **Scratchpad:** I noticed a mist condensed over the stone. A quick glance will help.
-  - **Neural Weighing:** `craft_cad` 31%, `craft_sculta` 21%, `read_book` 15%
-  - **Thought:** *"Listening to the mist air settle around riverbend hamlet."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
