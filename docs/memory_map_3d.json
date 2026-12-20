@@ -4844,7 +4844,7 @@
         "experiences": 52,
         "last_day": 5,
         "recall_gain_pct": 92.3,
-        "activations": 207,
+        "activations": 211,
         "active": false
       },
       {
@@ -4894,9 +4894,9 @@
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 1960,
-    "engaged_routes": 1293,
-    "base_mind_routes": 667,
+    "total_routes": 1976,
+    "engaged_routes": 1297,
+    "base_mind_routes": 679,
     "committed_sleeps": 26
   }
 }
