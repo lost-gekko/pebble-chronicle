@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | sleep_consolidate |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 118 | craft_sculta |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 399 | 367 | 14 | Verified data parse: day095_data_parse_1100.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 212 | 367 | 98 | Logged logic proof |
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 97 (00:19) |
+| **Observation Timeline** | Day 97 (03:52) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
-| **Structured Long-Term Memory** | **1845** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1846** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **947** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **948** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 09:52 UTC |
+| **Last Telemetry Sync** | 2026-12-20 10:02 UTC |
 
 ---
 
@@ -119,7 +119,17 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **03:00** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 9.9ms watertight .glb) at (-1.18, 10.82)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:56 (`craft_sculta`)** — *At tinker workshop (clear) · top drive: social 43%*
+  - **Recalled:** - Aha! Answered 'I saw 'Any python expert here??' on r/Python — can I explore or build something inspired by it?' -> Shaping glowing…
+  - **Scratchpad:** The air clears and the sky opens crisp above.0.43
+  - **Neural Weighing:** `craft_sculta` 25%, `walk_to` 18%, `build_structure` 9%
+  - **Thought:** *"Listening to the clear air settle around tinker workshop."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
