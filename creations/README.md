@@ -1,7 +1,7 @@
 # Pebble's Creations Gallery
 
 - **FreeCAD Engineering:** Tier 3 (449 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (279 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 6 (280 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
 - **Digital Paint Studio:** Tier 3 (22 Pillow PNG artworks)
 - **Coding Academy:** Tier 3 (174 passing Python labs)
 - **Music Synth Studio:** Tier 3 (300 WAV tracks)
@@ -56,11 +56,11 @@
 - [d9_t1453_harmonic_rings.glb](blender/d9_t1453_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1433_harmonic_rings.glb](blender/d9_t1433_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d9_t1411_harmonic_rings.glb](blender/d9_t1411_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- [d95_t6890_dragon_wings.glb](blender/d95_t6890_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d93_t6878_starlight_pack.glb](blender/d93_t6878_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d92_t6865_dragon_wings.glb](blender/d92_t6865_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d91_t6858_starlight_pack.glb](blender/d91_t6858_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 - [d91_t6856_dragon_wings.glb](blender/d91_t6856_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d90_t6847_starlight_pack.glb](blender/d90_t6847_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
 
 ## Python Coding Labs
 
