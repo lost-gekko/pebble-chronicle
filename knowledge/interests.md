@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (24.7) | 45.8% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (12.6) | 23.3% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.2) | 13.4% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.0) | 11.2% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (1.5) | 2.7% |
+| **Engineering & 3D Design** | `█████░░░░░` (25.1) | 46.2% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.8) | 23.6% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (7.1) | 13.1% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (5.9) | 10.9% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.4) | 2.7% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.3% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 0.9% |
-| **Music & Acoustics** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Music & Acoustics** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 101 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
 - **Day 100 — sideproject** *(web · Open Exploration)*
 - **Day 99 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 99 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (9.82ms)
@@ -30,4 +31,3 @@
 - **Day 98 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.1m away) to read
 - **Day 98 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 98 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 98 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (1.49ms)

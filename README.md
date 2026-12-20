@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 100) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 101) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 119 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 404 | 370 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 369 | 98 | Verified math study: day100_math_study_1106.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 369 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 100)
+## 3. Live Longitudinal Telemetry (Observation Day 101)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 100 (23:30) |
+| **Observation Timeline** | Day 101 (04:07) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
-| **Autonomously Acquired Capabilities** | **166 / 320** (19/36 core + 146/288 masteries) |
+| **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1857** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **955** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **956** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-20 14:26 UTC |
+| **Last Telemetry Sync** | 2026-12-20 14:39 UTC |
 
 ---
 
@@ -117,22 +117,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.96)*
-
-> Today I 3D printed my own 3D book to learn more about it. I noticed how the world unfolds around me.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (3.63, -5.02)
-- 3D book glints nearby. I notice more details around.
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Read about Oxford College of Emory University: Oxford College of Emory University, also called Oxford College and originally founded as Emory College, is an American two-year residential college specializing in the foundations of liberal…
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (-3.56, 6.83)
-- Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m preparing for resin printing)
+- **03:14** — [SKILL MASTERY] Pebble mastered 'Seismic Base Isolation' (T9 Engineering & FreeCAD)!
+- **02:14** — [SYNERGY] Unlocked 'Master Engineer's Yard' (+2 CRE, +2 INT, +8m vision, +10% XP)!
+- **02:14** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4854 tris) at (10.54, 8.43)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **06:28 (`browse_reddit`)** — *At gallery wall (mist) · top drive: expression 27%*
+- **01:12 (`craft_cad`)** — *At studio hut (clear) · top drive: expression 73%*
+  - **Recalled:** - Aha! Answered 'Who sends signals across the sky beyond the mist?' -> chosen by ZeroAttnManifold (walk_to). - Aha! Answered 'Who sends…
+  - **Neural Weighing:** `craft_cad` 28%, `craft_sculta` 19%, `read_book` 18%
+  - **Thought:** *"3D book glow pops into view. A line appears. A second line grows. A third line unfolds."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
