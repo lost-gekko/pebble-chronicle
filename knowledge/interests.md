@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (28.4) | 50.3% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (12.7) | 22.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.3) | 12.9% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.6) | 9.9% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.3) | 2.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.7% |
+| **Engineering & 3D Design** | `█████░░░░░` (28.7) | 50.6% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.5) | 22.0% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.2) | 12.6% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.5) | 9.7% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.2% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.6% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 121 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.35ms)
 - **Day 120 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
 - **Day 120 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
 - **Day 120 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
