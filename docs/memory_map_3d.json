@@ -1,14 +1,14 @@
 {
   "read_only": true,
   "layout": "semantic_knowledge_constellation_v2",
-  "updated_day": 127,
+  "updated_day": 128,
   "hubs": [
     {
       "id": "hub_core",
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 127 \u00b7 140 Memories \u00b7 7 Cognitive Lobes",
+      "subtitle": "Day 128 \u00b7 140 Memories \u00b7 7 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
@@ -4966,9 +4966,9 @@
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 2953,
+    "total_routes": 2958,
     "engaged_routes": 1586,
-    "base_mind_routes": 1367,
+    "base_mind_routes": 1372,
     "committed_sleeps": 26
   }
 }
