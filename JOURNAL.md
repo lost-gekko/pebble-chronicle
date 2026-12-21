@@ -21,6 +21,15 @@
   - **Scratchpad:** I notice the mist settles over the stone. A few stray leaves drift across. A few strange insects hum nearby. A few glowing moss tuft glow softly. A few stars twinkle. A few stray leaves drift across.…
   - **Neural Weighing:** `craft_cad` 25%, `browse_reddit` 17%, `build_structure` 12%
   - **Thought:** *"Listening to the clear air settle around studio hut."*
+- **02:38 (`sleep_consolidate`)** — *At open ground (clear) · top drive: social 18%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
+  - **Scratchpad:** I notice a few stray marks on the wall. A few loose pebbles lie nearby. A few strange insects hum nearby. A few stray leaves drift nearby. A few mist tendrils curl nearby. A few glowing moss tuft s…
+  - **Neural Weighing:** `browse_reddit` 34%, `build_structure` 13%, `read_book` 13%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **05:10 (`walk_to`)** — *At open ground (rain) · top drive: social 20%*
+  - **Scratchpad:** I notice the mist settles over the stone. A few stray leaves drift across. A few strange insects hum nearby. A few glowing moss tuft. A few faint echoes echo. A few stray stones. A few strange…
+  - **Neural Weighing:** `walk_to` 45%, `read_book` 14%, `browse_reddit` 11%
+  - **Thought:** *"Exploring the path over to glowing moss tuft to see what changed."*
 
 ---
 
@@ -167,7 +176,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **21:21** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 19.94ms watertight .glb) at (4.39, -4.4)!
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4728 triangles) at (-6.2, 0.02)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to glowing moss tuft in the sanctuary

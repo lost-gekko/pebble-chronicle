@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:52 UTC",
+  "updated_at": "2026-12-21 09:22 UTC",
   "current_day": 117,
   "baseline": {
     "day": 1,
@@ -47,7 +47,7 @@
     "module_experiences": 287,
     "highlight": "Reached C-Rank Lv.24 (Master Architect) with 168 earned skills and 990 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-21 08:52 UTC"
+    "recorded_at": "2026-12-21 09:22 UTC"
   },
   "summary": {
     "world_day": 117,
@@ -2731,7 +2731,7 @@
       "module_experiences": 287,
       "highlight": "Reached C-Rank Lv.24 (Master Architect) with 168 earned skills and 990 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-21 08:52 UTC"
+      "recorded_at": "2026-12-21 09:22 UTC"
     }
   ],
   "cycles": [
@@ -2891,7 +2891,7 @@
         "last_day": 5,
         "recall_gain_pct": 92.3,
         "activations": 290,
-        "active": true
+        "active": false
       },
       {
         "id": "world_craft",
@@ -2923,7 +2923,7 @@
         "experiences": 23,
         "last_day": 5,
         "recall_gain_pct": 85.6,
-        "activations": 13,
+        "activations": 14,
         "active": false
       },
       {
@@ -2938,11 +2938,11 @@
         "active": false
       }
     ],
-    "active_label": "Books & Lore",
+    "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 2562,
-    "engaged_routes": 1463,
-    "base_mind_routes": 1099,
+    "total_routes": 2580,
+    "engaged_routes": 1464,
+    "base_mind_routes": 1116,
     "committed_sleeps": 26
   }
 }
