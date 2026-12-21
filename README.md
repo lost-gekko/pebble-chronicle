@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 417 | 380 | 14 | Logged pattern note |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 418 | 380 | 14 | Verified data parse: day119_data_parse_1139.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 221 | 379 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 119 (04:22) |
+| **Observation Timeline** | Day 119 (14:20) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
 | **Structured Long-Term Memory** | **1892** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **993** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 11:15 UTC |
+| **Last Telemetry Sync** | 2026-12-21 11:44 UTC |
 
 ---
 
@@ -115,7 +115,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **03:19 (`sleep_consolidate`)** — *At open ground (clear) · top drive: expression 18%*
+  - **Scratchpad:** I notice a few stray notes from before. A few strange shapes catch the edge light. A few odd sounds echo. A few things are a little too close. A few are a little far. A few sit a little low. A few…
+  - **Neural Weighing:** `craft_sculta` 22%, `walk_to` 18%, `craft_cad` 16%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:00 (`walk_to`)** — *At open ground (mist) · top drive: expression 18%*
+  - **Neural Weighing:** `walk_to` 58%, `craft_sculta` 10%, `craft_cad` 7%
+  - **Thought:** *"Exploring the path over to dew spiral on dark stone to see what changed."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

@@ -10,7 +10,15 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **03:19 (`sleep_consolidate`)** — *At open ground (clear) · top drive: expression 18%*
+  - **Scratchpad:** I notice a few stray notes from before. A few strange shapes catch the edge light. A few odd sounds echo. A few things are a little too close. A few are a little far. A few sit a little low. A few…
+  - **Neural Weighing:** `craft_sculta` 22%, `walk_to` 18%, `craft_cad` 16%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **06:00 (`walk_to`)** — *At open ground (mist) · top drive: expression 18%*
+  - **Neural Weighing:** `walk_to` 58%, `craft_sculta` 10%, `craft_cad` 7%
+  - **Thought:** *"Exploring the path over to dew spiral on dark stone to see what changed."*
 
 ---
 
@@ -143,9 +151,6 @@
 
 - **22:46** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **11:10** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 5.85ms watertight .glb) at (-11.05, 3.24)!
-- **07:15** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **06:18** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-11.43, -23.54)!
-- **06:18** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-11.43, -23.54) became a Trail Waystation!
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (4.39, -4.4)
 - Scurried over to glowing moss tuft in the sanctuary
 - Scurried over to naturally balanced pebbles in the sanctuary
@@ -153,6 +158,8 @@
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Read about 1896 Michigan Wolverines football team: The 1896 Michigan Wolverines football team represented the University of Michigan in the 1896 college football season. They played their home games at Regents Field in Ann Arbor, Michigan…
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (9.79, 4.31)
+- Scurried over to dew spiral on dark stone in the sanctuary
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
 ---
 
