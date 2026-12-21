@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (27.1) | 48.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.0) | 23.3% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.2% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.5) | 9.9% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.6) | 3.0% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (27.5) | 49.1% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (13.2) | 23.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 12.0% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.4) | 9.7% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.8% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 117 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4728 tris)
 - **Day 116 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 116 — Glastonbury Tor** *(wiki_rabbit_hole · Engineering & 3D Design)* — Glastonbury Tor is a hill at Glastonbury in the English county of Somerset, topped by the roofless St Michael's Tower, a Grade I listed…
 - **Day 116 — Pebble's Dwemer Forged Gear Orrery** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Dwemer Forged Gear Orrery (12.22ms)
@@ -30,4 +31,3 @@
 - **Day 116 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (9.4ms)
 - **Day 115 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 115 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (5.85ms)
-- **Day 115 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
