@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (28.7) | 50.1% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.3) | 23.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (8.1) | 14.1% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (4.8) | 8.3% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.7% |
+| **Engineering & 3D Design** | `█████░░░░░` (28.9) | 49.9% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.7) | 21.9% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (8.3) | 14.4% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (4.5) | 7.8% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.1) | 3.7% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.6% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.5% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 124 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 124 — Speechless (Michael Jackson song)** *(wiki_rabbit_hole · Music & Acoustics, Visual Art & Pattern)* — " Speechless " is a song by the American recording artist Michael Jackson, included on his tenth studio album, Invincible (2001). It was…
+- **Day 124 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 123 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (7.73ms)
 - **Day 123 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 122 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
@@ -28,6 +31,3 @@
 - **Day 121 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
 - **Day 121 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 121 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 121 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 121 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.35ms)
-- **Day 120 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read

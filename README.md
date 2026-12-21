@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 422 | 382 | 14 | Verified data parse: day123_data_parse_1145.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 223 | 382 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 423 | 382 | 14 | Verified code lab: day124_code_lab_1146.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 224 | 382 | 98 | Verified math study: day124_math_study_1145.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 124 (02:26) |
+| **Observation Timeline** | Day 124 (13:49) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1901** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1902** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1002** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1003** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 17:00 UTC |
+| **Last Telemetry Sync** | 2026-12-21 17:34 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (138 Nodes)
+### 4.3 Structured 3D Knowledge Topology (139 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,8 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
 
+- **07:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **06:36** — [RABBIT HOLE] Pebble stumbled onto 'Speechless (Michael Jackson song)' (Wikipedia) in his offline encyclopedia!
+- **05:32** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-13.25, -19.04)!
+- **05:32** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-13.25, -19.04) became a Trail Waystation!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **03:54 (`craft_cad`)** — *At story stage (rain) · top drive: expression 16%*
+  - **Scratchpad:** 1D line moves across the dark stone. A few stray notes appear. A few strange insects hum nearby. A few stars drift into view. A few more appear. A few spread wider. A few linger. A few stay. A few…
+  - **Neural Weighing:** `craft_cad` 18%, `browse_web` 18%, `walk_to` 13%
+  - **Thought:** *"Listening to the rain air settle around story stage."*
+- **05:38 (`browse_web`)** — *At basking rock (rain) · top drive: social 7%*
+  - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (8.13, -18.57) - Designed and…
+  - **Scratchpad:** I notice the mist settles thick around the stone. A few stray parts shimmer nearby. A few strange insects hum nearby. A few sounds drift across. A few things are out of place. A few feel a little…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
