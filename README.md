@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_sculta |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_cad |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 412 | 375 | 14 | Verified code lab: day110_code_lab_1125.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 217 | 375 | 98 | Verified math study: day110_math_study_1124.py |
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 111 (00:03) |
+| **Observation Timeline** | Day 111 (03:46) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1878** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **976** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **977** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 01:55 UTC |
+| **Last Telemetry Sync** | 2026-12-21 02:05 UTC |
 
 ---
 
@@ -115,7 +115,17 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **02:46** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-6.2, 0.02)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:41 (`craft_cad`)** — *At open ground (mist) · top drive: social 56%*
+  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
+  - **Scratchpad:** I have not tried sculpt avatar recently. I have noticed a repeating three-beat pulse.); dew spiral on dark stone. A thin line traces across. A note appears. A whisper drifts. A breath settles. A new…
+  - **Neural Weighing:** `craft_cad` 22%, `sculpt_avatar` 16%, `browse_reddit` 16%
+  - **Thought:** *"Listening to the mist air settle around open ground."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
