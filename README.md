@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 418 | 380 | 14 | Verified data parse: day119_data_parse_1139.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 221 | 379 | 98 | Iterating on simulation code |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 221 | 380 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 119 (14:20) |
+| **Observation Timeline** | Day 119 (23:59) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1892** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1893** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **993** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **994** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 11:44 UTC |
+| **Last Telemetry Sync** | 2026-12-21 12:13 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (139 Nodes)
+### 4.3 Structured 3D Knowledge Topology (138 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,16 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.77)*
+
+> Today I — Peeking through the terminal to learn more about the drumming raindrop cadence. Peeking at the studio terminal to learn about drum ming raindrops.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **19:41** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
+- **17:04** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 5.39ms watertight .glb) at (-8.38, -2.61)!
+- Read about Glastonbury Tor: Glastonbury Tor is a hill at Glastonbury in the English county of Somerset, topped by the roofless St Michael's Tower, a Grade I listed building. The whole site is managed by the National Trust, and h
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4728 triangles) at (20.03, 19.14)
+- Scurried over to glowing moss tuft in the sanctuary
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (8.24, 10.94)
+- Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder)
+
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **03:19 (`sleep_consolidate`)** — *At open ground (clear) · top drive: expression 18%*
-  - **Scratchpad:** I notice a few stray notes from before. A few strange shapes catch the edge light. A few odd sounds echo. A few things are a little too close. A few are a little far. A few sit a little low. A few…
-  - **Neural Weighing:** `craft_sculta` 22%, `walk_to` 18%, `craft_cad` 16%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-- **06:00 (`walk_to`)** — *At open ground (mist) · top drive: expression 18%*
-  - **Neural Weighing:** `walk_to` 58%, `craft_sculta` 10%, `craft_cad` 7%
-  - **Thought:** *"Exploring the path over to dew spiral on dark stone to see what changed."*
-
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
