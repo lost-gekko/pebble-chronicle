@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (28.7) | 48.4% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.1) | 22.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (8.4) | 14.2% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.0) | 8.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (2.2) | 3.6% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.7) | 2.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (29.0) | 49.0% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.9) | 21.8% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (8.3) | 14.0% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (4.9) | 8.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (2.1) | 3.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.7) | 2.8% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 127 — Pebble's Nordic Alchemy Workbench** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Nordic Alchemy Workbench (6.55ms)
 - **Day 126 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
 - **Day 126 — Air Costa** *(wiki_rabbit_hole · Visual Art & Pattern)* — Air Costa is an airline headquartered at Vijayawada, India. It is owned by Indian business company LEPL Group and has a 0.8 % market share…
 - **Day 126 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4846 tris)
@@ -30,4 +31,3 @@
 - **Day 125 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (20.01ms)
 - **Day 125 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.3m away) to read
 - **Day 125 — Pebble's Six-Pillar Starlight Pavilion** *(craft_cad · Engineering & 3D Design, Astronomy & Cosmos)* — fabricated FreeCAD Tier 3 3D model: Pebble's Six-Pillar Starlight Pavilion (4854 tris)
-- **Day 125 — Pebble's Carved Runestone Obelisk** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Carved Runestone Obelisk (3.4ms)
