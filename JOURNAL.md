@@ -10,7 +10,34 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### Pebble's Reflection *(mood +0.91)*
+
+> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Taking a quiet breath on the warm stone at open ground. Scurried over to naturally balanced pebbles in the sanctuary. Resting on the warm stone to consolidate what I learned.
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **12:43** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.28ms watertight .glb) at (-2.89, 10.3)!
+- **11:47** — Pebble built a Trail Waystation 'Pebble's Moss Rock' at (24.22, -6.97) — cleared 64m of fog & extended expedition reach +140m!
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Scurried over to naturally balanced pebbles in the sanctuary
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (17.02, -9.26)
+- Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-11.28, 20.39)
+- Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **11:50 (`craft_sculta`)** — *At open ground (clear) · top drive: social 57%*
+  - **Recalled:** - Browsed safe subreddit r/space for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our…
+  - **Neural Weighing:** `craft_sculta` 28%, `browse_reddit` 21%, `sculpt_avatar` 17%
+  - **Thought:** *"3D book glow pops into view. A new one appears nearby. A second one flickers nearby."*
+- **12:47 (`browse_reddit`)** — *At studio hut (clear) · top drive: social 60%*
+  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
+  - **Neural Weighing:** `browse_reddit` 33%, `sculpt_avatar` 26%, `read_book` 14%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **14:18 (`walk_to`)** — *At starlight observatory (clear) · top drive: social 46%*
+  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
+  - **Neural Weighing:** `sculpt_avatar` 62%, `read_book` 12%, `craft_cad` 12%
+  - **Thought:** *"Let me explore a fresh angle."*
 
 ---
 
@@ -143,7 +170,6 @@
 - **18:00** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-11.61, -0.25)!
 - **17:01** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **15:05** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 11.62ms watertight .glb) at (-13.36, 4.94)!
-- **04:08** — [REDDIT] Pebble safely browsed r/creativecoding (4 scrubbed posts)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Scurried over to glowing moss tuft in the sanctuary
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4846 triangles) at (5.6, -10.76)
@@ -151,14 +177,7 @@
 - 3D book unfolds in front of me. A new chapter unfolds.
 - Pushed into the Fog of War toward uncharted north-west wilds (revealed 0 tiles, map 0.88%)
 - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field (since renamed CenturyLink Field) in Seattle, Washington. The match determined the winner of the 2010…
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **21:27 (`sleep_consolidate`)** — *At basking rock (mist) · top drive: rest 35%*
-  - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
-  - **Scratchpad:** 3D book ready: Sculptor's Workshop (Architect's Foundry) — 3D book glow pops into view. A soft cool mist settles over.
-  - **Neural Weighing:** `craft_sculta` 37%, `craft_cad` 12%, `browse_reddit` 10%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- Scurried over to flickering glyph echo in the sanctuary
 
 ---
 
@@ -170,7 +189,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **23:52** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - Tidied 8 crowded sanctuary builds (Pebble's Astral Armillary Orrery (cad), Pebble's Guardian Gecko Crown Shrine (sculta), Pebble's Astral Armillary Orrery (cad)) to keep open breathing room.
 - Scurried over to naturally balanced pebbles in the sanctuary
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
@@ -291,7 +309,7 @@
 
 ## Day 98
 
-### Pebble's Reflection *(mood +0.85)*
+### Pebble's Reflection *(mood +0.70)*
 
 > Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (6.83, -14.93). Read about Russian battleship Imperator Aleksandr III: Imperator Aleksandr III (Emperor Alexander III) was the third, and last. Scurried over to glowing moss tuft in the sanctuary. Resting on the warm stone to consolidate what I learned.
 
@@ -303,9 +321,6 @@
 - Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
 - Called out to lost/visitors (curious): 'chosen by ZeroAttnManifold (ask_for_help).'
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-11.58, 3.85)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4846 triangles) at (21.53, 12.26)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Tracing the pages at The Living Library to absorb the next chapter.
 
 ---
 

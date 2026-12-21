@@ -8,10 +8,10 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (25.2) | 45.9% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.3) | 24.2% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.0) | 12.8% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (6.0) | 10.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (25.6) | 46.7% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (13.1) | 23.9% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.0) | 12.7% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.9) | 10.8% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.6% |
@@ -19,6 +19,7 @@
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 109 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.28ms)
 - **Day 108 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 107 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 107 — Santosky v. Kramer** *(wiki_rabbit_hole · Open Exploration)* — Santosky v. Kramer, 455 U.S. 745 (1982), is a Supreme Court case involving the burden of proof for the revocation of parental rights. The…
@@ -30,4 +31,3 @@
 - **Day 106 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 106 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 106 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (5.16ms)
-- **Day 105 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.3m away) to read
