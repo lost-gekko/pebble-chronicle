@@ -4932,7 +4932,7 @@
         "experiences": 8,
         "last_day": 5,
         "recall_gain_pct": 93.4,
-        "activations": 191,
+        "activations": 194,
         "active": false
       },
       {
@@ -4954,15 +4954,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 478,
+        "activations": 480,
         "active": false
       }
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 2885,
-    "engaged_routes": 1570,
-    "base_mind_routes": 1315,
+    "total_routes": 2901,
+    "engaged_routes": 1575,
+    "base_mind_routes": 1326,
     "committed_sleeps": 26
   }
 }
