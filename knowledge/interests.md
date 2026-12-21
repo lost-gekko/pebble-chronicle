@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (28.7) | 50.6% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (12.5) | 22.0% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.2) | 12.6% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.5) | 9.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.4) | 0.6% |
+| **Engineering & 3D Design** | `█████░░░░░` (27.8) | 48.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (14.1) | 24.6% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.4) | 12.8% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.4) | 9.3% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 121 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 121 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 121 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.35ms)
 - **Day 120 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
 - **Day 120 — r/creativecoding: A Nebula Rearranged** *(reddit_curated · Astronomy & Cosmos)* — A Nebula Rearranged
@@ -29,5 +31,3 @@
 - **Day 119 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 119 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (5.39ms)
 - **Day 118 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
-- **Day 118 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 118 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)

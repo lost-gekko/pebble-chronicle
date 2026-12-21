@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_sculta |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 419 | 381 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 222 | 380 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 420 | 381 | 14 | Verified data parse: day121_data_parse_1142.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 222 | 381 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 121 (03:02) |
+| **Observation Timeline** | Day 121 (15:15) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1896** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1897** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **998** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 13:33 UTC |
+| **Last Telemetry Sync** | 2026-12-21 14:09 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (137 Nodes)
+### 4.3 Structured 3D Knowledge Topology (138 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -117,16 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **06:06** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:03** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 6.35ms watertight .glb) at (17.15, -8.91)!
 - **02:03** — Pebble's Sculta monument 'Pebble's Guardian Gecko Crown Shrine' became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:54 (`craft_sculta`)** — *At studio hut (fireflies) · top drive: expression 24%*
-  - **Scratchpad:** I notice a few stray notes from before: 'Primer of Small Marks & Words' and 'Primer of Small D' — I can sketch a few more on paper or test them on the wall. A few stray notes from before: 'Primer of…
-  - **Neural Weighing:** `craft_sculta` 28%, `sculpt_avatar` 20%, `build_structure` 12%
-  - **Thought:** *"Listening to the fireflies air settle around studio hut."*
-
+- **04:37 (`sculpt_avatar`)** — *At open ground (clear) · top drive: social 21%*
+  - **Scratchpad:** I notice a few things: First, the mist settles gently over dark stone and stone glints with dew. Second: Pebble mentioned 'Primer of Small Marks & Words' and 'Primer of Small D' — these are on the…
+  - **Neural Weighing:** `sculpt_avatar` 24%, `walk_to` 18%, `browse_reddit` 14%
+  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
+- **06:09 (`inspect_workspace`)** — *At open ground (clear) · top drive: social 6%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** I notice a few stray notes from earlier: 'Pebble's Starlight Dorsal Thruster Pack' and 'Pebble's Starburst Dorsal Thrust Crystallized on dark stone at night. A few stray notes from earlier: 'Pebble's…
+  - **Neural Weighing:** `inspect_workspace` 22%, `craft_cad` 21%, `walk_to` 18%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
