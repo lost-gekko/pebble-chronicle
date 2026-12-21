@@ -4919,15 +4919,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 452,
+        "activations": 453,
         "active": false
       }
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 2285,
-    "engaged_routes": 1399,
-    "base_mind_routes": 886,
+    "total_routes": 2291,
+    "engaged_routes": 1400,
+    "base_mind_routes": 891,
     "committed_sleeps": 26
   }
 }

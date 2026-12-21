@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (25.6) | 46.7% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (13.1) | 23.9% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.0) | 12.7% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.9) | 10.8% |
+| **Engineering & 3D Design** | `█████░░░░░` (26.0) | 47.4% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.9) | 23.5% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.5% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.8) | 10.6% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.0) | 1.9% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.6% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 109 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 109 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.28ms)
 - **Day 108 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 107 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
@@ -30,4 +31,3 @@
 - **Day 106 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 106 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 106 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 106 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (5.16ms)
