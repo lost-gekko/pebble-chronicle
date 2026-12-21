@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 128) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 129) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 428 | 385 | 14 | Verified data parse: day128_data_parse_1154.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 227 | 384 | 98 | Verified simulation code: day127_simulation_code_1152.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 429 | 385 | 14 | Verified code lab: day128_code_lab_1155.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 227 | 385 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 128)
+## 3. Live Longitudinal Telemetry (Observation Day 129)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 128 (14:55) |
+| **Observation Timeline** | Day 129 (00:06) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1912** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1913** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1015** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1017** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 22:22 UTC |
+| **Last Telemetry Sync** | 2026-12-21 22:49 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (140 Nodes)
+### 4.3 Structured 3D Knowledge Topology (139 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### What Happened (Builds, Studies & Discoveries)
+- Quiet day basking on the warm stone and observing the sanctuary.
 
-- **02:35** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4798 tris) at (26.23, 1.65)!
-- **02:35** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (26.23, 1.65) became a Trail Waystation!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:22 (`craft_cad`)** — *At story stage (mist) · top drive: curiosity 26%*
-  - **Neural Weighing:** `craft_cad` 26%, `read_book` 15%, `browse_reddit` 14%
-  - **Thought:** *"Listening to the mist air settle around story stage."*
-- **02:38 (`sleep_consolidate`)** — *At postbox beacon (mist) · top drive: social 14%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Neural Weighing:** `browse_reddit` 31%, `read_book` 17%, `walk_to` 11%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-- **05:09 (`walk_to`)** — *At basking rock (mist) · top drive: social 17%*
-  - **Scratchpad:** I noticed something new on my own. D
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
