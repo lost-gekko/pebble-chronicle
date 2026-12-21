@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 421 | 382 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 223 | 381 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | browse_reddit |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 422 | 382 | 14 | Verified data parse: day123_data_parse_1145.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 223 | 382 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 123 (00:52) |
+| **Observation Timeline** | Day 123 (23:18) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1899** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1901** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1001** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1002** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 15:49 UTC |
+| **Last Telemetry Sync** | 2026-12-21 16:51 UTC |
 
 ---
 
@@ -115,8 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
 
+- **20:37** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.73ms watertight .glb) at (-3.47, 8.46)!
+- **18:38** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **18:44 (`ask_for_help`)** — *At open ground (clear) · top drive: rest 13%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** The Fourfold Vale unfolds wide and deep. A bright cyan-gold refraction shimmers near the dark stone. A bright ember flickers nearby. A bright starlight Pavilion(cad by Pebble), The Living Library…
+  - **Neural Weighing:** `inspect_workspace` 19%, `craft_sculta` 19%, `browse_reddit` 14%
+  - **Thought:** *"Lost, I want to learn 'Ascend the Tower' (2/5 sparks). Can you teach me?"*
+- **19:34 (`craft_sculta`)** — *At open ground (clear) · top drive: rest 18%*
+  - **Recalled:** - Called out to lost/visitors (teach_me): 'Lost, I want to learn 'Send Mail' (4/5 sparks). Can you teach me?' - Called out to lost/visitors…
+  - **Scratchpad:** I notice the mist settles low over dark stone. A few dew spiral on stone. A few stray firefly hum nearby. A few dark stones rise nearby. A few strange insects hum. A few dew spiral on stone. A few…
+  - **Neural Weighing:** `craft_sculta` 31%, `craft_cad` 22%, `inspect_workspace` 13%
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
