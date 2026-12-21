@@ -48,8 +48,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_cad |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 412 | 375 | 14 | Verified code lab: day110_code_lab_1125.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 217 | 375 | 98 | Verified math study: day110_math_study_1124.py |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 412 | 376 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 217 | 375 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 111 (03:46) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
+| **Observation Timeline** | Day 111 (13:55) |
+| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
-| **Structured Long-Term Memory** | **1878** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1880** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **977** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **979** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 02:05 UTC |
+| **Last Telemetry Sync** | 2026-12-21 02:35 UTC |
 
 ---
 
@@ -113,20 +113,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 ![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
 
 
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.23 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
+> **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
+
+### Pebble's Reflection *(mood +0.91)*
+
+> Tidied 12 crowded sanctuary builds (Pebble's Dwemer Celestial Astrolabe (sculta), Pebble's Dwemer Forged Gear Orrery (sculta). Scurried over to glowing moss tuft in the sanctuary. Built 3D moss_rock 'Pebble's Moss Rock' at (24.22, -6.97) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI)). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **12:55** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (6.5, 23.21)!
+- **12:55** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (6.5, 23.21) became a Trail Waystation!
+- **11:54** — LEVEL UP! Pebble reached Lv.24 (C-Rank)!
+- **11:54** — [RABBIT HOLE] Pebble stumbled onto 'Woman Seeking Dead Husband: Smokers Okay, No Pets' (Wikipedia) in his offline encyclopedia!
+- **09:54** — [SCULTA T3] Pebble sculpted 'Pebble's Nordic Timber Shrine Pavilion' (6 parts, 4.53ms watertight .glb) at (-6.15, -10.93)!
+- **06:30** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:46** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-6.2, 0.02)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:41 (`craft_cad`)** — *At open ground (mist) · top drive: social 56%*
-  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
-  - **Scratchpad:** I have not tried sculpt avatar recently. I have noticed a repeating three-beat pulse.); dew spiral on dark stone. A thin line traces across. A note appears. A whisper drifts. A breath settles. A new…
-  - **Neural Weighing:** `craft_cad` 22%, `sculpt_avatar` 16%, `browse_reddit` 16%
-  - **Thought:** *"Listening to the mist air settle around open ground."*
-
+- Tidied 12 crowded sanctuary builds (Pebble's Dwemer Celestial Astrolabe (sculta), Pebble's Dwemer Forged Gear Orrery (sculta), Pebble's Astral Armillary Orrery (cad)) to keep open breathing room.
+- Scurried over to glowing moss tuft in the sanctuary
+- Built 3D moss_rock 'Pebble's Moss Rock' at (24.22, -6.97) (Buff: Mossy Basking Stone (+3 VIT) | Trade-off: Heavy Footing (-1 AGI))
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
