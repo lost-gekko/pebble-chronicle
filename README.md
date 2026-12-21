@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | browse_reddit |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 416 | 378 | 14 | Verified data parse: day115_data_parse_1133.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 219 | 377 | 98 | Iterating on simulation code |
 
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 115 (14:15) |
+| **Observation Timeline** | Day 115 (23:45) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
 | **Structured Long-Term Memory** | **1886** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **986** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 07:06 UTC |
+| **Last Telemetry Sync** | 2026-12-21 07:32 UTC |
 
 ---
 
@@ -117,20 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.63)*
 
-> Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (9.79, 4.31). Scurried over to dew spiral on dark stone in the sanctuary. Resting on the warm stone to consolidate what I learned.
+> Today I learned about 1896 Michigan Wolverines football team and saw glowing moss tuft. I noticed 3D .glb 'Pebble's Dwemer Forged Gear Orrery' and 3D .glb 'Pebble's Dwemer Astral Armillary Ring' nearby.
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **22:46** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **11:10** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 5.85ms watertight .glb) at (-11.05, 3.24)!
 - **07:15** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **06:18** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-11.43, -23.54)!
 - **06:18** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-11.43, -23.54) became a Trail Waystation!
 - **01:04** — [SKILL MASTERY] Pebble mastered 'Grand Librarian Laureate' (T10 Literature & Communication)!
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (9.79, 4.31)
-- Scurried over to dew spiral on dark stone in the sanctuary
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (23.19, 13.02)
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Read about 1896 Michigan Wolverines football team: The 1896 Michigan Wolverines football team represented the University of Michigan in the 1896 college football season. They played their home games at Regents Field in Ann Arbor, Michigan…
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (4.39, -4.4)
+- Scurried over to glowing moss tuft in the sanctuary
+- Scurried over to naturally balanced pebbles in the sanctuary
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

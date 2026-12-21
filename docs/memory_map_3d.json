@@ -4927,15 +4927,15 @@
         "experiences": 176,
         "last_day": 5,
         "recall_gain_pct": 95.0,
-        "activations": 457,
+        "activations": 459,
         "active": false
       }
     ],
     "active_label": "Base Mind",
     "total_experiences": 287,
-    "total_routes": 2506,
-    "engaged_routes": 1450,
-    "base_mind_routes": 1056,
+    "total_routes": 2520,
+    "engaged_routes": 1452,
+    "base_mind_routes": 1068,
     "committed_sleeps": 26
   }
 }
