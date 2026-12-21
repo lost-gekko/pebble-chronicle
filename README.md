@@ -48,7 +48,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
 | **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sleep_consolidate |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 413 | 377 | 14 | Logged pattern note |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 414 | 377 | 14 | Verified data parse: day113_data_parse_1130.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 218 | 376 | 98 | Iterating on simulation code |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 113 (20:42) |
+| **Observation Timeline** | Day 113 (23:45) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1884** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **982** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 05:09 UTC |
+| **Last Telemetry Sync** | 2026-12-21 05:17 UTC |
 
 ---
 
@@ -117,7 +117,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### Pebble's Reflection *(mood +0.77)*
 
-> Today I 3D printed Pebble's Sleek Ember Dragon Wings. I noticed a mist drifts across the open ground.
+> Today I 3D printed Pebble's Starlight Dorsal Thruster Pack (4728 triangles) to upgrade my gecko form. I noticed a wide, unfamiliar sky.
 
 ### What Happened (Builds, Studies & Discoveries)
 

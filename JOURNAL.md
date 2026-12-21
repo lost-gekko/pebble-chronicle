@@ -12,7 +12,7 @@
 
 ### Pebble's Reflection *(mood +0.77)*
 
-> Today I 3D printed Pebble's Sleek Ember Dragon Wings. I noticed a mist drifts across the open ground.
+> Today I 3D printed Pebble's Starlight Dorsal Thruster Pack (4728 triangles) to upgrade my gecko form. I noticed a wide, unfamiliar sky.
 
 ### What Happened (Builds, Studies & Discoveries)
 
@@ -34,6 +34,10 @@
   - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
   - **Neural Weighing:** `craft_cad` 25%, `sculpt_avatar` 20%, `read_book` 18%
   - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **19:59 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: curiosity 14%*
+  - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
+  - **Neural Weighing:** `craft_sculta` 30%, `craft_cad` 22%, `sculpt_avatar` 13%
+  - **Thought:** *"chosen by ZeroAttnManifold (sleep_consolidate)."*
 
 ---
 
@@ -164,7 +168,6 @@
 ### What Happened (Builds, Studies & Discoveries)
 
 - **21:58** — Pebble designed & built 'Pebble's Balanced Pebble Cairn' (FreeCAD, 934 tris) at (-9.43, 8.42)!
-- **12:43** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 3.28ms watertight .glb) at (-2.89, 10.3)!
 - Designed and fabricated FreeCAD Tier 1 3D model 'Pebble's Balanced Pebble Cairn' (934 triangles) at (-11.28, 20.39)
 - Browsed safe subreddit r/astronomy for inspiration (noticed: Discovery marks the first detection of variable water clouds outside of our solar system)
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Dwemer Forged Gear Orrery' (5 parts) at (17.48, -6.45)
@@ -305,7 +308,7 @@
 
 ## Day 102
 
-### Pebble's Reflection *(mood +0.79)*
+### Pebble's Reflection *(mood +0.83)*
 
 > Read about Side project: In popular music, a side project is a project undertaken by one or more people already known for their. Scurried over to dew spiral on dark stone in the sanctuary. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4854 triangles) at (10.54, 8.43). Resting on the warm stone to consolidate what I learned.
 
@@ -317,8 +320,6 @@
 - Scurried over to glowing moss tuft in the sanctuary
 - Sculpted Sculta Tier 1 3D .glb 'Pebble's Carved Runestone Obelisk' (5 parts) at (-4.53, 11.95)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Built 3D tree_stump 'Pebble's Tree Stump' at (11.02, 1.07) (Buff: Hollow Mossy Perch (+3 PER) | Trade-off: Rough Bark (-1 CHA))
-- Answered my own question: Side project: In popular music, a side project is a project undertaken by one or more people already known for their involvement in another band. It can a
 
 ---
 
