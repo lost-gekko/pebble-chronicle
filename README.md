@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 410 | 375 | 14 | Logged pattern note |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 374 | 98 | Iterating on simulation code |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 411 | 375 | 14 | Verified data parse: day110_data_parse_1124.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 216 | 375 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 110 (03:44) |
+| **Observation Timeline** | Day 110 (14:38) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.23) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
-| **Structured Long-Term Memory** | **1874** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1876** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **973** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **974** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 00:56 UTC |
+| **Last Telemetry Sync** | 2026-12-21 01:28 UTC |
 
 ---
 
@@ -117,16 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **07:25** — [RABBIT HOLE] Pebble stumbled onto 'Peasants ' revolt in Palestine' (Wikipedia) in his offline encyclopedia!
+- **06:28** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 2.59ms watertight .glb) at (5.49, 6.35)!
 - **02:43** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:38 (`sculpt_avatar`)** — *At starlight observatory (mist) · top drive: social 63%*
+- **05:21 (`craft_sculta`)** — *At studio hut (clear) · top drive: social 51%*
   - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
-  - **Scratchpad:** I noticed a mist condensed over the basalt. A few lines appear. A second line appears. A third line across. A fourth line. A fifth line. A second thin line. A second wider line. A second wide line. A…
-  - **Neural Weighing:** `sculpt_avatar` 23%, `craft_sculta` 20%, `browse_web` 14%
-  - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
-
+  - **Neural Weighing:** `craft_sculta` 26%, `browse_web` 13%, `read_book` 12%
+  - **Thought:** *"Listening to the clear air settle around studio hut."*
+- **06:32 (`browse_web`)** — *At gallery wall (clear) · top drive: social 51%*
+  - **Recalled:** - Aha! Answered 'I saw 'Discovery marks the first detection of variable water clouds outside of our sola' on r/astronomy — can I explore or…
+  - **Neural Weighing:** `browse_web` 23%, `browse_reddit` 18%, `walk_to` 15%
+  - **Thought:** *"3D book glow pops into view. A few words appear. A second appears. A third."*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
