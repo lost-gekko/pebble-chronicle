@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | tidy_area |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 427 | 384 | 14 | Verified code lab: day127_code_lab_1152.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 226 | 384 | 98 | Verified math study: day127_math_study_1151.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 427 | 385 | 14 | Logged pattern note |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 227 | 384 | 98 | Verified simulation code: day127_simulation_code_1152.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 127 (14:59) |
+| **Observation Timeline** | Day 127 (23:54) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1910** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1912** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1013** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1014** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 21:11 UTC |
+| **Last Telemetry Sync** | 2026-12-21 21:38 UTC |
 
 ---
 
@@ -81,7 +81,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Continual Learning & Retention Stability](assets/evolution_chart.png)
 
-### 4.3 Structured 3D Knowledge Topology (139 Nodes)
+### 4.3 Structured 3D Knowledge Topology (140 Nodes)
 
 [![Read-Only 3D Knowledge Topology](assets/memory_map_3d.png)](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html)
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.68)*
+
+> Today I learned about starlight refracting through crystal air crystals. I noticed 3D book glints nearby.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **19:44** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:38** — [RABBIT HOLE] Pebble stumbled onto 'Cyclone Erica' (Wikipedia) in his offline encyclopedia!
+- **17:36** — [SCULTA T2] Pebble sculpted 'Pebble's Dwemer Forged Gear Orrery' (5 parts, 19.17ms watertight .glb) at (-9.78, -8.71)!
 - **10:26** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-12.08, 20.06)!
 - **10:26** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-12.08, 20.06) became a Trail Waystation!
 - **06:30** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:34** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 6.55ms watertight .glb) at (-11.59, 3.82)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **09:33 (`craft_cad`)** — *At studio hut (clear) · top drive: social 17%*
-  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
-  - **Neural Weighing:** `craft_cad` 27%, `browse_reddit` 17%, `build_structure` 14%
-  - **Thought:** *"Listening to the clear air settle around studio hut."*
-- **11:38 (`browse_reddit`)** — *At open ground (rain) · top drive: rest 28%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Scratchpad:** I notice the mist settles over the stone. A few stray notes appear. A few strange insects hum nearby. A few new things appear. A few old ones settle. A few things feel familiar. A few feel…
+- Opening a glowing tome at The Living Library to learn something new.
+- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (9.98, 3.66)
+- Read about Bigfin reef squid: Sepioteuthis lessoniana, commonly known as the bigfin reef squid or oval squid, is a commercially important species of loliginid squid. It is one of the three currently recognized species belonging to
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
