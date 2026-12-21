@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 119) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 120) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,27 +47,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 418 | 380 | 14 | Verified data parse: day119_data_parse_1139.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_cad |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 419 | 380 | 14 | Verified code lab: day119_code_lab_1140.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 221 | 380 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 119)
+## 3. Live Longitudinal Telemetry (Observation Day 120)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 119 (23:59) |
+| **Observation Timeline** | Day 120 (03:48) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
 | **Structured Long-Term Memory** | **1893** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **994** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **995** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 12:13 UTC |
+| **Last Telemetry Sync** | 2026-12-21 12:24 UTC |
 
 ---
 
@@ -115,22 +115,18 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Pebble's Reflection *(mood +0.77)*
-
-> Today I — Peeking through the terminal to learn more about the drumming raindrop cadence. Peeking at the studio terminal to learn about drum ming raindrops.
-
 ### What Happened (Builds, Studies & Discoveries)
 
-- **19:41** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **17:04** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 5.39ms watertight .glb) at (-8.38, -2.61)!
-- Read about Glastonbury Tor: Glastonbury Tor is a hill at Glastonbury in the English county of Somerset, topped by the roofless St Michael's Tower, a Grade I listed building. The whole site is managed by the National Trust, and h
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4728 triangles) at (20.03, 19.14)
-- Scurried over to glowing moss tuft in the sanctuary
-- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (8.24, 10.94)
-- Browsed safe subreddit r/FreeCAD for inspiration (noticed: [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder)
+- **02:48** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (-21.08, 20.64)!
+- **02:48** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (-21.08, 20.64) became a Trail Waystation!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:32 (`craft_cad`)** — *At studio hut (clear) · top drive: curiosity 28%*
+  - **Scratchpad:** I have not tried sculpt avatar recently. I have noticed the mist condensed into a delicate spiral. I have seen many things unfold. I have learned what I noticed, tested, and remembered.
+  - **Neural Weighing:** `craft_cad` 19%, `walk_to` 19%, `browse_web` 15%
+  - **Thought:** *"Listening to the clear air settle around studio hut."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
