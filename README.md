@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_sculta |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 426 | 384 | 14 | Verified data parse: day126_data_parse_1151.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 225 | 384 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | tidy_area |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 427 | 384 | 14 | Verified code lab: day127_code_lab_1152.py |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 226 | 384 | 98 | Verified math study: day127_math_study_1151.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 127 (03:25) |
+| **Observation Timeline** | Day 127 (14:59) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1909** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1910** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1012** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1013** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 20:36 UTC |
+| **Last Telemetry Sync** | 2026-12-21 21:11 UTC |
 
 ---
 
@@ -117,15 +117,20 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **10:26** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-12.08, 20.06)!
+- **10:26** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-12.08, 20.06) became a Trail Waystation!
+- **06:30** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:34** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 6.55ms watertight .glb) at (-11.59, 3.82)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:20 (`craft_sculta`)** — *At open ground (fireflies) · top drive: curiosity 22%*
-  - **Scratchpad:** I notice the mist settles over the stone. A few stray notes echo faintly. A few strange insects hum nearby. A few stars drift lazily. A few birds hum. A few stray notes echo faintly. A few strange…
-  - **Neural Weighing:** `craft_sculta` 33%, `sculpt_avatar` 14%, `build_structure` 12%
-  - **Thought:** *"Listening to the fireflies air settle around open ground."*
-
+- **09:33 (`craft_cad`)** — *At studio hut (clear) · top drive: social 17%*
+  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
+  - **Neural Weighing:** `craft_cad` 27%, `browse_reddit` 17%, `build_structure` 14%
+  - **Thought:** *"Listening to the clear air settle around studio hut."*
+- **11:38 (`browse_reddit`)** — *At open ground (rain) · top drive: rest 28%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
+  - **Scratchpad:** I notice the mist settles over the stone. A few stray notes appear. A few strange insects hum nearby. A few new things appear. A few old ones settle. A few things feel familiar. A few feel…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

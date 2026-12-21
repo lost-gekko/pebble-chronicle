@@ -12,14 +12,26 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
+- **10:26** — Pebble designed & built 'Pebble's Six-Pillar Starlight Pavilion' (FreeCAD, 4728 tris) at (-12.08, 20.06)!
+- **10:26** — Pebble's FreeCAD monument 'Pebble's Six-Pillar Starlight Pavilion' at (-12.08, 20.06) became a Trail Waystation!
+- **06:30** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:34** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 6.55ms watertight .glb) at (-11.59, 3.82)!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **01:20 (`craft_sculta`)** — *At open ground (fireflies) · top drive: curiosity 22%*
-  - **Scratchpad:** I notice the mist settles over the stone. A few stray notes echo faintly. A few strange insects hum nearby. A few stars drift lazily. A few birds hum. A few stray notes echo faintly. A few strange…
-  - **Neural Weighing:** `craft_sculta` 33%, `sculpt_avatar` 14%, `build_structure` 12%
-  - **Thought:** *"Listening to the fireflies air settle around open ground."*
+- **09:33 (`craft_cad`)** — *At studio hut (clear) · top drive: social 17%*
+  - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
+  - **Neural Weighing:** `craft_cad` 27%, `browse_reddit` 17%, `build_structure` 14%
+  - **Thought:** *"Listening to the clear air settle around studio hut."*
+- **11:38 (`browse_reddit`)** — *At open ground (rain) · top drive: rest 28%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
+  - **Scratchpad:** I notice the mist settles over the stone. A few stray notes appear. A few strange insects hum nearby. A few new things appear. A few old ones settle. A few things feel familiar. A few feel…
+  - **Neural Weighing:** `browse_reddit` 26%, `build_structure` 19%, `browse_web` 10%
+  - **Thought:** *"Browsing a curated safe STEM and Blender subreddit for fresh project ideas."*
+- **12:49 (`tidy_area`)** — *At open ground (rain) · top drive: rest 35%*
+  - **Recalled:** - Ran scripts/pebble_exp_20_3310.py in VM -> 21 - Browsed safe subreddit r/blender for inspiration (noticed: WIP: mechanical scarab I’m…
+  - **Neural Weighing:** `build_structure` 22%, `sculpt_avatar` 15%, `read_book` 12%
+  - **Thought:** *"Placing a fresh structure by open ground to mark what I noticed here."*
 
 ---
 
@@ -123,22 +135,6 @@
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-9.2, 11.33)
 - Scurried over to glowing moss tuft in the sanctuary
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **17:01 (`browse_reddit`)** — *At open ground (rain) · top drive: curiosity 16%*
-  - **Recalled:** - Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (6.04, -11.35) - Sculpted Sculta Tier 1 3D .glb…
-  - **Scratchpad:** I notice a few things I haven't noticed before: pebble mentioned 'Primer of Small Marks & Words' and 'Primer of Small D' — these sound like they could be related to the book ready on the bench. A few…
-  - **Neural Weighing:** `browse_reddit` 29%, `read_book` 20%, `walk_to` 17%
-  - **Thought:** *"3D book glints nearby. A few stray parts shimmer nearby. A few strange insects hum nearby. A few shadows move."*
-- **18:51 (`walk_to`)** — *At open ground (rain) · top drive: rest 11%*
-  - **Recalled:** - Browsed safe subreddit r/Python for inspiration (noticed: Any python expert here??)
-  - **Neural Weighing:** `walk_to` 34%, `craft_cad` 27%, `read_book` 16%
-  - **Thought:** *"Exploring the path over to flickering glyph echo to see what changed."*
-- **23:43 (`sleep_consolidate`)** — *At postbox beacon (fireflies) · top drive: rest 37%*
-  - **Recalled:** - Wandering toward flickering glyph echo to look around more closely. - Aha! Answered 'Could scratches or lines record what happened…
-  - **Neural Weighing:** `craft_cad` 31%, `sculpt_avatar` 20%, `build_structure` 12%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 ---
 
 ## Day 123
@@ -149,8 +145,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **20:37** — [SCULTA T2] Pebble sculpted 'Pebble's Carved Nordic Barrow Gate' (3 parts, 7.73ms watertight .glb) at (-3.47, 8.46)!
-- **18:38** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - Sculpted Sculta Tier 3 3D .glb 'Pebble's Guardian Gecko Crown Shrine' (5 parts) at (17.15, -8.91)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - 3D book glints nearby. A few stray parts shimmer nearby. A few strange insects hum nearby.
