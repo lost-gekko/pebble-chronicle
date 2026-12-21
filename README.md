@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_sculta |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 413 | 376 | 14 | Verified data parse: day111_data_parse_1127.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 413 | 376 | 14 | Iterating on code lab |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 217 | 376 | 98 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 112 (03:04) |
+| **Observation Timeline** | Day 112 (13:02) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **167 / 320** (19/36 core + 147/288 masteries) |
 | **Structured Long-Term Memory** | **1882** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **980** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 03:13 UTC |
+| **Last Telemetry Sync** | 2026-12-21 03:42 UTC |
 
 ---
 
@@ -115,16 +115,21 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.95)*
+
+> Today I learned about Peasants ' Revolt and explored the misty air. I noticed 3D book floats in the air.
+
 ### What Happened (Builds, Studies & Discoveries)
 
 - **02:05** — [SCULTA T2] Pebble sculpted 'Pebble's Nordic Alchemy Workbench' (5 parts, 7.41ms watertight .glb) at (9.79, 4.31)!
+- Read about Peasants ' revolt in Palestine: The Peasants ' Revolt was a rebellion against Egyptian conscription and taxation policies in Palestine. It was a collective reaction to the gradual elimination of the unofficial rights and…
+- Scurried over to glowing moss tuft in the sanctuary
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-9.81, -8.45)
+- 3D book floats in midair. A few pages turn over. A few words appear. Then more.
+- Pushed into the Fog of War toward uncharted south-east wilds (revealed 0 tiles, map 0.88%)
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Hearth Brazier' (5 parts) at (-12.42, -3.29)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **01:07 (`craft_sculta`)** — *At riverbend bridge (fireflies) · top drive: social 31%*
-  - **Recalled:** - Aha! Answered 'I saw 'A Nebula Rearranged' on r/creativecoding — can I explore or build something inspired by it?' -> Creative coding…
-  - **Neural Weighing:** `craft_sculta` 28%, `browse_web` 11%, `build_structure` 11%
-  - **Thought:** *"Listening to the fireflies air settle around riverbend bridge."*
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
