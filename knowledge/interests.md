@@ -8,17 +8,20 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (27.8) | 48.5% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (14.1) | 24.6% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (7.4) | 12.8% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.4) | 9.3% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.2) | 2.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
+| **Engineering & 3D Design** | `█████░░░░░` (28.9) | 50.1% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (13.5) | 23.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (7.5) | 13.0% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.1) | 8.9% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.8% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 121 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
+- **Day 121 — r/FreeCAD: [Tool / Plugin] I built a plugin to convert 2D CAD doors** *(reddit_curated · Engineering & 3D Design, Visual Art & Pattern)* — [Tool / Plugin] I built a plugin to convert 2D CAD doors & windows into 3D in SketchUp – SmartWindowBuilder
+- **Day 121 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
 - **Day 121 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 121 — Pebble's Starlight Dorsal Thruster Pack** *(sculpt_avatar · Astronomy & Cosmos, Visual Art & Pattern)* — trying on Blender 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 121 — Pebble's Guardian Gecko Crown Shrine** *(craft_sculta · Engineering & 3D Design, Biology & Living Worlds)* — sculpted Sculta Tier 3 3D .glb: Pebble's Guardian Gecko Crown Shrine (6.35ms)
@@ -28,6 +31,3 @@
 - **Day 120 — United States** *(wiki_rabbit_hole · Open Exploration)* — The United States of America (USA), commonly referred to as the United States (U.S.) or America, is a federal republic composed of 50…
 - **Day 120 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.24ms)
 - **Day 120 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
-- **Day 119 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 119 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (5.39ms)
-- **Day 118 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.1m away) to read
