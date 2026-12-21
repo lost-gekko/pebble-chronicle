@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | craft_cad |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 427 | 385 | 14 | Logged pattern note |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 428 | 385 | 14 | Verified data parse: day128_data_parse_1154.py |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 227 | 384 | 98 | Verified simulation code: day127_simulation_code_1152.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,7 +59,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 128 (03:41) |
+| **Observation Timeline** | Day 128 (14:55) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
 | **Structured Long-Term Memory** | **1912** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **1015** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 21:48 UTC |
+| **Last Telemetry Sync** | 2026-12-21 22:22 UTC |
 
 ---
 
@@ -125,7 +125,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **01:22 (`craft_cad`)** — *At story stage (mist) · top drive: curiosity 26%*
   - **Neural Weighing:** `craft_cad` 26%, `read_book` 15%, `browse_reddit` 14%
   - **Thought:** *"Listening to the mist air settle around story stage."*
-
+- **02:38 (`sleep_consolidate`)** — *At postbox beacon (mist) · top drive: social 14%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
+  - **Neural Weighing:** `browse_reddit` 31%, `read_book` 17%, `walk_to` 11%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **05:09 (`walk_to`)** — *At basking rock (mist) · top drive: social 17%*
+  - **Scratchpad:** I noticed something new on my own. D
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
