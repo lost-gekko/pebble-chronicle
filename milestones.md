@@ -28,10 +28,10 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 27 / 30 | Kinetic Sculpture Automata (Tier 10 · 483/530) |
+| **Engineering & FreeCAD** | 27 / 30 | Kinetic Sculpture Automata (Tier 10 · 484/530) |
 | **Software & Algorithms** | 21 / 29 | Graph Flow & Spanning Trees (Tier 8 · 174/200) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 44/45) |
-| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 866/960) |
+| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 867/960) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 22/28) |
