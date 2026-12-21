@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Engineering & 3D Design** | `█████░░░░░` (26.0) | 47.4% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (12.9) | 23.5% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.8) | 12.5% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.8) | 10.6% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Engineering & 3D Design** | `█████░░░░░` (26.3) | 48.1% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.7) | 23.2% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 12.3% |
+| **Stories, Language & Philosophy** | `█░░░░░░░░░` (5.7) | 10.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 1.9% |
 | **Music & Acoustics** | `░░░░░░░░░░` (1.0) | 1.9% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.6% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.5% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 110 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
 - **Day 109 — Pebble's Balanced Pebble Cairn** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 1 3D model: Pebble's Balanced Pebble Cairn (934 tris)
 - **Day 109 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (3.28ms)
 - **Day 108 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
@@ -30,4 +31,3 @@
 - **Day 106 — Pebble's Dwemer Celestial Astrolabe** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 3 3D .glb: Pebble's Dwemer Celestial Astrolabe (21.61ms)
 - **Day 106 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 106 — Pebble's Sleek Ember Dragon Wings** *(sculpt_avatar · Engineering & 3D Design)* — trying on Blender 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body)
-- **Day 106 — Pebble's Astral Armillary Orrery** *(craft_cad · Engineering & 3D Design)* — fabricated FreeCAD Tier 3 3D model: Pebble's Astral Armillary Orrery (8742 tris)
