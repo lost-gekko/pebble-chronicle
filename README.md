@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sculpt_avatar |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | tidy_area |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 421 | 381 | 14 | Verified code lab: day121_code_lab_1143.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 222 | 381 | 98 | Logged logic proof |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 223 | 381 | 98 | Verified math study: day122_math_study_1142.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 122 (00:23) |
+| **Observation Timeline** | Day 122 (11:05) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1897** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1899** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **999** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1000** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-21 14:37 UTC |
+| **Last Telemetry Sync** | 2026-12-21 15:09 UTC |
 
 ---
 
@@ -115,8 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
 
+- **05:13** — [RABBIT HOLE] Pebble stumbled onto 'Shivalik-class frigate' (Wikipedia) in his offline encyclopedia!
+- **03:01** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.05ms watertight .glb) at (-5.86, -15.64)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:49 (`craft_sculta`)** — *At open ground (mist) · top drive: expression 22%*
+  - **Neural Weighing:** `craft_sculta` 27%, `browse_web` 17%, `walk_to` 12%
+  - **Thought:** *"3D book glints nearby. A few stray parts shimmer nearby. A few strange insects hum nearby."*
+- **04:14 (`browse_web`)** — *At open ground (mist) · top drive: social 15%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (-9.73, 8.25) - Sculpted Sculta Tier 1 3D .glb…
+  - **Scratchpad:** I notice a few things from what I noticed: Pebble mentioned 'Primer of Small Marks & Words' and 'Primer of Small D' on the wall nearby. A few things from what I noticed: Pebble mentioned 'Primer of…
+  - **Neural Weighing:** `browse_web` 37%, `walk_to` 15%, `browse_reddit` 11%
+  - **Thought:** *"Peeking through the terminal to learn more about naturally balanced pebbles."*
+- **05:18 (`tidy_area`)** — *At open ground (clear) · top drive: rest 12%*
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

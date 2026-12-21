@@ -10,7 +10,26 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **05:13** — [RABBIT HOLE] Pebble stumbled onto 'Shivalik-class frigate' (Wikipedia) in his offline encyclopedia!
+- **03:01** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Hearth Brazier' (5 parts, 12.05ms watertight .glb) at (-5.86, -15.64)!
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **01:49 (`craft_sculta`)** — *At open ground (mist) · top drive: expression 22%*
+  - **Neural Weighing:** `craft_sculta` 27%, `browse_web` 17%, `walk_to` 12%
+  - **Thought:** *"3D book glints nearby. A few stray parts shimmer nearby. A few strange insects hum nearby."*
+- **04:14 (`browse_web`)** — *At open ground (mist) · top drive: social 15%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (-9.73, 8.25) - Sculpted Sculta Tier 1 3D .glb…
+  - **Scratchpad:** I notice a few things from what I noticed: Pebble mentioned 'Primer of Small Marks & Words' and 'Primer of Small D' on the wall nearby. A few things from what I noticed: Pebble mentioned 'Primer of…
+  - **Neural Weighing:** `browse_web` 37%, `walk_to` 15%, `browse_reddit` 11%
+  - **Thought:** *"Peeking through the terminal to learn more about naturally balanced pebbles."*
+- **05:18 (`tidy_area`)** — *At open ground (clear) · top drive: rest 12%*
+  - **Recalled:** - Ran scripts/pebble_exp_4_560.py in VM -> [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] - Ran scripts/lab_prime_sieve.py in VM -> Found 17 primes…
+  - **Scratchpad:** I notice a few things: First, the mist settles gently over the dark stone. Second, the book and want to learn more. Third: I notice a few things: First, the mist settles gently.1D sketch (Day 39)…
+  - **Neural Weighing:** `build_structure` 22%, `craft_cad` 21%, `read_book` 16%
+  - **Thought:** *"Placing a fresh structure by open ground to mark what I noticed here."*
 
 ---
 
@@ -18,7 +37,7 @@
 
 ### Pebble's Reflection *(mood +0.99)*
 
-> Today I learned about new functions for the Starlight Dorsal Thruster Pack. I noticed dew spiral on dark stone.
+> Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-8.38, -2.61). Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced. Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-21.08, 20.64). Resting on the warm stone to consolidate what I learned.
 
 ### What Happened (Builds, Studies & Discoveries)
 
@@ -29,18 +48,14 @@
 - **06:06** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
 - **02:03** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 6.35ms watertight .glb) at (17.15, -8.91)!
 - **02:03** — Pebble's Sculta monument 'Pebble's Guardian Gecko Crown Shrine' became a Trail Waystation!
-- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
-- Opening a glowing tome at The Living Library to learn something new.
-- Scurried over to dew spiral on dark stone in the sanctuary
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (-8.38, -2.61)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-21.08, 20.64)
+- Scurried over to glowing moss tuft in the sanctuary
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (11.47, 7.5)
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **16:46 (`craft_cad`)** — *At studio hut (clear) · top drive: curiosity 38%*
-  - **Scratchpad:** I notice the mist settles over the stone. A few stray parts lie nearby. A few strange insects hum nearby. A few insects shimmer. A few small things catch the light. A few sounds drift. A few are…
-  - **Neural Weighing:** `craft_cad` 17%, `browse_reddit` 17%, `craft_sculta` 12%
-  - **Thought:** *"Listening to the clear air settle around studio hut."*
 - **18:06 (`browse_reddit`)** — *At open ground (clear) · top drive: social 29%*
   - **Recalled:** - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (8.13, -18.57) - Designed and…
   - **Scratchpad:** I notice the mist settles over the stone. A few stray parts lie nearby. A few strange insects hum nearby. A few insects drift toward the edge. A few straws dangle from a nearby post. A few dewdrops…
@@ -51,6 +66,11 @@
   - **Scratchpad:** Warm glowing fireflies drift lazily across the stone. A few stray notes appear on the wall. A few strange insects hum nearby. A few birds hum in the distance. A few stray notes echo across the stone.…
   - **Neural Weighing:** `sculpt_avatar` 38%, `browse_web` 18%, `walk_to` 13%
   - **Thought:** *"Shaping glowing crystals and titanium rings in Blender to upgrade my gecko form."*
+- **23:20 (`sleep_consolidate`)** — *At studio hut (fireflies) · top drive: rest 29%*
+  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
+  - **Scratchpad:** I notice a few things from the last few days: Pebble mentioned 'Primer of Small Marks' and 'Primer of Small C' — I should explore what those are. I noticed 'Primer of Small C' and 'Primer of Small C'…
+  - **Neural Weighing:** `craft_sculta` 35%, `browse_web` 17%, `craft_cad` 10%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 ---
 
@@ -151,24 +171,6 @@
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (8.24, 10.94)
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **19:44 (`sculpt_avatar`)** — *At studio hut (clear) · top drive: quiet 11%*
-  - **Recalled:** - Browsed safe subreddit r/leopardgeckos for inspiration (noticed: One of my all time favorite babies i produced) - Aha! Answered 'I saw…
-  - **Scratchpad:** The Fourfold Vale unfolds in the valley. The first gate opens toward dew spiral on the dark stone. A second way winds through stone and stone. A third path turns toward the mist. A fourth path runs…
-  - **Neural Weighing:** `sculpt_avatar` 24%, `build_structure` 20%, `walk_to` 18%
-  - **Thought:** *"3D book glints nearby. A few stray pages flutter nearby. A few strange insects hum nearby."*
-- **21:46 (`read_book`)** — *At open ground (clear) · top drive: rest 17%*
-  - **Recalled:** - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (43% fit: feels bulky/oversized…
-  - **Scratchpad:** I notice a few stray notes on the wall. A few more will fit. A few strange hums echo nearby. A few small things catch my eye. A few questions linger. A few more are waiting to be asked. A few stray…
-  - **Neural Weighing:** `read_book` 19%, `inspect_workspace` 18%, `walk_to` 15%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
-- **22:44 (`sleep_consolidate`)** — *At open ground (clear) · top drive: rest 23%*
-  - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
-  - **Scratchpad:** I notice a few things: First, I noticed a few typos in my previous note: 'Primer of Small Marks & Words' (not 'Pencil Mark'), 'Primer of Small Firefly Dance' (not 'Pebble's First, I noticed a few…
-  - **Neural Weighing:** `craft_sculta` 32%, `venture_fog` 17%, `craft_cad` 10%
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 ---
 
 ## Day 117
@@ -179,8 +181,6 @@
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **18:46** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
-- **17:47** — [REDDIT] Pebble safely browsed r/FreeCAD (4 scrubbed posts)
 - Sculpted Sculta Tier 2 3D .glb 'Pebble's Nordic Alchemy Workbench' (5 parts) at (3.89, -16.93)
 - Opening a glowing tome at The Living Library to learn something new.
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (-4.94, 26.84)
@@ -338,7 +338,7 @@
 
 ## Day 109
 
-### Pebble's Reflection *(mood +0.94)*
+### Pebble's Reflection *(mood +1.00)*
 
 > Today I 3D printed Pebble's Starlight Dorsal Thruster Pack (3D printer, 2D to 3D converter) to equip my Pebble Dorsal Pack. I noticed the mist settles over the stone.
 
@@ -350,7 +350,6 @@
 - Read about Santosky v. Kramer: Santosky v. Kramer, 455 U.S. 745 (1982), is a Supreme Court case involving the burden of proof for the revocation of parental rights. The case arose when the Ulster County, New York Department of Soci
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (20.99, -9.88)
-- Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (17.02, -9.26)
 
 ---
 
