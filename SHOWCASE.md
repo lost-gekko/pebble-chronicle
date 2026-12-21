@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 112):** Phase *Master Architect* · **167** acquired capabilities · **1882** structured memories · **980** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 112):** Phase *Master Architect* · **167** acquired capabilities · **1884** structured memories · **982** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -28,8 +28,8 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 |---|---|---|
 | **Developmental Phase** | Stage 0 — Hatchling | **Master Architect** (Lv.24) |
 | **Autonomously Acquired Skills** | 5 baseline interactions | **167 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **1882 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **980** (3D geometry, artwork, code, audio & video) |
+| **Structured Long-Term Memory** | Seed baseline | **1884 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **982** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **26** (avg **+9.2%** lift · **100.0%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **5 active domains · 287 consolidated lessons** |
 
@@ -78,8 +78,8 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 109** | C-Rank Lv.23 (Master Architect) | 167 | 1874 | 973 | 26 | 100.0% | Reached C-Rank Lv.23 (Master Architect) with 167 earned skills and 973 autonomous creation |
 | **Day 110** | C-Rank Lv.23 (Master Architect) | 167 | 1876 | 974 | 26 | 100.0% | Reached C-Rank Lv.23 (Master Architect) with 167 earned skills and 974 autonomous creation |
 | **Day 111** | C-Rank Lv.24 (Master Architect) | 167 | 1881 | 979 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 167 earned skills and 979 autonomous creation |
-| **Day 112** | C-Rank Lv.24 (Master Architect) | 167 | 1882 | 980 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 167 earned skills and 980 autonomous creation |
+| **Day 112** | C-Rank Lv.24 (Master Architect) | 167 | 1884 | 982 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 167 earned skills and 982 autonomous creation |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-21 03:42 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-21 04:12 UTC*
