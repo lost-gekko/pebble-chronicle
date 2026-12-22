@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 1):** Phase *Hatchling* · **1** acquired capabilities · **2** structured memories · **0** autonomous artifacts · **0** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 1):** Phase *Curious Juvenile* · **3** acquired capabilities · **19** structured memories · **0** autonomous artifacts · **0** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -26,9 +26,9 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 | Capability Dimension | Day 1 Baseline | Day 1 Live |
 |---|---|---|
-| **Developmental Phase** | Stage 0 — Hatchling | **Hatchling** (Lv.1) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **1 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **2 nodes · 0 concepts** |
+| **Developmental Phase** | Stage 0 — Hatchling | **Curious Juvenile** (Lv.2) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **3 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **19 nodes · 9 concepts** |
 | **Autonomous Multi-Modal Artifacts** | 0 | **0** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **0** (avg **+0.0%** lift · **100.0%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **19 active domains · 0 consolidated lessons** |
@@ -63,8 +63,8 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 | Day | Stage & Rank | Skills | Memories | Creations | Learning Cycles | Retention | Highlight |
 |---:|---|---:|---:|---:|---:|---:|---|
-| **Day 1** | E-Rank Lv.1 (Hatchling) | 1 | 2 | 0 | 0 | 100.0% | Reached E-Rank Lv.1 (Hatchling) with 1 earned skills and 0 autonomous creations. |
+| **Day 1** | E-Rank Lv.2 (Curious Juvenile) | 3 | 19 | 0 | 0 | 100.0% | Reached E-Rank Lv.2 (Curious Juvenile) with 3 earned skills and 0 autonomous creations. |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-22 23:05 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-22 23:10 UTC*

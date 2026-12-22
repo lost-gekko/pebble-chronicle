@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (08:02) |
-| **Developmental Phase** | Phase 0 — **Hatchling** (Lv.1) |
-| **Autonomously Acquired Capabilities** | **1 / 320** (0/36 core + 0/288 masteries) |
-| **Structured Long-Term Memory** | **2** memory nodes · **0** concepts · **0** resolved inquiries |
+| **Observation Timeline** | Day 1 (09:36) |
+| **Developmental Phase** | Phase 1 — **Curious Juvenile** (Lv.2) |
+| **Autonomously Acquired Capabilities** | **3 / 320** (2/36 core + 0/288 masteries) |
+| **Structured Long-Term Memory** | **19** memory nodes · **9** concepts · **3** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.01% explored (1/12 regions discovered) |
+| **Spatial Environment Mapped** | 0.02% explored (1/12 regions discovered) |
 | **Verified Consolidation Cycles** | **0** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 23:05 UTC |
+| **Last Telemetry Sync** | 2026-12-22 23:10 UTC |
 
 ---
 
@@ -100,12 +100,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 0 (*Hatchling*) · **Lv.1 E-Rank** (Wandering Hatchling) · **Map:** 0.01% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.2 E-Rank** (Wandering Hatchling) · **Map:** 0.02% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+
+### Skills Unlocked
+
+- **Scribble Notes** — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
+- **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **08:01** — [FOLLOWERS] Unlocked 'First Spark' (1 Followers) — Spawns First Follower Beacon Lantern in 3D + +5% XP aura!
-
+- **09:35** — LEVEL UP! Pebble reached Lv.2 (E-Rank)!
+- **09:35** — Pebble learned Brave the Shadow (venture_fog) — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; push
+- **09:35** — Pebble learned Scribble Notes (write_note) — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
+- **09:31** — Pebble reached Adept mastery in poke nearby!
+- **09:31** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
+- **09:25** — Pebble reached Adept mastery in walk to!
+- **09:19** — Pebble reached Apprentice mastery in rest quiet!
+- **09:09** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
+- **08:35** — Pebble reached Apprentice mastery in poke nearby!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

@@ -4,15 +4,16 @@
 
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
-| *(Hatchling — still learning first skills!)* | — | Exploring the Sanctuary Terrace |
+| **Scribble Notes** (`write_note`) | Novice | Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery… |
+| **Brave the Shadow** (`venture_fog`) | Novice | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 
-## 320-Skill Grand Mastery Atlas (1 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (3 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 0/2) |
+| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 4/2) |
 | **Architecture & Worldcraft** | 0 / 28 | Stable Cairn Footings (Tier 1 · 0/2) |
 | **Cartography & Expeditions** | 0 / 29 | Volumetric Mist Reading (Tier 1 · 1/1) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
@@ -23,7 +24,8 @@
 
 ## World Buildings Materialized
 
-- None yet — Sanctuary Terrace is still brand new.
+- **The Living Library** — Tier 1 (*Reading Bookstand*, built Day 1)
+- **Bioluminescent Garden** — Tier 1 (*Moss Sprout Patch*, built Day 1)
 
 ## Discovered Settlements & Landmarks
 

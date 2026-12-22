@@ -7,3 +7,9 @@
 
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
+| **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
+| **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
+| **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline… |
+| **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
+| **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'write_note' skill — received its How-To Manual on The… |

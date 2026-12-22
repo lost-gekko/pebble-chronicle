@@ -1,6 +1,6 @@
 # A Pebble's First Whisper (by lost)
 
-> **Discipline:** Foundations · **Status:** Completed · **How Unlocked:** Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1…
+> **Discipline:** Foundations · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1…
 
 ## Chapter 1 — Warm Stone, Wide Sky
 

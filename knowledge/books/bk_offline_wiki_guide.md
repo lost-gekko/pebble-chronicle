@@ -1,6 +1,6 @@
 # Navigator's Guide to the Local Encyclopedia (by lost)
 
-> **Discipline:** Science & Research · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: unlocked research or investigated the Studio PC to use the local offline…
+> **Discipline:** Science & Research · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline…
 
 ## Chapter 1 — An Entire Encyclopedia on Your Own PC
 
