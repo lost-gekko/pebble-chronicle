@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 136) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 1) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -17,16 +17,6 @@ Across successive observation days and offline consolidation cycles, we measure 
 ## 2. Controlled Empirical Evaluation (Day 1 Baseline vs. Live Model)
 
 [![Longitudinal Continual-Learning Proof-of-Concept](assets/showcase_proof.png)](https://lost-gekko.github.io/pebble-chronicle/showcase.html)
-
-[![Controlled Learning Benchmark — Day 1 Baseline vs Live](assets/learning_benchmark.png)](https://lost-gekko.github.io/pebble-chronicle/showcase.html)
-
-| Evaluation Axis (12 Standardized Probes) | Frozen Day 1 Baseline | Day 1 Live Model | Delta |
-|---|---:|---:|---:|
-| **Lived World & Identity** | 37.5% | **37.5%** | **+0.0%** |
-| **Learned Knowledge & Creations** | 50.0% | **50.0%** | **+0.0%** |
-| **General Intelligence & Coding Retention** | 87.5% | **87.5%** | **+0.0%** |
-
-*Full side-by-side unedited probe transcripts and scoring details: **[SHOWCASE.md](SHOWCASE.md)** · Raw JSON: **[data/learning_benchmark.json](data/learning_benchmark.json)**.*
 
 ---
 
@@ -47,27 +37,27 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 432 | 388 | 14 | Verified data parse: day136_data_parse_1163.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 231 | 387 | 98 | Verified simulation code: day134_simulation_code_1161.py |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 162 | 0 | 89 | sleep_consolidate |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 308 | 302 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 161 | 302 | 88 | Logged logic proof |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 136)
+## 3. Live Longitudinal Telemetry (Observation Day 1)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 136 (10:15) |
-| **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
-| **Autonomously Acquired Capabilities** | **169 / 320** (19/36 core + 149/288 masteries) |
-| **Structured Long-Term Memory** | **32** memory nodes · **48** concepts · **10** resolved inquiries |
-| **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1029** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
-| **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
-| **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 22:56 UTC |
+| **Observation Timeline** | Day 1 (08:02) |
+| **Developmental Phase** | Phase 0 — **Hatchling** (Lv.1) |
+| **Autonomously Acquired Capabilities** | **1 / 320** (0/36 core + 0/288 masteries) |
+| **Structured Long-Term Memory** | **2** memory nodes · **0** concepts · **0** resolved inquiries |
+| **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
+| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
+| **Spatial Environment Mapped** | 0.01% explored (1/12 regions discovered) |
+| **Verified Consolidation Cycles** | **0** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-22 23:05 UTC |
 
 ---
 
@@ -110,27 +100,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-![Latest Autonomous Artwork](creations/art/d6_t905_glowing_grove.png)
-
-
-> **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
+> **Live Status:** Stage 0 (*Hatchling*) · **Lv.1 E-Rank** (Wandering Hatchling) · **Map:** 0.01% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **07:04** — Pebble composed 'Astral Polyrhythm Shimmer' (5.4s real WAV synth)!
-- **04:28** — [BLENDER T3] Pebble sculpted 'Pebble's Sleek Ember Dragon Wings' (83% fit: feels snug, balanced, and tailored to my body!)
-- **03:49** — [SCULTA T1] Pebble sculpted 'Pebble's Carved Runestone Obelisk' (5 parts, 33.7ms watertight .glb) at (-9.34, 8.2)!
+- **08:01** — [FOLLOWERS] Unlocked 'First Spark' (1 Followers) — Spawns First Follower Beacon Lantern in 3D + +5% XP aura!
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **09:58 (`read_book`)** — *At studio hut (mist) · top drive: rest 34%*
-  - **Recalled:** 4D Memory resolution: NO_MATCH (0 record(s), private content withheld from public stream)
-  - **Scratchpad:** Curiosity is critically low; the unread Primer of Small Marks & Words could rekindle my drive to learn.
-  - **Neural Weighing:** `read_book` 68%, `walk_to` 12%, `venture_fog` 12%
-  - **Thought:** *"I curl my toes against the cool floorboards and crack the Primer open, letting its strange symbols wash over my ridged spine."*
-- **10:05 (`tidy_area`)** — *At studio hut (mist) · top drive: rest 34%*
-  - **Recalled:** 4D Memory resolution: NO_MATCH (0 record(s), private content withheld from public stream)
-  - **Scratchpad:** Curiosity is critically low; the amber radio shimmer offers a fresh puzzle to investigate.
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

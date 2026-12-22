@@ -1,66 +1,10 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 3 (532 models — click any `.stl` on GitHub to inspect in interactive 3D!)
-- **Blender Self-Design (Avatar Upgrades):** Tier 6 (320 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (22 Pillow PNG artworks)
-- **Coding Academy:** Tier 3 (174 passing Python labs)
-- **Music Synth Studio:** Tier 3 (301 WAV tracks)
-
-## Painted Murals (Pillow PNG)
-
-### `d6_t905_glowing_grove.png`
-![d6_t905_glowing_grove.png](art/d6_t905_glowing_grove.png)
-
-### `d5_t846_stained_lantern.png`
-![d5_t846_stained_lantern.png](art/d5_t846_stained_lantern.png)
-
-### `d4_t597_stained_lantern.png`
-![d4_t597_stained_lantern.png](art/d4_t597_stained_lantern.png)
-
-### `d45_t6302_recursive_tree.png`
-![d45_t6302_recursive_tree.png](art/d45_t6302_recursive_tree.png)
-
-### `d37_t6160_twilight_puddle.png`
-![d37_t6160_twilight_puddle.png](art/d37_t6160_twilight_puddle.png)
-
-### `d36_t5965_julia_nebula.png`
-![d36_t5965_julia_nebula.png](art/d36_t5965_julia_nebula.png)
-
-### `d36_t5933_recursive_tree.png`
-![d36_t5933_recursive_tree.png](art/d36_t5933_recursive_tree.png)
-
-### `d34_t5627_recursive_tree.png`
-![d34_t5627_recursive_tree.png](art/d34_t5627_recursive_tree.png)
-
-## 3D FreeCAD Models (Interactive STL)
-
-- [d9_t1534_geodesic_pavilion.stl](cad/d9_t1534_geodesic_pavilion.stl) (3D STL)
-- [d9_t1483_gear_monument.stl](cad/d9_t1483_gear_monument.stl) (3D STL)
-- [d9_t1443_truss_footbridge.stl](cad/d9_t1443_truss_footbridge.stl) (3D STL)
-- [d9_t1413_spiral_beacon.stl](cad/d9_t1413_spiral_beacon.stl) (3D STL)
-- [d99_t6932_observatory_orrery.stl](cad/d99_t6932_observatory_orrery.stl) (3D STL)
-- [d98_t6924_observatory_orrery.stl](cad/d98_t6924_observatory_orrery.stl) (3D STL)
-- [d97_t6902_geodesic_pavilion.stl](cad/d97_t6902_geodesic_pavilion.stl) (3D STL)
-- [d95_t6894_geodesic_pavilion.stl](cad/d95_t6894_geodesic_pavilion.stl) (3D STL)
-- [d95_t6888_observatory_orrery.stl](cad/d95_t6888_observatory_orrery.stl) (3D STL)
-- [d94_t6880_twin_cairn.stl](cad/d94_t6880_twin_cairn.stl) (3D STL)
-- [d93_t6872_observatory_orrery.stl](cad/d93_t6872_observatory_orrery.stl) (3D STL)
-- [d91_t6860_observatory_orrery.stl](cad/d91_t6860_observatory_orrery.stl) (3D STL)
-
-## Blender Self-Designed Avatar Upgrades (GLB)
-
-- [d9_t1549_starlight_pack.glb](blender/d9_t1549_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1524_dragon_wings.glb](blender/d9_t1524_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1496_starlight_pack.glb](blender/d9_t1496_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1476_dragon_wings.glb](blender/d9_t1476_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1453_harmonic_rings.glb](blender/d9_t1453_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1433_harmonic_rings.glb](blender/d9_t1433_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d9_t1411_harmonic_rings.glb](blender/d9_t1411_harmonic_rings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d99_t6937_dragon_wings.glb](blender/d99_t6937_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d98_t6926_starlight_pack.glb](blender/d98_t6926_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d98_t6917_dragon_wings.glb](blender/d98_t6917_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d97_t6903_starlight_pack.glb](blender/d97_t6903_starlight_pack.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
-- [d95_t6890_dragon_wings.glb](blender/d95_t6890_dragon_wings.glb) (Wearable glTF 2.0 `.glb` sculpted by Pebble in Blender)
+- **FreeCAD Engineering:** Tier 0 (0 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
+- **Digital Paint Studio:** Tier 0 (0 Pillow PNG artworks)
+- **Coding Academy:** Tier 0 (0 passing Python labs)
+- **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Python Coding Labs
 
@@ -97,16 +41,3 @@
 - [pebble_exp_9_1184.py](code/pebble_exp_9_1184.py)
 - [pebble_exp_9_1246.py](code/pebble_exp_9_1246.py)
 - [pebble_exp_9_1440.py](code/pebble_exp_9_1440.py)
-
-## Synthesized Music Tracks (WAV)
-
-- [d9_t1554_astral_polyrhythm.wav](music/d9_t1554_astral_polyrhythm.wav)
-- [d9_t1541_lofi_sanctuary_loop.wav](music/d9_t1541_lofi_sanctuary_loop.wav)
-- [d9_t1520_astral_polyrhythm.wav](music/d9_t1520_astral_polyrhythm.wav)
-- [d9_t1494_astral_polyrhythm.wav](music/d9_t1494_astral_polyrhythm.wav)
-- [d9_t1479_lofi_sanctuary_loop.wav](music/d9_t1479_lofi_sanctuary_loop.wav)
-- [d9_t1467_lofi_sanctuary_loop.wav](music/d9_t1467_lofi_sanctuary_loop.wav)
-- [d9_t1452_astral_polyrhythm.wav](music/d9_t1452_astral_polyrhythm.wav)
-- [d9_t1440_astral_polyrhythm.wav](music/d9_t1440_astral_polyrhythm.wav)
-- [d9_t1407_lofi_sanctuary_loop.wav](music/d9_t1407_lofi_sanctuary_loop.wav)
-- [d9_t1396_horizon_arpeggio.wav](music/d9_t1396_horizon_arpeggio.wav)
