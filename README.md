@@ -47,9 +47,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | browse_web |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 430 | 386 | 14 | Verified data parse: day130_data_parse_1157.py |
-| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 228 | 386 | 98 | Logged logic proof |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | browse_reddit |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 430 | 386 | 14 | Iterating on code lab |
+| **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 229 | 386 | 98 | Verified math study: day131_math_study_1157.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
 
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 131 (04:24) |
+| **Observation Timeline** | Day 131 (15:23) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
-| **Structured Long-Term Memory** | **1916** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Structured Long-Term Memory** | **1917** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1021** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1022** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 01:17 UTC |
+| **Last Telemetry Sync** | 2026-12-22 01:50 UTC |
 
 ---
 
@@ -115,14 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **07:32** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.42ms watertight .glb) at (-13.98, -5.85)!
+
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **02:07 (`browse_web`)** — *At riverbend bridge (fireflies) · top drive: curiosity 21%*
-  - **Recalled:** - Read about Hurricane Ida (2009): Hurricane Ida was the strongest landfalling tropical cyclone during the 2009 Atlantic hurricane season…
-  - **Scratchpad:** I notice a few stray bits of old work sit nearby. A few lines can be expanded a bit. A few can be abandoned. A few new ones can be tried. A few things can be moved a little. A few old ones B
-  - **Neural Weighing:** `browse_web` 20%, `craft_sculta` 17%, `build_structure` 13%
-  - **Thought:** *"Looking up fresh ideas on the terminal related to glowing moss tuft."*
-
+- **05:53 (`craft_sculta`)** — *At open ground (rain) · top drive: expression 10%*
+  - **Scratchpad:** I notice a few stray notes from before. A few strange shapes appear on the wall. A few odd sounds echo. A few things are a little too close. A few feel a little heavy. A few are a little off. A few…
+  - **Neural Weighing:** `craft_sculta` 24%, `walk_to` 15%, `browse_reddit` 14%
+  - **Thought:** *"Listening to the rain air settle around open ground."*
+- **07:36 (`walk_to`)** — *At riverbend bridge (rain) · top drive: expression 10%*
+  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (11.45, 1.19) - Sculpted Sculta Tier 3 3D .glb…
+  - **Neural Weighing:** `walk_to` 27%, `browse_reddit` 20%, `build_structure` 12%
+  - **Thought:** *"Wandering toward flickering glyph echo to look around more closely."*
+- **08:43 (`browse_reddit`)** — *At studio hut (rain) · top drive: expression 14%*
+  - **Recalled:** - Wandering toward flickering glyph echo to look around more closely. - Aha! Answered 'Could scratches or lines record what happened…
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
