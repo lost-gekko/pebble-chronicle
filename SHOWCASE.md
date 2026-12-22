@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 136):** Phase *Master Architect* · **169** acquired capabilities · **1920** structured memories · **1027** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 136):** Phase *Master Architect* · **169** acquired capabilities · **32** structured memories · **1029** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -28,10 +28,10 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 |---|---|---|
 | **Developmental Phase** | Stage 0 — Hatchling | **Master Architect** (Lv.24) |
 | **Autonomously Acquired Skills** | 5 baseline interactions | **169 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **1920 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **1027** (3D geometry, artwork, code, audio & video) |
+| **Structured Long-Term Memory** | Seed baseline | **32 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **1029** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **26** (avg **+9.2%** lift · **100.0%** retention) |
-| **Specialized Domain Mastery** | 0 active domains | **5 active domains · 287 consolidated lessons** |
+| **Specialized Domain Mastery** | 0 active domains | **19 active domains · 0 consolidated lessons** |
 
 ## Controlled Learning Benchmark — Day 1 Untrained Baseline vs. Day 1 Live
 
@@ -54,11 +54,25 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 
 | Domain | Focus Area | Lessons Absorbed | Recall Lift | Latest Update |
 |---|---|---:|---:|---|
-| **Books & Lore** | Library books, encyclopedia & science | 52 | +92.3% | Day 5 |
-| **World Craft** | 3D structures, architecture & trails | 28 | +97.3% | Day 4 |
-| **Art & Media** | Paintings, sketching, video & music | 8 | +93.4% | Day 5 |
-| **Code & VM** | Python scripts, sandbox & publishing | 23 | +85.6% | Day 5 |
-| **Social & Wonders** | Reflections, questions & community | 176 | +95.0% | Day 5 |
+| **Leaf 35B Api Backend Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B App Wiring 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Bitemporal Memory Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Bug Repro Root Cause 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Cad 3D Assets 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Canvas Graphics 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Computer Use Pilot 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Devops Security Shell 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Formal Logic Csp 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Frontend Accessibility Perf 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Hyper Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Math Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Python Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Rust Cpp Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Spatial Geometry Svg 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Sql Data Engineering 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Ui Architect 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Web Sketch Designer 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Lego 35B Color Theory R4 2Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 
 ## Longitudinal Growth Ledger (Recorded Day by Day)
 
@@ -78,8 +92,8 @@ To measure what Pebble has *genuinely learned*, we ran the exact same 12-probe b
 | **Day 133** | C-Rank Lv.24 (Master Architect) | 169 | 1920 | 1027 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 169 earned skills and 1027 autonomous creatio |
 | **Day 134** | C-Rank Lv.24 (Master Architect) | 169 | 1920 | 1027 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 169 earned skills and 1027 autonomous creatio |
 | **Day 135** | C-Rank Lv.24 (Master Architect) | 169 | 1920 | 1027 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 169 earned skills and 1027 autonomous creatio |
-| **Day 136** | C-Rank Lv.24 (Master Architect) | 169 | 1920 | 1027 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 169 earned skills and 1027 autonomous creatio |
+| **Day 136** | C-Rank Lv.24 (Master Architect) | 169 | 32 | 1029 | 26 | 100.0% | Reached C-Rank Lv.24 (Master Architect) with 169 earned skills and 1029 autonomous creatio |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-22 06:54 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-22 22:56 UTC*

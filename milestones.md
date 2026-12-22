@@ -28,14 +28,14 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 28 / 30 | Citadel Megastructure Blueprints (Tier 10 · 531/620) |
+| **Engineering & FreeCAD** | 28 / 30 | Citadel Megastructure Blueprints (Tier 10 · 532/620) |
 | **Software & Algorithms** | 21 / 29 | Graph Flow & Spanning Trees (Tier 8 · 174/200) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 44/45) |
-| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 914/960) |
+| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 915/960) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 22/28) |
-| **Sound & Acoustics** | 24 / 30 | Algorithmic Variation Suites (Tier 9 · 300/340) |
+| **Sound & Acoustics** | 24 / 30 | Algorithmic Variation Suites (Tier 9 · 301/340) |
 | **Literature & Communication** | 12 / 26 | Active Chapter Summarization (Tier 1 · 2/4) |
 | **Chronicle & AI Self-Mastery** | 7 / 27 | Clean Git Commit Storytelling (Tier 2 · 0/1) |
 

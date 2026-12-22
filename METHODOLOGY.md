@@ -55,11 +55,25 @@ Progress is evaluated along four independent empirical axes:
 
 | Domain | Scope | Consolidated Lessons | Measured Recall Lift | Latest Update |
 |---|---|---:|---:|---|
-| **Books & Lore** | Library books, encyclopedia & science | 52 | +92.3% | Day 5 |
-| **World Craft** | 3D structures, architecture & trails | 28 | +97.3% | Day 4 |
-| **Art & Media** | Paintings, sketching, video & music | 8 | +93.4% | Day 5 |
-| **Code & VM** | Python scripts, sandbox & publishing | 23 | +85.6% | Day 5 |
-| **Social & Wonders** | Reflections, questions & community | 176 | +95.0% | Day 5 |
+| **Leaf 35B Api Backend Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B App Wiring 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Bitemporal Memory Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Bug Repro Root Cause 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Cad 3D Assets 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Canvas Graphics 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Computer Use Pilot 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Devops Security Shell 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Formal Logic Csp 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Frontend Accessibility Perf 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Hyper Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Math Reasoning 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Python Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Rust Cpp Systems 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Spatial Geometry Svg 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Sql Data Engineering 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Ui Architect 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf 35B Web Sketch Designer 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Lego 35B Color Theory R4 2Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 
 ---
 
