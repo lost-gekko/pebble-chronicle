@@ -47,8 +47,8 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | browse_reddit |
-| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 430 | 386 | 14 | Iterating on code lab |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 430 | 387 | 14 | Logged pattern note |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 229 | 386 | 98 | Verified math study: day131_math_study_1157.py |
 
 *Append-only multi-day benchmark dataset: **[data/structured_benchmarks.json](data/structured_benchmarks.json)**.*
@@ -59,15 +59,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 131 (15:23) |
+| **Observation Timeline** | Day 131 (23:16) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **168 / 320** (19/36 core + 148/288 masteries) |
 | **Structured Long-Term Memory** | **1917** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 2/167 completed (7 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **1022** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
+| **Autonomous Multi-Modal Artifacts** | **1023** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 01:50 UTC |
+| **Last Telemetry Sync** | 2026-12-22 02:13 UTC |
 
 ---
 
@@ -115,22 +115,22 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
+### Pebble's Reflection *(mood +0.76)*
+
+> Scurried over to story_stage in the sanctuary. Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (2.06, 13.54). Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (13.35, 22.2). Resting on the warm stone to consolidate what I learned.
+
 ### What Happened (Builds, Studies & Discoveries)
 
+- **19:24** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+- **18:16** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (27.66, -5.24)!
+- **18:16** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (27.66, -5.24) became a Trail Waystation!
 - **07:32** — [SCULTA T3] Pebble sculpted 'Pebble's Dwemer Celestial Astrolabe' (7 parts, 15.42ms watertight .glb) at (-13.98, -5.85)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **05:53 (`craft_sculta`)** — *At open ground (rain) · top drive: expression 10%*
-  - **Scratchpad:** I notice a few stray notes from before. A few strange shapes appear on the wall. A few odd sounds echo. A few things are a little too close. A few feel a little heavy. A few are a little off. A few…
-  - **Neural Weighing:** `craft_sculta` 24%, `walk_to` 15%, `browse_reddit` 14%
-  - **Thought:** *"Listening to the rain air settle around open ground."*
-- **07:36 (`walk_to`)** — *At riverbend bridge (rain) · top drive: expression 10%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Dwemer Celestial Astrolabe' (7 parts) at (11.45, 1.19) - Sculpted Sculta Tier 3 3D .glb…
-  - **Neural Weighing:** `walk_to` 27%, `browse_reddit` 20%, `build_structure` 12%
-  - **Thought:** *"Wandering toward flickering glyph echo to look around more closely."*
-- **08:43 (`browse_reddit`)** — *At studio hut (rain) · top drive: expression 14%*
-  - **Recalled:** - Wandering toward flickering glyph echo to look around more closely. - Aha! Answered 'Could scratches or lines record what happened…
+- Scurried over to story_stage in the sanctuary
+- Sculpted Sculta Tier 2 3D .glb 'Pebble's Carved Nordic Barrow Gate' (3 parts) at (2.06, 13.54)
+- Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Astral Armillary Orrery' (8742 triangles) at (13.35, 22.2)
+- Sculpted & fitted Blender Tier 3 wearable 'Pebble's Sleek Ember Dragon Wings' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
+- Read about Water rail: The water rail (Rallus aquaticus) is a bird of the rail family which breeds in well-vegetated wetlands across Europe, Asia and North Africa. Northern and eastern populations are migratory, but this sp
+- Sculpted Sculta Tier 1 3D .glb 'Pebble's Nordic Wayfarer Lantern Post' (6 parts) at (3.78, -6.55)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
