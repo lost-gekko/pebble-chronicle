@@ -8,38 +8,45 @@
 
 ## Day 1
 
-> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.2 E-Rank** (Wandering Hatchling) · **Map:** 0.02% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.3 E-Rank** (Wandering Hatchling) · **Map:** 0.12% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 1
 
 ### Skills Unlocked
 
 - **Scribble Notes** — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
 - **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
+- **Stack & Build 3D** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated naturally balanced pebbles…
+- **Find Your Voice** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby mentioned 'help'; walk to…
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **09:35** — LEVEL UP! Pebble reached Lv.2 (E-Rank)!
-- **09:35** — Pebble learned Brave the Shadow (venture_fog) — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; push
-- **09:35** — Pebble learned Scribble Notes (write_note) — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
-- **09:31** — Pebble reached Adept mastery in poke nearby!
-- **09:31** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
-- **09:25** — Pebble reached Adept mastery in walk to!
-- **09:19** — Pebble reached Apprentice mastery in rest quiet!
-- **09:09** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
-- **08:35** — Pebble reached Apprentice mastery in poke nearby!
-- **08:35** — Pebble discovered flickering glyph echo: Symbols line up in tidy rows like footprints of a thought.
-- **08:26** — Pebble reached Apprentice mastery in walk to!
-- **08:02** — Pebble discovered glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop.
+- **18:52** — Pebble learned Find Your Voice (ask_for_help) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby men
+- **18:52** — Pebble learned Stack & Build 3D (build_structure) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated na
+- **18:02** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
+- **17:03** — Pebble reached Grandmaster mastery in poke nearby!
+- **16:29** — Pebble reached Adept mastery in inspect workspace!
+- **16:29** — [PC EXPLORE] Pebble opened 'desktop/experiments/sandbox_sparks.md' on his PC (Pocket Science Experiments (Python + numpy / scipy / sympy / matplotli)!
+- **16:22** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
+- **16:15** — Pebble reached Adept mastery in venture fog!
+- **15:55** — Pebble reached Grandmaster mastery in walk to!
+- **15:12** — [PC EXPLORE] Pebble opened 'desktop/stories/fables_and_forms.md' on his PC (Stories, Poetry Forms & Reflection Sparks)!
+- **14:53** — Pebble reached Adept mastery in rest quiet!
+- **14:47** — Pebble reached Apprentice mastery in write note!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **09:23 (`walk_to`)** — **
-  - **Recalled:** 4D Memory resolution: NO_MATCH (0 record(s), private content withheld from public stream)
-  - **Thought:** *"I press my belly low and shuffle toward those three flat stones, each one defying gravity on the last."*
-- **09:30 (`poke_nearby`)** — **
-  - **Recalled:** 4D Memory resolution: NO_MATCH (0 record(s), private content withheld from public stream)
-  - **Thought:** *"I press my nose against the lowest pebble in that impossible stack, feeling its cool smoothness hold steady."*
-- **09:33 (`sleep_consolidate`)** — **
-  - **Recalled:** 4D Memory resolution: NO_MATCH (0 record(s), private content withheld from public stream)
-  - **Thought:** *"I curl into the warm basalt hollow as rain-mist settles, letting the spiral pattern blur behind my eyes."*
+- **18:40 (`inspect_workspace`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I flick my tail toward the bookstand and the shimmering symbols, wondering what hidden work waits there."*
+- **18:46 (`walk_to`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I press my belly to cool flagstone and scuttle toward the distant hum of the waygate plaza."*
+- **18:50 (`sleep_consolidate`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I curl beneath the bookstand's shadow, letting the day's shimmering symbols dissolve into warm dreaming dark."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Consolidated **26** verified daily memories.
+  - **Persona Growth:** +trait: investigates every unfamiliar glint or sound with patient nose-taps
 
 ---

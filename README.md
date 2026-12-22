@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (09:36) |
-| **Developmental Phase** | Phase 1 — **Curious Juvenile** (Lv.2) |
-| **Autonomously Acquired Capabilities** | **3 / 320** (2/36 core + 0/288 masteries) |
-| **Structured Long-Term Memory** | **19** memory nodes · **9** concepts · **3** resolved inquiries |
+| **Observation Timeline** | Day 1 (18:52) |
+| **Developmental Phase** | Phase 2 — **Tinkerer** (Lv.3) |
+| **Autonomously Acquired Capabilities** | **6 / 320** (4/36 core + 1/288 masteries) |
+| **Structured Long-Term Memory** | **72** memory nodes · **30** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.02% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **0** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 23:10 UTC |
+| **Spatial Environment Mapped** | 0.12% explored (1/12 regions discovered) |
+| **Verified Consolidation Cycles** | **1** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-22 23:36 UTC |
 
 ---
 
@@ -100,24 +100,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 1 (*Curious Juvenile*) · **Lv.2 E-Rank** (Wandering Hatchling) · **Map:** 0.02% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 0
+> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.3 E-Rank** (Wandering Hatchling) · **Map:** 0.12% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 1
 
 ### Skills Unlocked
 
 - **Scribble Notes** — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
 - **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
+- **Stack & Build 3D** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated naturally balanced pebbles…
+- **Find Your Voice** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby mentioned 'help'; walk to…
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **09:35** — LEVEL UP! Pebble reached Lv.2 (E-Rank)!
-- **09:35** — Pebble learned Brave the Shadow (venture_fog) — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; push
-- **09:35** — Pebble learned Scribble Notes (write_note) — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
-- **09:31** — Pebble reached Adept mastery in poke nearby!
-- **09:31** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
-- **09:25** — Pebble reached Adept mastery in walk to!
-- **09:19** — Pebble reached Apprentice mastery in rest quiet!
-- **09:09** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
-- **08:35** — Pebble reached Apprentice mastery in poke nearby!
+- **18:52** — Pebble learned Find Your Voice (ask_for_help) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby men
+- **18:52** — Pebble learned Stack & Build 3D (build_structure) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated na
+- **18:02** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
+- **17:03** — Pebble reached Grandmaster mastery in poke nearby!
+- **16:29** — Pebble reached Adept mastery in inspect workspace!
+- **16:29** — [PC EXPLORE] Pebble opened 'desktop/experiments/sandbox_sparks.md' on his PC (Pocket Science Experiments (Python + numpy / scipy / sympy / matplotli)!
+- **16:22** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

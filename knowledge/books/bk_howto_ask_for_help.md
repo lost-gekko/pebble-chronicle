@@ -1,6 +1,6 @@
 # How-To Manual: Asking Clear Questions & Self-Reliance
 
-> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: unlocked the 'ask_for_help' skill — received its How-To Manual on The…
+> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: unlocked the 'ask_for_help' skill — received its How-To Manual on The…
 
 ## Chapter 1 — Try Exploring Yourself First
 

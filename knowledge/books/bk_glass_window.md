@@ -1,6 +1,6 @@
 # Guide to the Wider Web
 
-> **Discipline:** Science & Research · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: investigated the Glass Studio Terminal twice
+> **Discipline:** Science & Research · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: investigated the Glass Studio Terminal twice
 
 ## Chapter 1 — Asking Crisp Questions
 
