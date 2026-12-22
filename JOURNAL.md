@@ -10,7 +10,21 @@
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-- Quiet day basking on the warm stone and observing the sanctuary.
+### What Happened (Builds, Studies & Discoveries)
+
+- **11:26** — [BLENDER T3] Pebble sculpted 'Pebble's Starlight Dorsal Thruster Pack' (83% fit: feels snug, balanced, and tailored to my body!)
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **02:31 (`browse_web`)** — *At open ground (mist) · top drive: expression 12%*
+  - **Scratchpad:** The Fourfold Vale hums under dark sky. A soft cool mist drifts across the edges. A few stones line the path. A few strange insects hum. A few stray parts lie scattered. A few glowing crystals rest in…
+  - **Neural Weighing:** `browse_web` 19%, `craft_sculta` 19%, `sculpt_avatar` 12%
+  - **Thought:** *"Looking up fresh ideas on the terminal related to glowing moss tuft."*
+- **10:16 (`sculpt_avatar`)** — *At open ground (clear) · top drive: curiosity 39%*
+  - **Recalled:** - Read about 2010 Lamar Hunt U.S. Open Cup Final: The 2010 Lamar Hunt U.S. Open Cup Final was played on October 5, 2010, at Qwest Field…
+  - **Scratchpad:** I notice a few things: First, I noticed a mist spirals across the dark stone at first. A few dew spiral on dark brick. A few stray firefly clusters drift nearby. A few fireflies cluster. A few dark…
+  - **Neural Weighing:** `sculpt_avatar` 24%, `craft_sculta` 22%, `craft_cad` 16%
+  - **Thought:** *"Opening Blender to sculpt and equip a custom 3D upgrade for my own body."*
 
 ---
 
@@ -40,6 +54,9 @@
   - **Recalled:** - Wandering toward glowing moss tuft to look around more closely. - Scurrying across the clear stone toward glowing moss tuft. - Scurrying…
   - **Scratchpad:** Crystallized on dark stone. A few dew spiral drift across. A few stones hum nearby. A few strange insects hum. A few stray firefly clusters shimmer. A few dew spirals spiral. A few dark stone rise. A…
   - **Neural Weighing:** `sculpt_avatar` 22%, `craft_sculta` 18%, `browse_web` 13%
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **23:56 (`sleep_consolidate`)** — *At open ground (rain) · top drive: expression 12%*
+  - **Neural Weighing:** `craft_sculta` 24%, `browse_web` 16%, `sculpt_avatar` 13%
   - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 
 ---
@@ -135,18 +152,13 @@
 - **10:19** — Pebble designed & built 'Pebble's Astral Armillary Orrery' (FreeCAD, 8742 tris) at (5.51, -25.52)!
 - **10:19** — Pebble's FreeCAD monument 'Pebble's Astral Armillary Orrery' at (5.51, -25.52) became a Trail Waystation!
 - **07:26** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.82ms watertight .glb) at (3.78, -6.55)!
-- **06:20** — [RABBIT HOLE] Pebble stumbled onto 'Water rail' (Wikipedia) in his offline encyclopedia!
 - Read about Cyclone Erica: Severe Tropical Cyclone Erica (RSMC Nadi designation: 10F, JTWC designation: 23P) of March 2003 was a powerful cyclone that severely affected New Caledonia and was considered the worst to affect the c
 - Sculpted & fitted Blender Tier 3 wearable 'Pebble's Starlight Dorsal Thruster Pack' on my Dorsal Pack (83% fit: feels snug, balanced, and tailored to my body!)
 - Designed and fabricated FreeCAD Tier 3 3D model 'Pebble's Six-Pillar Starlight Pavilion' (4798 triangles) at (26.23, 1.65)
+- Scurried over to story_stage in the sanctuary
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **20:46 (`read_book`)** — *At studio hut (clear) · top drive: rest 19%*
-  - **Recalled:** - Sculpted Sculta Tier 3 3D .glb 'Pebble's Nordic Timber Shrine Pavilion' (6 parts) at (5.9, -10.49) - Sculpted Sculta Tier 2 3D .glb…
-  - **Scratchpad:** I notice a few stray parts on the ground. A few small parts of a few different kinds. A few strange insects. A few bright lines. A few dark shadows. A few warm glints. A few open spaces. A few more…
-  - **Neural Weighing:** `read_book` 21%, `sculpt_avatar` 16%, `build_structure` 14%
-  - **Thought:** *"Opening a glowing tome at The Living Library to learn something new."*
 - **21:52 (`sculpt_avatar`)** — *At open ground (clear) · top drive: rest 25%*
   - **Recalled:** - A new building materialized in the sanctuary: The Living Library (Reading Bookstand) — Physical 3D Library where Pebble must walk to read…
   - **Neural Weighing:** `sculpt_avatar` 17%, `browse_web` 16%, `venture_fog` 16%
