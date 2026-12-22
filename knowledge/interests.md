@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Mathematics & Puzzles** | `████░░░░░░` (6.9) | 37.3% |
-| **Music & Acoustics** | `█░░░░░░░░░` (2.3) | 12.6% |
-| **Biology & Living Worlds** | `█░░░░░░░░░` (2.2) | 12.2% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (2.2) | 11.9% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (1.3) | 7.1% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (1.2) | 6.7% |
-| **Computing & Artificial Life** | `█░░░░░░░░░` (1.1) | 6.2% |
-| **Stories, Language & Philosophy** | `█░░░░░░░░░` (1.1) | 6.1% |
+| **Mathematics & Puzzles** | `███░░░░░░░` (6.2) | 28.6% |
+| **Stories, Language & Philosophy** | `███░░░░░░░` (6.0) | 27.9% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.1) | 9.7% |
+| **Biology & Living Worlds** | `█░░░░░░░░░` (2.0) | 9.4% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (2.0) | 9.1% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (1.2) | 5.4% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (1.1) | 5.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (1.0) | 4.8% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (39.8m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.2m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (17.4m away) to read
+- **Day 1 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.5m away) to read
 - **Day 1 — Nature Geometry** *(pc_desktop · Mathematics & Puzzles, Engineering & 3D Design)* — Nature's Geometry & Design Inspiration
 - **Day 1 — World Scales** *(pc_desktop · Music & Acoustics)*
 - **Day 1 — Open Puzzles** *(pc_desktop · Mathematics & Puzzles)* — Open-Ended Puzzles & Mysteries (No Spoilers)
 - **Day 1 — World Ecosystems** *(pc_desktop · Biology & Living Worlds, Visual Art & Pattern)* — biome,avg_temp_c,light_level,signature_organism,adaptation
 - **Day 1 — Periodic Elements** *(pc_desktop · Mathematics & Puzzles)* — atomic_number,symbol,name,category,melting_k,notable
-- **Day 1 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 1 — Sandbox Sparks** *(pc_desktop · Computing & Artificial Life)* — Pocket Science Experiments (Python + numpy / scipy / sympy / matplotlib)
-- **Day 1 — Fables And Forms** *(pc_desktop · Stories, Language & Philosophy)* — Stories, Poetry Forms & Reflection Sparks
-- **Day 1 — Nature Geometry** *(pc_desktop · Mathematics & Puzzles, Engineering & 3D Design)* — Nature's Geometry & Design Inspiration
-- **Day 1 — World Scales** *(pc_desktop · Music & Acoustics)*
-- **Day 1 — Open Puzzles** *(pc_desktop · Mathematics & Puzzles)* — Open-Ended Puzzles & Mysteries (No Spoilers)
-- **Day 1 — World Ecosystems** *(pc_desktop · Biology & Living Worlds, Visual Art & Pattern)* — biome,avg_temp_c,light_level,signature_organism,adaptation

@@ -1,6 +1,6 @@
 # Experimental Methodology & Evaluation Protocol
 
-> **Active Run Telemetry (Day 1):** Phase 2 (*Tinkerer*) · **2** verified consolidation cycles · **8/320** acquired capabilities · **0/167** reference texts completed · **35** structured concepts
+> **Active Run Telemetry (Day 2):** Phase 3 (*Builder & Explorer*) · **3** verified consolidation cycles · **10/320** acquired capabilities · **0/167** reference texts completed · **40** structured concepts
 
 This document specifies the **experimental environment, measurement methodology, and verification controls** used in this live continual-learning proof-of-concept. In accordance with our disclosure policy, model architecture, internal memory structures, training algorithms, and optimization mechanics are proprietary and intentionally omitted.
 
@@ -30,14 +30,14 @@ Progress is evaluated along four independent empirical axes:
 
 ---
 
-## 3. Observable Capability Dimensions (Day 1)
+## 3. Observable Capability Dimensions (Day 2)
 
 | Capability Dimension | Verification Surface | Current Measurement |
 |---|---|---|
-| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **8 / 320** unlocked |
-| **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **35** concepts · **10** inquiries resolved · **0/167** texts |
-| **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T0** · Art **T0** · Code **T0** · Audio **T0** |
-| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **2** verified cycles |
+| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **10 / 320** unlocked |
+| **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **40** concepts · **10** inquiries resolved · **0/167** texts |
+| **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T0** · Art **T2** · Code **T0** · Audio **T0** |
+| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **3** verified cycles |
 | **Spatial Environment Discovery** | Autonomous navigation and mapping across a persistent multi-biome 3D testbed. | **1 / 12** regions discovered |
 
 ---

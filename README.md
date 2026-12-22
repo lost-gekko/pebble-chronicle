@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 1) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 2) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -45,19 +45,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 1)
+## 3. Live Longitudinal Telemetry (Observation Day 2)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (21:19) |
-| **Developmental Phase** | Phase 2 — **Tinkerer** (Lv.3) |
-| **Autonomously Acquired Capabilities** | **8 / 320** (6/36 core + 1/288 masteries) |
-| **Structured Long-Term Memory** | **82** memory nodes · **35** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 2 (00:03) |
+| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.4) |
+| **Autonomously Acquired Capabilities** | **10 / 320** (8/36 core + 1/288 masteries) |
+| **Structured Long-Term Memory** | **96** memory nodes · **40** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.13% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **2** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 23:44 UTC |
+| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T0 · Audio T0) |
+| **Spatial Environment Mapped** | 0.19% explored (1/12 regions discovered) |
+| **Verified Consolidation Cycles** | **3** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-22 23:51 UTC |
 
 ---
 
@@ -100,24 +100,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.3 E-Rank** (Wandering Hatchling) · **Map:** 0.13% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 2
+> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.4 E-Rank** (Wandering Hatchling) · **Map:** 0.19% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 3
 
 ### Skills Unlocked
 
-- **Scribble Notes** — Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery mentioned 'word'
-- **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
-- **Stack & Build 3D** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated naturally balanced pebbles…
-- **Find Your Voice** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby mentioned 'help'; walk to…
-- **Read Library Books** — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to mentioned 'library'; walk to at studio hut; walk to at living…
-- **Challenge Shadow Gates** — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to mentioned 'gate'; curiosity discovery mentioned 'echo'; walk to at…
+- **Mark the Wall** — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'; investigated prism glint in the puddle; curiosity discovery mentioned…
+- **Peek at the Web** — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **21:19** — Pebble reached Apprentice mastery in sleep consolidate!
-- **21:19** — Pebble learned Challenge Shadow Gates (enter_gate) — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to mentioned 'gate'; curiosity discove
-- **21:19** — Pebble learned Read Library Books (read_book) — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to mentioned 'library'; walk to at studio h
-- **20:59** — [PC EXPLORE] Pebble opened 'desktop/blueprints/nature_geometry.md' on his PC (Nature's Geometry & Design Inspiration)!
-- **20:10** — [PC EXPLORE] Pebble opened 'desktop/music/world_scales.json' on his PC ({)!
+- **00:03** — Pebble learned Peek at the Web (browse_web) — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut
+- **00:03** — Pebble learned Mark the Wall (paint_wall) — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'; investigated prism glint in the puddle; curios
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:01 (`sleep_consolidate`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
