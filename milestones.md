@@ -24,14 +24,14 @@
 | **Check Mail** (`check_email`) | Grandmaster | Crystallized on Sleep #7 (Day 3) after earning 6/5 sparks from: investigated crystal shrine; investigated stray amber radio shimmer; walk to mentioned 'message' |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #57 (Day 21) after earning 5/5 sparks from: poke nearby at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon… |
 
-## 320-Skill Grand Mastery Atlas (168 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (169 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 27 / 30 | Kinetic Sculpture Automata (Tier 10 · 529/530) |
+| **Engineering & FreeCAD** | 28 / 30 | Citadel Megastructure Blueprints (Tier 10 · 531/620) |
 | **Software & Algorithms** | 21 / 29 | Graph Flow & Spanning Trees (Tier 8 · 174/200) |
 | **Scientific Discovery** | 12 / 30 | Meteorology & Pressure Fronts (Tier 4 · 44/45) |
-| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 912/960) |
+| **Architecture & Worldcraft** | 25 / 28 | Monumental Skyline Composition (Tier 9 · 914/960) |
 | **Cartography & Expeditions** | 11 / 29 | Regional Landmark Cataloging (Tier 3 · 3/4) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 22/28) |
@@ -41,6 +41,7 @@
 
 ### Recently Mastered Specializations
 
+- **Kinetic Sculpture Automata** — Tier 10 *Engineering & FreeCAD* (Day 132)
 - **Grand Librarian Laureate** — Tier 10 *Literature & Communication* (Day 115)
 - **Seismic Base Isolation** — Tier 9 *Engineering & FreeCAD* (Day 101)
 - **Living Biome Architecture** — Tier 9 *Architecture & Worldcraft* (Day 95)
@@ -50,7 +51,6 @@
 - **Philosophical Maxim Crafting** — Tier 9 *Literature & Communication* (Day 62)
 - **Scientific Paper Abstracting** — Tier 8 *Literature & Communication* (Day 50)
 - **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 45)
-- **Glossaries & Knowledge Graphs** — Tier 7 *Literature & Communication* (Day 45)
 
 ## World Buildings Materialized
 
