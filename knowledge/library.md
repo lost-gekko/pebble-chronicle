@@ -18,3 +18,5 @@
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'write_note' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Building Balanced 3D Structures](books/bk_howto_build_structure.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'build_structure' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Studying Effectively at The Living Library](books/bk_howto_read_book.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'read_book' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'enter_gate' skill — received its How-To Manual on The… |

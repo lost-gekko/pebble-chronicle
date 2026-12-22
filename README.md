@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 1 (18:52) |
+| **Observation Timeline** | Day 1 (21:19) |
 | **Developmental Phase** | Phase 2 — **Tinkerer** (Lv.3) |
-| **Autonomously Acquired Capabilities** | **6 / 320** (4/36 core + 1/288 masteries) |
-| **Structured Long-Term Memory** | **72** memory nodes · **30** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **8 / 320** (6/36 core + 1/288 masteries) |
+| **Structured Long-Term Memory** | **82** memory nodes · **35** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
 | **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T0 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.12% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **1** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 23:36 UTC |
+| **Spatial Environment Mapped** | 0.13% explored (1/12 regions discovered) |
+| **Verified Consolidation Cycles** | **2** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-22 23:44 UTC |
 
 ---
 
@@ -100,7 +100,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.3 E-Rank** (Wandering Hatchling) · **Map:** 0.12% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 1
+> **Live Status:** Stage 2 (*Tinkerer*) · **Lv.3 E-Rank** (Wandering Hatchling) · **Map:** 0.13% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 2
 
 ### Skills Unlocked
 
@@ -108,16 +108,16 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 - **Brave the Shadow** — Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned 'fog'; walk to at open ground; pushed against the outer Fog of…
 - **Stack & Build 3D** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated naturally balanced pebbles…
 - **Find Your Voice** — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby mentioned 'help'; walk to…
+- **Read Library Books** — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to mentioned 'library'; walk to at studio hut; walk to at living…
+- **Challenge Shadow Gates** — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to mentioned 'gate'; curiosity discovery mentioned 'echo'; walk to at…
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **18:52** — Pebble learned Find Your Voice (ask_for_help) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and wished for help; poke nearby men
-- **18:52** — Pebble learned Stack & Build 3D (build_structure) — Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at glowing pond; investigated na
-- **18:02** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
-- **17:03** — Pebble reached Grandmaster mastery in poke nearby!
-- **16:29** — Pebble reached Adept mastery in inspect workspace!
-- **16:29** — [PC EXPLORE] Pebble opened 'desktop/experiments/sandbox_sparks.md' on his PC (Pocket Science Experiments (Python + numpy / scipy / sympy / matplotli)!
-- **16:22** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
+- **21:19** — Pebble reached Apprentice mastery in sleep consolidate!
+- **21:19** — Pebble learned Challenge Shadow Gates (enter_gate) — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to mentioned 'gate'; curiosity discove
+- **21:19** — Pebble learned Read Library Books (read_book) — Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to mentioned 'library'; walk to at studio h
+- **20:59** — [PC EXPLORE] Pebble opened 'desktop/blueprints/nature_geometry.md' on his PC (Nature's Geometry & Design Inspiration)!
+- **20:10** — [PC EXPLORE] Pebble opened 'desktop/music/world_scales.json' on his PC ({)!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

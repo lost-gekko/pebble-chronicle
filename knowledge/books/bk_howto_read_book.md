@@ -1,6 +1,6 @@
 # How-To Manual: Studying Effectively at The Living Library
 
-> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: unlocked the 'read_book' skill — received its How-To Manual on The…
+> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: unlocked the 'read_book' skill — received its How-To Manual on The…
 
 ## Chapter 1 — Walking to the Shelves & Reading Chapter by Chapter
 

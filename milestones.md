@@ -8,21 +8,23 @@
 | **Brave the Shadow** (`venture_fog`) | Adept | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
+| **Read Library Books** (`read_book`) | Novice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
+| **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 
-## 320-Skill Grand Mastery Atlas (6 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (8 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 10/2) |
-| **Architecture & Worldcraft** | 0 / 28 | Stable Cairn Footings (Tier 1 · 0/2) |
+| **Scientific Discovery** | 0 / 30 | Curiosity Observation Logging (Tier 1 · 11/2) |
+| **Architecture & Worldcraft** | 0 / 28 | Stable Cairn Footings (Tier 1 · 1/2) |
 | **Cartography & Expeditions** | 1 / 29 | Sanctuary Perimeter Survey (Tier 1 · 1/2) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 0 / 30 | Primary Pigment Mixing (Tier 1 · 0/1) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 1/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 2/1) |
 
 ### Recently Mastered Specializations
 

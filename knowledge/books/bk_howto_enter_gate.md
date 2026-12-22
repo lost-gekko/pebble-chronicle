@@ -1,6 +1,6 @@
 # How-To Manual: Challenging Shadow Gates Safely
 
-> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: unlocked the 'enter_gate' skill — received its How-To Manual on The…
+> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: unlocked the 'enter_gate' skill — received its How-To Manual on The…
 
 ## Chapter 1 — Checking Gate Rank & Your Energy
 
