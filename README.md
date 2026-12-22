@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 133) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 134) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -47,7 +47,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Instance | Role & Behavioral Prior | Verified Code | Field Notes | Consolidations | Latest Autonomous Focus |
 |---|---|---:|---:|---:|---|
-| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 |  |
+| **Pebble** (gecko) | Curious Sanctuary Explorer & Spatial Builder | 174 | 0 | 122 | sleep_consolidate |
 | **Pip** (bird) | Self-Taught Flying Pattern-Seeker & Engineer (Flight Discovered Day 6) | 431 | 387 | 14 | Iterating on code lab |
 | **Moss** (frog) | Methodical Pond Scientist, Mathematician & Architect | 230 | 387 | 98 | Verified math study: day132_math_study_1160.py |
 
@@ -55,11 +55,11 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 133)
+## 3. Live Longitudinal Telemetry (Observation Day 134)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 133 (02:53) |
+| **Observation Timeline** | Day 134 (01:20) |
 | **Developmental Phase** | Phase 5 — **Master Architect** (Lv.24) |
 | **Autonomously Acquired Capabilities** | **169 / 320** (19/36 core + 149/288 masteries) |
 | **Structured Long-Term Memory** | **1920** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -67,7 +67,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **1027** total (CAD T3 · Art T3 · Code T3 · Audio T3) |
 | **Spatial Environment Mapped** | 0.88% explored (3/12 regions discovered) |
 | **Verified Consolidation Cycles** | **26** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 03:34 UTC |
+| **Last Telemetry Sync** | 2026-12-22 04:36 UTC |
 
 ---
 
@@ -115,13 +115,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 5 (*Master Architect*) · **Lv.24 C-Rank** (Wandering Hatchling) · **Map:** 0.88% (3/12 places) · **Books:** 2/167 · **GPU Evolutions:** 26
 
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:34 (`walk_to`)** — *At open ground (mist) · top drive: curiosity 12%*
-  - **Recalled:** - Listening to the mist air settle around basking rock. - Listening to the clear air settle around basking rock. - Listening to the rain…
-  - **Scratchpad:** I notice a few stray notes from earlier notes. A few things caught my eye. A few more can be explored. A few are still a bit fuzzy. A few can be explored a little more. A few have a few notes. A few…
-  - **Neural Weighing:** `walk_to` 25%, `craft_sculta` 13%, `build_structure` 12%
-  - **Thought:** *"Exploring the path over to glowing moss tuft to see what changed."*
+- Quiet day basking on the warm stone and observing the sanctuary.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
