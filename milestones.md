@@ -10,7 +10,7 @@
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
-| **Challenge Shadow Gates** (`enter_gate`) | Apprentice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
+| **Challenge Shadow Gates** (`enter_gate`) | Adept | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
@@ -19,7 +19,7 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (43 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (44 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -28,14 +28,15 @@
 | **Scientific Discovery** | 9 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
 | **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 14/16) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
-| **Shadow & Tower Mastery** | 1 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 45/52) |
+| **Shadow & Tower Mastery** | 2 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
+| **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 49/52) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 17/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 18/1) |
 
 ### Recently Mastered Specializations
 
+- **Spire Floor 5 Endurance** — Tier 3 *Shadow & Tower Mastery* (Day 8)
 - **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 8)
 - **Meteorology & Pressure Fronts** — Tier 4 *Scientific Discovery* (Day 8)
 - **Geometric Tessellation Grids** — Tier 4 *Visual Arts & Geometry* (Day 7)
@@ -45,7 +46,6 @@
 - **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 5)
 - **Tower Entrance Attunement** — Tier 3 *Shadow & Tower Mastery* (Day 5)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 5)
-- **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 4)
 
 ## World Buildings Materialized
 

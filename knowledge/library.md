@@ -1,13 +1,13 @@
 # The Living Library — Readable Books & Reading Log
 
 - **Books Completed:** 0 / 167
-- **Total Chapters Studied:** 0
+- **Total Chapters Studied:** 1
 - **Click any unlocked book title below to read its full chapters right here on GitHub!**
 - Want to unlock a rare Patron-Funded Master Tome for Pebble? Browse **[STORE_CATALOG.md](../STORE_CATALOG.md)**!
 
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
-| **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
+| **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 1/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
 | **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 0/5 | Earned on Day 3: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
