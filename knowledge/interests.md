@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (32.2) | 59.9% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.7) | 16.2% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (8.4) | 15.6% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.9) | 1.7% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.5% |
+| **Stories, Language & Philosophy** | `██████░░░░` (31.3) | 57.0% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.2) | 18.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (8.4) | 15.2% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.5) | 4.6% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (1.3) | 2.4% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.5m away) to read
+- **Day 5 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
+- **Day 5 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.6m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.4m away) to read
 - **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 5 — Baseball's Sad Lexicon** *(offline_wiki · Stories, Language & Philosophy)* — " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce…
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.3m away) to read
-- **Day 5 — Ned Manning** *(wiki_rabbit_hole · Open Exploration)* — Ned Manning is an Australian playwright, actor and teacher, whose film credits include the lead role in Dead End Drive-In (1986) and an…
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
-- **Day 5 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.5m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.7m away) to read
+- **Day 5 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 5 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (2.97ms)
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.2m away) to read
+- **Day 5 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall

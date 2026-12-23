@@ -1,12 +1,21 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 2 (3 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 2 (4 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (26 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (29 Pillow PNG artworks)
 - **Coding Academy:** Tier 1 (0 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
+
+### `d5_t762_aurora_flow.png`
+![d5_t762_aurora_flow.png](art/d5_t762_aurora_flow.png)
+
+### `d5_t741_aurora_flow.png`
+![d5_t741_aurora_flow.png](art/d5_t741_aurora_flow.png)
+
+### `d5_t732_aurora_flow.png`
+![d5_t732_aurora_flow.png](art/d5_t732_aurora_flow.png)
 
 ### `d5_t701_recursive_tree.png`
 ![d5_t701_recursive_tree.png](art/d5_t701_recursive_tree.png)
@@ -22,15 +31,6 @@
 
 ### `d5_t635_recursive_tree.png`
 ![d5_t635_recursive_tree.png](art/d5_t635_recursive_tree.png)
-
-### `d5_t611_recursive_tree.png`
-![d5_t611_recursive_tree.png](art/d5_t611_recursive_tree.png)
-
-### `d5_t601_julia_nebula.png`
-![d5_t601_julia_nebula.png](art/d5_t601_julia_nebula.png)
-
-### `d5_t594_aurora_flow.png`
-![d5_t594_aurora_flow.png](art/d5_t594_aurora_flow.png)
 
 ## Python Coding Labs
 
