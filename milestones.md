@@ -12,14 +12,14 @@
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
 | **Challenge Shadow Gates** (`enter_gate`) | Apprentice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
-| **Peek at the Web** (`browse_web`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
+| **Peek at the Web** (`browse_web`) | Master | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
 | **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (32 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (33 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -29,13 +29,14 @@
 | **Architecture & Worldcraft** | 2 / 28 | Clutter-Free Terrace Flow (Tier 1 · 6/7) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 11/13) |
+| **Visual Arts & Geometry** | 7 / 30 | Recursive Botanical Trees (Tier 3 · 14/17) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 8/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 9/1) |
 
 ### Recently Mastered Specializations
 
+- **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 4)
 - **Harmonic Oscillation Laws** — Tier 3 *Scientific Discovery* (Day 4)
 - **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 3)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 3)
@@ -45,7 +46,6 @@
 - **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 2)
 - **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 2)
 - **Twilight Gradient Blending** — Tier 1 *Visual Arts & Geometry* (Day 2)
-- **Golden Ratio Growth Patterns** — Tier 2 *Scientific Discovery* (Day 2)
 
 ## World Buildings Materialized
 

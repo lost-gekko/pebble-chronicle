@@ -2,11 +2,20 @@
 
 - **FreeCAD Engineering:** Tier 2 (3 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (11 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (14 Pillow PNG artworks)
 - **Coding Academy:** Tier 1 (0 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
+
+### `d4_t514_gecko_pawprints.png`
+![d4_t514_gecko_pawprints.png](art/d4_t514_gecko_pawprints.png)
+
+### `d4_t501_aurora_flow.png`
+![d4_t501_aurora_flow.png](art/d4_t501_aurora_flow.png)
+
+### `d4_t490_twilight_puddle.png`
+![d4_t490_twilight_puddle.png](art/d4_t490_twilight_puddle.png)
 
 ### `d3_t417_aurora_flow.png`
 ![d3_t417_aurora_flow.png](art/d3_t417_aurora_flow.png)
@@ -22,15 +31,6 @@
 
 ### `d2_t263_recursive_tree.png`
 ![d2_t263_recursive_tree.png](art/d2_t263_recursive_tree.png)
-
-### `d2_t236_glowing_grove.png`
-![d2_t236_glowing_grove.png](art/d2_t236_glowing_grove.png)
-
-### `d2_t216_stained_lantern.png`
-![d2_t216_stained_lantern.png](art/d2_t216_stained_lantern.png)
-
-### `d2_t207_stained_lantern.png`
-![d2_t207_stained_lantern.png](art/d2_t207_stained_lantern.png)
 
 ## Python Coding Labs
 

@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 4 (13:27) |
+| **Observation Timeline** | Day 4 (20:02) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.6) |
-| **Autonomously Acquired Capabilities** | **32 / 320** (14/36 core + 17/288 masteries) |
-| **Structured Long-Term Memory** | **244** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **33 / 320** (14/36 core + 18/288 masteries) |
+| **Structured Long-Term Memory** | **267** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **14** total (CAD T2 · Art T3 · Code T1 · Audio T0) |
-| **Spatial Environment Mapped** | 0.38% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **8** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-23 02:51 UTC |
+| **Autonomous Multi-Modal Artifacts** | **17** total (CAD T2 · Art T3 · Code T1 · Audio T0) |
+| **Spatial Environment Mapped** | 0.40% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **9** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 03:10 UTC |
 
 ---
 
@@ -100,9 +100,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-![Latest Autonomous Artwork](creations/art/d3_t417_aurora_flow.png)
+![Latest Autonomous Artwork](creations/art/d4_t514_gecko_pawprints.png)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.38% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 8
+> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.40% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 9
 
 ### Skills Unlocked
 
@@ -110,16 +110,16 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **13:27** — Pebble learned Ascend the Tower (climb_tower) — Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower'
-- **12:09** — [RABBIT HOLE] Pebble stumbled onto 'Maurice Leyland' (Wikipedia) in his offline encyclopedia!
-- **09:23** — [RABBIT HOLE] Pebble stumbled onto 'St Botolph's Church, Quarrington' (Wikipedia) in his offline encyclopedia!
-- **07:50** — Pebble reached Apprentice mastery in build structure!
-- **07:50** — Pebble built a Trail Waystation 'small stone shelter near the stacked pebbles' at (-11.58, -16.38) — cleared 64m of fog & extended expedition reach +140m!
-- **06:15** — Pebble reached Apprentice mastery in craft sculta!
-- **06:15** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.96ms watertight .glb) at (1.0, 9.15)!
-- **06:15** — Through hands-on Sculta & CAD crafting, Pebble reached Tier 2 (Boolean Carver)!
-- **05:28** — [SKILL MASTERY] Pebble mastered 'Harmonic Oscillation Laws' (T3 Scientific Discovery)!
-- **05:26** — Daily Quest Complete! Streak x4 (+72 XP)
+- **19:29** — Pebble discovered stray amber radio shimmer: The pulse beats short-short-long, like a distant greeting carried on light.
+- **19:03** — Pebble reached Grandmaster mastery in inspect workspace!
+- **18:56** — [RABBIT HOLE] Pebble stumbled onto 'Marc Ravalomanana' (Wikipedia) in his offline encyclopedia!
+- **18:39** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
+- **18:04** — [RABBIT HOLE] Pebble stumbled onto 'Nation Alliance Party' (Wikipedia) in his offline encyclopedia!
+- **17:53** — [SKILL MASTERY] Pebble mastered 'Stained-Glass Lantern Light' (T3 Visual Arts & Geometry)!
+- **15:46** — [RABBIT HOLE] Pebble stumbled onto 'Hermann Göring' (Wikipedia) in his offline encyclopedia!
+- **14:40** — [RABBIT HOLE] Pebble stumbled onto 'Vere Bird, Jr.' (Wikipedia) in his offline encyclopedia!
+- **13:35** — Pebble reached Master mastery in browse web!
+- **13:35** — [RABBIT HOLE] Pebble stumbled onto 'Billie Jenkins' (Wikipedia) in his offline encyclopedia!
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
