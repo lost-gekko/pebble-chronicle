@@ -2,35 +2,35 @@
 
 - **FreeCAD Engineering:** Tier 2 (3 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (18 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (26 Pillow PNG artworks)
 - **Coding Academy:** Tier 1 (0 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
-### `d5_t574_julia_nebula.png`
-![d5_t574_julia_nebula.png](art/d5_t574_julia_nebula.png)
+### `d5_t701_recursive_tree.png`
+![d5_t701_recursive_tree.png](art/d5_t701_recursive_tree.png)
 
-### `d5_t568_gecko_pawprints.png`
-![d5_t568_gecko_pawprints.png](art/d5_t568_gecko_pawprints.png)
+### `d5_t678_aurora_flow.png`
+![d5_t678_aurora_flow.png](art/d5_t678_aurora_flow.png)
 
-### `d4_t549_aurora_flow.png`
-![d4_t549_aurora_flow.png](art/d4_t549_aurora_flow.png)
+### `d5_t669_aurora_flow.png`
+![d5_t669_aurora_flow.png](art/d5_t669_aurora_flow.png)
 
-### `d4_t522_aurora_flow.png`
-![d4_t522_aurora_flow.png](art/d4_t522_aurora_flow.png)
+### `d5_t658_gecko_pawprints.png`
+![d5_t658_gecko_pawprints.png](art/d5_t658_gecko_pawprints.png)
 
-### `d4_t514_gecko_pawprints.png`
-![d4_t514_gecko_pawprints.png](art/d4_t514_gecko_pawprints.png)
+### `d5_t635_recursive_tree.png`
+![d5_t635_recursive_tree.png](art/d5_t635_recursive_tree.png)
 
-### `d4_t501_aurora_flow.png`
-![d4_t501_aurora_flow.png](art/d4_t501_aurora_flow.png)
+### `d5_t611_recursive_tree.png`
+![d5_t611_recursive_tree.png](art/d5_t611_recursive_tree.png)
 
-### `d4_t490_twilight_puddle.png`
-![d4_t490_twilight_puddle.png](art/d4_t490_twilight_puddle.png)
+### `d5_t601_julia_nebula.png`
+![d5_t601_julia_nebula.png](art/d5_t601_julia_nebula.png)
 
-### `d3_t417_aurora_flow.png`
-![d3_t417_aurora_flow.png](art/d3_t417_aurora_flow.png)
+### `d5_t594_aurora_flow.png`
+![d5_t594_aurora_flow.png](art/d5_t594_aurora_flow.png)
 
 ## Python Coding Labs
 

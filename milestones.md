@@ -19,23 +19,26 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (35 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (38 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 3/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 7 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
+| **Scientific Discovery** | 8 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
 | **Architecture & Worldcraft** | 3 / 28 | Symmetrical Gateway Framing (Tier 2 · 7/11) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
-| **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 8 / 30 | Bioluminescent Glow Layering (Tier 3 · 18/22) |
+| **Shadow & Tower Mastery** | 1 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
+| **Visual Arts & Geometry** | 9 / 30 | Atmospheric Mist Depth (Tier 4 · 26/28) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 11/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 12/1) |
 
 ### Recently Mastered Specializations
 
+- **Thermal Equilibrium Modeling** — Tier 4 *Scientific Discovery* (Day 5)
+- **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 5)
+- **Tower Entrance Attunement** — Tier 3 *Shadow & Tower Mastery* (Day 5)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 5)
 - **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 4)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 4)
@@ -43,9 +46,6 @@
 - **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 3)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 3)
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 2)
-- **Stable Cairn Footings** — Tier 1 *Architecture & Worldcraft* (Day 2)
-- **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 2)
-- **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 2)
 
 ## World Buildings Materialized
 

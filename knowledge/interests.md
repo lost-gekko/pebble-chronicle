@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (30.5) | 56.4% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.4) | 15.5% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (8.2) | 15.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.3) | 4.3% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (2.0) | 3.6% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.7% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.6) | 1.1% |
+| **Stories, Language & Philosophy** | `██████░░░░` (32.2) | 59.9% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (8.7) | 16.2% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (8.4) | 15.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.4) | 0.8% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.3) | 0.5% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.4m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
-- **Day 5 — Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Julia Set Starlight Nebula' (v18) on the Gallery Wall
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.6m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
-- **Day 5 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v17) on the Gallery Wall
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (21.9m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
 - **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.5m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.0m away) to read
+- **Day 5 — Baseball's Sad Lexicon** *(offline_wiki · Stories, Language & Philosophy)* — " Baseball's Sad Lexicon, " also known as " Tinker to Evers to Chance " after its refrain, is a 1910 baseball poem by Franklin Pierce…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.3m away) to read
+- **Day 5 — Ned Manning** *(wiki_rabbit_hole · Open Exploration)* — Ned Manning is an Australian playwright, actor and teacher, whose film credits include the lead role in Dead End Drive-In (1986) and an…
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.6m away) to read
+- **Day 5 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.5m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.7m away) to read

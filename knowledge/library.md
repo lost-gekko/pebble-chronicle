@@ -18,6 +18,7 @@
 | **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 2 real artworks on the Gallery Wall |
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: investigated the Glass Studio Terminal twice |
 | **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 2: researched a real page on the wider web |
+| **[📖 Manual of the 100-Floor Tower](books/bk_tower_tactics.md)** | Cartography | Ch. 0/1 | Earned on Day 5: cleared Floor 1 of the Tower of Echoes |
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline… |
 | **[📖 Mechanics, Bridges & Structural Forces](books/bk_physics_mechanics.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: engineered 2 FreeCAD solids or reached Lv. 6 |
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
