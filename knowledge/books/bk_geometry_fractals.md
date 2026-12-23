@@ -1,6 +1,6 @@
 # Sacred Geometry, Symmetries & Fractals
 
-> **Discipline:** Art & Color · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 6: painted 3 artworks or completed Digital Brushwork
+> **Discipline:** Art & Color · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: painted 3 artworks or completed Digital Brushwork
 
 ## Chapter 1 — Phyllotaxis & the Golden Angle
 

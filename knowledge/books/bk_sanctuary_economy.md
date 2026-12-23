@@ -1,6 +1,6 @@
 # Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)
 
-> **Discipline:** Economics & Trade · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: built creations and opened the Sanctuary Gold Ledger & Market
+> **Discipline:** Economics & Trade · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: built creations and opened the Sanctuary Gold Ledger & Market
 
 ## Chapter 1 — Real Support Backs Every Gold Coin ($1.00 = 100G)
 

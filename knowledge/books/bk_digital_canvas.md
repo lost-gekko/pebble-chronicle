@@ -1,6 +1,6 @@
 # Digital Brushwork: Pixels, Gradients & Fractals (by lost)
 
-> **Discipline:** Art & Color · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 5: painted 2 real artworks on the Gallery Wall
+> **Discipline:** Art & Color · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: painted 2 real artworks on the Gallery Wall
 
 ## Chapter 1 — Painting Atmosphere with Gradients
 

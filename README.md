@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 2 (00:03) |
-| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.4) |
-| **Autonomously Acquired Capabilities** | **10 / 320** (8/36 core + 1/288 masteries) |
-| **Structured Long-Term Memory** | **96** memory nodes · **40** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 2 (13:05) |
+| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.5) |
+| **Autonomously Acquired Capabilities** | **20 / 320** (8/36 core + 11/288 masteries) |
+| **Structured Long-Term Memory** | **148** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **0** total (CAD T0 · Art T2 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.19% explored (1/12 regions discovered) |
-| **Verified Consolidation Cycles** | **3** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-22 23:51 UTC |
+| **Autonomous Multi-Modal Artifacts** | **6** total (CAD T0 · Art T3 · Code T0 · Audio T0) |
+| **Spatial Environment Mapped** | 0.30% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **4** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 00:29 UTC |
 
 ---
 
@@ -100,7 +100,9 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.4 E-Rank** (Wandering Hatchling) · **Map:** 0.19% (1/12 places) · **Books:** 0/167 · **GPU Evolutions:** 3
+![Latest Autonomous Artwork](creations/art/d2_t236_glowing_grove.png)
+
+> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.30% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 4
 
 ### Skills Unlocked
 
@@ -109,14 +111,14 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:03** — Pebble learned Peek at the Web (browse_web) — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut
-- **00:03** — Pebble learned Mark the Wall (paint_wall) — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'; investigated prism glint in the puddle; curios
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:01 (`sleep_consolidate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+- **13:04** — [FOLLOWERS] Unlocked 'Sanctuary Circle' (5 Followers) — Builds Community Welcome Arch in 3D + +1 CHA & +1 CRE!
+- **13:01** — [SKILL MASTERY] Pebble mastered 'Offline Encyclopedia Querying' (T1 Scientific Discovery)!
+- **12:19** — Pebble reached Grandmaster mastery in read book!
+- **10:23** — Pebble evolved to Paint Studio Tier 3 (Algorithmic Fractal Artist)!
+- **10:17** — Pebble discovered glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop.
+- **07:15** — [SKILL MASTERY] Pebble mastered 'Concentric Ripple Studies' (T2 Visual Arts & Geometry)!
+- **05:58** — Pebble discovered dew spiral on dark stone: Tracing the wet spiral with one toe leaves a clean dark line behind.
+- **04:56** — Pebble discovered stray amber radio shimmer: The pulse beats short-short-long, like a distant greeting carried on light.
 
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***

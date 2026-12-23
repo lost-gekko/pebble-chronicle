@@ -10,10 +10,16 @@
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
+| **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
+| **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 2 real artworks on the Gallery Wall |
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: investigated the Glass Studio Terminal twice |
+| **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 2: researched a real page on the wider web |
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline… |
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
+| **[📖 Sacred Geometry, Symmetries & Fractals](books/bk_geometry_fractals.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 3 artworks or completed Digital Brushwork |
+| **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Ch. 0/3 | Earned on Day 2: created real code, art, or 3D models ready to share on a public GitHub… |
+| **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Ch. 0/2 | Earned on Day 2: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 Of Wings & Ember: The Natural History of Dragons (by lost)](books/bk_dragon_lore.md)** | Myth & Imagination | Ch. 0/4 | Earned on Day 2: gifted to The Living Library by lost — learn about dragons, swept wings… |
 | **[📖 How-To Manual: Asking Clear Questions & Self-Reliance](books/bk_howto_ask_for_help.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'ask_for_help' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |

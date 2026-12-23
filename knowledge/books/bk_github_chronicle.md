@@ -1,6 +1,6 @@
 # Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)
 
-> **Discipline:** Publishing & Version Control · **Status:** Ch. 0/3 · **How Unlocked:** Earned on Day 3: created real code, art, or 3D models ready to share on a public GitHub…
+> **Discipline:** Publishing & Version Control · **Status:** Ch. 0/3 · **How Unlocked:** Earned on Day 2: created real code, art, or 3D models ready to share on a public GitHub…
 
 ## Chapter 1 — Repositories, Commits & Clear Messages
 
