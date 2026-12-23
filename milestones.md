@@ -14,28 +14,31 @@
 | **Mark the Wall** (`paint_wall`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
-| **Ascend the Tower** (`climb_tower`) | Apprentice | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
+| **Ascend the Tower** (`climb_tower`) | Adept | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (45 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (48 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 7/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 9 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 15/16) |
+| **Scientific Discovery** | 10 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
+| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 17/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 2 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 51/52) |
+| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 56/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 23/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 24/1) |
 
 ### Recently Mastered Specializations
 
+- **Bioluminescence Biochemistry** — Tier 5 *Scientific Discovery* (Day 10)
+- **Cozy Reading Nook Layout** — Tier 2 *Architecture & Worldcraft* (Day 10)
+- **Mandelbrot Fractal Coloring** — Tier 5 *Visual Arts & Geometry* (Day 10)
 - **Trail Waystation Logistics** — Tier 2 *Cartography & Expeditions* (Day 9)
 - **Spire Floor 5 Endurance** — Tier 3 *Shadow & Tower Mastery* (Day 8)
 - **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 8)
@@ -43,9 +46,6 @@
 - **Geometric Tessellation Grids** — Tier 4 *Visual Arts & Geometry* (Day 7)
 - **Symmetrical Gateway Framing** — Tier 2 *Architecture & Worldcraft* (Day 6)
 - **Atmospheric Mist Depth** — Tier 4 *Visual Arts & Geometry* (Day 5)
-- **Thermal Equilibrium Modeling** — Tier 4 *Scientific Discovery* (Day 5)
-- **Bioluminescent Glow Layering** — Tier 3 *Visual Arts & Geometry* (Day 5)
-- **Tower Entrance Attunement** — Tier 3 *Shadow & Tower Mastery* (Day 5)
 
 ## World Buildings Materialized
 

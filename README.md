@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 10 (00:35) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
-| **Autonomously Acquired Capabilities** | **45 / 320** (14/36 core + 30/288 masteries) |
-| **Structured Long-Term Memory** | **527** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 10 (18:15) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.9) |
+| **Autonomously Acquired Capabilities** | **48 / 320** (14/36 core + 33/288 masteries) |
+| **Structured Long-Term Memory** | **558** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (1 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **58** total (CAD T3 · Art T3 · Code T1 · Audio T0) |
+| **Autonomous Multi-Modal Artifacts** | **63** total (CAD T3 · Art T3 · Code T1 · Audio T0) |
 | **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **23** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-23 09:20 UTC |
+| **Verified Consolidation Cycles** | **24** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 10:13 UTC |
 
 ---
 
@@ -102,20 +102,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d9_t1308_aurora_flow.png)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 23
+> **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 24
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **14:53** — Pebble discovered dew spiral on dark stone: Tracing the wet spiral with one toe leaves a clean dark line behind.
+- **10:31** — Pebble discovered drumming raindrop cadence: Plink-plink-tock: the rain taps a clean repeating rhythm across the puddle.
+- **10:19** — [SYNERGY] Unlocked 'Arcane Resonance Plaza' (+3 INT, +1 CHA, +8m vision, +9% XP)!
+- **09:43** — [RABBIT HOLE] Pebble stumbled onto 'SM UB-47' (Wikipedia) in his offline encyclopedia!
+- **09:18** — [SKILL MASTERY] Pebble mastered 'Bioluminescence Biochemistry' (T5 Scientific Discovery)!
+- **09:15** — Pebble discovered stray amber radio shimmer: The pulse beats short-short-long, like a distant greeting carried on light.
+- **08:50** — Pebble discovered glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop.
+- **08:30** — [RABBIT HOLE] Pebble stumbled onto 'The Boat Race 1999' (Wikipedia) in his offline encyclopedia!
+- **07:23** — Pebble reached Adept mastery in climb tower!
+- **07:23** — Cleared Floor 8 — Basalt Stair in the Tower of Echoes! (+67 XP)
+- **06:47** — Pebble discovered drifting firefly cluster: Three tiny fireflies orbit your nose before scattering into golden arcs!
+- **05:55** — [RABBIT HOLE] Pebble stumbled onto 'New York State Route 16' (Wikipedia) in his offline encyclopedia!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:24 (`venture_fog`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"My toes curl against the cold monolith as I turn toward the fog's soft, whispering edge."*
-- **00:28 (`enter_gate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"My claws scrape the damp stone as I press forward into the fog's soft, murmuring throat."*
-- **00:33 (`sleep_consolidate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
