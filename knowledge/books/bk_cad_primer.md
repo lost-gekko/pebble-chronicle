@@ -1,6 +1,6 @@
 # FreeCAD Primer: Primitives, Coordinates & Solids (by lost)
 
-> **Discipline:** CAD & Engineering · **Status:** Ch. 0/3 · **How Unlocked:** Earned on Day 1: opened Tinkerer's Workshop or practiced building & Python scripts
+> **Discipline:** CAD & Engineering · **Status:** Ch. 0/3 · **How Unlocked:** Earned on Day 2: opened Tinkerer's Workshop or practiced building & Python scripts
 
 ## Chapter 1 — Thinking in X, Y & Z Coordinates
 

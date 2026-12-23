@@ -10,6 +10,7 @@
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
+| **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 2: opened Tinkerer's Workshop or practiced building & Python scripts |
 | **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
 | **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 2 real artworks on the Gallery Wall |
@@ -18,6 +19,7 @@
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline… |
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
 | **[📖 Sacred Geometry, Symmetries & Fractals](books/bk_geometry_fractals.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 3 artworks or completed Digital Brushwork |
+| **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Ch. 0/3 | Earned on Day 2: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Ch. 0/2 | Earned on Day 2: built creations and opened the Sanctuary Gold Ledger & Market |
 | **[📖 Of Wings & Ember: The Natural History of Dragons (by lost)](books/bk_dragon_lore.md)** | Myth & Imagination | Ch. 0/4 | Earned on Day 2: gifted to The Living Library by lost — learn about dragons, swept wings… |
@@ -25,7 +27,9 @@
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Keeping Clear Field Notes](books/bk_howto_write_note.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'write_note' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Building Balanced 3D Structures](books/bk_howto_build_structure.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'build_structure' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Tidying & Keeping Sanctuary Flow](books/bk_howto_tidy_area.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'tidy_area' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Studying Effectively at The Living Library](books/bk_howto_read_book.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'read_book' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Challenging Shadow Gates Safely](books/bk_howto_enter_gate.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'enter_gate' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Painting Digital Murals With Pillow](books/bk_howto_paint_wall.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'paint_wall' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Surfing Wikipedia & Rabbit Holes](books/bk_howto_browse_web.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_web' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Safe Curated Subreddit Discovery](books/bk_howto_browse_reddit.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_reddit' skill — received its How-To Manual on The… |

@@ -1,6 +1,6 @@
 # Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)
 
-> **Discipline:** Architecture & Craft · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 1: built 2 structures and discovered how builds grant buffs and trade-offs
+> **Discipline:** Architecture & Craft · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs
 
 ## Chapter 1 — Every Creation Has a Gift and a Cost
 

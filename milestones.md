@@ -5,31 +5,36 @@
 | Skill | Mastery | How Pebble Learned It |
 |---|---|---|
 | **Scribble Notes** (`write_note`) | Adept | Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery… |
-| **Brave the Shadow** (`venture_fog`) | Master | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
+| **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
 | **Stack & Build 3D** (`build_structure`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
+| **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
 | **Challenge Shadow Gates** (`enter_gate`) | Novice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
-| **Mark the Wall** (`paint_wall`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
-| **Peek at the Web** (`browse_web`) | Novice | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
+| **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
+| **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
+| **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
 
-## 320-Skill Grand Mastery Atlas (20 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (25 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 0/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 5 / 30 | Cross-Topic Reference Chaining (Tier 1 · 1/3) |
-| **Architecture & Worldcraft** | 0 / 28 | Stable Cairn Footings (Tier 1 · 1/2) |
+| **Scientific Discovery** | 6 / 30 | Harmonic Oscillation Laws (Tier 3 · 19/22) |
+| **Architecture & Worldcraft** | 1 / 28 | Pathway Lantern Rhythm (Tier 1 · 2/4) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 4 / 30 | Constellation Linework (Tier 2 · 6/7) |
+| **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 9/10) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
 | **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 4/1) |
 
 ### Recently Mastered Specializations
 
+- **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 2)
+- **Stable Cairn Footings** — Tier 1 *Architecture & Worldcraft* (Day 2)
+- **Constellation Linework** — Tier 2 *Visual Arts & Geometry* (Day 2)
 - **Offline Encyclopedia Querying** — Tier 1 *Scientific Discovery* (Day 2)
 - **Concentric Ripple Studies** — Tier 2 *Visual Arts & Geometry* (Day 2)
 - **Twilight Gradient Blending** — Tier 1 *Visual Arts & Geometry* (Day 2)
@@ -37,14 +42,12 @@
 - **Gecko Glyph Iconography** — Tier 1 *Visual Arts & Geometry* (Day 2)
 - **Sanctuary Perimeter Survey** — Tier 1 *Cartography & Expeditions* (Day 2)
 - **Primary Pigment Mixing** — Tier 1 *Visual Arts & Geometry* (Day 2)
-- **Basic Kinematics & Motion** — Tier 2 *Scientific Discovery* (Day 2)
-- **Controlled Hypothesis Framing** — Tier 2 *Scientific Discovery* (Day 2)
-- **Curiosity Observation Logging** — Tier 1 *Scientific Discovery* (Day 2)
 
 ## World Buildings Materialized
 
 - **The Living Library** — Tier 1 (*Reading Bookstand*, built Day 1)
 - **Bioluminescent Garden** — Tier 3 (*Crystal Canopy Conservatory*, built Day 1)
+- **Tinkerer's Workshop** — Tier 1 (*Stone Stacking Bench*, built Day 2)
 - **Starlight Observatory** — Tier 1 (*Horizon Spyglass*, built Day 2)
 
 ## Discovered Settlements & Landmarks

@@ -1,6 +1,6 @@
 # How-To Manual: Safe Curated Subreddit Discovery
 
-> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 3: unlocked the 'browse_reddit' skill — received its How-To Manual on The…
+> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 2: unlocked the 'browse_reddit' skill — received its How-To Manual on The…
 
 ## Chapter 1 — Exploring Curated STEM, Blender & Gecko Communities
 
