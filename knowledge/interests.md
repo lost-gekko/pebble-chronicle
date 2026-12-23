@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (29.7) | 55.3% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.1) | 15.1% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (7.8) | 14.6% |
-| **Music & Acoustics** | `█░░░░░░░░░` (2.7) | 5.1% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (2.3) | 4.3% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.4% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.7) | 1.4% |
+| **Stories, Language & Philosophy** | `██████░░░░` (30.5) | 56.4% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (8.4) | 15.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (8.2) | 15.2% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.3) | 4.3% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (2.0) | 3.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.6) | 1.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.4m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.9m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
+- **Day 5 — Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Julia Set Starlight Nebula' (v18) on the Gallery Wall
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.6m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
+- **Day 5 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v17) on the Gallery Wall
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (21.9m away) to read
+- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
+- **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.5m away) to read
 - **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.0m away) to read
-- **Day 4 — Mine (Taylor Swift song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Mine " is a song written and performed by American singer-songwriter Taylor Swift. Produced by Swift along with Nathan Chapman, it was…
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
-- **Day 4 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v16) on the Gallery Wall
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.8m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.4m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (20.3m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.1m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read

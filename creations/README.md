@@ -2,11 +2,17 @@
 
 - **FreeCAD Engineering:** Tier 2 (3 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (16 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (18 Pillow PNG artworks)
 - **Coding Academy:** Tier 1 (0 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
+
+### `d5_t574_julia_nebula.png`
+![d5_t574_julia_nebula.png](art/d5_t574_julia_nebula.png)
+
+### `d5_t568_gecko_pawprints.png`
+![d5_t568_gecko_pawprints.png](art/d5_t568_gecko_pawprints.png)
 
 ### `d4_t549_aurora_flow.png`
 ![d4_t549_aurora_flow.png](art/d4_t549_aurora_flow.png)
@@ -25,12 +31,6 @@
 
 ### `d3_t417_aurora_flow.png`
 ![d3_t417_aurora_flow.png](art/d3_t417_aurora_flow.png)
-
-### `d3_t403_julia_nebula.png`
-![d3_t403_julia_nebula.png](art/d3_t403_julia_nebula.png)
-
-### `d2_t328_twilight_puddle.png`
-![d2_t328_twilight_puddle.png](art/d2_t328_twilight_puddle.png)
 
 ## Python Coding Labs
 
