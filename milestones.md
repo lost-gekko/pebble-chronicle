@@ -12,9 +12,9 @@
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
 | **Challenge Shadow Gates** (`enter_gate`) | Apprentice | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Master | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
-| **Peek at the Web** (`browse_web`) | Master | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
+| **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
-| **Ascend the Tower** (`climb_tower`) | Novice | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
+| **Ascend the Tower** (`climb_tower`) | Apprentice | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
@@ -23,16 +23,16 @@
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 4/1) |
+| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 5/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 8 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 3 / 28 | Symmetrical Gateway Framing (Tier 2 · 8/11) |
+| **Architecture & Worldcraft** | 3 / 28 | Symmetrical Gateway Framing (Tier 2 · 10/11) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 1 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 10 / 30 | Geometric Tessellation Grids (Tier 4 · 29/35) |
+| **Visual Arts & Geometry** | 10 / 30 | Geometric Tessellation Grids (Tier 4 · 31/35) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 13/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 14/1) |
 
 ### Recently Mastered Specializations
 

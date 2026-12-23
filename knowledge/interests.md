@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (31.3) | 57.0% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (10.2) | 18.5% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (8.4) | 15.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.5) | 4.6% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (1.3) | 2.4% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.3) | 0.6% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Stories, Language & Philosophy** | `██████░░░░` (31.9) | 58.7% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (9.8) | 18.1% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (8.2) | 15.0% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.5) | 1.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.3% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.5m away) to read
-- **Day 5 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
-- **Day 5 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.6m away) to read
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.4m away) to read
-- **Day 5 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 5 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
-- **Day 5 — Pebble's Carved Nordic Barrow Gate** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 2 3D .glb: Pebble's Carved Nordic Barrow Gate (2.97ms)
-- **Day 5 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.2m away) to read
-- **Day 5 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (18.1m away) to read
+- **Day 6 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
+- **Day 6 — Moonlit Horizon & Reflections** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 2 PNG artwork 'Moonlit Horizon & Reflections' (v25) on the Gallery Wall
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.0m away) to read
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.7m away) to read
+- **Day 6 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.9m away) to read
+- **Day 6 — Para-snowboarding classification** *(wiki_rabbit_hole · Open Exploration)* — Para-snowboarding classification is the classification system for para-snowboarding. The sport originally called Adaptive Snowboard is now…
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.8m away) to read
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (23.9m away) to read
+- **Day 6 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.9m away) to read
