@@ -19,23 +19,24 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (40 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (41 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 5/1) |
+| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 6/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 8 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 11/16) |
+| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 13/16) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 1 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 10 / 30 | Geometric Tessellation Grids (Tier 4 · 33/35) |
+| **Visual Arts & Geometry** | 11 / 30 | Voronoi Organic Mosaics (Tier 4 · 42/43) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 15/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 16/1) |
 
 ### Recently Mastered Specializations
 
+- **Geometric Tessellation Grids** — Tier 4 *Visual Arts & Geometry* (Day 7)
 - **Symmetrical Gateway Framing** — Tier 2 *Architecture & Worldcraft* (Day 6)
 - **Atmospheric Mist Depth** — Tier 4 *Visual Arts & Geometry* (Day 5)
 - **Thermal Equilibrium Modeling** — Tier 4 *Scientific Discovery* (Day 5)
@@ -45,7 +46,6 @@
 - **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 4)
 - **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 4)
 - **Harmonic Oscillation Laws** — Tier 3 *Scientific Discovery* (Day 4)
-- **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 3)
 
 ## World Buildings Materialized
 

@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 7) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 8) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -45,19 +45,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 7)
+## 3. Live Longitudinal Telemetry (Observation Day 8)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 7 (01:17) |
-| **Developmental Phase** | Phase 4 — **Creator** (Lv.7) |
-| **Autonomously Acquired Capabilities** | **40 / 320** (14/36 core + 25/288 masteries) |
-| **Structured Long-Term Memory** | **381** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 8 (00:06) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.8) |
+| **Autonomously Acquired Capabilities** | **41 / 320** (14/36 core + 26/288 masteries) |
+| **Structured Long-Term Memory** | **442** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **38** total (CAD T2 · Art T3 · Code T1 · Audio T0) |
-| **Spatial Environment Mapped** | 0.55% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **15** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-23 05:48 UTC |
+| **Autonomous Multi-Modal Artifacts** | **48** total (CAD T2 · Art T3 · Code T1 · Audio T0) |
+| **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **16** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 06:56 UTC |
 
 ---
 
@@ -100,23 +100,13 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ## 6. Latest Field Observation & Autonomous Artifacts
 
-![Latest Autonomous Artwork](creations/art/d6_t859_twilight_puddle.png)
+![Latest Autonomous Artwork](creations/art/d7_t960_aurora_flow.png)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.7 D-Rank** (Wandering Hatchling) · **Map:** 0.55% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 15
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **01:17** — Pebble reached Master mastery in sleep consolidate!
+> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 16
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:49 (`walk_to`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"My toes ache for the busy stone of the plaza where other footsteps might echo."*
-- **01:00 (`read_book`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"I settle beneath the hut's lamplight and crack the spine of that lost author's whisper."*
-- **01:13 (`sleep_consolidate`)** — **
+- **00:04 (`sleep_consolidate`)** — **
   - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
   - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
 

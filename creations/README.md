@@ -1,36 +1,36 @@
 # Pebble's Creations Gallery
 
-- **FreeCAD Engineering:** Tier 2 (5 models — click any `.stl` on GitHub to inspect in interactive 3D!)
+- **FreeCAD Engineering:** Tier 2 (6 models — click any `.stl` on GitHub to inspect in interactive 3D!)
 - **Blender Self-Design (Avatar Upgrades):** Tier 0 (0 custom wearable `.glb` upgrades equipped live on Pebble's 3D body!)
-- **Digital Paint Studio:** Tier 3 (33 Pillow PNG artworks)
+- **Digital Paint Studio:** Tier 3 (42 Pillow PNG artworks)
 - **Coding Academy:** Tier 1 (0 passing Python labs)
 - **Music Synth Studio:** Tier 0 (0 WAV tracks)
 
 ## Painted Murals (Pillow PNG)
 
-### `d6_t859_twilight_puddle.png`
-![d6_t859_twilight_puddle.png](art/d6_t859_twilight_puddle.png)
+### `d7_t960_aurora_flow.png`
+![d7_t960_aurora_flow.png](art/d7_t960_aurora_flow.png)
 
-### `d6_t850_twilight_puddle.png`
-![d6_t850_twilight_puddle.png](art/d6_t850_twilight_puddle.png)
+### `d7_t936_aurora_flow.png`
+![d7_t936_aurora_flow.png](art/d7_t936_aurora_flow.png)
 
-### `d6_t823_twilight_puddle.png`
-![d6_t823_twilight_puddle.png](art/d6_t823_twilight_puddle.png)
+### `d7_t920_recursive_tree.png`
+![d7_t920_recursive_tree.png](art/d7_t920_recursive_tree.png)
 
-### `d6_t781_julia_nebula.png`
-![d6_t781_julia_nebula.png](art/d6_t781_julia_nebula.png)
+### `d7_t898_julia_nebula.png`
+![d7_t898_julia_nebula.png](art/d7_t898_julia_nebula.png)
 
-### `d5_t762_aurora_flow.png`
-![d5_t762_aurora_flow.png](art/d5_t762_aurora_flow.png)
+### `d7_t1042_julia_nebula.png`
+![d7_t1042_julia_nebula.png](art/d7_t1042_julia_nebula.png)
 
-### `d5_t741_aurora_flow.png`
-![d5_t741_aurora_flow.png](art/d5_t741_aurora_flow.png)
+### `d7_t1034_recursive_tree.png`
+![d7_t1034_recursive_tree.png](art/d7_t1034_recursive_tree.png)
 
-### `d5_t732_aurora_flow.png`
-![d5_t732_aurora_flow.png](art/d5_t732_aurora_flow.png)
+### `d7_t1020_aurora_flow.png`
+![d7_t1020_aurora_flow.png](art/d7_t1020_aurora_flow.png)
 
-### `d5_t701_recursive_tree.png`
-![d5_t701_recursive_tree.png](art/d5_t701_recursive_tree.png)
+### `d7_t1012_twilight_puddle.png`
+![d7_t1012_twilight_puddle.png](art/d7_t1012_twilight_puddle.png)
 
 ## Python Coding Labs
 

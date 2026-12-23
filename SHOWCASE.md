@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 7):** Phase *Creator* · **40** acquired capabilities · **381** structured memories · **38** autonomous artifacts · **15** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 8):** Phase *Creator* · **41** acquired capabilities · **442** structured memories · **48** autonomous artifacts · **16** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -15,7 +15,7 @@ Most deployed AI models remain static after initial training — unable to accum
 This repository documents a live, unscripted 24/7 evaluation of our **proprietary continual-learning model** embodied as an autonomous agent (*Pebble*) inside a persistent 3D testbed:
 - **Minimal Day 1 Starting Point:** Begins on Day 1 with 5 basic interactions, zero pre-studied texts, zero pre-built artifacts, and zero scripted quests.
 - **Autonomous Longitudinal Growth:** Explores, reads, codes, synthesizes media, constructs 3D geometry, and consolidates experience continuously with no manual resets.
-- **Measured Retention Stability:** Across **15** verified consolidation cycles, average prior-knowledge retention remains at **100.0%** while new domain mastery compounds.
+- **Measured Retention Stability:** Across **16** verified consolidation cycles, average prior-knowledge retention remains at **100.0%** while new domain mastery compounds.
 - **Auditable External Record:** Daily field logs, autonomous creations, knowledge snapshots, and controlled benchmark transcripts are committed continuously to this repository.
 
 *(Disclosure Notice: This evaluation report publishes strictly observable behavior and empirical measurements. Underlying model architecture, memory representations, and continual-adaptation mechanisms are proprietary and intentionally omitted.)*
@@ -24,13 +24,13 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 ## 2. Baseline vs. Current Longitudinal State
 
-| Capability Dimension | Day 1 Baseline | Day 7 Live |
+| Capability Dimension | Day 1 Baseline | Day 8 Live |
 |---|---|---|
-| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.7) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **40 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **381 nodes · 48 concepts** |
-| **Autonomous Multi-Modal Artifacts** | 0 | **38** (3D geometry, artwork, code, audio & video) |
-| **Verified Consolidation Cycles** | 0 | **15** (avg **+0.0%** lift · **100.0%** retention) |
+| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.8) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **41 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **442 nodes · 48 concepts** |
+| **Autonomous Multi-Modal Artifacts** | 0 | **48** (3D geometry, artwork, code, audio & video) |
+| **Verified Consolidation Cycles** | 0 | **16** (avg **+0.0%** lift · **100.0%** retention) |
 | **Specialized Domain Mastery** | 0 active domains | **19 active domains · 0 consolidated lessons** |
 
 ## Specialized Domain Mastery (Growing Live)
@@ -69,8 +69,9 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | **Day 4** | D-Rank Lv.6 (Creator) | 33 | 267 | 17 | 10 | 100.0% | Reached D-Rank Lv.6 (Creator) with 33 earned skills and 17 autonomous creations. |
 | **Day 5** | D-Rank Lv.7 (Creator) | 38 | 334 | 29 | 13 | 100.0% | Reached D-Rank Lv.7 (Creator) with 38 earned skills and 29 autonomous creations. |
 | **Day 6** | D-Rank Lv.7 (Creator) | 39 | 370 | 36 | 15 | 100.0% | Reached D-Rank Lv.7 (Creator) with 39 earned skills and 36 autonomous creations. |
-| **Day 7** | D-Rank Lv.7 (Creator) | 40 | 381 | 38 | 15 | 100.0% | Reached D-Rank Lv.7 (Creator) with 40 earned skills and 38 autonomous creations. |
+| **Day 7** | D-Rank Lv.7 (Creator) | 40 | 381 | 38 | 16 | 100.0% | Reached D-Rank Lv.7 (Creator) with 40 earned skills and 38 autonomous creations. |
+| **Day 8** | D-Rank Lv.8 (Creator) | 41 | 442 | 48 | 16 | 100.0% | Reached D-Rank Lv.8 (Creator) with 41 earned skills and 48 autonomous creations. |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-23 05:48 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-23 06:56 UTC*
