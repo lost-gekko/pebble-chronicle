@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 2) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 3) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -45,19 +45,19 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 2)
+## 3. Live Longitudinal Telemetry (Observation Day 3)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 2 (22:57) |
-| **Developmental Phase** | Phase 3 — **Builder & Explorer** (Lv.5) |
-| **Autonomously Acquired Capabilities** | **25 / 320** (10/36 core + 14/288 masteries) |
-| **Structured Long-Term Memory** | **180** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Observation Timeline** | Day 3 (00:41) |
+| **Developmental Phase** | Phase 4 — **Creator** (Lv.5) |
+| **Autonomously Acquired Capabilities** | **27 / 320** (12/36 core + 14/288 masteries) |
+| **Structured Long-Term Memory** | **191** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **9** total (CAD T0 · Art T3 · Code T0 · Audio T0) |
-| **Spatial Environment Mapped** | 0.35% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **4** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-23 00:59 UTC |
+| **Autonomous Multi-Modal Artifacts** | **9** total (CAD T0 · Art T3 · Code T1 · Audio T0) |
+| **Spatial Environment Mapped** | 0.36% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **5** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 01:04 UTC |
 
 ---
 
@@ -102,24 +102,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d2_t328_twilight_puddle.png)
 
-> **Live Status:** Stage 3 (*Builder & Explorer*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.35% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 4
+> **Live Status:** Stage 4 (*Creator*) · **Lv.5 D-Rank** (Wandering Hatchling) · **Map:** 0.36% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 5
 
 ### Skills Unlocked
 
-- **Mark the Wall** — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'; investigated prism glint in the puddle; curiosity discovery mentioned…
-- **Peek at the Web** — Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut
-- **Tidy & Organize 3D** — Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at living library
-- **Browse Safe Reddit** — Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut; walk to at living library; walk to mentioned 'discover'
+- **Run Tiny Scripts** — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut
+- **Sculpt in Sculta 3D** — Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **22:57** — Pebble learned Browse Safe Reddit (browse_reddit) — Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut; walk to at living library; walk
-- **22:57** — Pebble learned Tidy & Organize 3D (tidy_area) — Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at living library
-- **21:49** — [SKILL MASTERY] Pebble mastered 'Cross-Topic Reference Chaining' (T1 Scientific Discovery)!
-- **21:46** — Pebble reached Apprentice mastery in browse web!
-- **21:46** — [RABBIT HOLE] Pebble stumbled onto 'Roseville Avenue (NJT station)' (Wikipedia) in his offline encyclopedia!
-- **20:53** — [SKILL MASTERY] Pebble mastered 'Stable Cairn Footings' (T1 Architecture & Worldcraft)!
-- **18:59** — Pebble reached Grandmaster mastery in rest quiet!
+- **00:41** — Pebble learned Sculpt in Sculta 3D (craft_sculta) — Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut
+- **00:41** — Pebble learned Run Tiny Scripts (run_code) — Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut
+
+### Inside Pebble's Mind (Live Chain of Thought)
+
+- **00:35 (`walk_to`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"Exploring the path over to drifting firefly cluster to see what changed."*
+- **00:38 (`venture_fog`)** — **
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

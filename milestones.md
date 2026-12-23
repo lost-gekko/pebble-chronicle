@@ -14,8 +14,10 @@
 | **Mark the Wall** (`paint_wall`) | Adept | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
 | **Peek at the Web** (`browse_web`) | Apprentice | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
+| **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
+| **Sculpt in Sculta 3D** (`craft_sculta`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 
-## 320-Skill Grand Mastery Atlas (25 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (27 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -28,7 +30,7 @@
 | **Visual Arts & Geometry** | 5 / 30 | Golden Ratio Framing (Tier 2 · 9/10) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 4/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 5/1) |
 
 ### Recently Mastered Specializations
 
