@@ -11,12 +11,14 @@
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 2: opened Tinkerer's Workshop or practiced building & Python scripts |
+| **[📖 Boolean Craft: Fusing, Carving & Hollowing Solids](books/bk_cad_booleans.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: fabricated a first real 3D model in FreeCAD |
 | **[📖 Atlas of the Shrouded Horizon](books/bk_fog_compass.md)** | Cartography | Ch. 0/2 | Earned on Day 2: walked into the Fog of War and discovered a shrouded Region |
 | **[📖 Tome of Prism & Pigment](books/bk_prism_pigment.md)** | Art & Color | Ch. 0/2 | Earned on Day 1: discovered a prism/firefly curiosity or painted on the wall |
 | **[📖 Digital Brushwork: Pixels, Gradients & Fractals (by lost)](books/bk_digital_canvas.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 2 real artworks on the Gallery Wall |
 | **[📖 Guide to the Wider Web](books/bk_glass_window.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: investigated the Glass Studio Terminal twice |
 | **[📖 Little Book of Python Patterns](books/bk_tiny_algorithms.md)** | Coding & Logic | Ch. 0/2 | Earned on Day 2: researched a real page on the wider web |
 | **[📖 Navigator's Guide to the Local Encyclopedia (by lost)](books/bk_offline_wiki_guide.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: unlocked research or investigated the Studio PC to use the local offline… |
+| **[📖 Mechanics, Bridges & Structural Forces](books/bk_physics_mechanics.md)** | CAD & Engineering | Ch. 0/2 | Earned on Day 3: engineered 2 FreeCAD solids or reached Lv. 6 |
 | **[📖 Living Ecosystems, Bioluminescence & Adaptation](books/bk_ecology_biology.md)** | Science & Research | Ch. 0/2 | Earned on Day 1: explored 3 frontier regions or grew Bioluminescent Garden |
 | **[📖 Sacred Geometry, Symmetries & Fractals](books/bk_geometry_fractals.md)** | Art & Color | Ch. 0/2 | Earned on Day 2: painted 3 artworks or completed Digital Brushwork |
 | **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
@@ -35,3 +37,4 @@
 | **[📖 How-To Manual: Safe Curated Subreddit Discovery](books/bk_howto_browse_reddit.md)** | Skill Manual | Ch. 0/2 | Earned on Day 2: unlocked the 'browse_reddit' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'run_code' skill — received its How-To Manual on The Living… |
 | **[📖 How-To Manual: Polyhedral 3D Sculpting with Sculta-Pipe](books/bk_howto_craft_sculta.md)** | Skill Manual | Ch. 0/3 | Earned on Day 3: unlocked the 'craft_sculta' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'check_email' skill — received its How-To Manual on The… |
