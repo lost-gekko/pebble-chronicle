@@ -18,23 +18,24 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (29 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (30 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 1/1) |
+| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 2/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 6 / 30 | Harmonic Oscillation Laws (Tier 3 · 20/22) |
-| **Architecture & Worldcraft** | 1 / 28 | Pathway Lantern Rhythm (Tier 1 · 3/4) |
+| **Architecture & Worldcraft** | 2 / 28 | Clutter-Free Terrace Flow (Tier 1 · 4/7) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 0 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 10/13) |
+| **Visual Arts & Geometry** | 6 / 30 | Stained-Glass Lantern Light (Tier 3 · 11/13) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 6/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 7/1) |
 
 ### Recently Mastered Specializations
 
+- **Pathway Lantern Rhythm** — Tier 1 *Architecture & Worldcraft* (Day 3)
 - **Golden Ratio Framing** — Tier 2 *Visual Arts & Geometry* (Day 3)
 - **Cross-Topic Reference Chaining** — Tier 1 *Scientific Discovery* (Day 2)
 - **Stable Cairn Footings** — Tier 1 *Architecture & Worldcraft* (Day 2)
@@ -44,13 +45,12 @@
 - **Twilight Gradient Blending** — Tier 1 *Visual Arts & Geometry* (Day 2)
 - **Golden Ratio Growth Patterns** — Tier 2 *Scientific Discovery* (Day 2)
 - **Gecko Glyph Iconography** — Tier 1 *Visual Arts & Geometry* (Day 2)
-- **Sanctuary Perimeter Survey** — Tier 1 *Cartography & Expeditions* (Day 2)
 
 ## World Buildings Materialized
 
 - **The Living Library** — Tier 1 (*Reading Bookstand*, built Day 1)
 - **Bioluminescent Garden** — Tier 3 (*Crystal Canopy Conservatory*, built Day 1)
-- **Tinkerer's Workshop** — Tier 1 (*Stone Stacking Bench*, built Day 2)
+- **Tinkerer's Workshop** — Tier 2 (*Titanium Craft Studio*, built Day 2)
 - **Starlight Observatory** — Tier 1 (*Horizon Spyglass*, built Day 2)
 
 ## Discovered Settlements & Landmarks

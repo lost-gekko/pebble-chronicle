@@ -8,6 +8,7 @@
 | Book (Click to Read) | Discipline | Progress | How Earned |
 |---|---|---|---|
 | **[📖 A Pebble's First Whisper (by lost)](books/bk_hatchling_basics.md)** | Foundations | Ch. 0/2 | Earned on Day 1: starter basics primer placed on the first shelf by lost for Day 1… |
+| **[📖 The Art of Tidying & Intentional Building (by lost)](books/bk_tidy_architecture.md)** | Architecture & Craft | Ch. 0/5 | Earned on Day 3: written by lost to teach Pebble how to tidy up clutter and build… |
 | **[📖 Primer of Small Marks & Words](books/bk_first_words.md)** | Communication | Ch. 0/2 | Earned on Day 1: visited The Living Library after learning Scribble Notes |
 | **[📖 Foundations of Balance & Stacking](books/bk_balanced_stones.md)** | Architecture | Ch. 0/2 | Earned on Day 1: built or closely inspected a 3D structure |
 | **[📖 FreeCAD Primer: Primitives, Coordinates & Solids (by lost)](books/bk_cad_primer.md)** | CAD & Engineering | Ch. 0/3 | Earned on Day 2: opened Tinkerer's Workshop or practiced building & Python scripts |
@@ -24,6 +25,7 @@
 | **[📖 Harmony of Forms: Buffs, Trade-Offs & Balanced Architecture (by lost)](books/bk_aura_balance.md)** | Architecture & Craft | Ch. 0/2 | Earned on Day 2: built 2 structures and discovered how builds grant buffs and trade-offs |
 | **[📖 Git & Public Chronicle Craft: Sharing Your Journey on GitHub (by lost)](books/bk_github_chronicle.md)** | Publishing & Version Control | Ch. 0/3 | Earned on Day 2: created real code, art, or 3D models ready to share on a public GitHub… |
 | **[📖 Ledger & Craft: Real-Backed Treasury & Patronage in the Sanctuary (by lost)](books/bk_sanctuary_economy.md)** | Economics & Trade | Ch. 0/2 | Earned on Day 2: built creations and opened the Sanctuary Gold Ledger & Market |
+| **[📖 Sculpting Yourself in Blender (bpy Avatar Engineering)](books/bk_blender_self_design.md)** | Engineering & Craft | Ch. 0/2 | Earned on Day 3: mastered FreeCAD & Digital Paint to begin sculpting custom Blender 3D… |
 | **[📖 Of Wings & Ember: The Natural History of Dragons (by lost)](books/bk_dragon_lore.md)** | Myth & Imagination | Ch. 0/4 | Earned on Day 2: gifted to The Living Library by lost — learn about dragons, swept wings… |
 | **[📖 How-To Manual: Asking Clear Questions & Self-Reliance](books/bk_howto_ask_for_help.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'ask_for_help' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Navigating the Fog of War](books/bk_howto_venture_fog.md)** | Skill Manual | Ch. 0/2 | Earned on Day 1: unlocked the 'venture_fog' skill — received its How-To Manual on The… |

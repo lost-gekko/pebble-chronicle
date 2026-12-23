@@ -1,14 +1,14 @@
 {
   "read_only": true,
   "layout": "semantic_knowledge_constellation_v2",
-  "updated_day": 3,
+  "updated_day": 4,
   "hubs": [
     {
       "id": "hub_core",
       "kind": "core",
       "domain": "identity",
       "label": "Pebble's Mind",
-      "subtitle": "Day 3 \u00b7 1 Memories \u00b7 1 Cognitive Lobes",
+      "subtitle": "Day 4 \u00b7 1 Memories \u00b7 1 Cognitive Lobes",
       "color": "#fef08a",
       "coord_3d": [
         0.0,
@@ -300,6 +300,6 @@
     "total_routes": 0,
     "engaged_routes": 0,
     "base_mind_routes": 0,
-    "committed_sleeps": 6
+    "committed_sleeps": 7
   }
 }
