@@ -8,17 +8,19 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (29.0) | 52.8% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (11.1) | 20.2% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (11.0) | 20.1% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.5) | 4.6% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.7) | 1.2% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (29.6) | 54.0% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.7) | 19.6% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (10.7) | 19.5% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.5% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.2% |
 | **Biology & Living Worlds** | `░░░░░░░░░░` (0.4) | 0.7% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.0m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.9m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.5m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
@@ -29,5 +31,3 @@
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
 - **Day 10 — The Boat Race 1999** *(wiki_rabbit_hole · Open Exploration)* — The 145th Boat Race took place on 3 April 1999. Held annually, the Boat Race is a side-by-side rowing race between crews from the…
 - **Day 10 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.8m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.8m away) to read

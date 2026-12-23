@@ -32,7 +32,7 @@
 | **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 56/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 24/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 25/1) |
 
 ### Recently Mastered Specializations
 
