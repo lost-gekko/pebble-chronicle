@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (29.0) | 52.0% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (11.8) | 21.2% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (11.0) | 19.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.5) | 2.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 1.8% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.8) | 1.5% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.6) | 1.1% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (29.4) | 52.5% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (12.0) | 21.5% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.9) | 19.5% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 2.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.8) | 1.3% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.5) | 1.0% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.0m away) to read
+- **Day 9 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.7m away) to read
+- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.9m away) to read
 - **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 9 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
 - **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.1m away) to read
 - **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.1m away) to read
 - **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
 - **Day 9 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 9 — Analytical Review** *(wiki_rabbit_hole · Open Exploration)* — The Analytical Review was an English periodical that was published from 1788 to 1798, having been established in London by the publisher…
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.5m away) to read
-- **Day 9 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
-- **Day 9 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
-- **Day 8 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
