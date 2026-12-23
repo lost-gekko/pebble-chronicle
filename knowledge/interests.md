@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (26.0) | 52.1% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (8.4) | 16.8% |
-| **Visual Art & Pattern** | `█░░░░░░░░░` (6.7) | 13.3% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (3.9) | 7.8% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.7) | 3.5% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.6) | 3.2% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 2.8% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.5% |
+| **Stories, Language & Philosophy** | `█████░░░░░` (27.5) | 53.8% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (9.5) | 18.5% |
+| **Visual Art & Pattern** | `█░░░░░░░░░` (6.1) | 11.9% |
+| **Engineering & 3D Design** | `█░░░░░░░░░` (3.6) | 7.0% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (2.0) | 4.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.4% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.1% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.2) | 0.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 3 — Pebble's Nordic Hearth Brazier** *(craft_sculta · Visual Art & Pattern, Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Hearth Brazier (9.18ms)
-- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
-- **Day 3 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v11) on the Gallery Wall
-- **Day 3 — Bioluminescence** *(offline_wiki · Biology & Living Worlds, Visual Art & Pattern)* — Bioluminescence is the production and emission of light by a living organism. It is a form of chemiluminescence. Bioluminescence occurs…
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.7m away) to read
-- **Day 3 — Pebble's Nordic Wayfarer Lantern Post** *(craft_sculta · Engineering & 3D Design)* — sculpted Sculta Tier 1 3D .glb: Pebble's Nordic Wayfarer Lantern Post (1.67ms)
-- **Day 3 — The Downward Spiral** *(offline_wiki · Visual Art & Pattern, Engineering & 3D Design)* — The Downward Spiral is the second studio album by American industrial rock band Nine Inch Nails, released March 8, 1994, on Interscope…
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.4m away) to read
-- **Day 3 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.0m away) to read
-- **Day 3 — Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Julia Set Starlight Nebula' (v10) on the Gallery Wall
-- **Day 3 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.8m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.8m away) to read
+- **Day 4 — Maurice Leyland** *(wiki_rabbit_hole · Open Exploration)* — Maurice Leyland (20 July 1900 – 1 January 1967) was an English cricketer who played 41 Test matches between 1928 and 1938. In first-class…
+- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.7m away) to read
+- **Day 4 — Daedalus (Star Trek: Enterprise)** *(offline_wiki · Astronomy & Cosmos)* — " Daedalus " is the tenth episode of the fourth season of the American science fiction television series Star Trek: Enterprise. Set in the…
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.1m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
+- **Day 4 — St Botolph's Church, Quarrington** *(wiki_rabbit_hole · Visual Art & Pattern)* — St Botolph's Church is an Anglican place of worship in the village of Quarrington, part of the civil parish of Sleaford in Lincolnshire…
+- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read

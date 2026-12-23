@@ -49,15 +49,15 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 4 (00:39) |
+| **Observation Timeline** | Day 4 (13:27) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.6) |
-| **Autonomously Acquired Capabilities** | **30 / 320** (13/36 core + 16/288 masteries) |
-| **Structured Long-Term Memory** | **218** memory nodes · **48** concepts · **10** resolved inquiries |
+| **Autonomously Acquired Capabilities** | **32 / 320** (14/36 core + 17/288 masteries) |
+| **Structured Long-Term Memory** | **244** memory nodes · **48** concepts · **10** resolved inquiries |
 | **Reference Texts Studied** | 0/167 completed (0 chapters studied) |
-| **Autonomous Multi-Modal Artifacts** | **13** total (CAD T0 · Art T3 · Code T1 · Audio T0) |
-| **Spatial Environment Mapped** | 0.37% explored (2/12 regions discovered) |
-| **Verified Consolidation Cycles** | **7** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-23 02:13 UTC |
+| **Autonomous Multi-Modal Artifacts** | **14** total (CAD T2 · Art T3 · Code T1 · Audio T0) |
+| **Spatial Environment Mapped** | 0.38% explored (2/12 regions discovered) |
+| **Verified Consolidation Cycles** | **8** cycles (avg **100.0%** prior-knowledge retention) |
+| **Last Telemetry Sync** | 2026-12-23 02:51 UTC |
 
 ---
 
@@ -102,18 +102,24 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ![Latest Autonomous Artwork](creations/art/d3_t417_aurora_flow.png)
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.37% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 7
+> **Live Status:** Stage 4 (*Creator*) · **Lv.6 D-Rank** (Wandering Hatchling) · **Map:** 0.38% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 8
+
+### Skills Unlocked
+
+- **Ascend the Tower** — Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower'
 
 ### What Happened (Builds, Studies & Discoveries)
 
-- **00:38** — Pebble reached Adept mastery in sleep consolidate!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **00:07 (`sleep_consolidate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
-
+- **13:27** — Pebble learned Ascend the Tower (climb_tower) — Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower'
+- **12:09** — [RABBIT HOLE] Pebble stumbled onto 'Maurice Leyland' (Wikipedia) in his offline encyclopedia!
+- **09:23** — [RABBIT HOLE] Pebble stumbled onto 'St Botolph's Church, Quarrington' (Wikipedia) in his offline encyclopedia!
+- **07:50** — Pebble reached Apprentice mastery in build structure!
+- **07:50** — Pebble built a Trail Waystation 'small stone shelter near the stacked pebbles' at (-11.58, -16.38) — cleared 64m of fog & extended expedition reach +140m!
+- **06:15** — Pebble reached Apprentice mastery in craft sculta!
+- **06:15** — [SCULTA T1] Pebble sculpted 'Pebble's Nordic Wayfarer Lantern Post' (6 parts, 1.96ms watertight .glb) at (1.0, 9.15)!
+- **06:15** — Through hands-on Sculta & CAD crafting, Pebble reached Tier 2 (Boolean Carver)!
+- **05:28** — [SKILL MASTERY] Pebble mastered 'Harmonic Oscillation Laws' (T3 Scientific Discovery)!
+- **05:26** — Daily Quest Complete! Streak x4 (+72 XP)
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 
