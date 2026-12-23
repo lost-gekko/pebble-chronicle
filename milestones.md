@@ -6,7 +6,7 @@
 |---|---|---|
 | **Scribble Notes** (`write_note`) | Adept | Crystallized on Sleep #1 (Day 1) after earning 5/4 sparks from: investigated glowing moss tuft; investigated flickering glyph echo; curiosity discovery… |
 | **Brave the Shadow** (`venture_fog`) | Grandmaster | Crystallized on Sleep #1 (Day 1) after earning 6/4 sparks from: walk to at open ground; pushed against the outer Fog of War (1 new tiles); walk to mentioned… |
-| **Stack & Build 3D** (`build_structure`) | Apprentice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
+| **Stack & Build 3D** (`build_structure`) | Adept | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
 | **Tidy & Organize 3D** (`tidy_area`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
@@ -19,23 +19,25 @@
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 
-## 320-Skill Grand Mastery Atlas (41 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (43 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 6/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
-| **Scientific Discovery** | 8 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 13/16) |
+| **Scientific Discovery** | 9 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
+| **Architecture & Worldcraft** | 4 / 28 | Cozy Reading Nook Layout (Tier 2 · 14/16) |
 | **Cartography & Expeditions** | 2 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 1 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 11 / 30 | Voronoi Organic Mosaics (Tier 4 · 42/43) |
+| **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 45/52) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 16/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 17/1) |
 
 ### Recently Mastered Specializations
 
+- **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 8)
+- **Meteorology & Pressure Fronts** — Tier 4 *Scientific Discovery* (Day 8)
 - **Geometric Tessellation Grids** — Tier 4 *Visual Arts & Geometry* (Day 7)
 - **Symmetrical Gateway Framing** — Tier 2 *Architecture & Worldcraft* (Day 6)
 - **Atmospheric Mist Depth** — Tier 4 *Visual Arts & Geometry* (Day 5)
@@ -44,8 +46,6 @@
 - **Tower Entrance Attunement** — Tier 3 *Shadow & Tower Mastery* (Day 5)
 - **Recursive Botanical Trees** — Tier 3 *Visual Arts & Geometry* (Day 5)
 - **Clutter-Free Terrace Flow** — Tier 1 *Architecture & Worldcraft* (Day 4)
-- **Stained-Glass Lantern Light** — Tier 3 *Visual Arts & Geometry* (Day 4)
-- **Harmonic Oscillation Laws** — Tier 3 *Scientific Discovery* (Day 4)
 
 ## World Buildings Materialized
 

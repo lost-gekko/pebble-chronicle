@@ -8,13 +8,30 @@
 
 ## Day 8
 
-> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 16
+> **Live Status:** Stage 4 (*Creator*) · **Lv.8 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 17
+
+### What Happened (Builds, Studies & Discoveries)
+
+- **02:30** — Pebble reached Adept mastery in build structure!
+- **00:33** — [SKILL MASTERY] Pebble mastered 'Voronoi Organic Mosaics' (T4 Visual Arts & Geometry)!
+- **00:26** — [SKILL MASTERY] Pebble mastered 'Meteorology & Pressure Fronts' (T4 Scientific Discovery)!
+- **00:24** — Pebble discovered stray amber radio shimmer: The pulse beats short-short-long, like a distant greeting carried on light.
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:04 (`sleep_consolidate`)** — **
+- **03:01 (`paint_wall`)** — **
   - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+  - **Thought:** *"I drag my claws across the gallery wall's cool surface, leaving pale streaks that glow faintly."*
+- **03:08 (`rest_quiet`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I curl into the warm hollow beneath the monolith, letting the sheltered dark cradle my tired limbs."*
+- **03:15 (`sleep_consolidate`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I settle into the mossy hollow, letting the cool damp earth press against my belly as sleep pulls me under."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Consolidated **20** verified daily memories.
 
 ---
 
@@ -28,17 +45,9 @@
 - **19:36** — [RABBIT HOLE] Pebble stumbled onto '2012 Tour de France' (Wikipedia) in his offline encyclopedia!
 - **18:08** — [RABBIT HOLE] Pebble stumbled onto 'Scipione Piattoli' (Wikipedia) in his offline encyclopedia!
 - **16:07** — Pebble discovered dew spiral on dark stone: Tracing the wet spiral with one toe leaves a clean dark line behind.
-- **13:37** — [RABBIT HOLE] Pebble stumbled onto 'The Clean Tech Revolution' (Wikipedia) in his offline encyclopedia!
-- **13:13** — Pebble discovered naturally balanced pebbles: You nudge the top stone; it wobbles, settles, and holds its balance!
 
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **23:45 (`climb_tower`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"I scale the stones I stacked, claws gripping each ledge, letting the night wind carry my scent outward."*
-- **23:52 (`read_book`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"I settle beneath the reading stand and curl my tail to trace the book's unfamiliar title."*
 - **23:59 (`poke_nearby`)** — **
   - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
   - **Thought:** *"My toes twitch toward the eastern edge where tiny symbols pulse like fireflies trapped in glass."*
