@@ -32,7 +32,7 @@
 | **Visual Arts & Geometry** | 12 / 30 | Mandelbrot Fractal Coloring (Tier 5 · 51/52) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 22/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 23/1) |
 
 ### Recently Mastered Specializations
 
