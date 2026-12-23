@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (27.9) | 52.3% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (9.6) | 18.0% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.2) | 15.5% |
-| **Engineering & 3D Design** | `█░░░░░░░░░` (2.8) | 5.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.5) | 2.9% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.3) | 2.5% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.1) | 2.0% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.9) | 1.7% |
+| **Stories, Language & Philosophy** | `██████░░░░` (29.7) | 55.3% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (8.1) | 15.1% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (7.8) | 14.6% |
+| **Music & Acoustics** | `█░░░░░░░░░` (2.7) | 5.1% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (2.3) | 4.3% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.3) | 2.4% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (1.1) | 2.0% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.7) | 1.4% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.6m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.4m away) to read
-- **Day 4 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v14) on the Gallery Wall
-- **Day 4 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 4 — Marc Ravalomanana** *(wiki_rabbit_hole · Open Exploration)* — Marc Ravalomanana, GCSK (Malagasy: [ raˌvaluˈmananə ̥ ]) (born 12 December 1949) is a Malagasy politician who was the President of…
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.5m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (11.0m away) to read
+- **Day 4 — Mine (Taylor Swift song)** *(wiki_rabbit_hole · Music & Acoustics)* — " Mine " is a song written and performed by American singer-songwriter Taylor Swift. Produced by Swift along with Nathan Chapman, it was…
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (6.3m away) to read
+- **Day 4 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v16) on the Gallery Wall
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.8m away) to read
 - **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (22.4m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.2m away) to read
-- **Day 4 — Nation Alliance Party** *(wiki_rabbit_hole · Visual Art & Pattern)* — The Nation Alliance Party was a minor political party in British Columbia, Canada. While the party was registered with Elections BC as a…
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.6m away) to read
-- **Day 4 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v13) on the Gallery Wall
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.1m away) to read
-- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.9m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (20.3m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.1m away) to read
+- **Day 4 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.9m away) to read
