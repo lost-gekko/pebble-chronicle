@@ -29,10 +29,10 @@
 | **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 17/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 56/62) |
+| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 57/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 26/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 27/1) |
 
 ### Recently Mastered Specializations
 

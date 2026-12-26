@@ -8,26 +8,25 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (30.5) | 56.8% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (10.4) | 19.3% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (9.5) | 17.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.2) | 4.0% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.6% |
-| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
+| **Stories, Language & Philosophy** | `██████░░░░` (31.8) | 59.7% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (9.6) | 18.0% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (8.2) | 15.3% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.5% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.2) | 2.2% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.5) | 0.9% |
+| **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.3% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.5m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.9m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (10.2m away) to read
+- **Day 11 — L-System Bioluminescent Tree** *(paint_wall · Visual Art & Pattern)* — painting Tier 3 PNG artwork 'L-System Bioluminescent Tree' (v25) on the Gallery Wall
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.8m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
 - **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
 - **Day 11 — The Oval (Belfast)** *(wiki_rabbit_hole · Open Exploration)* — The Oval is a football stadium in Belfast, Northern Ireland, which has been home to Glentoran F.C. since 1892. The Oval was bombed during…
-- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.1m away) to read
-- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.1m away) to read
-- **Day 11 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
-- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
-- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.8m away) to read
-- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.7m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.0m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.9m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.5m away) to read
