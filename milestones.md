@@ -30,7 +30,7 @@
 | **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 19/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 63/74) |
+| **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 64/74) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 1 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
 | **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 30/1) |
