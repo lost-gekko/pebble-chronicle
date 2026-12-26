@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (33.6) | 62.1% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.2) | 15.2% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (7.5) | 13.8% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.2) | 4.1% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.7% |
+| **Stories, Language & Philosophy** | `██████░░░░` (33.8) | 62.6% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (8.1) | 15.0% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (7.4) | 13.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.2) | 4.0% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.4) | 2.6% |
 | **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.0% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 0.9% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.5m away) to read
 - **Day 17 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
 - **Day 17 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
 - **Day 17 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
@@ -29,4 +30,3 @@
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.4m away) to read
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (16.0m away) to read
 - **Day 16 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.6m away) to read
