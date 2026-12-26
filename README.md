@@ -10,4 +10,8 @@ The first full day’s results will appear here.
 
 ## In the Vale
 
-The next library visit or workshop project will start this journal.
+### Day 19
+
+- Books finished · 2
+- Chapters studied · 3
+- New books unlocked · 3
