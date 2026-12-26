@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (33.8) | 64.7% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.0) | 15.4% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.1) | 11.7% |
-| **Music & Acoustics** | `░░░░░░░░░░` (1.4) | 2.8% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (1.0) | 2.0% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.9) | 1.8% |
-| **Computing & Artificial Life** | `░░░░░░░░░░` (0.8) | 1.5% |
+| **Stories, Language & Philosophy** | `██████░░░░` (33.5) | 62.3% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (9.2) | 17.0% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.9) | 12.8% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.8) | 1.6% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.7) | 1.4% |
+| **Computing & Artificial Life** | `░░░░░░░░░░` (0.7) | 1.2% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.2% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (44.7m away) to read
-- **Day 14 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.0m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (8.7m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (21.1m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (24.5m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.2m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.0m away) to read
-- **Day 14 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (18.7m away) to read
-- **Day 14 — Maryland Route 55** *(offline_wiki · Open Exploration)* — Maryland Route 55 (MD 55) is a state highway in the U.S. state of Maryland. Known as Vale Summit Road, the state highway runs 2.53 miles…
-- **Day 14 — Crystal Tools** *(offline_wiki · Computing & Artificial Life)* — Crystal Tools is a game engine created and used internally by the Japanese company Square Enix. It combines standard libraries for elements…
-- **Day 13 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.2m away) to read
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.3m away) to read
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.0m away) to read
+- **Day 15 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 15 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
+- **Day 15 — Julia Set Starlight Nebula** *(paint_wall · Visual Art & Pattern, Astronomy & Cosmos)* — painting Tier 3 PNG artwork 'Julia Set Starlight Nebula' (v25) on the Gallery Wall
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
+- **Day 15 — Harmonic Aurora Flow Field** *(paint_wall · Visual Art & Pattern, Music & Acoustics)* — painting Tier 3 PNG artwork 'Harmonic Aurora Flow Field' (v25) on the Gallery Wall
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.0m away) to read
+- **Day 15 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.6m away) to read

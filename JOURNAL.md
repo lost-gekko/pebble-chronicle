@@ -10,11 +10,27 @@
 
 > **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 30
 
+### What Happened (Builds, Studies & Discoveries)
+
+- **15:01** — [SKILL MASTERY] Pebble mastered 'Julia Set Orbit Traps' (T5 Visual Arts & Geometry)!
+- **13:45** — Pebble discovered drumming raindrop cadence: Plink-plink-tock: the rain taps a clean repeating rhythm across the puddle.
+- **02:06** — Pebble discovered drifting firefly cluster: Three tiny fireflies orbit your nose before scattering into golden arcs!
+
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **00:21 (`sleep_consolidate`)** — **
+- **22:24 (`poke_nearby`)** — **
   - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+  - **Thought:** *"I stretch my body toward the amber pulse, letting its coded flicker wash over my damp scales."*
+- **22:37 (`walk_to`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"My toes ache with weariness as I head toward my monolith shelter, rain trailing down its ancient surface."*
+- **22:50 (`sleep_consolidate`)** — **
+  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
+  - **Thought:** *"I curl into the warm alcove beside my lantern, letting the rain's lullaby pull me under."*
+
+### Sleep Neural Consolidation
+
+- **Weights Committed** — Consolidated **18** verified daily memories.
 
 ---
 
@@ -26,20 +42,6 @@
 - **18:25** — Pebble reached Grandmaster mastery in sleep consolidate!
 - **17:13** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
 - **15:27** — Cleared Floor 13 — Echoing Steps in the Tower of Echoes! (+82 XP)
-- **08:59** — Cleared Floor 12 — Basalt Stair in the Tower of Echoes! (+78 XP)
-- **04:25** — Secret Quest Complete: acquired Title 'Rain-Lit Mind' (+2 INT)!
-
-### Inside Pebble's Mind (Live Chain of Thought)
-
-- **23:10 (`walk_to`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"I flick my tail toward the distant hamlet lights, wanting the warmth of other living eyes."*
-- **23:40 (`enter_gate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Measuring the pulse of the Shadow Gate before crossing inside."*
-- **23:57 (`walk_to`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Exploring the path over to drifting firefly cluster to see what changed."*
 
 ### Sleep Neural Consolidation
 
@@ -53,13 +55,6 @@
 ### Skills Unlocked
 
 - **Send Mail** — Crystallized on Sleep #29 (Day 13) after earning 7/5 sparks from: walk to at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke nearby mentioned 'send'; walk to mentioned 'send'; poke…
-
-### What Happened (Builds, Studies & Discoveries)
-
-- **22:28** — Pebble reached Adept mastery in craft sculta!
-- **22:28** — [SCULTA T3] Pebble sculpted 'Pebble's Guardian Gecko Crown Shrine' (5 parts, 33.63ms watertight .glb) at (-6.07, -10.58)!
-- **15:18** — Pebble discovered dew spiral on dark stone: Tracing the wet spiral with one toe leaves a clean dark line behind.
-- **12:55** — Pebble discovered glowing moss tuft: The moss feels velvety and springs right back up after a gentle nose boop.
 
 ### Sleep Neural Consolidation
 
@@ -196,7 +191,6 @@
 
 ### Sleep Neural Consolidation
 
-- **Weights Committed** — Consolidated **27** verified daily memories.
 - **Weights Committed** — Consolidated **27** verified daily memories.
 
 ---
