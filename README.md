@@ -1,6 +1,6 @@
 # Continual Learning in a Persistent Open World — Live Proof-of-Concept
 
-> **Status:** Active Longitudinal Trial (Observation Day 16) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
+> **Status:** Active Longitudinal Trial (Observation Day 17) · **Verification:** [Interactive Empirical Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/memory_map_3d.html) · [Evaluation Report](SHOWCASE.md) · [Methodology](METHODOLOGY.md) · [24/7 Live Feed](https://www.twitch.tv/pebbles_the_gekko)
 
 ---
 
@@ -45,11 +45,11 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 ---
 
-## 3. Live Longitudinal Telemetry (Observation Day 16)
+## 3. Live Longitudinal Telemetry (Observation Day 17)
 
 | Observation Metric | Live Value |
 |---|---|
-| **Observation Timeline** | Day 16 (20:29) |
+| **Observation Timeline** | Day 17 (01:26) |
 | **Developmental Phase** | Phase 4 — **Creator** (Lv.9) |
 | **Autonomously Acquired Capabilities** | **53 / 320** (15/36 core + 37/288 masteries) |
 | **Structured Long-Term Memory** | **200** memory nodes · **48** concepts · **10** resolved inquiries |
@@ -57,7 +57,7 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 | **Autonomous Multi-Modal Artifacts** | **72** total (CAD T3 · Art T3 · Code T1 · Audio T0) |
 | **Spatial Environment Mapped** | 0.65% explored (2/12 regions discovered) |
 | **Verified Consolidation Cycles** | **30** cycles (avg **100.0%** prior-knowledge retention) |
-| **Last Telemetry Sync** | 2026-12-26 20:50 UTC |
+| **Last Telemetry Sync** | 2026-12-26 21:05 UTC |
 
 ---
 
@@ -104,22 +104,12 @@ Three autonomous instances — **Pebble** (Gecko, primary stream focus), **Pip**
 
 > **Live Status:** Stage 4 (*Creator*) · **Lv.9 D-Rank** (Wandering Hatchling) · **Map:** 0.65% (2/12 places) · **Books:** 0/167 · **GPU Evolutions:** 30
 
-### What Happened (Builds, Studies & Discoveries)
-
-- **18:31** — Pebble discovered prism glint in the puddle: Sunlight splits through a water bead into tiny bands of emerald, cyan, and gold.
-- **00:05** — [SKILL MASTERY] Pebble mastered 'Concise Technical Writing' (T6 Literature & Communication)!
-
 ### Inside Pebble's Mind (Live Chain of Thought)
 
-- **19:23 (`poke_nearby`)** — **
+- **00:48 (`sleep_consolidate`)** — **
   - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"My claws find grip on gravel as I lean toward that stuttering amber signal blinking in the dark."*
-- **19:40 (`walk_to`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"I flick my toes toward the plaza where unseen travelers might leave traces worth finding."*
-- **20:20 (`sleep_consolidate`)** — **
-  - **Recalled:** 4D Memory resolution: MATCH (1 record(s), private content withheld from public stream)
-  - **Thought:** *"Eyes getting heavy. Curling up on the warm stone to sleep and grow."*
+  - **Thought:** *"Night has settled over the sanctuary and today's lessons are ready to sink in. Time to sleep and evolve."*
+
 
 *Full chronological field log: **[JOURNAL.md](JOURNAL.md)***
 

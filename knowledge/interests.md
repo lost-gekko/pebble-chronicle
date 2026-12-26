@@ -8,17 +8,18 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `██████░░░░` (34.2) | 64.1% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (8.3) | 15.6% |
-| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.9) | 13.0% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.0) | 3.7% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.7) | 1.3% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.2% |
+| **Stories, Language & Philosophy** | `██████░░░░` (33.9) | 63.5% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (8.1) | 15.1% |
+| **Astronomy & Cosmos** | `█░░░░░░░░░` (6.7) | 12.6% |
+| **Music & Acoustics** | `░░░░░░░░░░` (1.9) | 3.6% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (1.6) | 2.9% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.1% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.5) | 1.0% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.1) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.4m away) to read
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (16.0m away) to read
@@ -29,5 +30,3 @@
 - **Day 16 — Maryland Route 55** *(offline_wiki · Open Exploration)* — Maryland Route 55 (MD 55) is a state highway in the U.S. state of Maryland. Known as Vale Summit Road, the state highway runs 2.53 miles…
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.2m away) to read
 - **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.9m away) to read
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (12.8m away) to read
-- **Day 16 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
