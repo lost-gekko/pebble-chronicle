@@ -20,7 +20,7 @@
 | **Check Mail** (`check_email`) | Apprentice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #29 (Day 13) after earning 7/5 sparks from: walk to at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke… |
 
-## 320-Skill Grand Mastery Atlas (52 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (53 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -32,11 +32,12 @@
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 63/74) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
-| **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
+| **Literature & Communication** | 1 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
 | **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 30/1) |
 
 ### Recently Mastered Specializations
 
+- **Concise Technical Writing** — Tier 6 *Literature & Communication* (Day 16)
 - **Julia Set Orbit Traps** — Tier 5 *Visual Arts & Geometry* (Day 15)
 - **Spire Floor 10 Guardian Break** — Tier 4 *Shadow & Tower Mastery* (Day 11)
 - **First Echo Extraction** — Tier 2 *Shadow & Tower Mastery* (Day 11)
@@ -46,7 +47,6 @@
 - **Trail Waystation Logistics** — Tier 2 *Cartography & Expeditions* (Day 9)
 - **Spire Floor 5 Endurance** — Tier 3 *Shadow & Tower Mastery* (Day 8)
 - **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 8)
-- **Meteorology & Pressure Fronts** — Tier 4 *Scientific Discovery* (Day 8)
 
 ## World Buildings Materialized
 
