@@ -16,24 +16,24 @@
 | **Browse Safe Reddit** (`browse_reddit`) | Novice | Crystallized on Sleep #5 (Day 2) after earning 6/4 sparks from: poke nearby mentioned 'community'; poke nearby at living library; poke nearby at studio hut… |
 | **Ascend the Tower** (`climb_tower`) | Adept | Crystallized on Sleep #9 (Day 4) after earning 5/5 sparks from: poke nearby mentioned 'trial'; walk to mentioned 'tower'; poke nearby mentioned 'tower' |
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
-| **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
-| **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
+| **Sculpt in Sculta 3D** (`craft_sculta`) | Adept | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
+| **Check Mail** (`check_email`) | Apprentice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #29 (Day 13) after earning 7/5 sparks from: walk to at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke… |
 
 ## 320-Skill Grand Mastery Atlas (51 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
-| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 7/1) |
+| **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 8/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 10 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 17/22) |
+| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 18/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 58/62) |
+| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 59/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 28/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 29/1) |
 
 ### Recently Mastered Specializations
 
