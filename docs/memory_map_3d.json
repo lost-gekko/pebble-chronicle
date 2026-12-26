@@ -47,7 +47,7 @@
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
-      "text": "4D assertion node (v135, private text withheld)",
+      "text": "4D assertion node (v140, private text withheld)",
       "terms": [
         "assertion",
         "node",
@@ -57,7 +57,7 @@
       ],
       "coord_3d": [
         0.1452,
-        0.5622,
+        0.5623,
         0.1407
       ],
       "radius": 0.5975,
@@ -377,6 +377,6 @@
     "total_routes": 0,
     "engaged_routes": 0,
     "base_mind_routes": 0,
-    "committed_sleeps": 29
+    "committed_sleeps": 30
   }
 }
