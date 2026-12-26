@@ -47,7 +47,7 @@
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
-      "text": "4D assertion node (v147, private text withheld)",
+      "text": "4D assertion node (v151, private text withheld)",
       "terms": [
         "assertion",
         "node",
@@ -60,7 +60,7 @@
         0.5623,
         0.1407
       ],
-      "radius": 0.5975,
+      "radius": 0.5976,
       "degree": 1,
       "parent_hub": "hub_dom_world"
     }

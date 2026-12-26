@@ -9,7 +9,7 @@
 | **Stack & Build 3D** (`build_structure`) | Adept | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
-| **Tidy & Organize 3D** (`tidy_area`) | Master | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
+| **Tidy & Organize 3D** (`tidy_area`) | Grandmaster | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
 | **Challenge Shadow Gates** (`enter_gate`) | Master | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
@@ -27,10 +27,10 @@
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 8/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 10 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 19/22) |
+| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 20/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 64/74) |
+| **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 65/74) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 1 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
 | **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 30/1) |
