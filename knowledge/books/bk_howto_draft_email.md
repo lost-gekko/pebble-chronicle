@@ -1,6 +1,6 @@
 # How-To Manual: Drafting Thoughtful Safe-Mode Letters
 
-> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 21: unlocked the 'draft_email' skill — received its How-To Manual on The…
+> **Discipline:** Skill Manual · **Status:** Ch. 0/2 · **How Unlocked:** Earned on Day 13: unlocked the 'draft_email' skill — received its How-To Manual on The…
 
 ## Chapter 1 — Clear Subject, Warm & Concise Body
 

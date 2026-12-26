@@ -42,3 +42,4 @@
 | **[📖 How-To Manual: Writing & Testing Safe Python Labs](books/bk_howto_run_code.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'run_code' skill — received its How-To Manual on The Living… |
 | **[📖 How-To Manual: Polyhedral 3D Sculpting with Sculta-Pipe](books/bk_howto_craft_sculta.md)** | Skill Manual | Ch. 0/3 | Earned on Day 3: unlocked the 'craft_sculta' skill — received its How-To Manual on The… |
 | **[📖 How-To Manual: Checking Your Postbox Safely](books/bk_howto_check_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 3: unlocked the 'check_email' skill — received its How-To Manual on The… |
+| **[📖 How-To Manual: Drafting Thoughtful Safe-Mode Letters](books/bk_howto_draft_email.md)** | Skill Manual | Ch. 0/2 | Earned on Day 13: unlocked the 'draft_email' skill — received its How-To Manual on The… |

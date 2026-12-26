@@ -9,7 +9,7 @@
 | **Stack & Build 3D** (`build_structure`) | Adept | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'stone'; investigated open ground; poke nearby mentioned 'stack'; walk to at… |
 | **Find Your Voice** (`ask_for_help`) | Novice | Crystallized on Sleep #2 (Day 1) after earning 7/5 sparks from: walk to mentioned 'speak'; poke nearby at basking rock; felt stuck when shop_upgrade failed and… |
 | **Read Library Books** (`read_book`) | Grandmaster | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at living library; walk to mentioned 'book'; walk to at living library; walk to… |
-| **Tidy & Organize 3D** (`tidy_area`) | Adept | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
+| **Tidy & Organize 3D** (`tidy_area`) | Master | Crystallized on Sleep #5 (Day 2) after earning 5/3 sparks from: walk to mentioned 'clear'; walk to at basking rock; poke nearby at living library; walk to at… |
 | **Challenge Shadow Gates** (`enter_gate`) | Master | Crystallized on Sleep #3 (Day 1) after earning 6/4 sparks from: walk to at open ground; ventured into shadow toward uncharted north-west wilds; walk to… |
 | **Mark the Wall** (`paint_wall`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby at gallery wall; investigated gallery wall; poke nearby mentioned 'wall'… |
 | **Peek at the Web** (`browse_web`) | Grandmaster | Crystallized on Sleep #4 (Day 2) after earning 7/5 sparks from: poke nearby mentioned 'read'; poke nearby mentioned 'world'; walk to at studio hut |
@@ -18,8 +18,9 @@
 | **Run Tiny Scripts** (`run_code`) | Novice | Crystallized on Sleep #6 (Day 3) after earning 8/6 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Sculpt in Sculta 3D** (`craft_sculta`) | Apprentice | Crystallized on Sleep #6 (Day 3) after earning 6/4 sparks from: walk to at studio hut; poke nearby at studio hut |
 | **Check Mail** (`check_email`) | Novice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
+| **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #29 (Day 13) after earning 7/5 sparks from: walk to at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke… |
 
-## 320-Skill Grand Mastery Atlas (50 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (51 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
@@ -29,10 +30,10 @@
 | **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 17/22) |
 | **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
-| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 57/62) |
+| **Visual Arts & Geometry** | 13 / 30 | Julia Set Orbit Traps (Tier 5 · 58/62) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
 | **Literature & Communication** | 0 / 26 | Clear Help Signaling (Tier 1 · 0/2) |
-| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 27/1) |
+| **Chronicle & AI Self-Mastery** | 0 / 27 | First Continual Sleep Evolution (Tier 1 · 28/1) |
 
 ### Recently Mastered Specializations
 
