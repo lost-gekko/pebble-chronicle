@@ -47,7 +47,7 @@
       "domain": "world",
       "topic": "Daily Observations",
       "tier": "atomic",
-      "text": "4D assertion node (v1, private text withheld)",
+      "text": "4D assertion node (v126, private text withheld)",
       "terms": [
         "assertion",
         "node",
@@ -56,11 +56,11 @@
         "withheld"
       ],
       "coord_3d": [
-        0.1438,
-        0.5458,
+        0.1452,
+        0.5622,
         0.1407
       ],
-      "radius": 0.5817,
+      "radius": 0.5974,
       "degree": 1,
       "parent_hub": "hub_dom_world"
     }
@@ -284,8 +284,85 @@
         "active": false
       },
       {
+        "id": "leaf_micro_aegis_wire_6mib",
+        "label": "Leaf Micro Aegis Wire 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_brain_os_6mib",
+        "label": "Leaf Micro Brain Os 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_forge_ir_6mib",
+        "label": "Leaf Micro Forge Ir 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_netguard_6mib",
+        "label": "Leaf Micro Netguard 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_sec_rbac_6mib",
+        "label": "Leaf Micro Sec Rbac 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_vortex_dsl_6mib",
+        "label": "Leaf Micro Vortex Dsl 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
         "id": "lego_35b_color_theory_r4_2mib",
         "label": "Lego 35B Color Theory R4 2Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "rust_systems_v1",
+        "label": "Rust Systems V1",
         "description": "Learned domain module",
         "color_hex": "#68c5db",
         "experiences": 0,
@@ -300,6 +377,6 @@
     "total_routes": 0,
     "engaged_routes": 0,
     "base_mind_routes": 0,
-    "committed_sleeps": 25
+    "committed_sleeps": 26
   }
 }

@@ -1,6 +1,6 @@
 # Experimental Methodology & Evaluation Protocol
 
-> **Active Run Telemetry (Day 11):** Phase 4 (*Creator*) · **25** verified consolidation cycles · **48/320** acquired capabilities · **0/167** reference texts completed · **48** structured concepts
+> **Active Run Telemetry (Day 11):** Phase 4 (*Creator*) · **26** verified consolidation cycles · **50/320** acquired capabilities · **0/167** reference texts completed · **48** structured concepts
 
 This document specifies the **experimental environment, measurement methodology, and verification controls** used in this live continual-learning proof-of-concept. In accordance with our disclosure policy, model architecture, internal memory structures, training algorithms, and optimization mechanics are proprietary and intentionally omitted.
 
@@ -34,10 +34,10 @@ Progress is evaluated along four independent empirical axes:
 
 | Capability Dimension | Verification Surface | Current Measurement |
 |---|---|---|
-| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **48 / 320** unlocked |
+| **Organic Capability Acquisition** | Earned exclusively through autonomous interaction (`milestones.md`). | **50 / 320** unlocked |
 | **Structured Long-Term Knowledge** | Self-organized concepts, inquiries, and interactive read-only 3D topology (`docs/memory_map_3d.html`). | **48** concepts · **10** inquiries resolved · **0/167** texts |
 | **Multi-Modal Engineering & Synthesis** | Verifiable code scripts, 3D STL geometry, artwork, and audio committed to `creations/`. | CAD **T3** · Art **T3** · Code **T1** · Audio **T0** |
-| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **25** verified cycles |
+| **Continual Consolidation Stability** | Automated stability tracking across verified consolidation cycles (`data/growth_history.json`). | **26** verified cycles |
 | **Spatial Environment Discovery** | Autonomous navigation and mapping across a persistent multi-biome 3D testbed. | **2 / 12** regions discovered |
 
 ---
@@ -73,7 +73,14 @@ Progress is evaluated along four independent empirical axes:
 | **Leaf 35B Sql Data Engineering 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Leaf 35B Ui Architect 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Leaf 35B Web Sketch Designer 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Aegis Wire 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Brain Os 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Forge Ir 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Netguard 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Sec Rbac 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Vortex Dsl 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Lego 35B Color Theory R4 2Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Rust Systems V1** | Learned domain module | 0 | +0.0% | Day 0 |
 
 ---
 

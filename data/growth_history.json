@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:30 UTC",
+  "updated_at": "2026-12-26 14:33 UTC",
   "current_day": 11,
   "baseline": {
     "day": 1,
@@ -31,7 +31,7 @@
     "stage_name": "Creator",
     "level": 9,
     "rank": "D",
-    "skills_done": 48,
+    "skills_done": 50,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
@@ -40,32 +40,32 @@
     "creations_total": 63,
     "towns_found": 2,
     "fog_pct": 0.65,
-    "memory_nodes": 561,
-    "learning_cycles": 25,
+    "memory_nodes": 200,
+    "learning_cycles": 26,
     "avg_learning_gain_pct": 0.0,
     "retention_stability_pct": 100.0,
     "module_experiences": 0,
-    "highlight": "Reached D-Rank Lv.9 (Creator) with 48 earned skills and 63 autonomous creations.",
+    "highlight": "Reached D-Rank Lv.9 (Creator) with 50 earned skills and 63 autonomous creations.",
     "estimated": false,
-    "recorded_at": "2026-12-23 10:30 UTC"
+    "recorded_at": "2026-12-26 14:33 UTC"
   },
   "summary": {
     "world_day": 11,
     "stage_name": "Creator",
     "level": 9,
     "rank": "D",
-    "skills_done": 48,
+    "skills_done": 50,
     "skills_total": 320,
     "books_done": 0,
     "books_total": 167,
     "concepts_count": 48,
     "wonders_resolved": 10,
     "creations_total": 63,
-    "memory_nodes": 561,
-    "learning_cycles": 25,
+    "memory_nodes": 200,
+    "learning_cycles": 26,
     "avg_learning_gain_pct": 0.0,
     "avg_retention_pct": 100.0,
-    "active_modules": 19,
+    "active_modules": 26,
     "module_experiences": 0
   },
   "days": [
@@ -315,7 +315,7 @@
       "stage_name": "Creator",
       "level": 9,
       "rank": "D",
-      "skills_done": 48,
+      "skills_done": 50,
       "skills_total": 320,
       "books_done": 0,
       "books_total": 167,
@@ -324,14 +324,14 @@
       "creations_total": 63,
       "towns_found": 2,
       "fog_pct": 0.65,
-      "memory_nodes": 561,
-      "learning_cycles": 25,
+      "memory_nodes": 200,
+      "learning_cycles": 26,
       "avg_learning_gain_pct": 0.0,
       "retention_stability_pct": 100.0,
       "module_experiences": 0,
-      "highlight": "Reached D-Rank Lv.9 (Creator) with 48 earned skills and 63 autonomous creations.",
+      "highlight": "Reached D-Rank Lv.9 (Creator) with 50 earned skills and 63 autonomous creations.",
       "estimated": false,
-      "recorded_at": "2026-12-23 10:30 UTC"
+      "recorded_at": "2026-12-26 14:33 UTC"
     }
   ],
   "cycles": [
@@ -681,8 +681,85 @@
         "active": false
       },
       {
+        "id": "leaf_micro_aegis_wire_6mib",
+        "label": "Leaf Micro Aegis Wire 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_brain_os_6mib",
+        "label": "Leaf Micro Brain Os 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_forge_ir_6mib",
+        "label": "Leaf Micro Forge Ir 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_netguard_6mib",
+        "label": "Leaf Micro Netguard 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_sec_rbac_6mib",
+        "label": "Leaf Micro Sec Rbac 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "leaf_micro_vortex_dsl_6mib",
+        "label": "Leaf Micro Vortex Dsl 6Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
         "id": "lego_35b_color_theory_r4_2mib",
         "label": "Lego 35B Color Theory R4 2Mib",
+        "description": "Learned domain module",
+        "color_hex": "#68c5db",
+        "experiences": 0,
+        "last_day": 0,
+        "recall_gain_pct": 0.0,
+        "activations": 0,
+        "active": false
+      },
+      {
+        "id": "rust_systems_v1",
+        "label": "Rust Systems V1",
         "description": "Learned domain module",
         "color_hex": "#68c5db",
         "experiences": 0,
@@ -697,6 +774,6 @@
     "total_routes": 0,
     "engaged_routes": 0,
     "base_mind_routes": 0,
-    "committed_sleeps": 25
+    "committed_sleeps": 26
   }
 }

@@ -8,26 +8,26 @@
 
 | Curiosity Domain | Resonance | Share |
 |---|---:|---:|
-| **Stories, Language & Philosophy** | `█████░░░░░` (29.6) | 54.0% |
-| **Visual Art & Pattern** | `██░░░░░░░░` (10.7) | 19.6% |
-| **Astronomy & Cosmos** | `██░░░░░░░░` (10.7) | 19.5% |
-| **Music & Acoustics** | `░░░░░░░░░░` (2.4) | 4.5% |
-| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.2% |
-| **Biology & Living Worlds** | `░░░░░░░░░░` (0.4) | 0.7% |
+| **Stories, Language & Philosophy** | `██████░░░░` (30.5) | 56.8% |
+| **Visual Art & Pattern** | `██░░░░░░░░` (10.4) | 19.3% |
+| **Astronomy & Cosmos** | `██░░░░░░░░` (9.5) | 17.7% |
+| **Music & Acoustics** | `░░░░░░░░░░` (2.2) | 4.0% |
+| **Engineering & 3D Design** | `░░░░░░░░░░` (0.6) | 1.1% |
+| **Biology & Living Worlds** | `░░░░░░░░░░` (0.3) | 0.6% |
 | **Mathematics & Puzzles** | `░░░░░░░░░░` (0.2) | 0.4% |
 | **Computing & Artificial Life** | `░░░░░░░░░░` (0.0) | 0.1% |
 
 ## Recent Self-Directed Discoveries & Rabbit Holes
 
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.8m away) to read
+- **Day 11 — The Oval (Belfast)** *(wiki_rabbit_hole · Open Exploration)* — The Oval is a football stadium in Belfast, Northern Ireland, which has been home to Glentoran F.C. since 1892. The Oval was bombed during…
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.1m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (15.1m away) to read
+- **Day 11 — 2015 Tour of Chongming Island World Cup** *(offline_wiki · Visual Art & Pattern)* — The 2015 Tour of Chongming Island World Cup was a one-day road cycling race. It was run as part of the ninth Tour of Chongming Island…
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (4.0m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.8m away) to read
+- **Day 11 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (3.7m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (9.6m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (13.0m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (14.9m away) to read
 - **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.5m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.6m away) to read
-- **Day 10 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*
-- **Day 10 — SM UB-47** *(wiki_rabbit_hole · Open Exploration)* — SM UB-47 was a Type UB II submarine or U-boat for the German Imperial Navy (German: Kaiserliche Marine) during World War I. UB-47 was sold…
-- **Day 10 — Warm Stone Pawprints** *(paint_wall · Visual Art & Pattern)* — painting Tier 1 PNG artwork 'Warm Stone Pawprints' (v25) on the Gallery Wall
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (5.1m away) to read
-- **Day 10 — read_book** *(read_book · Stories, Language & Philosophy)* — walking to The Living Library (7.7m away) to read
-- **Day 10 — The Boat Race 1999** *(wiki_rabbit_hole · Open Exploration)* — The 145th Boat Race took place on 3 April 1999. Held annually, the Boat Race is a side-by-side rowing race between crews from the…
-- **Day 10 — Stars Nearby** *(pc_desktop · Astronomy & Cosmos)*

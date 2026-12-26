@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 11):** Phase *Creator* · **48** acquired capabilities · **561** structured memories · **63** autonomous artifacts · **25** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 11):** Phase *Creator* · **50** acquired capabilities · **200** structured memories · **63** autonomous artifacts · **26** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -15,7 +15,7 @@ Most deployed AI models remain static after initial training — unable to accum
 This repository documents a live, unscripted 24/7 evaluation of our **proprietary continual-learning model** embodied as an autonomous agent (*Pebble*) inside a persistent 3D testbed:
 - **Minimal Day 1 Starting Point:** Begins on Day 1 with 5 basic interactions, zero pre-studied texts, zero pre-built artifacts, and zero scripted quests.
 - **Autonomous Longitudinal Growth:** Explores, reads, codes, synthesizes media, constructs 3D geometry, and consolidates experience continuously with no manual resets.
-- **Measured Retention Stability:** Across **25** verified consolidation cycles, average prior-knowledge retention remains at **100.0%** while new domain mastery compounds.
+- **Measured Retention Stability:** Across **26** verified consolidation cycles, average prior-knowledge retention remains at **100.0%** while new domain mastery compounds.
 - **Auditable External Record:** Daily field logs, autonomous creations, knowledge snapshots, and controlled benchmark transcripts are committed continuously to this repository.
 
 *(Disclosure Notice: This evaluation report publishes strictly observable behavior and empirical measurements. Underlying model architecture, memory representations, and continual-adaptation mechanisms are proprietary and intentionally omitted.)*
@@ -27,11 +27,11 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | Capability Dimension | Day 1 Baseline | Day 11 Live |
 |---|---|---|
 | **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.9) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **48 / 320** |
-| **Structured Long-Term Memory** | Seed baseline | **561 nodes · 48 concepts** |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **50 / 320** |
+| **Structured Long-Term Memory** | Seed baseline | **200 nodes · 48 concepts** |
 | **Autonomous Multi-Modal Artifacts** | 0 | **63** (3D geometry, artwork, code, audio & video) |
-| **Verified Consolidation Cycles** | 0 | **25** (avg **+0.0%** lift · **100.0%** retention) |
-| **Specialized Domain Mastery** | 0 active domains | **19 active domains · 0 consolidated lessons** |
+| **Verified Consolidation Cycles** | 0 | **26** (avg **+0.0%** lift · **100.0%** retention) |
+| **Specialized Domain Mastery** | 0 active domains | **26 active domains · 0 consolidated lessons** |
 
 ## Specialized Domain Mastery (Growing Live)
 
@@ -57,7 +57,14 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | **Leaf 35B Sql Data Engineering 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Leaf 35B Ui Architect 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Leaf 35B Web Sketch Designer 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Aegis Wire 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Brain Os 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Forge Ir 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Netguard 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Sec Rbac 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Leaf Micro Vortex Dsl 6Mib** | Learned domain module | 0 | +0.0% | Day 0 |
 | **Lego 35B Color Theory R4 2Mib** | Learned domain module | 0 | +0.0% | Day 0 |
+| **Rust Systems V1** | Learned domain module | 0 | +0.0% | Day 0 |
 
 ## Longitudinal Growth Ledger (Recorded Day by Day)
 
@@ -73,8 +80,8 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | **Day 8** | D-Rank Lv.8 (Creator) | 43 | 455 | 51 | 18 | 100.0% | Reached D-Rank Lv.8 (Creator) with 43 earned skills and 51 autonomous creations. |
 | **Day 9** | D-Rank Lv.8 (Creator) | 45 | 523 | 58 | 23 | 100.0% | Reached D-Rank Lv.8 (Creator) with 45 earned skills and 58 autonomous creations. |
 | **Day 10** | D-Rank Lv.9 (Creator) | 48 | 558 | 63 | 25 | 100.0% | Reached D-Rank Lv.9 (Creator) with 48 earned skills and 63 autonomous creations. |
-| **Day 11** | D-Rank Lv.9 (Creator) | 48 | 561 | 63 | 25 | 100.0% | Reached D-Rank Lv.9 (Creator) with 48 earned skills and 63 autonomous creations. |
+| **Day 11** | D-Rank Lv.9 (Creator) | 50 | 200 | 63 | 26 | 100.0% | Reached D-Rank Lv.9 (Creator) with 50 earned skills and 63 autonomous creations. |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-23 10:30 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-26 14:33 UTC*
