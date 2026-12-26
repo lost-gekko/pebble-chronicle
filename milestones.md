@@ -20,15 +20,15 @@
 | **Check Mail** (`check_email`) | Apprentice | Crystallized on Sleep #7 (Day 3) after earning 7/5 sparks from: investigated stray amber radio shimmer; walk to at postbox beacon; poke nearby mentioned… |
 | **Send Mail** (`draft_email`) | Novice | Crystallized on Sleep #29 (Day 13) after earning 7/5 sparks from: walk to at postbox beacon; poke nearby at postbox beacon; investigated postbox beacon; poke… |
 
-## 320-Skill Grand Mastery Atlas (53 / 320 Earned)
+## 320-Skill Grand Mastery Atlas (55 / 320 Earned)
 
 | Discipline | Specialized Masteries | Next Target |
 |---|---|---|
 | **Engineering & FreeCAD** | 0 / 30 | Coordinate Primitives (Tier 1 · 8/1) |
 | **Software & Algorithms** | 0 / 29 | Python Control Flow (Tier 1 · 0/1) |
 | **Scientific Discovery** | 10 / 30 | Keplerian Orbital Dynamics (Tier 3 · 0/10) |
-| **Architecture & Worldcraft** | 5 / 28 | Shaded Rest Plaza Design (Tier 2 · 20/22) |
-| **Cartography & Expeditions** | 3 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
+| **Architecture & Worldcraft** | 6 / 28 | Luminous Fairy Grove Weaving (Tier 3 · 22/30) |
+| **Cartography & Expeditions** | 4 / 29 | Compass Bearing Triangulation (Tier 1 · 2/3) |
 | **Shadow & Tower Mastery** | 4 / 29 | Anomaly Rift Detection (Tier 1 · 0/1) |
 | **Visual Arts & Geometry** | 14 / 30 | L-System Flora Illustration (Tier 5 · 65/74) |
 | **Sound & Acoustics** | 0 / 30 | Pure Sine Tone Synthesis (Tier 1 · 0/1) |
@@ -37,6 +37,8 @@
 
 ### Recently Mastered Specializations
 
+- **Outpost Relay Networks** — Tier 2 *Cartography & Expeditions* (Day 18)
+- **Shaded Rest Plaza Design** — Tier 2 *Architecture & Worldcraft* (Day 18)
 - **Concise Technical Writing** — Tier 6 *Literature & Communication* (Day 16)
 - **Julia Set Orbit Traps** — Tier 5 *Visual Arts & Geometry* (Day 15)
 - **Spire Floor 10 Guardian Break** — Tier 4 *Shadow & Tower Mastery* (Day 11)
@@ -45,8 +47,6 @@
 - **Cozy Reading Nook Layout** — Tier 2 *Architecture & Worldcraft* (Day 10)
 - **Mandelbrot Fractal Coloring** — Tier 5 *Visual Arts & Geometry* (Day 10)
 - **Trail Waystation Logistics** — Tier 2 *Cartography & Expeditions* (Day 9)
-- **Spire Floor 5 Endurance** — Tier 3 *Shadow & Tower Mastery* (Day 8)
-- **Voronoi Organic Mosaics** — Tier 4 *Visual Arts & Geometry* (Day 8)
 
 ## World Buildings Materialized
 

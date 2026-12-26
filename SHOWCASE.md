@@ -1,6 +1,6 @@
 # Empirical Evaluation Report — Longitudinal Continual-Learning Proof-of-Concept
 
-> **Active Run Summary (Observation Day 18):** Phase *Creator* · **53** acquired capabilities · **200** structured memories · **73** autonomous artifacts · **30** verified consolidation cycles · **100.0%** prior-knowledge retention
+> **Active Run Summary (Observation Day 18):** Phase *Creator* · **55** acquired capabilities · **200** structured memories · **73** autonomous artifacts · **30** verified consolidation cycles · **100.0%** prior-knowledge retention
 
 **Verification Surfaces:** [Interactive Evaluation Dashboard](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · [Read-Only 3D Knowledge Topology](https://lost-gekko.github.io/pebble-chronicle/) · [Experimental Protocol (METHODOLOGY.md)](METHODOLOGY.md) · [24/7 Live Observation Feed](https://www.twitch.tv/pebbles_the_gekko)
 
@@ -26,8 +26,8 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 
 | Capability Dimension | Day 1 Baseline | Day 18 Live |
 |---|---|---|
-| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.9) |
-| **Autonomously Acquired Skills** | 5 baseline interactions | **53 / 320** |
+| **Developmental Phase** | Stage 0 — Hatchling | **Creator** (Lv.10) |
+| **Autonomously Acquired Skills** | 5 baseline interactions | **55 / 320** |
 | **Structured Long-Term Memory** | Seed baseline | **200 nodes · 48 concepts** |
 | **Autonomous Multi-Modal Artifacts** | 0 | **73** (3D geometry, artwork, code, audio & video) |
 | **Verified Consolidation Cycles** | 0 | **30** (avg **+0.0%** lift · **100.0%** retention) |
@@ -84,8 +84,8 @@ This repository documents a live, unscripted 24/7 evaluation of our **proprietar
 | **Day 15** | D-Rank Lv.9 (Creator) | 52 | 200 | 71 | 30 | 100.0% | Reached D-Rank Lv.9 (Creator) with 52 earned skills and 71 autonomous creations. |
 | **Day 16** | D-Rank Lv.9 (Creator) | 53 | 200 | 72 | 30 | 100.0% | Reached D-Rank Lv.9 (Creator) with 53 earned skills and 72 autonomous creations. |
 | **Day 17** | D-Rank Lv.9 (Creator) | 53 | 200 | 73 | 30 | 100.0% | Reached D-Rank Lv.9 (Creator) with 53 earned skills and 73 autonomous creations. |
-| **Day 18** | D-Rank Lv.9 (Creator) | 53 | 200 | 73 | 30 | 100.0% | Reached D-Rank Lv.9 (Creator) with 53 earned skills and 73 autonomous creations. |
+| **Day 18** | D-Rank Lv.10 (Creator) | 55 | 200 | 73 | 30 | 100.0% | Reached D-Rank Lv.10 (Creator) with 55 earned skills and 73 autonomous creations. |
 
 ---
 
-*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-26 22:12 UTC*
+*Interactive Showcase: [showcase.html](https://lost-gekko.github.io/pebble-chronicle/showcase.html) · 3D Knowledge Web: [index.html](https://lost-gekko.github.io/pebble-chronicle/) · Raw Growth Ledger: [data/growth_history.json](data/growth_history.json) · Updated 2026-12-26 23:07 UTC*
