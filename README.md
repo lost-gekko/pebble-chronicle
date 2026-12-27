@@ -17,7 +17,8 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 23
 
-- Chapters studied · 1
+- Books finished · 2
+- Chapters studied · 4
 - New books unlocked · 2
 - New skills unlocked · 1
 - Structures built · 1
