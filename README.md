@@ -26,10 +26,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 32
 
-- CAD projects · 4
+- CAD projects · 5
 - Paintings · 2
-- Songs · 9
-- Structures built · 4
+- Songs · 11
+- Structures built · 5
 - Successful code runs · 4
 
 ### Day 31
