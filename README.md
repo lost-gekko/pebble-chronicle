@@ -21,6 +21,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 - Chapters studied · 4
 - New books unlocked · 2
 - New skills unlocked · 1
+- Paintings · 4
 - Structures built · 1
 - Successful code runs · 1
 
