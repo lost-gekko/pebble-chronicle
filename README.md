@@ -20,9 +20,18 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 29
+
+- New books unlocked · 1
+- New skills unlocked · 1
+- Songs · 1
+
 ### Day 28
 
+- CAD projects · 1
 - Paintings · 1
+- Structures built · 1
+- Successful code runs · 1
 
 ### Day 27
 
