@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 24 | 1 | 3/3 | — |
 | 23 | 1 | 0/3 | — |
 | 22 | 1 | 3/3 | — |
 | 21 | 1 | 0/3 | — |
@@ -15,10 +16,17 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 24
+
+- New books unlocked · 1
+- New skills unlocked · 1
+- Songs · 1
+
 ### Day 23
 
-- Books finished · 2
-- Chapters studied · 4
+- Books finished · 3
+- CAD projects · 1
+- Chapters studied · 7
 - New books unlocked · 4
 - New skills unlocked · 3
 - Paintings · 6
