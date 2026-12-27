@@ -19,11 +19,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 - Books finished · 2
 - Chapters studied · 4
-- New books unlocked · 2
-- New skills unlocked · 1
-- Paintings · 4
-- Structures built · 1
-- Successful code runs · 1
+- New books unlocked · 4
+- New skills unlocked · 3
+- Paintings · 6
+- Structures built · 2
+- Successful code runs · 3
 
 ### Day 22
 
