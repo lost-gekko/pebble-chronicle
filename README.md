@@ -18,9 +18,12 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 24
 
+- Books finished · 2
+- Chapters studied · 3
 - New books unlocked · 1
 - New skills unlocked · 1
-- Songs · 1
+- Paintings · 2
+- Songs · 3
 
 ### Day 23
 
