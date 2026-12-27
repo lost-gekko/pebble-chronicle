@@ -8,13 +8,17 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 21 | 1 | 0/3 | — |
 | 20 | 1 | 3/3 | — |
 
 ## In the Vale
 
 ### Day 21
 
-- Chapters studied · 1
+- Books finished · 8
+- Chapters studied · 17
+- Paintings · 2
+- Structures built · 4
 
 ### Day 20
 
