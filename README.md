@@ -24,12 +24,14 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 ### Day 29
 
 - Books finished · 1
-- CAD projects · 1
+- CAD projects · 3
 - Chapters studied · 3
 - New books unlocked · 1
 - New skills unlocked · 1
-- Songs · 1
-- Successful code runs · 1
+- Paintings · 1
+- Songs · 6
+- Structures built · 3
+- Successful code runs · 3
 
 ### Day 28
 
