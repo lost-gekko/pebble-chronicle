@@ -12,6 +12,6 @@ The first full day’s results will appear here.
 
 ### Day 19
 
-- Books finished · 2
-- Chapters studied · 3
-- New books unlocked · 3
+- Books finished · 11
+- Chapters studied · 22
+- New books unlocked · 4
