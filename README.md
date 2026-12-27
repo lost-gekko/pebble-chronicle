@@ -29,8 +29,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 35
 
-- CAD projects · 1
-- Songs · 2
+- CAD projects · 3
+- Paintings · 2
+- Songs · 6
+- Successful code runs · 2
 
 ### Day 34
 
