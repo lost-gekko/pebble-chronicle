@@ -32,7 +32,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 - CAD projects · 1
 - Paintings · 2
-- Songs · 2
+- Songs · 7
+- Structures built · 1
+- Successful code runs · 1
 
 ### Day 35
 
