@@ -16,10 +16,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 22
 
-- Books finished · 8
-- Chapters studied · 17
+- Books finished · 9
+- Chapters studied · 18
 - New books unlocked · 3
-- Paintings · 3
+- Paintings · 6
+- Structures built · 1
 - Successful code runs · 1
 
 ### Day 21
