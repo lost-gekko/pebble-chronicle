@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 28 | 1 | 0/3 | — |
 | 27 | 1 | 3/3 | — |
 | 26 | 1 | 0/3 | — |
 | 25 | 1 | 2/3 | — |
