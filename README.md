@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 25 | 1 | 2/3 | — |
 | 24 | 1 | 3/3 | — |
 | 23 | 1 | 0/3 | — |
 | 22 | 1 | 3/3 | — |
@@ -15,6 +16,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 | 20 | 1 | 3/3 | — |
 
 ## In the Vale
+
+### Day 25
+
+- Songs · 2
+- Successful code runs · 2
 
 ### Day 24
 
