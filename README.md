@@ -20,6 +20,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 28
+
+- Paintings · 1
+
 ### Day 27
 
 - Paintings · 3
