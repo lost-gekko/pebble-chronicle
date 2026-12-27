@@ -29,7 +29,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 ### Day 34
 
 - CAD projects · 1
-- Songs · 1
+- Songs · 2
 
 ### Day 33
 
