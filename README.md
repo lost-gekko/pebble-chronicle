@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 29 | 1 | 0/3 | — |
 | 28 | 1 | 0/3 | — |
 | 27 | 1 | 3/3 | — |
 | 26 | 1 | 0/3 | — |
@@ -22,9 +23,13 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 29
 
+- Books finished · 1
+- CAD projects · 1
+- Chapters studied · 3
 - New books unlocked · 1
 - New skills unlocked · 1
 - Songs · 1
+- Successful code runs · 1
 
 ### Day 28
 
