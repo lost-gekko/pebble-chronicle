@@ -44,9 +44,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 50
 
-- CAD projects · 4
-- Paintings · 5
-- Songs · 11
+- CAD projects · 5
+- Paintings · 6
+- Songs · 14
 - Structures built · 5
 
 ### Day 49
