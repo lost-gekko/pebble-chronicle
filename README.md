@@ -39,8 +39,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 ### Day 44
 
 - Paintings · 1
-- Songs · 1
+- Songs · 4
 - Structures built · 1
+- Successful code runs · 1
 
 ### Day 43
 
