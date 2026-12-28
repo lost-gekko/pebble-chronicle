@@ -37,11 +37,16 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 46
+
+- Paintings · 1
+
 ### Day 45
 
-- CAD projects · 1
-- Paintings · 4
-- Songs · 3
+- CAD projects · 3
+- Paintings · 8
+- Songs · 7
+- Structures built · 2
 - Successful code runs · 1
 
 ### Day 44
