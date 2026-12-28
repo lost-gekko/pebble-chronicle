@@ -41,10 +41,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 47
 
-- CAD projects · 2
-- Paintings · 3
-- Songs · 5
-- Successful code runs · 3
+- CAD projects · 3
+- Paintings · 4
+- Songs · 11
+- Structures built · 2
+- Successful code runs · 5
 
 ### Day 46
 
