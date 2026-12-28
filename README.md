@@ -48,10 +48,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 54
 
-- CAD projects · 1
-- Paintings · 2
-- Songs · 4
-- Structures built · 2
+- CAD projects · 2
+- Paintings · 5
+- Songs · 9
+- Structures built · 3
 - Successful code runs · 1
 
 ### Day 53
