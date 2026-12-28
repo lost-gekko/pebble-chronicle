@@ -38,8 +38,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 44
 
+- CAD projects · 2
 - Paintings · 1
-- Songs · 4
+- Songs · 9
 - Structures built · 1
 - Successful code runs · 1
 
