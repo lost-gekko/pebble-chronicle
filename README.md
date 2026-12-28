@@ -45,7 +45,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 51
 
-- CAD projects · 1
+- CAD projects · 2
 - Paintings · 3
 - Songs · 6
 
