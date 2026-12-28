@@ -43,8 +43,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 49
 
-- Songs · 1
-- Successful code runs · 2
+- CAD projects · 1
+- Paintings · 1
+- Songs · 3
+- Successful code runs · 3
 
 ### Day 48
 
