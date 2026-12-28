@@ -36,7 +36,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 42
 
-- Successful code runs · 1
+- CAD projects · 1
+- Paintings · 2
+- Songs · 3
+- Successful code runs · 2
 
 ### Day 41
 
