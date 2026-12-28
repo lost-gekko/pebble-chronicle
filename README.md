@@ -41,7 +41,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 - Paintings · 4
 - Songs · 9
 - Structures built · 4
-- Successful code runs · 2
+- Successful code runs · 3
 
 ### Day 42
 
