@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 39 | 2 | 1/3 | — |
 | 38 | 2 | 0/3 | — |
 | 37 | 2 | 2/3 | — |
 | 36 | 2 | 0/3 | — |
@@ -29,6 +30,13 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 | 20 | 1 | 3/3 | — |
 
 ## In the Vale
+
+### Day 39
+
+- CAD projects · 3
+- Paintings · 2
+- Songs · 5
+- Structures built · 1
 
 ### Day 38
 
