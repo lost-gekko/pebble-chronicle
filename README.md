@@ -54,8 +54,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 60
 
+- CAD projects · 1
 - Paintings · 3
-- Songs · 2
+- Songs · 3
+- Structures built · 1
+- Successful code runs · 1
 
 ### Day 59
 
