@@ -67,8 +67,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 73
 
-- Paintings · 1
-- Successful code runs · 3
+- Paintings · 5
+- Songs · 3
+- Successful code runs · 12
 
 ### Day 72
 
