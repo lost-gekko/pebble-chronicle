@@ -63,11 +63,15 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 72
+
+- Successful code runs · 1
+
 ### Day 71
 
-- Paintings · 4
-- Songs · 2
-- Successful code runs · 9
+- Paintings · 7
+- Songs · 6
+- Successful code runs · 23
 
 ### Day 70
 
