@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 60 | 2 | 0/3 | — |
 | 59 | 2 | 1/3 | — |
 | 58 | 2 | 0/3 | — |
 | 57 | 2 | 2/3 | — |
@@ -50,6 +51,11 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 | 20 | 1 | 3/3 | — |
 
 ## In the Vale
+
+### Day 60
+
+- Paintings · 3
+- Songs · 2
 
 ### Day 59
 
