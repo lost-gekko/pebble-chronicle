@@ -57,9 +57,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 63
 
-- Paintings · 1
-- Songs · 3
-- Successful code runs · 3
+- CAD projects · 2
+- Paintings · 4
+- Songs · 7
+- Successful code runs · 6
 
 ### Day 62
 
