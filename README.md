@@ -61,10 +61,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 67
 
-- Paintings · 5
-- Songs · 6
+- Paintings · 6
+- Songs · 8
 - Structures built · 1
-- Successful code runs · 18
+- Successful code runs · 23
 
 ### Day 66
 
