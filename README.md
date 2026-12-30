@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 87 | 2 | 0/3 | — |
 | 86 | 2 | 0/3 | — |
 | 85 | 2 | 0/3 | — |
 | 84 | 2 | 0/3 | — |
@@ -79,7 +80,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 87
 
-- Successful code runs · 1
+- Paintings · 2
+- Songs · 3
+- Successful code runs · 19
 
 ### Day 86
 
