@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 85 | 2 | 0/3 | — |
 | 84 | 2 | 0/3 | — |
 | 82 | 2 | 0/3 | — |
 | 81 | 2 | 0/3 | — |
@@ -74,6 +75,12 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 | 20 | 1 | 3/3 | — |
 
 ## In the Vale
+
+### Day 85
+
+- Paintings · 3
+- Songs · 2
+- Successful code runs · 24
 
 ### Day 84
 
