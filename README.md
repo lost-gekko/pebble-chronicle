@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 114 | 2 | 0/3 | — |
 | 113 | 2 | 0/3 | — |
 | 112 | 2 | 0/3 | — |
 | 111 | 2 | 0/3 | — |
@@ -106,7 +107,10 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 114
 
-- Successful code runs · 1
+- CAD projects · 1
+- Paintings · 4
+- Songs · 2
+- Successful code runs · 24
 
 ### Day 113
 
