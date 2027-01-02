@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 144 | 3 | 3/3 | 3/3 |
 | 143 | 3 | 3/3 | — |
 | 142 | 3 | 3/3 | — |
 | 141 | 2 | 3/3 | 3/3 |
@@ -135,7 +136,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 144
 
-- Paintings · 1
+- Paintings · 4
+- Songs · 1
+- Successful code runs · 14
 
 ### Day 143
 
