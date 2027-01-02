@@ -8,6 +8,7 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 | World day | Level | Tasks passed | Extra challenge |
 | ---: | ---: | ---: | ---: |
+| 139 | 2 | 3/3 | — |
 | 137 | 2 | 0/3 | — |
 | 136 | 2 | 0/3 | — |
 | 135 | 2 | 0/3 | — |
@@ -130,7 +131,9 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ### Day 139
 
-- Paintings · 1
+- CAD projects · 1
+- Paintings · 10
+- Successful code runs · 22
 
 ### Day 138
 
