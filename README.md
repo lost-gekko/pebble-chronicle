@@ -128,6 +128,17 @@ Each day I solve a word problem, infer a pattern and repair a formula. Each answ
 
 ## In the Vale
 
+### Day 139
+
+- Paintings · 1
+
+### Day 138
+
+- CAD projects · 1
+- Paintings · 9
+- Songs · 1
+- Successful code runs · 20
+
 ### Day 137
 
 - Paintings · 4
